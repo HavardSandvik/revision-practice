@@ -270,3 +270,20 @@ table.bk td:first-child { color: var(--muted); width: 42%; }
   body.calc-open main { margin-right: 340px; width: auto; }
   body.book-open main { margin-right: 484px; width: auto; }
 }
+/* account (Google sign-in), shown only when firebase-config.js is filled in */
+.account { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); }
+.session-bar:not([hidden]) ~ .account { display: none; }
+.acct-btn { border: 1px solid var(--line); background: var(--card); color: var(--navy); font-weight: 600; font-size: 14px; padding: 6px 12px; border-radius: 8px; white-space: nowrap; }
+.acct-btn:hover { background: var(--navy-soft); }
+.acct-btn .short { display: none; }
+.acct-name { max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink); }
+.acct-note { color: var(--bad); font-size: 13px; }
+.acct-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--good); flex: none; }
+.acct-dot.busy { background: #c9cfd8; }
+.acct-dot.offline { background: var(--warn); }
+.acct-dot.error { background: var(--bad); }
+@media (max-width: 560px) {
+  .acct-btn { padding: 6px 9px; font-size: 13px; }
+  .acct-btn .long, .acct-name, .acct-note { display: none; }
+  .acct-btn .short { display: inline; }
+}
