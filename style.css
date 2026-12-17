@@ -287,3 +287,16 @@ table.bk td:first-child { color: var(--muted); width: 42%; }
   .acct-btn .long, .acct-name, .acct-note { display: none; }
   .acct-btn .short { display: inline; }
 }
+/* admin */
+.ascroll { overflow-x: auto; }
+.atable { width: 100%; border-collapse: collapse; font-size: 14px; }
+.atable th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.atable td { padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.atable tr[data-act] { cursor: pointer; }
+.atable tr[data-act]:hover, .atable tr[data-act]:focus { background: var(--navy-soft); outline: none; }
+.atable .nowrap, .nowrap { white-space: nowrap; }
+.alist { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+.alist li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.alist li:last-child { border-bottom: 0; }
+div.tile { cursor: default; }
+@media (max-width: 560px) { .tabs:has(#admin-tab:not([hidden])) .long { display: none; } }

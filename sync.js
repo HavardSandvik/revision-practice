@@ -35,7 +35,7 @@ async function start() {
     if (!user) {
       $acct.innerHTML = `<button type="button" class="acct-btn" data-acct="in"><span class="long">Sign in with Google</span><span class="short">Sign in</span></button>` +
         (note ? `<span class="acct-note">${esc(note)}</span>` : "");
-      if ($foot) $foot.innerHTML = footSignedOut;
+      if ($foot) $foot.innerHTML = footSignedOut + " Sign in with Google to keep your progress in your account and use it on other devices. The person who runs this site can see signed-in users' progress.";
       return;
     }
     const state = failed ? "error" : pending || timer || !ready ? (navigator.onLine ? "busy" : "offline") : "ok";
@@ -44,7 +44,7 @@ async function start() {
     $acct.innerHTML = `<span class="acct-dot ${state}" title="${esc(label)}" role="img" aria-label="${esc(label)}"></span>` +
       `<span class="acct-name" title="${esc(user.email || "")}">${esc(name)}</span>` +
       `<button type="button" class="acct-btn quiet" data-acct="out">Sign out</button>`;
-    if ($foot) $foot.innerHTML = `Signed in as <b>${esc(user.email || name)}</b>. Progress is saved in this browser and synced to your account, so it follows you to other devices. ${state === "ok" ? "" : esc(label) + "."}`;
+    if ($foot) $foot.innerHTML = `Signed in as <b>${esc(user.email || name)}</b>. Progress is saved in this browser and synced to your account, so it follows you to other devices. The person who runs this site can see it. ${state === "ok" ? "" : esc(label) + "."}`;
   }
 
   $acct.addEventListener("click", async e => {
@@ -88,6 +88,7 @@ async function start() {
     lastSig = sig(App.state());
     App.onSave = schedule;
     profile(u);
+    checkAdmin(u);
     unsub = F.onSnapshot(F.collection(db, "users", u.uid, "progress"), { includeMetadataChanges: true }, snap => {
       if (snap.metadata.hasPendingWrites || snap.metadata.fromCache) return;
       snapCloud = {}; snap.forEach(d => { snapCloud[d.id] = d.data(); });
@@ -107,6 +108,7 @@ async function start() {
     clearTimeout(timer); timer = null;
     user = null; ready = false; pending = 0; failed = false;
     App.signedIn = false; App.onSave = null;
+    if (App.setAdmin) App.setAdmin(null);
     // Signed out: this browser goes back to a blank, local-only copy. The progress stays in the account.
     App.replace(P.blank());
   }
@@ -138,6 +140,26 @@ async function start() {
         console.warn("Sync write failed:", err);
         if (user && user.uid === uid) { pending--; failed = true; cloud = Object.assign({}, snapCloud); lastSig = null; render(); }
       });
+  }
+
+  // Admins are listed in admins/{uid}, added by hand in the Firebase console. The rules let an admin
+  // read (never write) every users/{uid} and its progress; everyone else gets nothing.
+  async function checkAdmin(u) {
+    try {
+      const d = await F.getDoc(F.doc(db, "admins", u.uid));
+      if (!d.exists() || !user || user.uid !== u.uid || !App.setAdmin) return;
+      App.setAdmin({
+        async load() {
+          const users = await F.getDocs(F.collection(db, "users"));
+          return Promise.all(users.docs.map(async d => {
+            const chunks = {};
+            (await F.getDocs(F.collection(db, "users", d.id, "progress"))).forEach(c => { chunks[c.id] = c.data(); });
+            const p = d.data(), ms = t => t && t.toMillis ? t.toMillis() : null;
+            return { uid: d.id, profile: { displayName: p.displayName || null, email: p.email || null, createdAt: ms(p.createdAt), lastSeen: ms(p.lastSeen) }, progress: P.fromChunks(chunks) };
+          }));
+        },
+      });
+    } catch (err) { /* not an admin, or offline */ }
   }
 
   // A small profile beside the progress, for later per-user features.

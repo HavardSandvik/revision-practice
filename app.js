@@ -55,6 +55,13 @@
       if (view.name === "home") home(); else if (view.name === "sub") subView(view.id);
     },
     touch() { S.saved = Date.now(); persist(); },
+    // sync.js passes { load() -> [{ uid, profile, progress }] } for an admin account, or null.
+    setAdmin(api) {
+      adminApi = api; adminData = null;
+      if (!api && (view.name === "admin" || view.name === "admin-user")) home();
+      else if (view.name === "home") chrome(false);
+      const ab = document.getElementById("admin-tab"); if (ab) ab.hidden = !api;
+    },
   };
 
   // ------------------------------------------------------------- helpers
@@ -91,7 +98,9 @@
     if (!inSession && window.PhysTools) PhysTools.show(false);
     document.getElementById("tabs").hidden = inSession;
     document.getElementById("foot").hidden = inSession;
-    document.querySelectorAll("#tabs [data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === (S.tab || "esat")));
+    const inAdmin = view.name === "admin" || view.name === "admin-user";
+    document.querySelectorAll("#tabs [data-tab]").forEach(b => b.classList.toggle("on", !inAdmin && b.dataset.tab === (S.tab || "esat")));
+    const ab = document.getElementById("admin-tab"); if (ab) { ab.hidden = !adminApi; ab.classList.toggle("on", inAdmin); }
   }
   function home() {
     view = { name: "home" };
@@ -208,10 +217,10 @@
   // questions, and recent practice; warm-ups alone can only reach amber.
   const RULE = { minRated: 4, minGreen: 8, green: 0.8, amber: 0.5, exMin: 4, exAcc: 0.75, exWindow: 6, fadeDays: 28, freshMin: 4, freshAcc: 0.75, slow: 4 / 3 };
   const fmtSec = s => s < 60 ? `${s} s` : `${Math.floor(s / 60)} min` + (s % 60 ? ` ${Math.round(s % 60)} s` : "");
-  function subStats(id) {
+  function subStats(id, st = S) {
     const qs = PQ.filter(q => q.spec.includes(id));
     const ev = [];
-    qs.forEach(q => (S.phys.hist[q.id] || []).forEach(e => ev.push({ id: q.id, t: e.t, c: e.c, s: e.s, ex: (q.diff || 1) >= 2 })));
+    qs.forEach(q => (st.phys.hist[q.id] || []).forEach(e => ev.push({ id: q.id, t: e.t, c: e.c, s: e.s, ex: (q.diff || 1) >= 2 })));
     ev.sort((a, b) => b.t - a.t);
     let w = 0, c = 0;
     ev.slice(0, 12).forEach((e, k) => { const wt = Math.pow(0.85, k); w += wt; c += wt * e.c; });
@@ -336,6 +345,105 @@
     $app.innerHTML = h;
     window.scrollTo(0, 0);
   }
+  // ------------------------------------------------------------- admin (read-only view of every signed-in user)
+  // Shown only when sync.js finds admins/{uid} for the signed-in account. Firestore rules are what
+  // actually limit the data to admins; this only decides whether the tab appears.
+  let adminApi = null, adminData = null;
+  const fmtWhen = t => t ? new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "–";
+  const pct = (a, b) => b ? Math.round(100 * a / b) + "%" : "–";
+  const plain = h => String(h).replace(/<svg[\s\S]*?<\/svg>/g, " [diagram] ").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+  const attemptAt = a => a.at || Date.parse(a.date + "T12:00:00Z") || 0;
+  function userSummary(u) {
+    const p = u.progress, counts = { green: 0, amber: 0, red: 0, grey: 0 };
+    SPEC.forEach(sec => sec.subs.forEach(x => { if (PQ.some(q => q.spec.includes(x.id))) counts[subStats(x.id, p).rag]++; }));
+    const hist = Object.values(p.phys.hist).flat();
+    const esat = p.attempts.flatMap(a => a.items.filter(i => i.chosen != null && !isPhys(i.id)));
+    const lastT = Math.max(0, ...p.attempts.map(attemptAt), ...hist.map(e => e.t));
+    return { counts, physN: hist.length, physC: hist.filter(e => e.c).length, esatN: esat.length, esatC: esat.filter(i => i.correct).length, sessions: p.attempts.length, last: lastT };
+  }
+  async function adminHome(refresh) {
+    view = { name: "admin" };
+    stopTimer(); chrome(false);
+    if (!adminApi) return home();
+    if (!adminData || refresh) {
+      $app.innerHTML = `<h1>Admin</h1><p class="note">Loading users…</p>`;
+      try { adminData = await adminApi.load(); }
+      catch (err) { $app.innerHTML = `<h1>Admin</h1><p class="note">Couldn't load users (${esc(err.code || err.message || err)}). Check that firestore.rules from the repository is published.</p>`; return; }
+      if (view.name !== "admin") return;
+    }
+    const users = adminData.map(u => Object.assign({ sum: userSummary(u) }, u)).sort((a, b) => (b.sum.last || 0) - (a.sum.last || 0));
+    let h = `<h1>Admin</h1><p class="lede">Progress of everyone who has signed in. Read-only: nothing here changes a user's progress.</p>
+      <div class="stats"><div class="stat"><b>${users.length}</b><span>users</span></div>
+      <div class="stat"><b>${users.filter(u => Date.now() - u.sum.last < 7 * 864e5).length}</b><span>practised in the last 7 days</span></div>
+      <div class="stat"><b>${users.reduce((n, u) => n + u.sum.physN + u.sum.esatN, 0)}</b><span>questions answered</span></div></div>`;
+    h += `<div class="card"><div class="card-head"><h2>Users</h2><button class="linkish" data-act="admin-refresh">Refresh</button></div>
+      <div class="ascroll"><table class="atable"><thead><tr><th>User</th><th>Last practised</th><th>Sessions</th><th>Physics</th><th>Topics</th><th>ESAT</th><th>First signed in</th></tr></thead><tbody>
+      ${users.map(u => `<tr data-act="admin-user" data-id="${esc(u.uid)}" tabindex="0"><td><b>${esc(u.profile.displayName || "(no name)")}</b><br><span class="small">${esc(u.profile.email || u.uid)}</span></td>
+        <td>${fmtWhen(u.sum.last)}</td><td>${u.sum.sessions}</td><td>${u.sum.physN ? `${u.sum.physN} · ${pct(u.sum.physC, u.sum.physN)}` : "–"}</td>
+        <td class="nowrap"><span class="dotc green"></span>${u.sum.counts.green} <span class="dotc amber"></span>${u.sum.counts.amber} <span class="dotc red"></span>${u.sum.counts.red}</td>
+        <td>${u.sum.esatN ? `${u.sum.esatN} · ${pct(u.sum.esatC, u.sum.esatN)}` : "–"}</td><td>${fmtWhen(u.profile.createdAt)}</td></tr>`).join("") || `<tr><td colspan="7" class="note">No users yet.</td></tr>`}
+      </tbody></table></div></div>`;
+
+    // Across everyone: weakest physics topics and most-missed questions.
+    const topic = [];
+    SPEC.forEach(sec => sec.subs.forEach(x => {
+      const qs = PQ.filter(q => q.spec.includes(x.id)); if (!qs.length) return;
+      let n = 0, c = 0; const rag = { green: 0, amber: 0, red: 0 };
+      users.forEach(u => { qs.forEach(q => (u.progress.phys.hist[q.id] || []).forEach(e => { n++; c += e.c; })); const r = subStats(x.id, u.progress).rag; if (rag[r] != null) rag[r]++; });
+      if (n) topic.push({ id: x.id, title: x.title, n, acc: c / n, rag });
+    }));
+    topic.sort((a, b) => a.acc - b.acc);
+    if (topic.length) h += `<div class="card"><div class="card-head"><h2>Physics topics, weakest first</h2><span class="small">All answers from all users</span></div>
+      <div class="ascroll"><table class="atable"><thead><tr><th>Topic</th><th>Answers</th><th>Correct</th><th>Users</th></tr></thead><tbody>
+      ${topic.slice(0, 12).map(t => `<tr><td>${t.id} ${esc(t.title)}</td><td>${t.n}</td><td>${Math.round(t.acc * 100)}%</td><td class="nowrap"><span class="dotc green"></span>${t.rag.green} <span class="dotc amber"></span>${t.rag.amber} <span class="dotc red"></span>${t.rag.red}</td></tr>`).join("")}</tbody></table></div></div>`;
+    const qn = {};
+    const tally = (id, ok) => { const r = qn[id] || (qn[id] = { n: 0, wrong: 0, users: new Set() }); r.n++; if (!ok) r.wrong++; return r; };
+    users.forEach(u => {
+      Object.entries(u.progress.phys.hist).forEach(([id, h]) => h.forEach(e => tally(id, e.c).users.add(u.uid)));
+      u.progress.attempts.forEach(a => a.items.forEach(i => { if (i.chosen != null && !isPhys(i.id)) tally(i.id, i.correct).users.add(u.uid); }));
+    });
+    const missed = Object.entries(qn).filter(([id, r]) => r.n >= 3 && r.wrong && byId[id]).sort((a, b) => b[1].wrong / b[1].n - a[1].wrong / a[1].n || b[1].n - a[1].n).slice(0, 10);
+    if (missed.length) h += `<div class="card"><div class="card-head"><h2>Most often answered wrongly</h2><span class="small">Questions with at least 3 answers. A question near the top may be hard, or may have a problem.</span></div>
+      <div class="ascroll"><table class="atable"><thead><tr><th>Question</th><th>Answers</th><th>Wrong</th></tr></thead><tbody>
+      ${missed.map(([id, r]) => { const q = byId[id], t = plain(q.q); return `<tr><td><b>${esc(id)}</b> <span class="small">${esc(q.topic || "")}</span><br><span class="small">${esc(t)}</span></td><td>${r.n} <span class="small">(${r.users.size} user${r.users.size > 1 ? "s" : ""})</span></td><td>${pct(r.wrong, r.n)}</td></tr>`; }).join("")}</tbody></table></div></div>`;
+    const reports = users.flatMap(u => (u.progress.reports || []).map(r => Object.assign({ who: u.profile.displayName || u.profile.email || u.uid }, r))).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+    if (reports.length) h += `<div class="card"><div class="card-head"><h2>Reported problems</h2><span class="small">${reports.length} from all users</span></div>
+      <ul class="alist">${reports.map(r => `<li><b>${esc(r.id)}</b> · ${esc(r.date || "")} · ${esc(r.who)}<br>${esc(r.text)}</li>`).join("")}</ul></div>`;
+    $app.innerHTML = h;
+    math($app);
+    window.scrollTo(0, 0);
+  }
+  function adminUser(uid) {
+    view = { name: "admin-user", id: uid };
+    chrome(false);
+    const u = (adminData || []).find(x => x.uid === uid); if (!u) return adminHome();
+    const p = u.progress, sum = userSummary(u);
+    let h = `<button class="linkish back" data-act="admin-back">← All users</button>
+      <h1>${esc(u.profile.displayName || "(no name)")}</h1>
+      <p class="lede">${esc(u.profile.email || "")} · first signed in ${fmtWhen(u.profile.createdAt)} · last seen ${fmtWhen(u.profile.lastSeen)} · last practised ${fmtWhen(sum.last)}</p>
+      <div class="stats"><div class="stat"><b>${sum.sessions}</b><span>sessions</span></div>
+      <div class="stat"><b>${sum.physN ? pct(sum.physC, sum.physN) : "–"}</b><span>physics · ${sum.physN} answers</span></div>
+      <div class="stat"><b>${sum.esatN ? pct(sum.esatC, sum.esatN) : "–"}</b><span>ESAT · ${sum.esatN} answers</span></div></div>`;
+    const secs = SPEC.filter(sec => sec.subs.some(x => PQ.some(q => q.spec.includes(x.id))));
+    for (const sec of secs) {
+      h += `<div class="card"><div class="card-head"><h2>${sec.id} ${esc(sec.title)}</h2></div><div class="tiles">${sec.subs.map(x => {
+        const st = subStats(x.id, p), conf = p.phys.conf[x.id];
+        return `<div class="tile ${st.rag} ${st.qs ? "" : "empty"}"><span class="tcode">${x.id}${p.phys.covered[x.id] ? ' <i class="tick">✓</i>' : ""}${conf ? ` <i class="selfc ${conf}" title="Their confidence"></i>` : ""}</span>
+          <span class="ttitle">${esc(x.title)}</span><span class="tline">${tileLine(st)}</span></div>`;
+      }).join("")}</div></div>`;
+    }
+    const done = sets().filter(x => p.sets[x.id]);
+    if (done.length) h += `<div class="card"><div class="card-head"><h2>ESAT sets</h2></div><div class="ascroll"><table class="atable"><thead><tr><th>Set</th><th>Done</th><th>Best</th><th>Last</th></tr></thead><tbody>
+      ${done.map(x => { const r = p.sets[x.id]; return `<tr><td>${esc(modName(x.module))} · ${esc(x.label)}</td><td>${r.done ? "✓ " + (r.date ? fmtDate(r.date) : "") : "–"}</td><td>${r.best != null ? r.best + "/" + x.qs.length : "–"}</td><td>${r.last != null ? r.last + "/" + x.qs.length : "–"}</td></tr>`; }).join("")}</tbody></table></div></div>`;
+    const recent = p.attempts.slice().sort((a, b) => attemptAt(b) - attemptAt(a)).slice(0, 20);
+    const title = a => a.kind === "mix" ? "Quick mix" : sessionTitle(a.kind, a.setId);
+    if (recent.length) h += `<div class="card"><div class="card-head"><h2>Recent sessions</h2><span class="small">${p.attempts.length} in total</span></div><div class="ascroll"><table class="atable"><thead><tr><th>Date</th><th>Session</th><th>Score</th><th>Time</th></tr></thead><tbody>
+      ${recent.map(a => `<tr><td class="nowrap">${a.date ? fmtDate(a.date) : ""}</td><td>${esc(title(a))}</td><td>${a.score}/${a.items.length}</td><td class="nowrap">${a.used ? fmtSec(a.used) : "–"}</td></tr>`).join("")}</tbody></table></div></div>`;
+    if ((p.reports || []).length) h += `<div class="card"><div class="card-head"><h2>Reported problems</h2></div><ul class="alist">${p.reports.map(r => `<li><b>${esc(r.id)}</b> · ${esc(r.date || "")}<br>${esc(r.text)}</li>`).join("")}</ul></div>`;
+    $app.innerHTML = h;
+    window.scrollTo(0, 0);
+  }
+
   function sessionTitle(kind, setId) {
     if (kind === "set") { const st = setById(setId); return st ? `${modName(st.module)} · ${st.label}` : "ESAT"; }
     if (kind === "ptopic") { const s = subById[setId]; return `A-level Physics · ${setId} ${s ? s.title : ""}`; }
@@ -520,6 +628,9 @@
   // ------------------------------------------------------------- events
   $app.addEventListener("click", e => {
     const b = e.target.closest("[data-act]"); if (!b) return;
+    if (b.dataset.act === "admin-user") return adminUser(b.dataset.id);
+    if (b.dataset.act === "admin-back") return adminHome();
+    if (b.dataset.act === "admin-refresh") return adminHome(true);
     const act = b.dataset.act, c = S.current;
     switch (act) {
       case "start": startSession("set", b.dataset.id); break;
@@ -627,9 +738,12 @@
 
   document.getElementById("home-link").addEventListener("click", e => { e.preventDefault(); home(); });
   document.getElementById("tabs").addEventListener("click", e => {
+    if (e.target.closest("#admin-tab")) return adminHome();
     const b = e.target.closest("[data-tab]"); if (!b) return;
     S.tab = b.dataset.tab; save(); home();
   });
+
+  $app.addEventListener("keydown", e => { const r = e.target.closest("tr[data-act=admin-user]"); if (r && e.key === "Enter") adminUser(r.dataset.id); });
 
   // Keyboard: A–H pick, arrows move
   document.addEventListener("keydown", e => {
