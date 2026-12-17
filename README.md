@@ -60,11 +60,11 @@ Signed out, the app works as before: progress lives only in this browser's local
 ### Firebase setup (once)
 
 1. Go to https://console.firebase.google.com, **Create a project** (e.g. `revision-practice`). Google Analytics is not needed. The free Spark plan is enough.
-2. **Project settings** (gear icon) → **General** → **Your apps** → **Add app** → **Web** (`</>`). Give it a nickname. Firebase Hosting is not needed. Copy the `firebaseConfig` values into `firebase-config.js`, replacing every `REPLACE_ME`. These values are not secret.
+2. **Project settings** (gear icon) → **General** → **Your apps** → **Add app** → **Web** (`</>`). Give it a nickname. Firebase Hosting is not needed. Copy the `firebaseConfig` values into `firebase-config.js`. These values are not secret. (Done for the project `revision-practice-8df7a`.)
 3. **Build → Authentication → Get started → Sign-in method → Google → Enable**, choose a support email, **Save**.
 4. **Authentication → Settings → Authorized domains → Add domain**: `havardsandvik.github.io` (`localhost` is there already for local testing).
 5. **Build → Firestore Database → Create database**: **Standard edition**, location in Europe (e.g. `eur3 (europe-west)` or `europe-west2 (London)`; it can't be changed later), **Start in production mode**.
 6. **Firestore Database → Rules**: replace the rules with the contents of `firestore.rules` and **Publish**. (Or with the Firebase CLI: `firebase deploy --only firestore:rules`.)
-7. Commit `firebase-config.js`, wait for GitHub Pages to deploy, open the site and use **Sign in**.
+7. Wait for GitHub Pages to deploy, open the site and use **Sign in**.
 
 To test locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
