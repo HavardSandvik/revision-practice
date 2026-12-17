@@ -44,7 +44,7 @@ The build fails if a keyed answer doesn't match its check, or if a question has 
 
 Signed out, the app works as before: progress lives only in this browser's localStorage. Signed in with Google, each user's progress is also stored in Firebase (Cloud Firestore) under their own account and kept in step across their devices. Until `firebase-config.js` holds a real config, the sign-in button is hidden and nothing is loaded from Firebase.
 
-**Privacy.** When you sign in, your progress (answers, scores, timings, topic ratings, settings and any problem reports), plus your Google display name, email address and the dates you first and last signed in, are stored in Firebase in a European region. Only you can read or change them (`firestore.rules`); nobody else's account can see them. Signing out removes the copy from that browser; the account copy stays. **Reset everything** while signed in also erases the account copy.
+**Privacy.** When you sign in, your progress (answers, scores, timings, topic ratings, settings and any problem reports), plus your Google display name, email address and the dates you first and last signed in, are stored in Firebase in a European region. Only you can change them. Apart from you, only the site's admin can read them, in the read-only **Admin** tab (`firestore.rules`); other users can't see them. Signing out removes the copy from that browser; the account copy stays. **Reset everything** while signed in also erases the account copy.
 
 ### How it works
 
@@ -55,6 +55,7 @@ Signed out, the app works as before: progress lives only in this browser's local
   - `users/{uid}/progress/main`: everything except sessions and physics history
   - `users/{uid}/progress/attempts-YYYY-MM`: sessions finished that month
   - `users/{uid}/progress/hist-P34-YYYY-MM`: physics answer history per spec section and month
+- `admins/{uid}`: marks an admin account (added by hand in the Firebase console, never from the app). The rules let admins read, but not write, every `users/{uid}` and its progress. The app shows those accounts an **Admin** tab: every user with when they last practised, sessions, physics and ESAT accuracy and topic colours; the weakest physics topics and the most often missed questions across everyone; all reported problems; and, per user, their topic grid, ESAT sets and recent sessions.
 - On sign-in, the progress already in this browser is merged into the account, unless it belongs to a different account, which is never mixed in.
 
 ### Firebase setup (once)
@@ -66,5 +67,13 @@ Signed out, the app works as before: progress lives only in this browser's local
 5. **Build → Firestore Database → Create database**: **Standard edition**, location in Europe (e.g. `eur3 (europe-west)` or `europe-west2 (London)`; it can't be changed later), **Start in production mode**.
 6. **Firestore Database → Rules**: replace the rules with the contents of `firestore.rules` and **Publish**. (Or with the Firebase CLI: `firebase deploy --only firestore:rules`.)
 7. Wait for GitHub Pages to deploy, open the site and use **Sign in**.
+
+### Making an account an admin
+
+1. Sign in on the site once with that Google account.
+2. Firebase console → **Authentication → Users**: copy the account's **User UID**.
+3. **Firestore Database → Data → Start collection**: collection ID `admins`, document ID the UID, and one field (e.g. `note` = `owner`). **Save**.
+4. Make sure the current `firestore.rules` is published (**Firestore Database → Rules**), then reload the site: the **Admin** tab appears. To remove an admin, delete their document.
+
 
 To test locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
