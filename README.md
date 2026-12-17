@@ -1,6 +1,8 @@
 # Revision Practice
 
-Two tabs: **ESAT** and **A-level Physics (AQA 7408)**.
+Two tabs: **ESAT** and **A-level Physics (AQA 7408)**. Live at https://havardsandvik.github.io/revision-practice/.
+
+Progress is kept in the browser. Optionally, anyone can **sign in with Google** to keep their own progress in the cloud and use it on several devices (see *Sign-in and cloud sync*).
 
 ## A-level Physics
 
@@ -13,7 +15,7 @@ Two tabs: **ESAT** and **A-level Physics (AQA 7408)**.
 - "Report a problem" on each reviewed question saves a note that is included in the progress export.
 
 ```
-pip install sympy
+pip install sympy networkx
 python3 tools/physics_questions.py
 ```
 
@@ -32,8 +34,37 @@ Timed 15-minute ESAT practice sets (10 questions each, the real test's pace of 2
 Foundation questions live in `tools/questions.py`, ESAT-level ones in `tools/questions_esat.py`. Every question has an independent check in `tools/verify.py`. After editing:
 
 ```
-pip install sympy
+pip install sympy networkx
 python3 tools/questions.py   # verifies all answers, then writes questions.js
 ```
 
 The build fails if a keyed answer doesn't match its check, or if a question has no check. A new set is created automatically when questions are added with a new `set` number.
+
+## Sign-in and cloud sync
+
+Signed out, the app works as before: progress lives only in this browser's localStorage. Signed in with Google, each user's progress is also stored in Firebase (Cloud Firestore) under their own account and kept in step across their devices. Until `firebase-config.js` holds a real config, the sign-in button is hidden and nothing is loaded from Firebase.
+
+**Privacy.** When you sign in, your progress (answers, scores, timings, topic ratings, settings and any problem reports), plus your Google display name, email address and the dates you first and last signed in, are stored in Firebase in a European region. Only you can read or change them (`firestore.rules`); nobody else's account can see them. Signing out removes the copy from that browser; the account copy stays. **Reset everything** while signed in also erases the account copy.
+
+### How it works
+
+- `progress.js`: the progress data shape, migration of old exports, and merging two copies. Merging never loses answers: sessions and physics answer history are the union of both copies (deduplicated by timestamp, or by contents for sessions saved before sync existed), best scores take the maximum, and settings, *covered in class* and confidence come from the copy changed most recently. Tests: `node tools/progress_test.js`.
+- `sync.js` (ES module, Firebase JS SDK 13.5.1 from the gstatic CDN, no build step): Google sign-in (popup, with redirect where popups can't open), then a live listener on `users/{uid}/progress`. Changes are written about 2 seconds after the last edit, and only the documents that changed. Offline, writes wait and go when the connection returns; localStorage keeps everything across reloads in the meantime.
+- Firestore layout, the same shape as **Export progress**, split so no document gets near the 1 MiB limit:
+  - `users/{uid}`: profile: `displayName`, `email`, `createdAt`, `lastSeen`
+  - `users/{uid}/progress/main`: everything except sessions and physics history
+  - `users/{uid}/progress/attempts-YYYY-MM`: sessions finished that month
+  - `users/{uid}/progress/hist-P34-YYYY-MM`: physics answer history per spec section and month
+- On sign-in, the progress already in this browser is merged into the account, unless it belongs to a different account, which is never mixed in.
+
+### Firebase setup (once)
+
+1. Go to https://console.firebase.google.com, **Create a project** (e.g. `revision-practice`). Google Analytics is not needed. The free Spark plan is enough.
+2. **Project settings** (gear icon) → **General** → **Your apps** → **Add app** → **Web** (`</>`). Give it a nickname. Firebase Hosting is not needed. Copy the `firebaseConfig` values into `firebase-config.js`, replacing every `REPLACE_ME`. These values are not secret.
+3. **Build → Authentication → Get started → Sign-in method → Google → Enable**, choose a support email, **Save**.
+4. **Authentication → Settings → Authorized domains → Add domain**: `havardsandvik.github.io` (`localhost` is there already for local testing).
+5. **Build → Firestore Database → Create database**: **Standard edition**, location in Europe (e.g. `eur3 (europe-west)` or `europe-west2 (London)`; it can't be changed later), **Start in production mode**.
+6. **Firestore Database → Rules**: replace the rules with the contents of `firestore.rules` and **Publish**. (Or with the Firebase CLI: `firebase deploy --only firestore:rules`.)
+7. Commit `firebase-config.js`, wait for GitHub Pages to deploy, open the site and use **Sign in**.
+
+To test locally: `python3 -m http.server` in this folder, then open http://localhost:8000.

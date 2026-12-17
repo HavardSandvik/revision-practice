@@ -29,26 +29,33 @@
   const modName = id => (MODULES.find(m => m.id === id) || {}).name || id;
 
   // ------------------------------------------------------------- storage
-  function blankPhys() { return { covered: {}, conf: {}, hist: {}, option: null, years: "12" }; }
-  function blank() { return { version: 1, tab: "esat", sets: {}, attempts: [], q: {}, modules: null, current: null, phys: blankPhys(), reports: [] }; }
+  // Shape, migration and merging live in progress.js. localStorage is always the working copy;
+  // sync.js (when signed in) mirrors it to the cloud through the RevisionApp bridge below.
+  const { blank } = window.Progress;
   function load() {
     try {
       const s = JSON.parse(localStorage.getItem(KEY));
-      if (s && s.version === 1) { const m = migrate(Object.assign(blank(), s)); m.phys = Object.assign(blankPhys(), m.phys); return m; }
+      if (s && s.version === 1) return Progress.normalize(s);
     } catch (e) { /* storage unavailable or corrupt */ }
     return blank();
   }
-  // Set ids gained a level tag ("m1-1" became "m1-f1") when ESAT-level sets were added.
-  function migrate(s) {
-    for (const k of Object.keys(s.sets)) {
-      const m = k.match(/^([a-z0-9]+)-(\d+)$/);
-      if (m) { s.sets[`${m[1]}-f${m[2]}`] = s.sets[k]; delete s.sets[k]; }
-    }
-    for (const a of s.attempts) { const m = a.setId && a.setId.match(/^([a-z0-9]+)-(\d+)$/); if (m) a.setId = `${m[1]}-f${m[2]}`; }
-    return s;
-  }
   let S = load();
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* ignore */ } }
+  let view = { name: "home" };
+  function persist() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* ignore */ } }
+  function save() { persist(); if (window.RevisionApp.onSave) window.RevisionApp.onSave(); }
+  window.RevisionApp = {
+    onSave: null, // set by sync.js
+    signedIn: false,
+    state: () => S,
+    // Swap in a merged copy (keeps the session in progress), then redraw a home or topic page.
+    replace(next) {
+      const cur = S.current;
+      S = next; S.current = cur || null;
+      persist();
+      if (view.name === "home") home(); else if (view.name === "sub") subView(view.id);
+    },
+    touch() { S.saved = Date.now(); persist(); },
+  };
 
   // ------------------------------------------------------------- helpers
   const $app = document.getElementById("app");
@@ -87,6 +94,7 @@
     document.querySelectorAll("#tabs [data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === (S.tab || "esat")));
   }
   function home() {
+    view = { name: "home" };
     stopTimer();
     chrome(false);
     if (S.tab === "phys") return physHome();
@@ -304,6 +312,7 @@
     window.scrollTo(0, 0);
   }
   function subView(id) {
+    view = { name: "sub", id };
     chrome(false);
     const s = subById[id], st = subStats(id), conf = S.phys.conf[id];
     const qs = PQ.filter(q => q.spec.includes(id));
@@ -383,6 +392,7 @@
     if (document.hidden) flushTime(c); else if (c.shownId) c.shownAt = Date.now();
   });
   function session() {
+    view = { name: "session" };
     const c = S.current; if (!c) return home();
     chrome(true);
     const q = byId[c.qs[c.i]];
@@ -437,7 +447,7 @@
     const score = items.filter(i => i.correct).length;
     flushTime(c);
     const used = Math.min(c.untimed ? UNTIMED_SECONDS : SESSION_SECONDS, Math.round((Date.now() - c.start) / 1000));
-    const attempt = { date: today(), kind: c.kind, setId: c.setId, items, score, used, timeUp: !!timeUp && !c.untimed, untimed: !!c.untimed, order: c.order };
+    const attempt = { at: Date.now(), date: today(), kind: c.kind, setId: c.setId, items, score, used, timeUp: !!timeUp && !c.untimed, untimed: !!c.untimed, order: c.order };
     S.attempts.push(attempt);
     const tEnd = Date.now();
     items.forEach((it, k) => {
@@ -467,6 +477,7 @@
 
   // ------------------------------------------------------------- review
   function review(idx) {
+    view = { name: "review" };
     stopTimer();
     chrome(false);
     const a = S.attempts[idx];
@@ -576,7 +587,7 @@
       case "finish-now": finish(false); break;
       case "cancel": document.getElementById("confirm").innerHTML = ""; break;
       case "export": {
-        const blob = new Blob([JSON.stringify(Object.assign({}, S, { current: null }), null, 1)], { type: "application/json" });
+        const blob = new Blob([JSON.stringify(Object.assign({}, S, { current: null, owner: undefined }), null, 1)], { type: "application/json" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob); a.download = `revision-progress-${today()}.json`;
         document.body.appendChild(a); a.click(); a.remove();
@@ -584,8 +595,13 @@
       }
       case "import": document.getElementById("import-file").click(); break;
       case "reset": {
-        if (b.dataset.armed) { S = blank(); save(); home(); }
-        else { b.dataset.armed = "1"; b.textContent = "Tap again to erase all progress"; }
+        if (b.dataset.armed) {
+          // Signed in, the reset is recorded so the cloud copy and other devices drop the older progress too.
+          const owner = S.owner; S = blank();
+          if (window.RevisionApp.signedIn) Object.assign(S, { owner, resetAt: Date.now(), saved: Date.now() });
+          save(); home();
+        }
+        else { b.dataset.armed = "1"; b.textContent = window.RevisionApp.signedIn ? "Tap again to erase all progress, on every device" : "Tap again to erase all progress"; }
         break;
       }
     }
@@ -598,8 +614,12 @@
       try {
         const d = JSON.parse(r.result);
         if (!d || d.version !== 1) throw new Error();
-        S = Object.assign(blank(), migrate(d), { current: null }); S.phys = Object.assign(blankPhys(), S.phys); save(); home();
-        document.getElementById("tool-msg").textContent = "Progress imported.";
+        // Signed in, the imported file is merged with the account's progress rather than replacing it.
+        const owner = S.owner;
+        S = Object.assign(Progress.normalize(d), { current: null, owner, saved: Date.now() });
+        if (!owner) delete S.owner;
+        save(); home();
+        document.getElementById("tool-msg").textContent = window.RevisionApp.signedIn ? "Progress imported and merged with your account." : "Progress imported.";
       } catch (err) { document.getElementById("tool-msg").textContent = "That file isn't a progress export from this site."; }
     };
     r.readAsText(e.target.files[0]);
