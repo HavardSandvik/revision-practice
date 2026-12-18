@@ -303,3 +303,11 @@ div.tile { cursor: default; }
 table.bk th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); padding: 6px 6px 6px 0; border-bottom: 1px solid var(--line); }
 table.bk:has(th) td:first-child { width: auto; }
 .bk-sub { font-size: 13px; font-weight: 600; margin: 14px 0 4px; }
+/* Statistics: R console output, inline code and small data tables */
+pre.rout { font: 13px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #f4f6f8; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin: 10px 0; overflow-x: auto; white-space: pre; color: #1b2430; }
+.qtext code, .opt code, .solution code, .why code { font: 0.88em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #f1f3f5; border-radius: 4px; padding: 1px 4px; white-space: pre-wrap; }
+table.dtab { border-collapse: collapse; margin: 10px 0; font-size: 15px; }
+table.dtab th, table.dtab td { border: 1px solid var(--line); padding: 4px 10px; text-align: center; }
+table.dtab th { background: #f4f6f8; font-weight: 600; }
+.opt pre.rout { margin: 0; font-size: 12px; }
+@media (max-width: 560px) { .tabs .long { display: none; } pre.rout { font-size: 11.5px; } }

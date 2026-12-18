@@ -1,0 +1,543 @@
+{
+ "ST1-211": {
+  "out": "\n0 1 2 3 \n0 3 1 1",
+  "sig": {
+   "setup": "x <- c(1, 2, 1, 3, 1)",
+   "show": "table(factor(x, levels = 0:3))",
+   "vals": {}
+  },
+  "vals": {}
+ },
+ "ST1-409": {
+  "out": "   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. \n   6.10   13.32   16.05   17.64   22.57   31.90",
+  "sig": {
+   "setup": "set.seed(4); mass <- round(rgamma(30, shape = 4, rate = 0.25), 1)",
+   "show": "summary(mass)",
+   "vals": {}
+  },
+  "vals": {}
+ },
+ "ST1-410": {
+  "out": "   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. \n   0.10    5.05   10.65   15.79   18.27   83.90",
+  "sig": {
+   "setup": "set.seed(11); x <- round(rexp(40, 1/12), 1)",
+   "show": "summary(x)",
+   "vals": {
+    "md": "median(x)",
+    "me": "mean(x)"
+   }
+  },
+  "vals": {
+   "md": 10.65,
+   "me": 15.7875
+  }
+ },
+ "ST1-608": {
+  "out": "heads_count\n   0    1    2    3 \n1205 3757 3775 1263",
+  "sig": {
+   "setup": "set.seed(3)\nheads_count <- numeric(10000)\nfor (i in 1:10000) heads_count[i] <- sum(sample(c(0, 1), size = 3, replace = TRUE))",
+   "show": "table(heads_count)",
+   "vals": {}
+  },
+  "vals": {}
+ },
+ "ST1-703": {
+  "out": "\n\tShapiro-Wilk normality test\n\ndata:  counts\nW = 0.7936, p-value = 0.0001782",
+  "sig": {
+   "setup": "set.seed(3); counts <- rpois(25, 1.6) + rbinom(25, 1, 0.2) * 6",
+   "show": "shapiro.test(counts)",
+   "vals": {
+    "p": "shapiro.test(counts)$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.000178164435555162
+  }
+ },
+ "ST1-704": {
+  "out": "\n\tShapiro-Wilk normality test\n\ndata:  wing\nW = 0.94129, p-value = 0.3049",
+  "sig": {
+   "setup": "set.seed(8); wing <- round(rnorm(18, 42, 3), 1)",
+   "show": "shapiro.test(wing)",
+   "vals": {
+    "p": "shapiro.test(wing)$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.30489384119198
+  }
+ },
+ "ST1-804a": {
+  "out": "\n\tShapiro-Wilk normality test\n\ndata:  lice\nW = 0.70661, p-value = 4.699e-05",
+  "sig": {
+   "setup": "set.seed(8); lice <- round(rlnorm(20, 2, 1.1))",
+   "show": "shapiro.test(lice)",
+   "vals": {
+    "p": "shapiro.test(lice)$p.value"
+   }
+  },
+  "vals": {
+   "p": 4.69866572827377e-05
+  }
+ },
+ "ST1-804b": {
+  "out": "\n\tShapiro-Wilk normality test\n\ndata:  log(lice + 1)\nW = 0.9635, p-value = 0.6158",
+  "sig": {
+   "setup": "set.seed(8); lice <- round(rlnorm(20, 2, 1.1))",
+   "show": "shapiro.test(log(lice + 1))",
+   "vals": {
+    "p": "shapiro.test(log(lice+1))$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.615812240155216
+  }
+ },
+ "ST2-102": {
+  "out": "\n\tTwo Sample t-test\n\ndata:  island and mainland\nt = -2.3776, df = 38, p-value = 0.02256\nalternative hypothesis: true difference in means is not equal to 0\n95 percent confidence interval:\n -1.21361203 -0.09738797\nsample estimates:\nmean of x mean of y \n   9.7095   10.3650",
+  "sig": {
+   "setup": "set.seed(21); island <- round(rnorm(20, 9.6, 0.8), 2); mainland <- round(rnorm(20, 10.3, 0.8), 2)",
+   "show": "t.test(island, mainland, var.equal = TRUE)",
+   "vals": {
+    "p": "t.test(island, mainland, var.equal = TRUE)$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.0225591431684048
+  }
+ },
+ "ST2-105": {
+  "out": "\n\tPaired t-test\n\ndata:  before and after\nt = 2.3892, df = 11, p-value = 0.03591\nalternative hypothesis: true mean difference is not equal to 0\n95 percent confidence interval:\n 0.2823188 6.8843479\nsample estimates:\nmean difference \n       3.583333",
+  "sig": {
+   "setup": "set.seed(5); before <- round(rnorm(12, 78, 9)); after <- before - round(rnorm(12, 4, 5))",
+   "show": "t.test(before, after, paired = TRUE)",
+   "vals": {
+    "p": "t.test(before, after, paired = TRUE)$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.0359106350965641
+  }
+ },
+ "ST2-108": {
+  "out": "\n\tOne Sample t-test\n\ndata:  iq\nt = 3.8441, df = 11, p-value = 0.001364\nalternative hypothesis: true mean is greater than 100\n95 percent confidence interval:\n 107.0599      Inf\nsample estimates:\nmean of x \n   113.25",
+  "sig": {
+   "setup": "iq <- c(108, 96, 121, 133, 115, 102, 99, 125, 117, 104, 128, 111)",
+   "show": "t.test(iq, mu = 100, alternative = \"greater\")",
+   "vals": {
+    "lo": "t.test(iq, mu = 100, alternative = \"greater\")$conf.int[1]",
+    "p": "t.test(iq, mu = 100, alternative = \"greater\")$p.value"
+   }
+  },
+  "vals": {
+   "lo": 107.059878667398,
+   "p": 0.00136356090542542
+  }
+ },
+ "ST2-109": {
+  "out": "\n\tWelch Two Sample t-test\n\ndata:  a and b\nt = -2.4266, df = 16.432, p-value = 0.02708\nalternative hypothesis: true difference in means is not equal to 0\n95 percent confidence interval:\n -9.0170922 -0.6179078\nsample estimates:\nmean of x mean of y \n  24.5700   29.3875",
+  "sig": {
+   "setup": "set.seed(9); a <- round(rnorm(10, 25, 2), 1); b <- round(rnorm(16, 28, 6), 1)",
+   "show": "t.test(a, b)",
+   "vals": {
+    "df": "t.test(a, b)$parameter"
+   }
+  },
+  "vals": {
+   "df": 16.4323873845543
+  }
+ },
+ "ST2-202": {
+  "out": "\n\tF test to compare two variances\n\ndata:  island and mainland\nF = 1.2203, num df = 19, denom df = 19, p-value = 0.6687\nalternative hypothesis: true ratio of variances is not equal to 1\n95 percent confidence interval:\n 0.4830177 3.0830798\nsample estimates:\nratio of variances \n           1.22032",
+  "sig": {
+   "setup": "set.seed(21); island <- round(rnorm(20, 9.6, 0.8), 2); mainland <- round(rnorm(20, 10.3, 0.8), 2)",
+   "show": "var.test(island, mainland)",
+   "vals": {
+    "p": "var.test(island, mainland)$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.668695041075647
+  }
+ },
+ "ST2-204": {
+  "out": "Levene's Test for Homogeneity of Variance (center = median)\n      Df F value   Pr(>F)   \ngroup  2  7.1514 0.004837 **\n      19                    \n---\nSignif. codes:  0 \u2018***\u2019 0.001 \u2018**\u2019 0.01 \u2018*\u2019 0.05 \u2018.\u2019 0.1 \u2018 \u2019 1",
+  "sig": {
+   "setup": "set.seed(11); dose <- rep(c(\"a\", \"b\", \"c\"), c(7, 9, 6)); alert <- round(c(rnorm(7, 30, 6.5), rnorm(9, 26, 2.5), rnorm(6, 17, 1.2)))\nd <- data.frame(dose = factor(dose), alert); suppressPackageStartupMessages(library(car))",
+   "show": "leveneTest(alert ~ dose, data = d)",
+   "vals": {
+    "p": "leveneTest(alert ~ dose, data = d)[1, \"Pr(>F)\"]"
+   }
+  },
+  "vals": {
+   "p": 0.0048371488359622
+  }
+ },
+ "ST2-303": {
+  "out": "            Df Sum Sq Mean Sq F value   Pr(>F)    \ntrt          2  430.6  215.29   22.08 6.86e-06 ***\nResiduals   21  204.7    9.75                     \n---\nSignif. codes:  0 \u2018***\u2019 0.001 \u2018**\u2019 0.01 \u2018*\u2019 0.05 \u2018.\u2019 0.1 \u2018 \u2019 1",
+  "sig": {
+   "setup": "set.seed(14); trt <- factor(rep(c(\"Control\", \"Low\", \"High\"), each = 8), levels = c(\"Control\", \"Low\", \"High\"))\ngrowth <- round(c(rnorm(8, 30, 3.5), rnorm(8, 37, 3.5), rnorm(8, 42, 3.5)))\nbean <- data.frame(trt, growth); m <- aov(growth ~ trt, data = bean)",
+   "show": "summary(m)",
+   "vals": {
+    "p": "summary(m)[[1]][1, 5]"
+   }
+  },
+  "vals": {
+   "p": 6.86015333431696e-06
+  }
+ },
+ "ST2-306": {
+  "out": "\n\tOne-way analysis of means (not assuming equal variances)\n\ndata:  alert and dose\nF = 65.537, num df = 2.000, denom df = 10.668, p-value =\n1.018e-06",
+  "sig": {
+   "setup": "set.seed(11); dose <- rep(c(\"a\", \"b\", \"c\"), c(7, 9, 6)); alert <- round(c(rnorm(7, 30, 6.5), rnorm(9, 26, 2.5), rnorm(6, 17, 1.2)))\nd <- data.frame(dose = factor(dose), alert); suppressPackageStartupMessages(library(car))",
+   "show": "oneway.test(alert ~ dose, data = d, var.equal = FALSE)",
+   "vals": {
+    "p": "oneway.test(alert ~ dose, data = d)$p.value"
+   }
+  },
+  "vals": {
+   "p": 1.01785094127167e-06
+  }
+ },
+ "ST2-308": {
+  "out": "            Df Sum Sq Mean Sq F value   Pr(>F)    \ntrt          1  430.6   430.6   46.26 7.82e-07 ***\nResiduals   22  204.8     9.3                     \n---\nSignif. codes:  0 \u2018***\u2019 0.001 \u2018**\u2019 0.01 \u2018*\u2019 0.05 \u2018.\u2019 0.1 \u2018 \u2019 1",
+  "sig": {
+   "setup": "set.seed(14); trt <- rep(1:3, each = 8); growth <- round(c(rnorm(8, 30, 3.5), rnorm(8, 37, 3.5), rnorm(8, 42, 3.5)))",
+   "show": "summary(aov(growth ~ trt))",
+   "vals": {}
+  },
+  "vals": {}
+ },
+ "ST2-402": {
+  "out": "  Tukey multiple comparisons of means\n    95% family-wise confidence level\n\nFit: aov(formula = growth ~ trt, data = bean)\n\n$trt\n               diff      lwr       upr     p adj\nLow-Control   5.125 1.189761  9.060239 0.0095272\nHigh-Control 10.375 6.439761 14.310239 0.0000041\nHigh-Low      5.250 1.314761  9.185239 0.0079384",
+  "sig": {
+   "setup": "set.seed(14); trt <- factor(rep(c(\"Control\", \"Low\", \"High\"), each = 8), levels = c(\"Control\", \"Low\", \"High\"))\ngrowth <- round(c(rnorm(8, 30, 3.5), rnorm(8, 37, 3.5), rnorm(8, 42, 3.5)))\nbean <- data.frame(trt, growth); m <- aov(growth ~ trt, data = bean)",
+   "show": "TukeyHSD(m)",
+   "vals": {
+    "p1": "TukeyHSD(m)$trt[1, 4]",
+    "p2": "TukeyHSD(m)$trt[2, 4]",
+    "p3": "TukeyHSD(m)$trt[3, 4]"
+   }
+  },
+  "vals": {
+   "p1": 0.00952717489680321,
+   "p2": 4.078426575016e-06,
+   "p3": 0.00793840717088223
+  }
+ },
+ "ST2-504": {
+  "out": "            Df Sum Sq Mean Sq F value   Pr(>F)    \ntemp         1  481.3   481.3  136.59 8.75e-15 ***\nnit          2  638.8   319.4   90.64 5.79e-16 ***\ntemp:nit     2  854.5   427.3  121.25  < 2e-16 ***\nResiduals   42  148.0     3.5                     \n---\nSignif. codes:  0 \u2018***\u2019 0.001 \u2018**\u2019 0.01 \u2018*\u2019 0.05 \u2018.\u2019 0.1 \u2018 \u2019 1",
+  "sig": {
+   "setup": "set.seed(31); temp <- factor(rep(c(\"Cool\", \"Warm\"), each = 24), levels = c(\"Cool\", \"Warm\"))\nnit <- factor(rep(rep(c(\"Low\", \"Medium\", \"High\"), each = 8), 2), levels = c(\"Low\", \"Medium\", \"High\"))\nmu <- c(24, 24.5, 24, 20.5, 31, 41.5)[as.integer(interaction(nit, temp))]\ngrowth <- round(mu + rnorm(48, 0, 2.2)); duck <- data.frame(temp, nit, growth); m2 <- aov(growth ~ temp * nit, data = duck)",
+   "show": "summary(m2)",
+   "vals": {
+    "pi": "summary(m2)[[1]][3, 5]"
+   }
+  },
+  "vals": {
+   "pi": 3.56734378244538e-18
+  }
+ },
+ "ST2-505": {
+  "out": "        Low Medium   High\nCool 25.375 22.750 23.875\nWarm 21.000 29.875 40.125",
+  "sig": {
+   "setup": "set.seed(31); temp <- factor(rep(c(\"Cool\", \"Warm\"), each = 24), levels = c(\"Cool\", \"Warm\"))\nnit <- factor(rep(rep(c(\"Low\", \"Medium\", \"High\"), each = 8), 2), levels = c(\"Low\", \"Medium\", \"High\"))\nmu <- c(24, 24.5, 24, 20.5, 31, 41.5)[as.integer(interaction(nit, temp))]\ngrowth <- round(mu + rnorm(48, 0, 2.2)); duck <- data.frame(temp, nit, growth); m2 <- aov(growth ~ temp * nit, data = duck)",
+   "show": "with(duck, tapply(growth, list(temp, nit), mean))",
+   "vals": {}
+  },
+  "vals": {}
+ },
+ "ST2-603": {
+  "out": "\n\tPearson's product-moment correlation\n\ndata:  relaxed and hyper\nt = 7.9286, df = 9, p-value = 2.378e-05\nalternative hypothesis: true correlation is not equal to 0\n95 percent confidence interval:\n 0.7641333 0.9834130\nsample estimates:\n      cor \n0.9352872",
+  "sig": {
+   "setup": "set.seed(17); relaxed <- round(runif(11, 25, 85)); hyper <- round(relaxed * 1.35 + rnorm(11, 0, 9))",
+   "show": "cor.test(relaxed, hyper)",
+   "vals": {
+    "p": "cor.test(relaxed, hyper)$p.value",
+    "r": "cor(relaxed, hyper)"
+   }
+  },
+  "vals": {
+   "p": 2.3775862800984e-05,
+   "r": 0.935287186900056
+  }
+ },
+ "ST2-605": {
+  "out": "  pearson  spearman \n0.9267152 1.0000000",
+  "sig": {
+   "setup": "x <- c(10, 21, 28, 36, 44, 48, 52, 56, 58, 59, 60)\ny <- round(2^(x / 10))",
+   "show": "c(pearson = cor(x, y), spearman = cor(x, y, method = \"spearman\"))",
+   "vals": {
+    "r": "cor(x, y)",
+    "rho": "cor(x, y, method = \"spearman\")"
+   }
+  },
+  "vals": {
+   "r": 0.92671519104393,
+   "rho": 1.0
+  }
+ },
+ "ST3-102": {
+  "out": "\n\tExact binomial test\n\ndata:  15 and 20\nnumber of successes = 15, number of trials = 20, p-value\n= 0.04139\nalternative hypothesis: true probability of success is not equal to 0.5\n95 percent confidence interval:\n 0.5089541 0.9134285\nsample estimates:\nprobability of success \n                  0.75",
+  "sig": {
+   "setup": "",
+   "show": "binom.test(15, 20, p = 0.5)",
+   "vals": {
+    "p": "binom.test(15, 20)$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.0413894653320313
+  }
+ },
+ "ST3-106": {
+  "out": "\n\tExact binomial test\n\ndata:  11 and 14\nnumber of successes = 11, number of trials = 14, p-value\n= 0.05737\nalternative hypothesis: true probability of success is not equal to 0.5\n95 percent confidence interval:\n 0.4920243 0.9534207\nsample estimates:\nprobability of success \n             0.7857143",
+  "sig": {
+   "setup": "",
+   "show": "binom.test(11, 14)",
+   "vals": {
+    "p": "binom.test(11, 14)$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.057373046875
+  }
+ },
+ "ST3-108": {
+  "out": "[1] 0.5549839 0.9974714\nattr(,\"conf.level\")\n[1] 0.95",
+  "sig": {
+   "setup": "",
+   "show": "binom.test(9, 10)$conf.int",
+   "vals": {
+    "hi": "binom.test(9, 10)$conf.int[2]",
+    "lo": "binom.test(9, 10)$conf.int[1]"
+   }
+  },
+  "vals": {
+   "hi": 0.997471421455538,
+   "lo": 0.554983882971805
+  }
+ },
+ "ST3-205": {
+  "out": "\n\tPearson's Chi-squared test with Yates' continuity\n\tcorrection\n\ndata:  eye\nX-squared = 7.0303, df = 1, p-value = 0.008014",
+  "sig": {
+   "setup": "eye <- matrix(c(30, 12, 15, 23), nrow = 2, dimnames = list(sex = c('F', 'M'), colour = c('red', 'white')))",
+   "show": "chisq.test(eye)",
+   "vals": {
+    "p": "chisq.test(eye)$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.00801430853891791
+  }
+ },
+ "ST3-206": {
+  "out": "   colour\nsex    red  white\n  F 23.625 21.375\n  M 18.375 16.625",
+  "sig": {
+   "setup": "eye <- matrix(c(30, 12, 15, 23), nrow = 2, dimnames = list(sex = c('F', 'M'), colour = c('red', 'white')))",
+   "show": "chisq.test(eye)$expected",
+   "vals": {
+    "e": "chisq.test(eye)$expected[1, 1]"
+   }
+  },
+  "vals": {
+   "e": 23.625
+  }
+ },
+ "ST3-305": {
+  "out": "\n\tWilcoxon rank sum test with continuity correction\n\ndata:  grazed and ungrazed\nW = 9, p-value = 0.003718\nalternative hypothesis: true location shift is not equal to 0\nWarning in wilcox.test.default(grazed, ungrazed) :\n  cannot compute exact p-value with ties",
+  "sig": {
+   "setup": "set.seed(2); grazed <- round(rexp(9, 1/12)); ungrazed <- round(rexp(10, 1/30))",
+   "show": "wilcox.test(grazed, ungrazed)",
+   "vals": {
+    "p": "suppressWarnings(wilcox.test(grazed, ungrazed))$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.00371844732874655
+  }
+ },
+ "ST3-404": {
+  "out": "\n\tWilcoxon signed rank exact test\n\ndata:  drug and placebo\nV = 55, p-value = 0.001953\nalternative hypothesis: true location shift is not equal to 0",
+  "sig": {
+   "setup": "set.seed(1); drug <- round(runif(10, 4, 8), 1); placebo <- round(drug - rexp(10, 1/1.4), 1)",
+   "show": "wilcox.test(drug, placebo, paired = TRUE)",
+   "vals": {
+    "p": "suppressWarnings(wilcox.test(drug, placebo, paired = TRUE))$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.001953125
+  }
+ },
+ "ST3-504": {
+  "out": "\n\tKruskal-Wallis rank sum test\n\ndata:  len by site\nKruskal-Wallis chi-squared = 11.705, df = 2, p-value =\n0.002873",
+  "sig": {
+   "setup": "set.seed(2); site <- factor(rep(c(\"A\", \"B\", \"C\"), each = 8))\nlen <- round(c(rlnorm(8, 2.4, 0.4), rlnorm(8, 2.5, 0.4), rlnorm(8, 3.1, 0.4)), 1)",
+   "show": "kruskal.test(len ~ site)",
+   "vals": {
+    "p": "kruskal.test(len ~ site)$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.00287270840238284
+  }
+ },
+ "ST3-505": {
+  "out": "\n\tPairwise comparisons using Wilcoxon rank sum exact test \n\ndata:  len and site \n\n  A      B     \nB 0.5737 -     \nC 0.0019 0.0140\n\nP value adjustment method: holm",
+  "sig": {
+   "setup": "set.seed(2); site <- factor(rep(c(\"A\", \"B\", \"C\"), each = 8))\nlen <- round(c(rlnorm(8, 2.4, 0.4), rlnorm(8, 2.5, 0.4), rlnorm(8, 3.1, 0.4)), 1)",
+   "show": "pairwise.wilcox.test(len, site, p.adjust.method = \"holm\")",
+   "vals": {}
+  },
+  "vals": {}
+ },
+ "ST3-604": {
+  "out": "\n\tFriedman rank sum test\n\ndata:  y\nFriedman chi-squared = 12.25, df = 2, p-value = 0.002187",
+  "sig": {
+   "setup": "set.seed(2); y <- matrix(round(rnorm(24, rep(c(5, 6, 8), each = 8), 1.2), 1), ncol = 3, dimnames = list(NULL, c(\"A\", \"B\", \"C\")))",
+   "show": "friedman.test(y)",
+   "vals": {
+    "p": "friedman.test(y)$p.value"
+   }
+  },
+  "vals": {
+   "p": 0.00218749111818289
+  }
+ },
+ "ST3-702": {
+  "out": "\nCall:\nlm(formula = rate ~ temp)\n\nResiduals:\n      Min        1Q    Median        3Q       Max \n-0.141399 -0.080305  0.006462  0.072733  0.171118 \n\nCoefficients:\n            Estimate Std. Error t value Pr(>|t|)    \n(Intercept) 0.659923   0.087432   7.548 4.20e-06 ***\ntemp        0.082145   0.006389  12.858 9.09e-09 ***\n---\nSignif. codes:  0 \u2018***\u2019 0.001 \u2018**\u2019 0.01 \u2018*\u2019 0.05 \u2018.\u2019 0.1 \u2018 \u2019 1\n\nResidual standard error: 0.1038 on 13 degrees of freedom\nMultiple R-squared:  0.9271,\tAdjusted R-squared:  0.9215 \nF-statistic: 165.3 on 1 and 13 DF,  p-value: 9.087e-09",
+  "sig": {
+   "setup": "set.seed(12); temp <- round(runif(15, 8, 22), 1); rate <- round(0.6 + 0.085 * temp + rnorm(15, 0, 0.12), 2); m <- lm(rate ~ temp)",
+   "show": "summary(m)",
+   "vals": {
+    "a": "coef(m)[1]",
+    "b": "coef(m)[2]",
+    "p": "summary(m)$coefficients[2, 4]",
+    "r2": "summary(m)$r.squared"
+   }
+  },
+  "vals": {
+   "a": 0.659923252479147,
+   "b": 0.0821450932078444,
+   "p": 9.08728901661028e-09,
+   "r2": 0.927102685673549
+  }
+ },
+ "ST4-102": {
+  "out": "Importance of components:\n                          Comp.1    Comp.2    Comp.3     Comp.4\nStandard deviation     1.6962698 0.9916178 0.3025921 0.21863361\nProportion of Variance 0.7193328 0.2458265 0.0228905 0.01195016\nCumulative Proportion  0.7193328 0.9651593 0.9880498 1.00000000",
+  "sig": {
+   "setup": "set.seed(7); sp <- factor(rep(c(\"alpha\", \"beta\", \"gamma\"), each = 15))\nsize <- rnorm(45, c(10, 12, 14)[as.integer(sp)], 1.2)\nbeet <- data.frame(sp, body = round(size + rnorm(45, 0, 0.4), 2), elytra = round(0.6 * size + rnorm(45, 0, 0.3), 2),\n  pronotum = round(0.3 * size + rnorm(45, 0, 0.2), 2), antenna = round(rnorm(45, c(5, 4, 5.5)[as.integer(sp)], 0.5), 2))\npc <- princomp(beet[, 2:5], cor = TRUE)",
+   "show": "summary(pc)",
+   "vals": {
+    "p1": "pc$sdev[1]^2 / 4",
+    "p2": "pc$sdev[2]^2 / 4",
+    "v1": "pc$sdev[1]^2"
+   }
+  },
+  "vals": {
+   "p1": 0.71933284527626,
+   "p2": 0.245826488691654,
+   "v1": 2.87733138110504
+  }
+ },
+ "ST4-107": {
+  "out": "\nLoadings:\n         Comp.1 Comp.2 Comp.3 Comp.4\nbody      0.577  0.051  0.432  0.691\nelytra    0.578  0.030  0.379 -0.722\npronotum  0.569  0.090 -0.817  0.030\nantenna   0.098 -0.994 -0.040  0.016\n\n               Comp.1 Comp.2 Comp.3 Comp.4\nSS loadings      1.00   1.00   1.00   1.00\nProportion Var   0.25   0.25   0.25   0.25\nCumulative Var   0.25   0.50   0.75   1.00",
+  "sig": {
+   "setup": "set.seed(7); sp <- factor(rep(c(\"alpha\", \"beta\", \"gamma\"), each = 15))\nsize <- rnorm(45, c(10, 12, 14)[as.integer(sp)], 1.2)\nbeet <- data.frame(sp, body = round(size + rnorm(45, 0, 0.4), 2), elytra = round(0.6 * size + rnorm(45, 0, 0.3), 2),\n  pronotum = round(0.3 * size + rnorm(45, 0, 0.2), 2), antenna = round(rnorm(45, c(5, 4, 5.5)[as.integer(sp)], 0.5), 2))\npc <- princomp(beet[, 2:5], cor = TRUE)",
+   "show": "print(loadings(pc), cutoff = 0)",
+   "vals": {
+    "a": "loadings(pc)['antenna', 2]"
+   }
+  },
+  "vals": {
+   "a": -0.994208676739769
+  }
+ },
+ "ST4-202": {
+  "out": "          Df Pillai approx F num Df den Df    Pr(>F)    \nsp         2  1.075   11.621      8     80 8.215e-11 ***\nResiduals 42                                            \n---\nSignif. codes:  0 \u2018***\u2019 0.001 \u2018**\u2019 0.01 \u2018*\u2019 0.05 \u2018.\u2019 0.1 \u2018 \u2019 1",
+  "sig": {
+   "setup": "set.seed(7); sp <- factor(rep(c(\"alpha\", \"beta\", \"gamma\"), each = 15))\nsize <- rnorm(45, c(10, 12, 14)[as.integer(sp)], 1.2)\nbeet <- data.frame(sp, body = round(size + rnorm(45, 0, 0.4), 2), elytra = round(0.6 * size + rnorm(45, 0, 0.3), 2),\n  pronotum = round(0.3 * size + rnorm(45, 0, 0.2), 2), antenna = round(rnorm(45, c(5, 4, 5.5)[as.integer(sp)], 0.5), 2))\npc <- princomp(beet[, 2:5], cor = TRUE)",
+   "show": "summary(manova(cbind(body, elytra, pronotum, antenna) ~ sp, data = beet))",
+   "vals": {
+    "p": "summary(manova(cbind(body, elytra, pronotum, antenna) ~ sp, data = beet))$stats[1, 6]"
+   }
+  },
+  "vals": {
+   "p": 8.21514334388195e-11
+  }
+ },
+ "ST4-204": {
+  "out": "       predicted\nactual  alpha beta gamma\n  alpha     9    3     3\n  beta      0   14     1\n  gamma     0    0    15",
+  "sig": {
+   "setup": "set.seed(7); sp <- factor(rep(c(\"alpha\", \"beta\", \"gamma\"), each = 15))\nsize <- rnorm(45, c(10, 12, 14)[as.integer(sp)], 1.2)\nbeet <- data.frame(sp, body = round(size + rnorm(45, 0, 0.4), 2), elytra = round(0.6 * size + rnorm(45, 0, 0.3), 2),\n  pronotum = round(0.3 * size + rnorm(45, 0, 0.2), 2), antenna = round(rnorm(45, c(5, 4, 5.5)[as.integer(sp)], 0.5), 2))\npc <- princomp(beet[, 2:5], cor = TRUE)\nsuppressPackageStartupMessages(library(MASS)); fit <- lda(sp ~ body + elytra + pronotum + antenna, data = beet)\ntab <- table(actual = beet$sp, predicted = predict(fit)$class)",
+   "show": "tab",
+   "vals": {
+    "acc": "sum(diag(tab)) / sum(tab)",
+    "ok": "sum(diag(tab))"
+   }
+  },
+  "vals": {
+   "acc": 0.844444444444444,
+   "ok": 38.0
+  }
+ },
+ "ST4-306": {
+  "out": " complete    single   average \n0.7120878 0.5623831 0.7194967",
+  "sig": {
+   "setup": "set.seed(7); sp <- factor(rep(c(\"alpha\", \"beta\", \"gamma\"), each = 15))\nsize <- rnorm(45, c(10, 12, 14)[as.integer(sp)], 1.2)\nbeet <- data.frame(sp, body = round(size + rnorm(45, 0, 0.4), 2), elytra = round(0.6 * size + rnorm(45, 0, 0.3), 2),\n  pronotum = round(0.3 * size + rnorm(45, 0, 0.2), 2), antenna = round(rnorm(45, c(5, 4, 5.5)[as.integer(sp)], 0.5), 2))\npc <- princomp(beet[, 2:5], cor = TRUE)\nd <- dist(scale(beet[, 2:5]))\nhc <- list(complete = hclust(d, 'complete'), single = hclust(d, 'single'), average = hclust(d, 'average'))",
+   "show": "sapply(hc, function(h) cor(d, cophenetic(h)))",
+   "vals": {
+    "a": "cor(d, cophenetic(hc$average))",
+    "c": "cor(d, cophenetic(hc$complete))",
+    "s": "cor(d, cophenetic(hc$single))"
+   }
+  },
+  "vals": {
+   "a": 0.71949673320808,
+   "c": 0.712087764790885,
+   "s": 0.562383107380167
+  }
+ },
+ "ST4-401": {
+  "out": "                Estimate   Std. Error    t value     Pr(>|t|)\n(Intercept)  2.963606767 1.7853916618  1.6599197 1.058657e-01\nrain         0.005166434 0.0009256906  5.5811670 2.754046e-06\nnitro        0.016721499 0.0028948315  5.7763291 1.522235e-06\ntemp        -0.022373355 0.0508642278 -0.4398643 6.627398e-01\nsoil        -0.071365172 0.1861423297 -0.3833903 7.037493e-01",
+  "sig": {
+   "setup": "set.seed(23); n <- 40; rain <- round(runif(n, 300, 700)); nitro <- round(runif(n, 0, 120))\ntemp <- round(rnorm(n, 18, 2), 1); soil <- round(runif(n, 5.5, 7.5), 1)\nyield <- round(1.5 + 0.006 * rain + 0.018 * nitro + rnorm(n, 0, 0.6), 2)\nfarm <- data.frame(yield, rain, nitro, temp, soil); full <- lm(yield ~ rain + nitro + temp + soil, data = farm)",
+   "show": "summary(full)$coefficients",
+   "vals": {
+    "bn": "coef(full)[\"nitro\"]",
+    "pn": "summary(full)$coefficients[\"nitro\", 4]",
+    "ps": "summary(full)$coefficients[\"soil\", 4]",
+    "pt": "summary(full)$coefficients[\"temp\", 4]"
+   }
+  },
+  "vals": {
+   "bn": 0.0167214994143595,
+   "pn": 1.52223453641906e-06,
+   "ps": 0.7037493254959,
+   "pt": 0.662739752999554
+  }
+ },
+ "ST4-403": {
+  "out": "Analysis of Variance Table\n\nModel 1: yield ~ rain + nitro\nModel 2: yield ~ rain + nitro + temp + soil\n  Res.Df    RSS Df Sum of Sq      F Pr(>F)\n1     37 14.150                           \n2     35 14.029  2    0.1212 0.1512 0.8602",
+  "sig": {
+   "setup": "set.seed(23); n <- 40; rain <- round(runif(n, 300, 700)); nitro <- round(runif(n, 0, 120))\ntemp <- round(rnorm(n, 18, 2), 1); soil <- round(runif(n, 5.5, 7.5), 1)\nyield <- round(1.5 + 0.006 * rain + 0.018 * nitro + rnorm(n, 0, 0.6), 2)\nfarm <- data.frame(yield, rain, nitro, temp, soil); full <- lm(yield ~ rain + nitro + temp + soil, data = farm)\nm2 <- lm(yield ~ rain + nitro, data = farm)",
+   "show": "anova(m2, full)",
+   "vals": {
+    "p": "anova(m2, full)[2, 6]"
+   }
+  },
+  "vals": {
+   "p": 0.860241438463728
+  }
+ },
+ "ST4-404": {
+  "out": "lm(formula = yield ~ rain + nitro, data = farm)",
+  "sig": {
+   "setup": "set.seed(23); n <- 40; rain <- round(runif(n, 300, 700)); nitro <- round(runif(n, 0, 120))\ntemp <- round(rnorm(n, 18, 2), 1); soil <- round(runif(n, 5.5, 7.5), 1)\nyield <- round(1.5 + 0.006 * rain + 0.018 * nitro + rnorm(n, 0, 0.6), 2)\nfarm <- data.frame(yield, rain, nitro, temp, soil); full <- lm(yield ~ rain + nitro + temp + soil, data = farm)",
+   "show": "step(full, direction = \"backward\", trace = 0)$call",
+   "vals": {}
+  },
+  "vals": {}
+ }
+}

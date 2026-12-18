@@ -70,7 +70,7 @@
     // ESAT per-question counts follow from the attempts; keep the higher if a copy has more.
     const q = {};
     for (const a of out.attempts) for (const it of a.items || []) {
-      if (it.chosen == null || /^P\d/.test(it.id)) continue;
+      if (it.chosen == null || /^(P|ST)\d/.test(it.id)) continue; // physics and stats are counted in phys.hist
       const r = q[it.id] || (q[it.id] = { seen: 0, correct: 0 }); r.seen++; if (it.correct) r.correct++;
     }
     for (const src of ok ? [newer, older] : [newer]) for (const [id, r] of Object.entries(src.q)) {
@@ -108,7 +108,7 @@
   // Cloud layout: one document per chunk, each well under Firestore's 1 MiB limit.
   //   main            everything except attempts and the physics answer history
   //   attempts-YYYY-MM sessions finished that month
-  //   hist-P31-YYYY-MM physics answer history, per spec section and month
+  //   hist-P31-YYYY-MM answer history by topic, per section and month (physics P3x, statistics ST1-ST5)
   function toChunks(s) {
     s = normalize(s);
     const main = Object.assign({}, s, { current: null, attempts: null, phys: Object.assign({}, s.phys, { hist: null }) });

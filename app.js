@@ -24,10 +24,23 @@
   const Q = window.QUESTIONS || [];
   const PQ = window.PHYS_QUESTIONS || [];
   const SPEC = window.PHYS_SPEC || [];
-  const byId = Object.fromEntries(Q.concat(PQ).map(q => [q.id, q]));
+  const SQ = window.STATS_QUESTIONS || [];
+  const SSPEC = window.STATS_SPEC || [];
+  // Courses organised by topic, with red/amber/green ratings. Both keep their answer history, "covered" ticks and
+  // confidence in S.phys (keyed by question id and sub-topic id, which never clash between courses).
+  const COURSES = {
+    phys: { id: "phys", name: "A-level Physics", qs: PQ, spec: SPEC, book: true, covered: "covered in class",
+      lvl: "Difficulty compared with AQA exam questions", back: "Back to topics" },
+    stats: { id: "stats", name: "Statistics and R", qs: SQ, spec: SSPEC, book: false, covered: "covered in lectures or practicals",
+      lvl: "Difficulty compared with a typical exam question", back: "Back to topics" },
+  };
+  const byId = Object.fromEntries(Q.concat(PQ, SQ).map(q => [q.id, q]));
   const subById = {};
-  SPEC.forEach(sec => sec.subs.forEach(s => { subById[s.id] = Object.assign({ section: sec }, s); }));
+  for (const C of Object.values(COURSES)) C.spec.forEach(sec => sec.subs.forEach(s => { subById[s.id] = Object.assign({ section: sec, course: C }, s); }));
   const isPhys = id => byId[id] && byId[id].module === "aphys";
+  const isStats = id => byId[id] && byId[id].module === "stats";
+  const isSpec = id => isPhys(id) || isStats(id); // answered by topic, rated red/amber/green
+  const courseOf = id => isStats(id) ? COURSES.stats : COURSES.phys;
   const modName = id => (MODULES.find(m => m.id === id) || {}).name || id;
 
   // ------------------------------------------------------------- storage
@@ -108,7 +121,7 @@
     view = { name: "home" };
     stopTimer();
     chrome(false);
-    if (S.tab === "phys") return physHome();
+    if (COURSES[S.tab]) return courseHome(COURSES[S.tab]);
     esatHome();
   }
   function inProgressCard() {
@@ -220,7 +233,7 @@
   const RULE = { minRated: 4, minGreen: 8, green: 0.8, amber: 0.5, exMin: 4, exAcc: 0.75, exWindow: 6, fadeDays: 28, freshMin: 4, freshAcc: 0.75, slow: 4 / 3 };
   const fmtSec = s => s < 60 ? `${s} s` : `${Math.floor(s / 60)} min` + (s % 60 ? ` ${Math.round(s % 60)} s` : "");
   function subStats(id, st = S) {
-    const qs = PQ.filter(q => q.spec.includes(id));
+    const qs = subById[id].course.qs.filter(q => q.spec.includes(id));
     const ev = [];
     qs.forEach(q => (st.phys.hist[q.id] || []).forEach(e => ev.push({ id: q.id, t: e.t, c: e.c, s: e.s, ex: (q.diff || 1) >= 2 })));
     ev.sort((a, b) => b.t - a.t);
@@ -256,13 +269,14 @@
     else rag = "green";
     return { qs: qs.length, n: ev.length, acc, rag, why, exN: exRecent.length, exAcc, pace, last };
   }
-  function visibleSections() {
+  function visibleSections(C) {
+    if (C.id !== "phys") return C.spec;
     return SPEC.filter(sec => sec.option ? (S.phys.years !== "12" && S.phys.option === sec.id) : (sec.year === 12 || S.phys.years !== "12"));
   }
   // Weakest first among covered topics that have questions: red, amber, not enough data, nearly secure, then greens about to fade.
-  function suggested() {
+  function suggested(C) {
     const subs = [];
-    visibleSections().forEach(sec => sec.subs.forEach(s => {
+    visibleSections(C).forEach(sec => sec.subs.forEach(s => {
       const st = subStats(s.id);
       if (st.qs) subs.push(Object.assign({ id: s.id, title: s.title, covered: !!S.phys.covered[s.id] }, st));
     }));
@@ -277,38 +291,42 @@
     if (!st.n) return `Not started · ${st.qs} questions`;
     return `${Math.round(st.acc * 100)}% recently · ${st.n} answered${st.why ? ` · ${st.why}` : ""}`;
   }
-  function physHome() {
-    const secs = visibleSections();
+  function courseHome(C) {
+    const phys = C.id === "phys";
+    const secs = visibleSections(C);
     const counts = { green: 0, amber: 0, red: 0, grey: 0 };
     let covered = 0, total = 0;
     secs.forEach(sec => sec.subs.forEach(s => { total++; if (S.phys.covered[s.id]) covered++; counts[subStats(s.id).rag]++; }));
-    const sug = suggested().slice(0, 3);
+    const anyCovered = C.spec.some(sec => sec.subs.some(s => S.phys.covered[s.id]));
+    const sug = suggested(C).slice(0, 3);
+    const Cov = C.covered[0].toUpperCase() + C.covered.slice(1);
 
-    let h = `<h1>A-level Physics</h1>
-      <p class="lede">AQA specification (7408). Practise by topic in 5-minute blitzes of ${BLITZ.size} multiple-choice questions (half warm-up, half exam level), or a full ${SESSION_SIZE}-question set in 15 minutes. The data booklet and a calculator are available in each session.
+    let h = `<h1>${C.name}</h1>
+      <p class="lede">${phys ? "AQA specification (7408)." : "University statistics with R, from describing data to multivariate methods, following the four R computer practicals."} Practise by topic in 5-minute blitzes of ${BLITZ.size} multiple-choice questions (half warm-up, half exam level), or a full ${SESSION_SIZE}-question set in 15 minutes. ${phys ? "The data booklet and a calculator are available in each session." : "A calculator is available in each session. Questions show real R output to read and interpret."}
       Each topic turns <b>green</b>, <b>amber</b> or <b>red</b> from your recent answers once you've answered at least ${RULE.minRated} questions on it. Green needs ${Math.round(RULE.green * 100)}% or more on at least ${RULE.minGreen} different questions, including exam-style ones, taking no more than about ${fmtSec(Math.round(RULE.slow * PACE))} on a typical exam-style question, and fades back to amber after ${RULE.fadeDays / 7} weeks without practice.</p>`;
     h += inProgressCard();
     h += `<div class="stats">
-      <div class="stat"><b>${covered}/${total}</b><span>topics covered in class</span></div>
+      <div class="stat"><b>${covered}/${total}</b><span>topics ${C.covered}</span></div>
       <div class="stat"><b><span class="dotc green"></span>${counts.green} <span class="dotc amber"></span>${counts.amber} <span class="dotc red"></span>${counts.red}</b><span>secure · getting there · needs work</span></div>
-      <div class="stat"><b>${PQ.length}</b><span>questions available</span></div>
+      <div class="stat"><b>${C.qs.length}</b><span>questions available</span></div>
     </div>`;
-    h += `<div class="card"><div class="card-head"><h2>Suggested next</h2><span class="small">${Object.values(S.phys.covered).some(Boolean) ? "Your weakest covered topics" : "Mark topics as covered to focus this"}</span></div>
+    h += `<div class="card"><div class="card-head"><h2>Suggested next</h2><span class="small">${anyCovered ? "Your weakest covered topics" : "Mark topics as covered to focus this"}</span></div>
       ${sug.length ? `<ul class="sug">${sug.map(s => `<li><span class="dotc ${s.rag}"></span>${s.id} ${esc(s.title)} <span class="small">· ${tileLine(s)}</span></li>`).join("")}</ul>
-      <div class="btn-row"><button class="btn" data-act="pweak">5-minute blitz on these</button><button class="btn ghost" data-act="pweak" data-full="1">Full set (15 min)</button></div>` : `<p class="note">No questions available for the topics shown yet.</p>`}</div>`;
-    h += `<div class="card"><div class="card-head"><h2>Show</h2></div>
+      <div class="btn-row"><button class="btn" data-act="pweak" data-course="${C.id}">5-minute blitz on these</button><button class="btn ghost" data-act="pweak" data-course="${C.id}" data-full="1">Full set (15 min)</button></div>` : `<p class="note">No questions available for the topics shown yet.</p>`}</div>`;
+    const legend = `<div class="legend"><span><i class="sw green"></i>Secure (80%+, including exam level)</span><span><i class="sw amber"></i>Getting there (50–80%, or not yet confirmed)</span><span><i class="sw red"></i>Needs work (under 50%)</span><span><i class="sw grey"></i>Not enough data</span><span><i class="tick">✓</i>${Cov}</span></div>`;
+    h += phys ? `<div class="card"><div class="card-head"><h2>Show</h2></div>
       <div class="chips">
         <button class="chip ${S.phys.years === "12" ? "on" : ""}" data-act="years" data-v="12">Year 12 content</button>
         <button class="chip ${S.phys.years !== "12" ? "on" : ""}" data-act="years" data-v="all">Year 12 and 13</button>
       </div>
       ${S.phys.years !== "12" ? `<div class="small" style="margin:2px 0 6px">Option topic (your school takes one)</div><div class="chips">${SPEC.filter(x => x.option).map(x => `<button class="chip ${S.phys.option === x.id ? "on" : ""}" data-act="option" data-v="${x.id}">${x.id} ${x.title}</button>`).join("")}</div>` : ""}
-      <div class="legend"><span><i class="sw green"></i>Secure (80%+, including exam level)</span><span><i class="sw amber"></i>Getting there (50–80%, or not yet confirmed)</span><span><i class="sw red"></i>Needs work (under 50%)</span><span><i class="sw grey"></i>Not enough data</span><span><i class="tick">✓</i>Covered in class</span></div></div>`;
+      ${legend}</div>` : `<div class="card">${legend}</div>`;
 
     for (const sec of secs) {
-      const nq = PQ.filter(q => q.spec.some(s => s.startsWith(sec.id + "."))).length;
+      const nq = C.qs.filter(q => sec.subs.some(x => q.spec.includes(x.id))).length;
       const allCov = sec.subs.every(x => S.phys.covered[x.id]);
       h += `<div class="card"><div class="card-head"><h2>${sec.id} ${esc(sec.title)}</h2>
-        <span class="small">${sec.year === 13 ? "Year 13" : "Year 12"} · ${nq ? nq + " questions" : "questions coming soon"} · <button class="linkish" data-act="covall" data-id="${sec.id}">${allCov ? "Unmark all" : "Mark all covered"}</button></span></div>
+        <span class="small">${phys ? (sec.year === 13 ? "Year 13 · " : "Year 12 · ") : ""}${nq ? nq + " questions" : "questions coming soon"} · <button class="linkish" data-act="covall" data-id="${sec.id}">${allCov ? "Unmark all" : "Mark all covered"}</button></span></div>
         <div class="tiles">${sec.subs.map(s => {
           const st = subStats(s.id), conf = S.phys.conf[s.id];
           return `<button class="tile ${st.rag} ${st.qs ? "" : "empty"}" data-act="sub" data-id="${s.id}">
@@ -325,10 +343,11 @@
   function subView(id) {
     view = { name: "sub", id };
     chrome(false);
-    const s = subById[id], st = subStats(id), conf = S.phys.conf[id];
-    const qs = PQ.filter(q => q.spec.includes(id));
+    const s = subById[id], st = subStats(id), conf = S.phys.conf[id], C = s.course;
+    const qs = C.qs.filter(q => q.spec.includes(id));
     const hist = qs.flatMap(q => (S.phys.hist[q.id] || []));
     const total = hist.length, right = hist.filter(e => e.c).length;
+    const Cov = C.covered[0].toUpperCase() + C.covered.slice(1);
     const mismatch = conf === "green" && (st.rag === "red" || st.rag === "amber") ? "You feel confident, but recent answers are weaker: worth checking for a misconception."
       : conf === "red" && st.rag === "green" ? "Your answers are strong. You may know this better than you think." : "";
     let h = `<button class="linkish back" data-act="home">← All topics</button>
@@ -339,7 +358,7 @@
       ${st.why ? `<p class="note" style="margin:8px 0 0">${esc(st.why)}. Green needs ${Math.round(RULE.green * 100)}%+ on at least ${RULE.minGreen} different questions, including exam-style ones at no more than about ${fmtSec(Math.round(RULE.slow * PACE))} each, and practice in the last ${RULE.fadeDays / 7} weeks.</p>` : ""}
       <div class="btn-row" style="margin-top:14px">
         ${qs.length ? `<button class="btn" data-act="pstart" data-id="${id}">5-minute blitz (${Math.min(qs.length, BLITZ.size)} questions)</button><button class="btn ghost" data-act="pstart" data-id="${id}" data-full="1">Full set (${Math.min(qs.length, SESSION_SIZE)} questions, 15 min)</button>` : `<span class="note">Questions for this topic are coming soon.</span>`}
-        <button class="btn quiet ${S.phys.covered[id] ? "on" : ""}" data-act="covered" data-id="${id}">${S.phys.covered[id] ? "✓ Covered in class" : "Mark as covered in class"}</button>
+        <button class="btn quiet ${S.phys.covered[id] ? "on" : ""}" data-act="covered" data-id="${id}">${S.phys.covered[id] ? "✓ " + Cov : "Mark as " + C.covered}</button>
       </div></div>
       <div class="card"><div class="card-head"><h2>How confident do you feel?</h2><span class="small">Your own rating, shown next to your scores</span></div>
         <div class="chips">${[["green", "Confident"], ["amber", "Unsure"], ["red", "Not confident"]].map(([v, l]) => `<button class="chip conf-${v} ${conf === v ? "on" : ""}" data-act="conf" data-id="${id}" data-v="${v}">${l}</button>`).join("")}</div>
@@ -357,11 +376,13 @@
   const attemptAt = a => a.at || Date.parse(a.date + "T12:00:00Z") || 0;
   function userSummary(u) {
     const p = u.progress, counts = { green: 0, amber: 0, red: 0, grey: 0 };
-    SPEC.forEach(sec => sec.subs.forEach(x => { if (PQ.some(q => q.spec.includes(x.id))) counts[subStats(x.id, p).rag]++; }));
-    const hist = Object.values(p.phys.hist).flat();
-    const esat = p.attempts.flatMap(a => a.items.filter(i => i.chosen != null && !isPhys(i.id)));
-    const lastT = Math.max(0, ...p.attempts.map(attemptAt), ...hist.map(e => e.t));
-    return { counts, physN: hist.length, physC: hist.filter(e => e.c).length, esatN: esat.length, esatC: esat.filter(i => i.correct).length, sessions: p.attempts.length, last: lastT };
+    for (const C of Object.values(COURSES)) C.spec.forEach(sec => sec.subs.forEach(x => { if (C.qs.some(q => q.spec.includes(x.id))) counts[subStats(x.id, p).rag]++; }));
+    const histOf = test => Object.entries(p.phys.hist).filter(([id]) => test(id)).flatMap(([, h]) => h);
+    const hist = histOf(id => !/^ST\d/.test(id)), shist = histOf(id => /^ST\d/.test(id));
+    const esat = p.attempts.flatMap(a => a.items.filter(i => i.chosen != null && !isSpec(i.id)));
+    const lastT = Math.max(0, ...p.attempts.map(attemptAt), ...hist.map(e => e.t), ...shist.map(e => e.t));
+    return { counts, physN: hist.length, physC: hist.filter(e => e.c).length, statsN: shist.length, statsC: shist.filter(e => e.c).length,
+      esatN: esat.length, esatC: esat.filter(i => i.correct).length, sessions: p.attempts.length, last: lastT };
   }
   async function adminHome(refresh) {
     view = { name: "admin" };
@@ -377,32 +398,34 @@
     let h = `<h1>Admin</h1><p class="lede">Progress of everyone who has signed in. Read-only: nothing here changes a user's progress.</p>
       <div class="stats"><div class="stat"><b>${users.length}</b><span>users</span></div>
       <div class="stat"><b>${users.filter(u => Date.now() - u.sum.last < 7 * 864e5).length}</b><span>practised in the last 7 days</span></div>
-      <div class="stat"><b>${users.reduce((n, u) => n + u.sum.physN + u.sum.esatN, 0)}</b><span>questions answered</span></div></div>`;
+      <div class="stat"><b>${users.reduce((n, u) => n + u.sum.physN + u.sum.statsN + u.sum.esatN, 0)}</b><span>questions answered</span></div></div>`;
     h += `<div class="card"><div class="card-head"><h2>Users</h2><button class="linkish" data-act="admin-refresh">Refresh</button></div>
-      <div class="ascroll"><table class="atable"><thead><tr><th>User</th><th>Last practised</th><th>Sessions</th><th>Physics</th><th>Topics</th><th>ESAT</th><th>First signed in</th></tr></thead><tbody>
+      <div class="ascroll"><table class="atable"><thead><tr><th>User</th><th>Last practised</th><th>Sessions</th><th>Physics</th><th>Stats</th><th>Topics</th><th>ESAT</th><th>First signed in</th></tr></thead><tbody>
       ${users.map(u => `<tr data-act="admin-user" data-id="${esc(u.uid)}" tabindex="0"><td><b>${esc(u.profile.displayName || "(no name)")}</b><br><span class="small">${esc(u.profile.email || u.uid)}</span></td>
-        <td>${fmtWhen(u.sum.last)}</td><td>${u.sum.sessions}</td><td>${u.sum.physN ? `${u.sum.physN} · ${pct(u.sum.physC, u.sum.physN)}` : "–"}</td>
+        <td>${fmtWhen(u.sum.last)}</td><td>${u.sum.sessions}</td><td>${u.sum.physN ? `${u.sum.physN} · ${pct(u.sum.physC, u.sum.physN)}` : "–"}</td><td>${u.sum.statsN ? `${u.sum.statsN} · ${pct(u.sum.statsC, u.sum.statsN)}` : "–"}</td>
         <td class="nowrap"><span class="dotc green"></span>${u.sum.counts.green} <span class="dotc amber"></span>${u.sum.counts.amber} <span class="dotc red"></span>${u.sum.counts.red}</td>
-        <td>${u.sum.esatN ? `${u.sum.esatN} · ${pct(u.sum.esatC, u.sum.esatN)}` : "–"}</td><td>${fmtWhen(u.profile.createdAt)}</td></tr>`).join("") || `<tr><td colspan="7" class="note">No users yet.</td></tr>`}
+        <td>${u.sum.esatN ? `${u.sum.esatN} · ${pct(u.sum.esatC, u.sum.esatN)}` : "–"}</td><td>${fmtWhen(u.profile.createdAt)}</td></tr>`).join("") || `<tr><td colspan="8" class="note">No users yet.</td></tr>`}
       </tbody></table></div></div>`;
 
-    // Across everyone: weakest physics topics and most-missed questions.
+    // Across everyone: weakest topics in each course, and most-missed questions.
+    for (const C of Object.values(COURSES)) {
     const topic = [];
-    SPEC.forEach(sec => sec.subs.forEach(x => {
-      const qs = PQ.filter(q => q.spec.includes(x.id)); if (!qs.length) return;
+    C.spec.forEach(sec => sec.subs.forEach(x => {
+      const qs = C.qs.filter(q => q.spec.includes(x.id)); if (!qs.length) return;
       let n = 0, c = 0; const rag = { green: 0, amber: 0, red: 0 };
       users.forEach(u => { qs.forEach(q => (u.progress.phys.hist[q.id] || []).forEach(e => { n++; c += e.c; })); const r = subStats(x.id, u.progress).rag; if (rag[r] != null) rag[r]++; });
       if (n) topic.push({ id: x.id, title: x.title, n, acc: c / n, rag });
     }));
     topic.sort((a, b) => a.acc - b.acc);
-    if (topic.length) h += `<div class="card"><div class="card-head"><h2>Physics topics, weakest first</h2><span class="small">All answers from all users</span></div>
+    if (topic.length) h += `<div class="card"><div class="card-head"><h2>${C.name} topics, weakest first</h2><span class="small">All answers from all users</span></div>
       <div class="ascroll"><table class="atable"><thead><tr><th>Topic</th><th>Answers</th><th>Correct</th><th>Users</th></tr></thead><tbody>
       ${topic.slice(0, 12).map(t => `<tr><td>${t.id} ${esc(t.title)}</td><td>${t.n}</td><td>${Math.round(t.acc * 100)}%</td><td class="nowrap"><span class="dotc green"></span>${t.rag.green} <span class="dotc amber"></span>${t.rag.amber} <span class="dotc red"></span>${t.rag.red}</td></tr>`).join("")}</tbody></table></div></div>`;
+    }
     const qn = {};
     const tally = (id, ok) => { const r = qn[id] || (qn[id] = { n: 0, wrong: 0, users: new Set() }); r.n++; if (!ok) r.wrong++; return r; };
     users.forEach(u => {
       Object.entries(u.progress.phys.hist).forEach(([id, h]) => h.forEach(e => tally(id, e.c).users.add(u.uid)));
-      u.progress.attempts.forEach(a => a.items.forEach(i => { if (i.chosen != null && !isPhys(i.id)) tally(i.id, i.correct).users.add(u.uid); }));
+      u.progress.attempts.forEach(a => a.items.forEach(i => { if (i.chosen != null && !isSpec(i.id)) tally(i.id, i.correct).users.add(u.uid); }));
     });
     const missed = Object.entries(qn).filter(([id, r]) => r.n >= 3 && r.wrong && byId[id]).sort((a, b) => b[1].wrong / b[1].n - a[1].wrong / a[1].n || b[1].n - a[1].n).slice(0, 10);
     if (missed.length) h += `<div class="card"><div class="card-head"><h2>Most often answered wrongly</h2><span class="small">Questions with at least 3 answers. A question near the top may be hard, or may have a problem.</span></div>
@@ -425,8 +448,9 @@
       <p class="lede">${esc(u.profile.email || "")} · first signed in ${fmtWhen(u.profile.createdAt)} · last seen ${fmtWhen(u.profile.lastSeen)} · last practised ${fmtWhen(sum.last)}</p>
       <div class="stats"><div class="stat"><b>${sum.sessions}</b><span>sessions</span></div>
       <div class="stat"><b>${sum.physN ? pct(sum.physC, sum.physN) : "–"}</b><span>physics · ${sum.physN} answers</span></div>
+      <div class="stat"><b>${sum.statsN ? pct(sum.statsC, sum.statsN) : "–"}</b><span>stats · ${sum.statsN} answers</span></div>
       <div class="stat"><b>${sum.esatN ? pct(sum.esatC, sum.esatN) : "–"}</b><span>ESAT · ${sum.esatN} answers</span></div></div>`;
-    const secs = SPEC.filter(sec => sec.subs.some(x => PQ.some(q => q.spec.includes(x.id))));
+    const secs = Object.values(COURSES).flatMap(C => C.spec.filter(sec => sec.subs.some(x => C.qs.some(q => q.spec.includes(x.id)))));
     for (const sec of secs) {
       h += `<div class="card"><div class="card-head"><h2>${sec.id} ${esc(sec.title)}</h2></div><div class="tiles">${sec.subs.map(x => {
         const st = subStats(x.id, p), conf = p.phys.conf[x.id];
@@ -438,7 +462,7 @@
     if (done.length) h += `<div class="card"><div class="card-head"><h2>ESAT sets</h2></div><div class="ascroll"><table class="atable"><thead><tr><th>Set</th><th>Done</th><th>Best</th><th>Last</th></tr></thead><tbody>
       ${done.map(x => { const r = p.sets[x.id]; return `<tr><td>${esc(modName(x.module))} · ${esc(x.label)}</td><td>${r.done ? "✓ " + (r.date ? fmtDate(r.date) : "") : "–"}</td><td>${r.best != null ? r.best + "/" + x.qs.length : "–"}</td><td>${r.last != null ? r.last + "/" + x.qs.length : "–"}</td></tr>`; }).join("")}</tbody></table></div></div>`;
     const recent = p.attempts.slice().sort((a, b) => attemptAt(b) - attemptAt(a)).slice(0, 20);
-    const title = a => a.kind === "mix" ? "Quick mix" : sessionTitle(a.kind, a.setId, a.blitz);
+    const title = a => a.kind === "mix" ? "Quick mix" : sessionTitle(a.kind, a.setId, a.blitz, a.course);
     if (recent.length) h += `<div class="card"><div class="card-head"><h2>Recent sessions</h2><span class="small">${p.attempts.length} in total</span></div><div class="ascroll"><table class="atable"><thead><tr><th>Date</th><th>Session</th><th>Score</th><th>Time</th></tr></thead><tbody>
       ${recent.map(a => `<tr><td class="nowrap">${a.date ? fmtDate(a.date) : ""}</td><td>${esc(title(a))}</td><td>${a.score}/${a.items.length}</td><td class="nowrap">${a.used ? fmtSec(a.used) : "–"}</td></tr>`).join("")}</tbody></table></div></div>`;
     if ((p.reports || []).length) h += `<div class="card"><div class="card-head"><h2>Reported problems</h2></div><ul class="alist">${p.reports.map(r => `<li><b>${esc(r.id)}</b> · ${esc(r.date || "")}<br>${esc(r.text)}</li>`).join("")}</ul></div>`;
@@ -446,11 +470,11 @@
     window.scrollTo(0, 0);
   }
 
-  function sessionTitle(kind, setId, blitz) {
+  function sessionTitle(kind, setId, blitz, course) {
     if (kind === "set") { const st = setById(setId); return st ? `${modName(st.module)} · ${st.label}` : "ESAT"; }
     const b = blitz ? " · Blitz" : "";
-    if (kind === "ptopic") { const s = subById[setId]; return `A-level Physics · ${setId} ${s ? s.title : ""}${b}`; }
-    if (kind === "pweak") return "A-level Physics · Weakest topics" + b;
+    if (kind === "ptopic") { const s = subById[setId]; return `${s ? s.course.name : "A-level Physics"} · ${setId} ${s ? s.title : ""}${b}`; }
+    if (kind === "pweak") return (COURSES[course] || COURSES.phys).name + " · Weakest topics" + b;
     return `Quick mix · ${LEVELS[mixLevel()].label}`;
   }
 
@@ -472,15 +496,16 @@
     } else picked = ranked.slice(0, SESSION_SIZE);
     return picked.sort((a, b) => (a.diff || 2) - (b.diff || 2)).map(q => q.id);
   }
-  function startSession(kind, setId, full) {
+  function startSession(kind, setId, full, course) {
     let qs;
+    const C = kind === "ptopic" ? subById[setId].course : kind === "pweak" ? (COURSES[course] || COURSES.phys) : null;
     const blitz = (kind === "ptopic" || kind === "pweak") && !full;
     const secs = blitz ? BLITZ.seconds : SESSION_SECONDS;
     if (kind === "ptopic") {
-      qs = pickPhys(PQ.filter(q => q.spec.includes(setId)), blitz);
+      qs = pickPhys(C.qs.filter(q => q.spec.includes(setId)), blitz);
     } else if (kind === "pweak") {
-      const subs = suggested().slice(0, 3).map(x => x.id);
-      qs = pickPhys(PQ.filter(q => q.spec.some(s => subs.includes(s))), blitz);
+      const subs = suggested(C).slice(0, 3).map(x => x.id);
+      qs = pickPhys(C.qs.filter(q => q.spec.some(s => subs.includes(s))), blitz);
     } else if (kind === "set") {
       qs = setById(setId).qs.map(q => q.id);
     } else {
@@ -497,6 +522,7 @@
       start: Date.now(), end: Date.now() + (S.timer === "hidden" ? UNTIMED_SECONDS : secs) * 1000,
       untimed: S.timer === "hidden", spent: {}, blitz, secs,
     };
+    if (C) S.current.course = C.id;
     save();
     session();
   }
@@ -519,14 +545,14 @@
     const q = byId[c.qs[c.i]];
     flushTime(c); c.shownId = q.id; c.shownAt = Date.now();
     const order = c.order[q.id];
-    if (window.PhysTools) PhysTools.show(isPhys(q.id));
-    const title = sessionTitle(c.kind, c.setId, c.blitz);
+    if (window.PhysTools) PhysTools.show(isSpec(q.id), { book: courseOf(q.id).book });
+    const title = sessionTitle(c.kind, c.setId, c.blitz, c.course);
     document.getElementById("qcount").textContent = `${c.i + 1} / ${c.qs.length}`;
 
     let h = `<div class="dots">${c.qs.map((id, k) =>
       `<button class="dot ${c.answers[id] != null ? "answered" : ""} ${k === c.i ? "current" : ""} ${c.flags[id] ? "flagged" : ""}" data-act="go" data-i="${k}">${k + 1}</button>`).join("")}</div>
       <div class="card">
-        <div class="qmeta"><span>${esc(title)}</span><span>${title.includes(q.topic) ? "" : esc(q.topic)}${isPhys(q.id) ? ` <span class="lvl" title="Difficulty compared with AQA exam questions">${["", "Warm-up", "Exam level", "Challenging"][q.diff || 2]}</span>` : ""}</span></div>
+        <div class="qmeta"><span>${esc(title)}</span><span>${title.includes(q.topic) ? "" : esc(q.topic)}${isSpec(q.id) ? ` <span class="lvl" title="${courseOf(q.id).lvl}">${["", "Warm-up", "Exam level", "Challenging"][q.diff || 2]}</span>` : ""}</span></div>
         <div class="qtext">${q.q}</div>
         <div class="opts">${order.map((oi, k) =>
           `<button class="opt ${c.answers[q.id] === oi ? "sel" : ""}" data-act="pick" data-o="${oi}"><span class="L">${LETTERS[k]}</span><span>${q.options[oi]}</span></button>`).join("")}</div>
@@ -570,19 +596,18 @@
     const used = Math.min(c.untimed ? UNTIMED_SECONDS : (c.secs || SESSION_SECONDS), Math.round((Date.now() - c.start) / 1000));
     const attempt = { at: Date.now(), date: today(), kind: c.kind, setId: c.setId, items, score, used, timeUp: !!timeUp && !c.untimed, untimed: !!c.untimed, order: c.order };
     if (c.blitz) attempt.blitz = true;
+    if (c.course) attempt.course = c.course;
     S.attempts.push(attempt);
     const tEnd = Date.now();
     items.forEach((it, k) => {
       // one millisecond apart, in session order, so later questions count as newer
-      if (it.chosen == null || !isPhys(it.id)) return;
+      if (it.chosen == null || !isSpec(it.id)) return;
       const sec = Math.round(((c.spent || {})[it.id] || 0) / 1000);
       (S.phys.hist[it.id] = S.phys.hist[it.id] || []).push(Object.assign({ t: tEnd - (items.length - 1 - k), c: it.correct ? 1 : 0 }, sec ? { s: sec } : {}));
     });
     for (const it of items) {
       if (it.chosen == null) continue; // unanswered doesn't count towards topic stats
-      if (isPhys(it.id)) {
-        continue;
-      }
+      if (isSpec(it.id)) continue;
       const r = S.q[it.id] || (S.q[it.id] = { seen: 0, correct: 0 });
       r.seen++; if (it.correct) r.correct++;
     }
@@ -603,10 +628,10 @@
     stopTimer();
     chrome(false);
     const a = S.attempts[idx];
-    const title = sessionTitle(a.kind, a.setId, a.blitz);
+    const title = sessionTitle(a.kind, a.setId, a.blitz, a.course);
     const again = a.kind === "set" ? `<button class="btn ghost" data-act="start" data-id="${a.setId}">Retake this set</button>`
       : a.kind === "ptopic" ? `<button class="btn ghost" data-act="pstart" data-id="${a.setId}"${a.blitz ? "" : ' data-full="1"'}>${a.blitz ? "Another blitz on this topic" : "Practise this topic again"}</button>`
-      : a.kind === "pweak" ? `<button class="btn ghost" data-act="pweak"${a.blitz ? "" : ' data-full="1"'}>${a.blitz ? "Another weakest-topics blitz" : "Another weakest-topics session"}</button>`
+      : a.kind === "pweak" ? `<button class="btn ghost" data-act="pweak" data-course="${a.course || "phys"}"${a.blitz ? "" : ' data-full="1"'}>${a.blitz ? "Another weakest-topics blitz" : "Another weakest-topics session"}</button>`
       : `<button class="btn ghost" data-act="mix">Another mix</button>`;
     const mm = `${Math.floor(a.used / 60)}:${String(a.used % 60).padStart(2, "0")}`;
     let h = `<div class="card"><div class="small">${esc(title)}</div>
@@ -650,14 +675,14 @@
       case "start": startSession("set", b.dataset.id); break;
       case "tab": S.tab = b.dataset.tab; save(); home(); break;
       case "pstart": startSession("ptopic", b.dataset.id, !!b.dataset.full); break;
-      case "pweak": startSession("pweak", null, !!b.dataset.full); break;
+      case "pweak": startSession("pweak", null, !!b.dataset.full, b.dataset.course); break;
       case "sub": subView(b.dataset.id); break;
       case "covered": { const id = b.dataset.id; S.phys.covered[id] = !S.phys.covered[id]; save(); subView(id); break; }
       case "conf": { const id = b.dataset.id; S.phys.conf[id] = S.phys.conf[id] === b.dataset.v ? null : b.dataset.v; save(); subView(id); break; }
       case "years": S.phys.years = b.dataset.v; save(); home(); break;
       case "timer": S.timer = b.dataset.v === "hidden" ? "hidden" : "countdown"; save(); home(); break;
       case "option": S.phys.option = S.phys.option === b.dataset.v ? null : b.dataset.v; save(); home(); break;
-      case "covall": { const sec = SPEC.find(x => x.id === b.dataset.id); const all = sec.subs.every(x => S.phys.covered[x.id]); sec.subs.forEach(x => { S.phys.covered[x.id] = !all; }); save(); home(); break; }
+      case "covall": { const sec = SPEC.concat(SSPEC).find(x => x.id === b.dataset.id); const all = sec.subs.every(x => S.phys.covered[x.id]); sec.subs.forEach(x => { S.phys.covered[x.id] = !all; }); save(); home(); break; }
       case "report": {
         const box = document.getElementById("rep-" + b.dataset.id);
         box.innerHTML = `<textarea id="rept-${b.dataset.id}" rows="3" placeholder="What's wrong? e.g. two answers look right, a typo, unclear wording"></textarea>

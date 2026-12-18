@@ -285,10 +285,15 @@
   }, true);
 
   window.PhysTools = {
-    show(on) {
+    // opts.book === false hides the data booklet (the statistics course has a calculator only).
+    show(on, opts) {
       const bar = document.getElementById("ptools");
       if (bar) bar.hidden = !on;
-      if (!on) { toggle("book", false); toggle("calc", false); }
+      const book = on && !(opts && opts.book === false);
+      const bb = document.querySelector('[data-tool-open="book"]');
+      if (bb) bb.hidden = !book;
+      if (!on) toggle("calc", false);
+      if (!book) toggle("book", false);
     },
     _eval: list => evaluate(list), _format: format,
   };

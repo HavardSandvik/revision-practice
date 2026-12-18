@@ -27,6 +27,8 @@ ul.look li{margin:4px 0}
 __HEAD__
 <h2>All questions</h2>
 <style>
+.qt pre.rout,.op pre.rout{font:13px/1.35 ui-monospace,Menlo,Consolas,monospace;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 10px;overflow-x:auto;white-space:pre;margin:8px 0}
+.qt code,.op code,.sol code{font:0.92em ui-monospace,Menlo,Consolas,monospace;background:var(--panel);padding:0 3px;border-radius:3px}
 .bar{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 18px}
 .bar button{font:inherit;font-size:14px;min-height:40px;padding:6px 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer}
 .bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -71,10 +73,11 @@ const D = JSON.parse(document.getElementById('data').textContent);
 const LV = ['', 'Warm-up', 'Exam level', 'Challenging'];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const changed = q => q.notes.length > 0;
-const secs = [...new Set(D.q.filter(q => q.batch).map(q => q.spec[0].split('.').slice(0, 2).join('.')))].sort();
+const secOf = s => /^S/.test(s) ? s.split('.')[0] : s.split('.').slice(0, 2).join('.');
+const secs = [...new Set(D.q.filter(q => q.batch).map(q => secOf(q.spec[0])))].sort();
 const filters = [
   ['batch', 'This batch', q => q.batch],
-  ...secs.map(x => ['s' + x.replace('.', ''), x, q => q.batch && q.spec[0].startsWith(x + '.')]),
+  ...secs.map(x => ['s' + x.replace('.', ''), x, q => q.batch && secOf(q.spec[0]) === x]),
   ['changed', 'Changed after review', q => q.batch && changed(q)],
   ['flags', 'Checker flags', q => q.batch && q.flags.length > 0],
   ['fig', 'With diagrams', q => q.batch && q.fig],
