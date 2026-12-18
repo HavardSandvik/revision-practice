@@ -1,6 +1,6 @@
 # Revision Practice
 
-Two tabs: **ESAT** and **A-level Physics (AQA 7408)**. Live at https://havardsandvik.github.io/revision-practice/.
+Three tabs: **ESAT**, **A-level Physics (AQA 7408)** and **Statistics** (university statistics with R). Live at https://havardsandvik.github.io/revision-practice/.
 
 Progress is kept in the browser. Optionally, anyone can **sign in with Google** to keep their own progress in the cloud and use it on several devices (see *Sign-in and cloud sync*).
 
@@ -20,6 +20,18 @@ Progress is kept in the browser. Optionally, anyone can **sign in with Google** 
 ```
 pip install sympy networkx
 python3 tools/physics_questions.py
+```
+
+## Statistics
+
+- A first-year university course on statistics with R, organised by its four computer practicals plus a section on choosing tests: describing data and R basics; comparing means and correlation; non-parametric tests and regression; multivariate methods and multiple regression (28 sub-topics, 298 multiple-choice questions).
+- Works like the Physics tab: red/amber/green per sub-topic with the same rules, 5-minute blitzes by default, full 10-question sets, weakest-topic practice, *covered in lectures or practicals*, confidence, and cloud sync. Sessions have the calculator but no data booklet.
+- Questions are original and use synthetic data. Many show real R output, produced by running R when the questions are built.
+- Questions: `tools/sq_1.py` to `sq_5.py` (one file per section; spec in `tools/stats_spec.py`). The build is `tools/stats_questions.py`: it runs each R snippet through `tools/stats_r.py` (cached in `tools/stats_r_out.json`, so R is needed only when a snippet changes), computes every numeric option from its named mistake, and writes `stats-questions.js` and `stats-spec.js`. How to write and check them: `tools/WRITING_STATS_QUESTIONS.md`.
+
+```
+sudo apt-get install r-base-core r-cran-car r-cran-mass r-cran-emmeans   # only if an R snippet changes
+python3 tools/stats_questions.py
 ```
 
 ## ESAT
@@ -57,7 +69,7 @@ Signed out, the app works as before: progress lives only in this browser's local
   - `users/{uid}`: profile: `displayName`, `email`, `createdAt`, `lastSeen`
   - `users/{uid}/progress/main`: everything except sessions and physics history
   - `users/{uid}/progress/attempts-YYYY-MM`: sessions finished that month
-  - `users/{uid}/progress/hist-P34-YYYY-MM`: physics answer history per spec section and month
+  - `users/{uid}/progress/hist-P34-YYYY-MM` and `hist-ST1-YYYY-MM`: physics and statistics answer history per section and month
 - `admins/{uid}`: marks an admin account (added by hand in the Firebase console, never from the app). The rules let admins read, but not write, every `users/{uid}` and its progress. The app shows those accounts an **Admin** tab: every user with when they last practised, sessions, physics and ESAT accuracy and topic colours; the weakest physics topics and the most often missed questions across everyone; all reported problems; and, per user, their topic grid, ESAT sets and recent sessions.
 - On sign-in, the progress already in this browser is merged into the account, unless it belongs to a different account, which is never mixed in.
 

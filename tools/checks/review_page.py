@@ -3,6 +3,7 @@
   python3 tools/checks/review_page.py ROUND --ids ... | --file pq_new.py | --sub 3.5.1.4 | --section 3.5  \
       [--reviews review1.json review2.json] [--solvers solver1.json solver2.json] [--figs fig.json] \
       [--title "..."] [--summary summary.html]
+  python3 tools/checks/review_page.py ROUND --course stats --section S2 ...   (statistics questions)
 
 Inputs live in tools/checks/out/ROUND/. Examiner JSON: {id: {verdict, difficulty, issues, suggested_fix}}; only
 fix/reject verdicts become notes, shown as the issue and the fix that was applied (so apply the fixes first, and edit
@@ -15,20 +16,22 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import REPO, OUT, load_questions
 
 ap = argparse.ArgumentParser()
-ap.add_argument("round"); ap.add_argument("--ids"); ap.add_argument("--file"); ap.add_argument("--section"); ap.add_argument("--sub")
+ap.add_argument("round"); ap.add_argument("--course", choices=["phys", "stats"], default="phys"); ap.add_argument("--ids"); ap.add_argument("--file"); ap.add_argument("--section"); ap.add_argument("--sub")
 ap.add_argument("--reviews", nargs="*", default=[]); ap.add_argument("--solvers", nargs="*", default=[]); ap.add_argument("--figs")
 ap.add_argument("--title", default="Physics questions for review"); ap.add_argument("--summary")
 a = ap.parse_args()
 d = os.path.join(OUT, a.round)
-Q = [q for q in load_questions() if q["id"].startswith("P")]
+stats = a.course == "stats"
+sec = (lambda s: s.split(".")[0]) if stats else (lambda s: s.rsplit(".", 2)[0])
+Q = load_questions("stats-questions.js") if stats else [q for q in load_questions() if q["id"].startswith("P")]
 if a.ids: want = set(a.ids.split(","))
-elif a.file: want = set(re.findall(r'(?:num|txt|est)\(\s*"(P\d+-\d+)"', open(os.path.join(REPO, "tools", a.file)).read()))
+elif a.file: want = set(re.findall(r'(?:num|txt|est|q|n|nv|choose)\(\s*"((?:P|ST)\d+-\d+)"', open(os.path.join(REPO, "tools", a.file)).read()))
 elif a.sub: want = {q["id"] for q in Q if a.sub in q["spec"]}
-elif a.section: want = {q["id"] for q in Q if q["spec"][0].startswith(a.section + ".")}
+elif a.section: want = {q["id"] for q in Q if sec(q["spec"][0]) in a.section.split(",")}
 else: sys.exit("choose questions with --ids, --file or --section")
-spec = load_questions("physics-spec.js")
+spec = load_questions("stats-spec.js" if stats else "physics-spec.js")
 subs = {s["id"]: s["title"] for sec in spec for s in sec.get("subs", [])}
-secs = {q["spec"][0].rsplit(".", 2)[0] for q in Q if q["id"] in want}
+secs = {sec(q["spec"][0]) for q in Q if q["id"] in want}
 srcs = "".join(open(os.path.join(REPO, "tools", f)).read() for f in os.listdir(os.path.join(REPO, "tools")) if f.endswith(".py"))
 numeric = set(re.findall(r'num\(\s*"(P\d+-\d+)"', srcs)) | set(re.findall(r'est\(\s*"(P\d+-\d+)"', srcs))
 reviews = [(f"Review {k + 1}", json.load(open(os.path.join(d, f)))) for k, f in enumerate(a.reviews)]
@@ -37,7 +40,7 @@ figs = json.load(open(os.path.join(d, a.figs))) if a.figs else {}
 key = {q["id"]: "ABCD"[q["answer"]] for q in Q}
 out = []
 for q in Q:
-    if q["spec"][0].rsplit(".", 2)[0] not in secs: continue
+    if sec(q["spec"][0]) not in secs: continue
     i, batch = q["id"], q["id"] in want
     notes, flags = [], []
     if batch:
@@ -54,7 +57,7 @@ for q in Q:
             elif v and v.get("flag"): flags.append(f"{name} ({v.get('confidence', '?')} confidence, answer matched the key): {v['flag']}")
     out.append({"id": i, "spec": q["spec"], "q": q["q"], "options": q["options"], "answer": q["answer"], "why": q["why"],
                 "solution": q["solution"], "kind": q["kind"], "diff": q.get("diff", 2), "notes": notes, "flags": flags,
-                "code": i in numeric, "fig": "<svg" in q["q"] + "".join(q["options"]), "batch": batch})
+                "code": i in numeric or bool(q.get("numeric")), "fig": "<svg" in q["q"] + "".join(q["options"]), "batch": batch})
 head = (f'<span class="tab">For your final check</span>\n<h1>{a.title}</h1>\n'
         + (open(os.path.join(d, a.summary)).read() if a.summary else "")
         + '\n<h2>Where to look first</h2>\n<ul class="look" id="look"></ul>\n')

@@ -1,6 +1,7 @@
 """Export questions for checking.
 
   python3 tools/checks/export.py ROUND --ids P35-401,P35-402   (or --section 3.5, --sub 3.5.1.4, --file pq_new.py)
+  python3 tools/checks/export.py ROUND --course stats --section S2   (statistics questions; --sub S2.3 also works)
 
 Writes to tools/checks/out/ROUND/:
   blind.md       questions and options only, figures as their text descriptions (for blind solvers)
@@ -20,10 +21,15 @@ HEADER = ("# A-level Physics multiple-choice questions (AQA 7408 style)\n"
           "(read values as a student would read the graph, to about the nearest half grid square).\n")
 
 
+STATS_HEADER = ("# University statistics multiple-choice questions (first-year biology course, statistics with R)\n"
+                "Students have a calculator but no formula sheet and no computer. R console output is shown as plain text, "
+                "exactly as R printed it. Maths is in LaTeX.\n")
+
+
 def clean(t):
     t = re.sub(r"<svg.*?<desc>(.*?)</desc>.*?</svg>", lambda m: "[Figure: " + html.unescape(m.group(1)) + "]", t, flags=re.S)
     t = re.sub(r"<svg.*?</svg>", "[Figure with no description: add a <desc> to it]", t, flags=re.S)
-    t = t.replace("<br>", "\n")
+    t = t.replace("<br>", "\n").replace("<pre", "\n<pre").replace("</pre>", "</pre>\n")
     return html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
 
 
@@ -34,30 +40,35 @@ def body(q):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("round")
+    ap.add_argument("--course", choices=["phys", "stats"], default="phys")
     ap.add_argument("--ids"); ap.add_argument("--section"); ap.add_argument("--sub"); ap.add_argument("--file")
     a = ap.parse_args()
-    Q = [q for q in load_questions() if q["id"].startswith("P")]
+    stats = a.course == "stats"
+    Q = load_questions("stats-questions.js") if stats else [q for q in load_questions() if q["id"].startswith("P")]
+    header = STATS_HEADER if stats else HEADER
     if a.ids:
         want = set(a.ids.split(","))
     elif a.file:
         src = open(os.path.join(REPO, "tools", a.file)).read()
-        want = set(re.findall(r'(?:num|txt|est)\(\s*"(P\d+-\d+)"', src))
+        want = set(re.findall(r'(?:num|txt|est|q|n|nv|choose)\(\s*"((?:P|ST)\d+-\d+)"', src))
     elif a.sub:
         want = {q["id"] for q in Q if a.sub in q["spec"]}
     elif a.section:
         want = {q["id"] for q in Q if q["spec"][0].startswith(a.section + ".")}
+        if stats: want = {q["id"] for q in Q if q["spec"][0].split(".")[0] == a.section}
     else:
         sys.exit("choose questions with --ids, --file, --sub or --section")
     sel = [q for q in Q if q["id"] in want]
     missing = want - {q["id"] for q in sel}
     if missing: sys.exit(f"not in the built bank (rebuild first?): {sorted(missing)}")
     d = os.path.join(OUT, a.round); os.makedirs(d, exist_ok=True)
-    blind = HEADER + "".join(body(q) for q in sel)
-    keyed = HEADER + "".join(body(q) + f"KEY: {'ABCD'[q['answer']]}\nSOLUTION: {clean(q['solution'])}\nWRONG-OPTION NOTES: "
+    blind = header + "".join(body(q) for q in sel)
+    keyed = header + "".join(body(q) + f"KEY: {'ABCD'[q['answer']]}\nSOLUTION: {clean(q['solution'])}\nWRONG-OPTION NOTES: "
                              + " | ".join(f"{'ABCD'[i]}: {w}" for i, w in enumerate(q["why"]) if w) + f"\nCURRENT DIFFICULTY: {q.get('diff')}\n" for q in sel)
-    secs = {q["spec"][0].rsplit(".", 2)[0] for q in sel}
+    sec = (lambda s: s.split(".")[0]) if stats else (lambda s: s.rsplit(".", 2)[0])
+    secs = {sec(q["spec"][0]) for q in sel}
     stems = "# Stems of every question in the same sections, for the repeat check\n" + "".join(
-        f"\n{q['id']} ({q['spec'][0]}): " + clean(q["q"])[:300].replace("\n", " ") for q in Q if q["spec"][0].rsplit(".", 2)[0] in secs and q["id"] not in want)
+        f"\n{q['id']} ({q['spec'][0]}): " + clean(q["q"])[:300].replace("\n", " ") for q in Q if sec(q["spec"][0]) in secs and q["id"] not in want)
     open(os.path.join(d, "blind.md"), "w").write(blind)
     open(os.path.join(d, "keyed.md"), "w").write(keyed)
     open(os.path.join(d, "bank_stems.md"), "w").write(stems)
