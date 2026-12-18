@@ -24,6 +24,24 @@
   single-slit width/brightness, fibre cladding and modal dispersion, Young's fringes with "ten fringes" counting.
 - Units: prefix ordering, base units rows. Estimation: options a factor of 10–100 apart.
 
+## Round 3 calibration (3.2 Particles and radiation), Dec 2026
+- Checker validation on 49 real AQA MCQs with mark-scheme keys (PMT topic sets: 31 particles, 18 EM radiation and quantum
+  phenomena; one waves question in the set left out), solved from page images: solver A 49/49, solver B 49/49.
+  Medium-confidence calls only where the answer depends on reading a figure by eye: an emission-spectrum pattern drawn
+  roughly to scale, a p–λ curve shape, and whether a neutral π0 "feels" the electromagnetic force (AQA treats it as not).
+  Lessons: spectrum-pattern and curve-shape options must differ clearly; avoid questions that hinge on the π0/EM convention.
+- AQA style (particles): specific charge of ions, with sign (gain/lose n electrons); counting baryons, leptons, hadrons,
+  up/down quarks in an atom or nucleus; α/β− decay series (how many α, final nucleon number); strong force at 0.5 fm,
+  ~1–3 fm, >3 fm (which row); exchange particles; possible / impossible decays checked by charge, baryon number,
+  lepton number, strangeness; quark composition of an unknown particle in a strong interaction; strange particles made
+  by the strong and decaying by the weak interaction; Feynman diagrams of β±, electron capture, with W± identity and
+  quark structure; annihilation to the minimum number of photons, then photon wavelength; neutron decay products.
+- AQA style (quantum): Ek after an electron excites an atom; photon frequencies from transitions on an energy-level
+  diagram; Ek(max)–f graphs for a different work function (graph options); work function from photon energy and
+  maximum speed; fluorescent tube (mercury emits UV, coating emits visible); de Broglie comparisons (same speed, muon vs
+  electron; λ when Ek ×4); light intensity doubled (Ek(max) unchanged, rate doubles); evidence for wave nature
+  (electron diffraction); "kinetic energy of each must be less than" style statements.
+
 ## Notes for future calibration
 - Calibrate checkers on real AQA questions with known keys before trusting them on a new topic: ask both blind solvers
   to answer 30–40 real questions on that topic and record their scores here. Keep the real questions out of the repo

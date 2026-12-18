@@ -435,3 +435,108 @@ def glass_block(i_deg, w=320, h=220, desc=""):
     b += arrow(sx, sy, px - 2 * sin(ia), py + 2 * cos(ia)) + ln(px, y0 - 50, px, y0 + 60, "dm dash")
     b += arc(px, py, 34, 270 - i_deg, 270, f"{i_deg:g}°", 48) + tx(x1 - 6, y1 - 10, "glass", "end", "lbs") + tx(x1 - 6, y0 - 10, "air", "end", "lbs")
     return svg(w, h, b, desc)
+
+
+# ------------------------------------------------------------------ 3.2 particles and radiation
+_NAMES = {"e-": ("e", "", "−", False, "electron"), "e+": ("e", "", "+", False, "positron"),
+          "ve": ("ν", "e", "", False, "electron neutrino"), "vebar": ("ν", "e", "", True, "electron antineutrino"),
+          "vm": ("ν", "μ", "", False, "muon neutrino"), "vmbar": ("ν", "μ", "", True, "muon antineutrino"),
+          "mu-": ("μ", "", "−", False, "muon"), "mu+": ("μ", "", "+", False, "antimuon"),
+          "p": ("p", "", "", False, "proton"), "n": ("n", "", "", False, "neutron"), "pbar": ("p", "", "", True, "antiproton"),
+          "W+": ("W", "", "+", False, "W+ boson"), "W-": ("W", "", "−", False, "W− boson"), "gamma": ("γ", "", "", False, "virtual photon"),
+          "u": ("u", "", "", False, "up quark"), "d": ("d", "", "", False, "down quark"), "s": ("s", "", "", False, "strange quark"),
+          "pi+": ("π", "", "+", False, "π+ meson"), "pi-": ("π", "", "−", False, "π− meson"), "pi0": ("π", "", "0", False, "π0 meson")}
+
+def plabel(x, y, key, anchor="start"):
+    """Particle symbol with optional bar, subscript and superscript, e.g. 'vebar' -> electron antineutrino.
+    Any other string is drawn as plain text (use it for letters such as 'X' that stand for an unknown particle)."""
+    if key not in _NAMES:
+        return tx(x, y, key, anchor)
+    g, sub, sup, bar, _ = _NAMES[key]
+    wdt = 8 + (6 if sub else 0) + (6 if sup else 0)
+    x0 = x - wdt / 2 if anchor == "middle" else (x - wdt if anchor == "end" else x)
+    t = f'<text x="{x0:.1f}" y="{y:.1f}" class="lb">{g}'
+    if sub: t += f'<tspan dy="4" font-size="10">{sub}</tspan>' + (f'<tspan dy="-11" font-size="10">{sup}</tspan>' if sup else "")
+    elif sup: t += f'<tspan dy="-6" font-size="10">{sup}</tspan>'
+    t += "</text>"
+    if bar: t += ln(x0 + 0.5, y - 12, x0 + 7.5, y - 12)
+    return t
+
+def pname(key):
+    return _NAMES[key][4] if key in _NAMES else key
+
+def _wavy(x1, y1, x2, y2, n=7, amp=4):
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    pts = []
+    for k in range(n * 8 + 1):
+        t = k / (n * 8); s = amp * math.sin(2 * math.pi * n * t)
+        pts.append(f"{x1 + ux * L * t - uy * s:.1f},{y1 + uy * L * t + ux * s:.1f}")
+    return f'<polyline points="{" ".join(pts)}" class="sd"/>'
+
+def feynman(left, right, exchange, w=300, h=210, desc_extra=""):
+    """AQA-style Feynman diagram, time upwards. left = (incoming, outgoing) on the left vertex.
+    right = (incoming, outgoing) for a two-particle interaction, or (None, (out1, out2)) when the exchange
+    particle decays into two particles at the right vertex (beta decay). exchange = a _NAMES key ('gamma' is
+    drawn wavy, W bosons as a straight line), or a letter for an unknown particle. Particles are keys of _NAMES
+    or letters such as 'X'. The text description lists every line, so the figure can be solved from it."""
+    lx, rx = 80, w - 80
+    vy_l, vy_r = h / 2 + (12 if right[0] is None else 0), h / 2 - (22 if right[0] is None else 0)
+    b = ""
+    b += arrow(lx - 40, h - 20, lx, vy_l + 4) + ln(lx, vy_l, lx, vy_l) + arrow(lx, vy_l, lx - 40, 24)
+    b += plabel(lx - 46, h - 14, left[0], "end") + plabel(lx - 46, 30, left[1], "end")
+    if right[0] is not None:
+        b += arrow(rx + 40, h - 20, rx, vy_r + 4) + arrow(rx, vy_r, rx + 40, 24)
+        b += plabel(rx + 46, h - 14, right[0]) + plabel(rx + 46, 30, right[1])
+    else:
+        o1, o2 = right[1]
+        b += arrow(rx, vy_r, rx + 30, 22) + arrow(rx, vy_r, rx + 62, vy_r + 6)
+        b += plabel(rx + 34, 22, o1) + plabel(rx + 68, vy_r + 10, o2)
+    b += (_wavy(lx, vy_l, rx, vy_r) if exchange == "gamma" else ln(lx, vy_l, rx, vy_r))
+    b += plabel((lx + rx) / 2, (vy_l + vy_r) / 2 - 10, exchange, "middle")
+    b += f'<circle cx="{lx}" cy="{vy_l:.1f}" r="2.5" class="pvd"/><circle cx="{rx}" cy="{vy_r:.1f}" r="2.5" class="pvd"/>'
+    b += arrow(14, h - 30, 14, h - 90) + tx(20, h - 60, "time", "start", "lbs")
+    if right[0] is not None:
+        d = (f"Feynman diagram, time upwards. Left: {pname(left[0])} comes in and {pname(left[1])} goes out at one vertex. "
+             f"Right: {pname(right[0])} comes in and {pname(right[1])} goes out at the other vertex. "
+             f"Exchange particle between the vertices: {pname(exchange)}.")
+    else:
+        d = (f"Feynman diagram, time upwards. {pname(left[0])} comes in and {pname(left[1])} goes out at the left vertex; "
+             f"an exchange particle ({pname(exchange)}) goes from this vertex to a second vertex, where it produces "
+             f"{pname(right[1][0])} and {pname(right[1][1])}.")
+    return svg(w, h, b, (d + " " + desc_extra).strip())
+
+def energy_levels(levels, arrows=(), w=340, h=230, unit="eV", fmt="{:.2f}", desc_extra="", to_scale=True, show_values=True):
+    """levels: [(name, energy)], drawn to scale (lowest at the bottom). arrows: [(from_name, to_name, label)].
+    Energies are written on the right (fmt), names on the left. Returns an SVG with a full text description."""
+    E = [e for _, e in levels]; lo, hi = min(E), max(E)
+    T, B = 18, 18
+    if to_scale:
+        Y = lambda e: T + (h - T - B) * (1 - (e - lo) / (hi - lo)) if hi > lo else h / 2
+    else:   # equally spaced in order of energy, for diagrams where some levels are too close to draw arrows between
+        rank = {v: i for i, v in enumerate(sorted(set(E)))}
+        Y = lambda e: T + (h - T - B) * (1 - rank[e] / max(1, len(rank) - 1))
+    x1, x2 = 70, w - 90
+    b = ""
+    # lines stay to scale; labels of close levels are pushed apart (at least 14 px) so they stay readable
+    order = sorted(levels, key=lambda t: t[1])
+    ly, prev = {}, None
+    for name, e in order:
+        y = Y(e) + 4
+        if prev is not None and prev - y < 14: y = prev - 14
+        ly[name] = prev = y
+    for name, e in levels:
+        b += ln(x1, Y(e), x2, Y(e), "sd")
+        b += tx(x1 - 8, ly[name], name, "end")
+        if show_values:
+            b += tx(x2 + 8, ly[name], (fmt.format(e).replace("-", "−") + f" {unit}"), "start")
+    pos = {n: e for n, e in levels}
+    k = 0
+    for a, c, lab in arrows:
+        k += 1
+        x = x1 + (x2 - x1) * k / (len(arrows) + 1)
+        b += arrow(x, Y(pos[a]), x, Y(pos[c]))
+        if lab: b += tx(x + 5, (Y(pos[a]) + Y(pos[c])) / 2 + 4, lab, "start")
+    d = ("Energy level diagram" + (" drawn to scale" if to_scale else "") + ". Levels: "
+         + "; ".join(f"{n}" + (f" at {fmt.format(e)} {unit}" if show_values else "") for n, e in levels)
+         + (". Arrows: " + "; ".join(f"from {a} to {c}" + (f" labelled {lab}" if lab else "") for a, c, lab in arrows) if arrows else "") + ".")
+    return svg(w, h, b, (d + " " + desc_extra).strip())
