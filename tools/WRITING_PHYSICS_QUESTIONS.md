@@ -2,6 +2,19 @@
 
 Guide for writing and checking multiple-choice questions for the A-level Physics tab of `HavardSandvik/revision-practice` (formerly `admissions-test-practice`). It is aimed at AQA A-level Physics (7408). Follow every step. The checks matter as much as the writing.
 
+## Where things are
+
+| What | Where |
+|---|---|
+| This guide | `tools/WRITING_PHYSICS_QUESTIONS.md` |
+| Spec codes and sub-topic titles | `tools/physics_spec.py` |
+| Build script, helpers (`num`, `txt`, `graph`), all 3.4 questions | `tools/physics_questions.py` |
+| Other sections: one file each, e.g. 3.5 in `pq_35.py`; the harder additions in `pq_hard.py` | `tools/pq_*.py` |
+| Diagram helpers (circuits, rays, waves, mechanics figures, `mini_graph`) | `tools/diagrams.py` |
+| Reviewer difficulty ratings, which override the author's | `tools/physics_difficulty.json` |
+| Checking scripts, agent prompts, calibration notes, site tests | `tools/checks/` (see section 6) |
+| Generated files: never edit by hand | `physics-questions.js`, `physics-spec.js` |
+
 ## 1. What a question is
 
 - **Spec coverage.** Tie every question to exactly one AQA 7408 sub-topic, using the spec code, e.g. `3.5.1.4` (codes are in `tools/physics_spec.py`).
@@ -28,6 +41,7 @@ Rate every question:
 | 3, challenging | The harder end of AQA MCQs: multi-step, combining ideas, or reading off a graph and then calculating |
 
 - **Mix per sub-topic** (about 16 questions): about 4–5 warm-up, 7–8 exam level and 3–4 challenging. Warm-ups are served first to build confidence, but a topic can only go green on exam-level evidence.
+- **At least 4 exam-level or challenging questions in every sub-topic.** The app's green rating needs evidence on exam-level questions; with fewer it becomes hard to reach. The build warns about sub-topics below 4.
 - **Calibrate against real AQA questions** (past papers, e.g. via Physics & Maths Tutor) before writing.
 - **Expect reviewers to rate lower.** Questions intended as challenging are often rated "standard AQA fare" by reviewers, so aim higher than feels natural:
   - multi-step chains;
@@ -83,27 +97,38 @@ Rate every question:
 
 ## 6. Checks before anything ships
 
-1. **Build checks in code** (`tools/physics_questions.py` and the `pq_*.py` files):
-   - Each numeric key is recomputed.
-   - The shown answer equals the correctly rounded value.
-   - All distractors are more than 3% from the key.
-   - `wrongvals` asserts that each distractor matches its mistake.
-   - Every wrong option has a note.
-   - No "..." placeholders remain.
-2. **Render the diagrams** and inspect them as contact sheets.
-3. **Two independent blind solvers** (text only, with figure descriptions, no key) answer every question and flag ambiguity. Investigate every disagreement with the key and every flag.
-4. **One image-based solver** answers the figure questions from screenshots alone, and also reviews the drawings as an examiner would.
-5. **One fault-finding examiner review**, given the key, solutions, distractor notes and calibration notes:
-   - recompute every number;
-   - check there is exactly one answer and the spec fits;
-   - check each distractor matches its note;
-   - check for repeats against the whole bank's stems;
-   - rate difficulty 1/2/3 honestly.
-6. **Apply the fixes, then re-run steps 3 and 5 on every new or changed question.** Replacements need checking too: about a third of them failed again.
-7. **Use the reviewer's difficulty ratings** in the app, not the author's (`tools/physics_difficulty.json`).
-8. **Run the site tests**, then publish the review page for the owner's final check. The page shows each question's key, distractor notes, solution and what the reviews changed.
+Pick a round name (e.g. `r1-3.2`); every check writes into `tools/checks/out/ROUND/`, which is not committed. The agent prompts for steps 3–5 are in `tools/checks/PROMPTS.md`: use them as written.
 
-## 7. Lessons from earlier rounds
+1. **Build checks in code.** `python3 tools/physics_questions.py` fails if any of these breaks:
+   - each numeric key is recomputed, and the shown answer equals the correctly rounded value;
+   - all distractors are more than 3% from the key;
+   - `wrongvals` asserts that each distractor matches its mistake;
+   - every wrong option has a note, and ids are unique.
+
+   It also prints the answer-letter balance and difficulty mix per section, and warns about sub-topics with fewer than 4 exam-level questions. Search your file for "..." left in notes.
+2. **Render the diagrams and look at every contact sheet:** `python3 tools/checks/figs.py ROUND --prefix P32` (or `--ids ...`).
+3. **Export the questions:** `python3 tools/checks/export.py ROUND --file pq_32.py` (or `--ids`, `--sub`, `--section`). This writes `blind.md`, `keyed.md`, `key.json` and `bank_stems.md`. It warns if a figure has no text description.
+4. **Run two independent blind solvers** on `blind.md`, then `python3 tools/checks/compare.py ROUND solver1.json solver2.json`. Investigate every disagreement with the key and every flag.
+5. **Run one image-based solver and diagram review** on `out/ROUND/figs/`.
+6. **Run one fault-finding examiner review** on `keyed.md` and `bank_stems.md`.
+7. **Apply the fixes, then repeat steps 3–6 as a new round for every new or changed question.** Replacements need checking too: about a third of them failed again.
+8. **Use the reviewer's difficulty ratings** in the app, not the author's: copy them into `tools/physics_difficulty.json` and rebuild.
+9. **Run the site tests:** `python3 tools/checks/run_tests.py`. This needs `pip install playwright pillow` and a Chrome or Chromium (set `CHROME=/path` if it isn't found). It installs a local KaTeX copy with npm and blocks Firebase and other outside requests.
+10. **Build the review page for the owner:** `python3 tools/checks/review_page.py ROUND --file pq_32.py --reviews review1.json review2.json --solvers solver1.json solver2.json --figs fig.json --title "..." --summary summary.html`. Write `summary.html` first: a short table of the checks run and their results, plus an honest note on level. Then publish `out/ROUND/review.html`. Bump `?v=` in `index.html`, then commit on a branch and open a PR.
+
+## 7. How the code works
+
+- **IDs:** `P` + section digits + `-` + sub-topic position + two-digit number. For example, `P35-412` is section 3.5, its 4th sub-topic (3.5.1.4), question 12. Never reuse an id; if a question is dropped, leave its id unused.
+- **New section:** create `tools/pq_32.py`. Every `tools/pq_*.py` is run by `physics_questions.py` in name order, in its namespace, so the helpers below are available without importing. Start the file with `import diagrams as D` and set `S = "3.2.1.1"` before each sub-topic's questions.
+- **Numeric question:** `num(id, S, stem, [four values in SI, ascending], correct_value, sig_figs, unit_latex, [note per option, None for the key], solution, kind="calc", diff=2, wrongvals={index: value from that mistake})`. The build finds the key from `correct_value`. Units: see the `U` dict, or pass LaTeX such as `r"\text{ V}"`.
+- **Worded question:** `txt(id, S, stem, [four options], "B", [notes], solution, kind="concept", diff=2, ordered=False)`. The build may move the key to another letter to balance A–D. Set `ordered=True` when the options have a natural order (numbers, "which row" tables, graph options) and must stay put.
+- **Order-of-magnitude question:** `est(...)` in `pq_31.py` takes powers of ten and writes the notes itself.
+- **Graphs:** `graph(segments, xlabel, ylabel, xmax, ymax, xticks, yticks, labels=[(x, y, "P")], points=[(x, y)], dashed=(i,), ymin=, xmin=, ebars=)`. Small sketch graphs for graph-shaped options use `D.mini_graph(segments, xlabel, ylabel, xmid=..., zero_mid=...)`. Both write the text description themselves.
+- **Circuits:** `D.circuit(parts, w, h, desc=...)`, where each part is `(kind, x1, y1, x2, y2, label)`. Kinds include `res`, `var`, `therm`, `ldr`, `cell`, `batt`, `lamp`, `A`, `V`, `diode` and `switch`, plus `("wire", ...)`, `("dot", x, y)` and `("text", x, y, s)`. The battery's long plate (+) is at the first end. A diode points from its first end to its second. Always write `desc`.
+- **Other figures:** see the functions in `tools/diagrams.py` (rays, glass blocks, stationary and longitudinal waves, slopes, beams, pulleys and so on). Each takes a `desc`.
+- **Keep the computation next to the question:** define the numbers as Python variables, compute the key and the distractors from them, and add `assert`s for anything a reader might doubt.
+
+## 8. Lessons from earlier rounds
 
 - Hand-written distractor notes often didn't match their values. Compute them in code.
 - Questions intended as challenging were mostly rated exam level, and the first full bank was judged easier than AQA papers.

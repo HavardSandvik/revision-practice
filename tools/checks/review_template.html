@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<style>
+/* VOICE: clinical QA memo. IDEA: an examiner's moderation file. PICTURE: the question cards themselves.
+   COLOUR and TYPE: black on white, one red for keys and flags; Source Serif 4 titles, Inter body. LAYOUT: one column, filters, cards. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111417);--ink:light-dark(#121212,#e9ecef);--mut:light-dark(#5b6470,#9aa4ae);--line:light-dark(#e3e6ea,#2a3036);--red:#c8102e;--ok:light-dark(#1d6b45,#5fc18e);--okbg:light-dark(#e7f4ec,#16301f);--flag:light-dark(#fff4e0,#33270f);--panel:light-dark(#f5f7f9,#181d22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+</head><body>
+<style>
+.wrap{max-width:900px;margin:0 auto;padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:13px;padding:3px 10px;border-radius:3px}
+h1{font:600 clamp(30px,5vw,44px)/1.08 "Source Serif 4",Georgia,serif;margin:12px 0 10px;text-wrap:balance}
+.lede{font-size:17px;color:var(--mut);max-width:68ch;margin:0}
+h2{font:600 24px/1.2 "Source Serif 4",Georgia,serif;margin:36px 0 10px;padding-top:14px;border-top:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:15px} th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top} th{font-weight:600;color:var(--mut)}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+ul.look li{margin:4px 0}
+</style>
+<div class="wrap">
+__HEAD__
+<h2>All questions</h2>
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 18px}
+.bar button{font:inherit;font-size:14px;min-height:40px;padding:6px 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.sub{font:600 19px/1.3 "Source Serif 4",Georgia,serif;margin:26px 0 8px}
+.card{border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:0 0 14px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mut);margin-bottom:6px}
+.meta b{color:var(--ink)}
+.pill{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--panel)}
+.pill.chg{background:var(--flag)}
+.qt{margin:4px 0 10px}
+.op{display:flex;gap:10px;padding:7px 10px;border-radius:6px;margin:3px 0}
+.op .L{font-weight:700;width:18px;flex:none}
+.op.key{background:var(--okbg)} .op.key .L{color:var(--ok)}
+.op .w{display:block;font-size:13px;color:var(--mut)}
+.sol{background:var(--panel);border-radius:6px;padding:10px 12px;margin-top:10px;font-size:15px}
+.fl{background:var(--flag);border-radius:6px;padding:8px 12px;margin-top:8px;font-size:14px}
+svg.fig{width:100%;max-width:380px;height:auto;display:block;margin:8px 0}
+svg.fig .ax{stroke:var(--mut);stroke-width:1.2} svg.fig .gr{stroke:var(--line)} svg.fig .ln{fill:none;stroke:var(--ink);stroke-width:2.2} svg.fig .dash{stroke-dasharray:5 4}
+svg.fig .tk{font-size:11px;fill:var(--mut)} svg.fig .lb{font-size:12px;fill:var(--ink)}
+.empty{color:var(--mut)}
+svg.dg{width:100%;height:auto;display:block;margin:8px 0}
+svg.dg .sd,svg.dg .rp{stroke:var(--ink);stroke-width:1.5;fill:none} svg.dg .ar{stroke:var(--ink);stroke-width:1.8} svg.dg .ahd,svg.dg .pvd{fill:var(--ink)}
+svg.dg .dm{stroke:var(--mut);stroke-width:1;fill:none} svg.dg .ht{stroke:var(--mut);stroke-width:1}
+svg.dg .bx{fill:var(--bg);stroke:var(--ink);stroke-width:1.5} svg.dg .bm,svg.dg .pv,svg.dg .sl{fill:var(--panel);stroke:var(--ink);stroke-width:1.3}
+svg.dg .bmL{stroke:var(--ink);stroke-width:6;stroke-linecap:round} svg.dg .wire{stroke:var(--mut);stroke-width:3} svg.dg .wire2{stroke:#b7791f;stroke-width:3}
+svg.dg .lb{font-size:13px;fill:var(--ink)} svg.dg .lbs{font-size:11px;fill:var(--mut)} svg.dg .lbg{fill:var(--bg)} svg.dg .nts{font-size:10px;fill:var(--mut);font-style:italic}
+svg .dash{stroke-dasharray:5 4} svg.fig .pt{stroke:var(--ink);stroke-width:1.6}
+svg.mini{width:100%;max-width:240px;height:auto;display:block} svg.mini .ax{stroke:var(--mut)} svg.mini .ln{fill:none;stroke:var(--ink);stroke-width:2} svg.mini .tk{font-size:11px;fill:var(--mut)}
+
+</style>
+<div class="bar" id="bar"></div>
+<div id="list"></div>
+<p class="empty" style="margin-top:28px;font-size:13px">Generated from the same files the site is built from. The site itself never shows keys before a session ends.</p>
+</div>
+<script id="data" type="application/json">__DATA__</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const LV = ['', 'Warm-up', 'Exam level', 'Challenging'];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const changed = q => q.notes.length > 0;
+const secs = [...new Set(D.q.filter(q => q.batch).map(q => q.spec[0].split('.').slice(0, 2).join('.')))].sort();
+const filters = [
+  ['batch', 'This batch', q => q.batch],
+  ...secs.map(x => ['s' + x.replace('.', ''), x, q => q.batch && q.spec[0].startsWith(x + '.')]),
+  ['changed', 'Changed after review', q => q.batch && changed(q)],
+  ['flags', 'Checker flags', q => q.batch && q.flags.length > 0],
+  ['fig', 'With diagrams', q => q.batch && q.fig],
+  ['l3', 'Challenging', q => q.batch && q.diff === 3],
+  ['l2', 'Exam level', q => q.batch && q.diff === 2],
+  ['l1', 'Warm-up', q => q.batch && q.diff === 1],
+  ['all', 'Whole section, for context', q => true],
+];
+let cur = 'batch';
+try { const h = location.hash.slice(1); if (filters.some(f => f[0] === h)) cur = h; } catch (e) {}
+const math = el => { if (window.renderMathInElement) renderMathInElement(el, {delimiters:[{left:'\\(',right:'\\)',display:false}], throwOnError:false}); };
+function card(q) {
+  const notes = q.notes.map(n => `<div class="fl"><b>${esc(n.round)}:</b> ${n.issues.map(esc).join('; ')}<br>${esc(n.fix)}</div>`).join('');
+  const flags = q.flags.map(f => `<div class="fl">${esc(f)}</div>`).join('');
+  return `<div class="card"><div class="meta"><b>${q.id}</b><span class="pill">${LV[q.diff]}</span><span class="pill">${q.kind}</span>${q.code ? '<span class="pill">answer checked in code</span>' : ''}${changed(q) ? '<span class="pill chg">changed after review</span>' : ''}${q.fig ? '<span class="pill">diagram</span>' : ''}</div>
+    <div class="qt">${q.q}</div>
+    ${q.options.map((o, i) => `<div class="op ${i === q.answer ? 'key' : ''}"><span class="L">${'ABCD'[i]}</span><span>${o}<span class="w">${i === q.answer ? 'Correct' : 'Mistake: ' + esc(q.why[i])}</span></span></div>`).join('')}
+    <div class="sol"><b>Solution.</b> ${q.solution}</div>${notes}${flags}</div>`;
+}
+function render() {
+  document.getElementById('bar').innerHTML = filters.map(([k, l, f]) => `<button aria-pressed="${k === cur}" data-k="${k}">${l} (${D.q.filter(f).length})</button>`).join('');
+  const f = filters.find(x => x[0] === cur)[2];
+  const groups = {};
+  D.q.filter(f).forEach(q => (groups[q.spec[0]] = groups[q.spec[0]] || []).push(q));
+  const el = document.getElementById('list');
+  el.innerHTML = Object.keys(groups).sort((a, b) => a.localeCompare(b, undefined, {numeric: true})).map(s => `<div class="sub">${s} ${esc(D.subs[s])}</div>` + groups[s].map(card).join('')).join('') || '<p class="empty">Nothing in this group.</p>';
+  math(el);
+}
+document.getElementById('bar').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  cur = b.dataset.k; try { history.replaceState(null, '', '#' + cur); } catch (err) {} render();
+});
+window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (filters.some(f => f[0] === h)) { cur = h; render(); } });
+const B = D.q.filter(q => q.batch);
+const look = [
+  ...B.filter(q => q.flags.length).map(q => `<li><b>${q.id}</b>: ${esc(q.flags.join('; '))}</li>`),
+  `<li><b>${B.filter(changed).length} questions changed after review</b>: use "Changed after review" to see each issue and its fix.</li>`,
+  `<li><b>Diagrams</b> (${B.filter(q => q.fig).length}): check symbols, directions and graph readings.</li>`,
+  `<li><b>Challenging questions</b> (${B.filter(q => q.diff === 3).length}): the most involved working, so the most worth a second look.</li>`,
+];
+document.getElementById('look').innerHTML = look.join('');
+render();
+window.addEventListener('load', () => { math(document.getElementById('list')); });
+}
+</script>
+</body></html>
