@@ -830,6 +830,18 @@ num("P34-914", S, r"An alloy is made from \(2.0\text{ kg}\) of gold (density \(1
     r"Volume \(= \dfrac{2.0}{19\,300} + \dfrac{1.0}{8900} = 1.04 \times 10^{-4} + 1.12 \times 10^{-4} = 2.16 \times 10^{-4}\text{ m}^3\). \(\rho = 3.0 / 2.16 \times 10^{-4} = 1.39 \times 10^4\text{ kg m}^{-3}\).", diff=3)
 assert abs((19300 + 2 * 8900) / 3 - 12367) < 1 and abs((2 * 19300 + 8900) / 3 - 15833) < 1
 
+# Energy stored between two extensions: the trap is ½k(Δx)² instead of ½k(x₂² − x₁²).
+W915, x1_915, dx915 = 9.6, 0.030, 0.050
+k915 = W915 / x1_915                      # 320 N m⁻¹
+x2_915 = x1_915 + dx915                   # 0.080 m
+dE915 = 0.5 * k915 * (x2_915 ** 2 - x1_915 ** 2)
+assert abs(k915 - 320) < 1e-9 and abs(dE915 - 0.88) < 1e-9
+num("P34-915", S, r"A load of weight \(9.6\text{ N}\) hangs at rest from a spring, which is extended by \(3.0\text{ cm}\). The load is then pulled down a further \(5.0\text{ cm}\). The spring stays within its limit of proportionality. By how much does the elastic strain energy stored in the spring increase?",
+    [0.40, 0.88, 1.0, 1.8], dE915, 2, U["J"],
+    ["used only the extra 5.0 cm extension, as if the spring started unstretched", None, "calculated the total energy stored at 8.0 cm, forgetting the energy already stored at 3.0 cm", r"left out the \(\tfrac12\)"],
+    r"\(k = 9.6 / 0.030 = 320\text{ N m}^{-1}\). The extension goes from \(0.030\text{ m}\) to \(0.080\text{ m}\), so \(\Delta E = \tfrac12 k (0.080^2 - 0.030^2) = \tfrac12 (320)(0.0055) = 0.88\text{ J}\).", diff=2,
+    wrongvals={0: 0.5 * k915 * dx915 ** 2, 2: 0.5 * k915 * x2_915 ** 2, 3: k915 * (x2_915 ** 2 - x1_915 ** 2)})
+
 S = "3.4.2.2"
 txt("P34-1011", S, "A wire is replaced by one of the same material and length but half the diameter. The same load is applied, and both wires obey Hooke's law. Which row is correct for the new wire?",
     ["stress ×4; strain ×4; Young modulus unchanged", "stress ×2; strain ×2; Young modulus unchanged", "stress ×4; strain ×4; Young modulus ×4", "stress ×4; strain unchanged; Young modulus ×4"], "A",
