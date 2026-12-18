@@ -300,3 +300,6 @@ table.bk td:first-child { color: var(--muted); width: 42%; }
 .alist li:last-child { border-bottom: 0; }
 div.tile { cursor: default; }
 @media (max-width: 560px) { .tabs:has(#admin-tab:not([hidden])) .long { display: none; } }
+table.bk th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); padding: 6px 6px 6px 0; border-bottom: 1px solid var(--line); }
+table.bk:has(th) td:first-child { width: auto; }
+.bk-sub { font-size: 13px; font-weight: 600; margin: 14px 0 4px; }

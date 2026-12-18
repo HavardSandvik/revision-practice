@@ -29,6 +29,43 @@
     <tr><td>atomic mass unit</td><td>\\(u\\)</td><td>\\(1.661 \\times 10^{-27}\\text{ kg}\\)</td></tr>
   </table>
 
+  <h3>Particle physics</h3>
+  <table class="bk">
+    <tr><th>Class</th><th>Name</th><th>Symbol</th><th>Rest energy / MeV</th></tr>
+    <tr><td>photon</td><td>photon</td><td>\\(\\gamma\\)</td><td>0</td></tr>
+    <tr><td>lepton</td><td>neutrino</td><td>\\(\\nu_e\\)</td><td>0</td></tr>
+    <tr><td></td><td></td><td>\\(\\nu_\\mu\\)</td><td>0</td></tr>
+    <tr><td></td><td>electron</td><td>\\(e^\\pm\\)</td><td>0.510999</td></tr>
+    <tr><td></td><td>muon</td><td>\\(\\mu^\\pm\\)</td><td>105.659</td></tr>
+    <tr><td>mesons</td><td>π meson</td><td>\\(\\pi^\\pm\\)</td><td>139.576</td></tr>
+    <tr><td></td><td></td><td>\\(\\pi^0\\)</td><td>134.972</td></tr>
+    <tr><td></td><td>K meson</td><td>\\(K^\\pm\\)</td><td>493.821</td></tr>
+    <tr><td></td><td></td><td>\\(K^0\\)</td><td>497.762</td></tr>
+    <tr><td>baryons</td><td>proton</td><td>\\(p\\)</td><td>938.257</td></tr>
+    <tr><td></td><td>neutron</td><td>\\(n\\)</td><td>939.551</td></tr>
+  </table>
+  <p class="bk-sub">Properties of quarks (antiquarks have opposite signs)</p>
+  <table class="bk">
+    <tr><th>Type</th><th>Charge</th><th>Baryon number</th><th>Strangeness</th></tr>
+    <tr><td>u</td><td>\\(+\\tfrac23 e\\)</td><td>\\(+\\tfrac13\\)</td><td>0</td></tr>
+    <tr><td>d</td><td>\\(-\\tfrac13 e\\)</td><td>\\(+\\tfrac13\\)</td><td>0</td></tr>
+    <tr><td>s</td><td>\\(-\\tfrac13 e\\)</td><td>\\(+\\tfrac13\\)</td><td>\\(-1\\)</td></tr>
+  </table>
+  <p class="bk-sub">Properties of leptons</p>
+  <table class="bk">
+    <tr><th></th><th></th><th>Lepton number</th></tr>
+    <tr><td>Particles:</td><td>\\(e^-,\\ \\nu_e;\\ \\mu^-,\\ \\nu_\\mu\\)</td><td>+1</td></tr>
+    <tr><td>Antiparticles:</td><td>\\(e^+,\\ \\bar\\nu_e;\\ \\mu^+,\\ \\bar\\nu_\\mu\\)</td><td>−1</td></tr>
+  </table>
+
+  <h3>Photons and energy levels</h3>
+  <table class="bk">
+    <tr><td>photon energy</td><td>\\(E = hf = \\dfrac{hc}{\\lambda}\\)</td></tr>
+    <tr><td>photoelectricity</td><td>\\(hf = \\phi + E_{k\\,(\\text{max})}\\)</td></tr>
+    <tr><td>energy levels</td><td>\\(hf = E_1 - E_2\\)</td></tr>
+    <tr><td>de Broglie wavelength</td><td>\\(\\lambda = \\dfrac{h}{p} = \\dfrac{h}{mv}\\)</td></tr>
+  </table>
+
   <h3>Geometrical equations</h3>
   <table class="bk">
     <tr><td>arc length</td><td>\\(= r\\theta\\)</td></tr>
@@ -79,7 +116,7 @@
     <tr><td>power</td><td>\\(P = VI = I^2R = \\dfrac{V^2}{R}\\)</td></tr>
     <tr><td>emf</td><td>\\(\\varepsilon = \\dfrac{E}{Q} \\qquad \\varepsilon = I(R + r)\\)</td></tr>
   </table>
-  <p class="bk-note">These are the parts of the AQA data and formulae booklet for the sections practised here. The exam booklet also covers particles and radiation and the Year 13 topics: <a href="https://media.aqa.org.uk/resources/physics/AQA-7408-SDB.PDF" target="_blank" rel="noopener">AQA booklet (PDF)</a>. SI prefixes are not in the booklet, so they need to be known.</p>`;
+  <p class="bk-note">These are the parts of the AQA data and formulae booklet for the sections practised here. The exam booklet also covers the Year 13 topics: <a href="https://media.aqa.org.uk/resources/physics/AQA-7408-SDB.PDF" target="_blank" rel="noopener">AQA booklet (PDF)</a>. SI prefixes are not in the booklet, so they need to be known.</p>`;
 
   // ------------------------------------------------------------------ calculator
   const KEYS = [

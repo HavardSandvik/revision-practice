@@ -14,7 +14,9 @@ from common import REPO, OUT, load_questions
 
 HEADER = ("# A-level Physics multiple-choice questions (AQA 7408 style)\n"
           "Students have the AQA data and formulae booklet (g = 9.81 N kg⁻¹, e = 1.60 × 10⁻¹⁹ C, c = 3.00 × 10⁸ m s⁻¹, h = 6.63 × 10⁻³⁴ J s) "
-          "and a calculator. Maths is in LaTeX. Figures are given as text descriptions; graphs as the coordinates of the plotted lines "
+          "and a calculator. The booklet also gives m_e = 9.11 × 10⁻³¹ kg, m_p = 1.673 × 10⁻²⁷ kg, m_n = 1.675 × 10⁻²⁷ kg, and the particle tables "
+          "(rest energies in MeV: e± 0.510999, μ± 105.659, π± 139.576, π⁰ 134.972, K± 493.821, K⁰ 497.762, p 938.257, n 939.551; "
+          "quark charge, baryon number and strangeness; lepton numbers). Maths is in LaTeX. Figures are given as text descriptions; graphs as the coordinates of the plotted lines "
           "(read values as a student would read the graph, to about the nearest half grid square).\n")
 
 
