@@ -37,7 +37,7 @@ with sync_playwright() as p:
     pg.screenshot(path=f"{OUT}/p2-topic.png", full_page=True)
 
     # practise: answer 3 right, 5 wrong
-    pg.click('[data-act="pstart"]'); pg.wait_for_timeout(400)
+    pg.click('[data-act="pstart"][data-full]'); pg.wait_for_timeout(400)
     pass
     cur = pg.evaluate(f"JSON.parse(localStorage.getItem('{KEY}')).current")
     assert len(cur["qs"]) == 10 and all(q.startswith("P34-6") for q in cur["qs"])
