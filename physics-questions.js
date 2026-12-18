@@ -3366,6 +3366,35 @@ window.PHYS_QUESTIONS = [
   "topic": "Bulk properties of solids"
  },
  {
+  "id": "P34-915",
+  "spec": [
+   "3.4.2.1"
+  ],
+  "q": "A load of weight \\(9.6\\text{ N}\\) hangs at rest from a spring, which is extended by \\(3.0\\text{ cm}\\). The load is then pulled down a further \\(5.0\\text{ cm}\\). The spring stays within its limit of proportionality. By how much does the elastic strain energy stored in the spring increase?",
+  "options": [
+   "\\(0.40\\text{ J}\\)",
+   "\\(0.88\\text{ J}\\)",
+   "\\(1.0\\text{ J}\\)",
+   "\\(1.8\\text{ J}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "used only the extra 5.0 cm extension, as if the spring started unstretched",
+   null,
+   "calculated the total energy stored at 8.0 cm, forgetting the energy already stored at 3.0 cm",
+   "left out the \\(\\tfrac12\\)"
+  ],
+  "solution": "\\(k = 9.6 / 0.030 = 320\\text{ N m}^{-1}\\). The extension goes from \\(0.030\\text{ m}\\) to \\(0.080\\text{ m}\\), so \\(\\Delta E = \\tfrac12 k (0.080^2 - 0.030^2) = \\tfrac12 (320)(0.0055) = 0.88\\text{ J}\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Bulk properties of solids"
+ },
+ {
   "id": "P34-1011",
   "spec": [
    "3.4.2.2"
