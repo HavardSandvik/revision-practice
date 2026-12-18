@@ -1,0 +1,9 @@
+# Revision Practice: notes for Claude sessions
+
+- Static GitHub Pages site (https://havardsandvik.github.io/revision-practice/), no build step. See README.md.
+- **Writing or changing A-level Physics questions: follow `tools/WRITING_PHYSICS_QUESTIONS.md` in full**, including the review steps.
+- Never hand-edit the generated `questions.js`, `physics-questions.js` or `physics-spec.js`. Edit the Python in `tools/`, then rebuild:
+  `pip install sympy networkx && python3 tools/questions.py && python3 tools/physics_questions.py`
+- Progress sync tests: `node tools/progress_test.js`.
+- When the app changes, bump the `?v=` asset version in `index.html`.
+- Work on a branch and open a PR for the owner to review; merge only when the owner asks.
