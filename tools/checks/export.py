@@ -1,0 +1,68 @@
+"""Export questions for checking.
+
+  python3 tools/checks/export.py ROUND --ids P35-401,P35-402   (or --section 3.5, --sub 3.5.1.4, --file pq_new.py)
+
+Writes to tools/checks/out/ROUND/:
+  blind.md       questions and options only, figures as their text descriptions (for blind solvers)
+  keyed.md       the same plus key, worked solution, wrong-option notes and current difficulty (for the examiner)
+  key.json       {id: letter}
+  bank_stems.md  every existing question stem in the same sections (for the repeat check)
+"""
+import argparse, html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import REPO, OUT, load_questions
+
+HEADER = ("# A-level Physics multiple-choice questions (AQA 7408 style)\n"
+          "Students have the AQA data and formulae booklet (g = 9.81 N kg⁻¹, e = 1.60 × 10⁻¹⁹ C, c = 3.00 × 10⁸ m s⁻¹, h = 6.63 × 10⁻³⁴ J s) "
+          "and a calculator. Maths is in LaTeX. Figures are given as text descriptions; graphs as the coordinates of the plotted lines "
+          "(read values as a student would read the graph, to about the nearest half grid square).\n")
+
+
+def clean(t):
+    t = re.sub(r"<svg.*?<desc>(.*?)</desc>.*?</svg>", lambda m: "[Figure: " + html.unescape(m.group(1)) + "]", t, flags=re.S)
+    t = re.sub(r"<svg.*?</svg>", "[Figure with no description: add a <desc> to it]", t, flags=re.S)
+    t = t.replace("<br>", "\n")
+    return html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
+
+
+def body(q):
+    return f"\n## {q['id']} (spec {q['spec'][0]})\n{clean(q['q'])}\n" + "".join(f"{'ABCD'[i]}. {clean(o)}\n" for i, o in enumerate(q["options"]))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("round")
+    ap.add_argument("--ids"); ap.add_argument("--section"); ap.add_argument("--sub"); ap.add_argument("--file")
+    a = ap.parse_args()
+    Q = [q for q in load_questions() if q["id"].startswith("P")]
+    if a.ids:
+        want = set(a.ids.split(","))
+    elif a.file:
+        src = open(os.path.join(REPO, "tools", a.file)).read()
+        want = set(re.findall(r'(?:num|txt|est)\(\s*"(P\d+-\d+)"', src))
+    elif a.sub:
+        want = {q["id"] for q in Q if a.sub in q["spec"]}
+    elif a.section:
+        want = {q["id"] for q in Q if q["spec"][0].startswith(a.section + ".")}
+    else:
+        sys.exit("choose questions with --ids, --file, --sub or --section")
+    sel = [q for q in Q if q["id"] in want]
+    missing = want - {q["id"] for q in sel}
+    if missing: sys.exit(f"not in the built bank (rebuild first?): {sorted(missing)}")
+    d = os.path.join(OUT, a.round); os.makedirs(d, exist_ok=True)
+    blind = HEADER + "".join(body(q) for q in sel)
+    keyed = HEADER + "".join(body(q) + f"KEY: {'ABCD'[q['answer']]}\nSOLUTION: {clean(q['solution'])}\nWRONG-OPTION NOTES: "
+                             + " | ".join(f"{'ABCD'[i]}: {w}" for i, w in enumerate(q["why"]) if w) + f"\nCURRENT DIFFICULTY: {q.get('diff')}\n" for q in sel)
+    secs = {q["spec"][0].rsplit(".", 2)[0] for q in sel}
+    stems = "# Stems of every question in the same sections, for the repeat check\n" + "".join(
+        f"\n{q['id']} ({q['spec'][0]}): " + clean(q["q"])[:300].replace("\n", " ") for q in Q if q["spec"][0].rsplit(".", 2)[0] in secs and q["id"] not in want)
+    open(os.path.join(d, "blind.md"), "w").write(blind)
+    open(os.path.join(d, "keyed.md"), "w").write(keyed)
+    open(os.path.join(d, "bank_stems.md"), "w").write(stems)
+    json.dump({q["id"]: "ABCD"[q["answer"]] for q in sel}, open(os.path.join(d, "key.json"), "w"), indent=0)
+    bad = [q["id"] for q in sel if "no description" in clean(q["q"]) + "".join(clean(o) for o in q["options"])]
+    print(f"{len(sel)} questions -> {d}" + (f"\nWARNING: figures without a description: {bad}" if bad else ""))
+
+
+if __name__ == "__main__":
+    main()

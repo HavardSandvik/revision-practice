@@ -2,6 +2,8 @@
 
 - Static GitHub Pages site (https://havardsandvik.github.io/revision-practice/), no build step. See README.md.
 - **Writing or changing A-level Physics questions: follow `tools/WRITING_PHYSICS_QUESTIONS.md` in full**, including the review steps.
+  It starts with a map of where everything is. The checking scripts, agent prompts and calibration notes are in `tools/checks/`;
+  site tests run with `python3 tools/checks/run_tests.py`.
 - Never hand-edit the generated `questions.js`, `physics-questions.js` or `physics-spec.js`. Edit the Python in `tools/`, then rebuild:
   `pip install sympy networkx && python3 tools/questions.py && python3 tools/physics_questions.py`
 - Progress sync tests: `node tools/progress_test.js`.

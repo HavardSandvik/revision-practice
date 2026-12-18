@@ -298,7 +298,12 @@ def mini_graph(segments, xlabel="t", ylabel="v", w=220, h=130, zero_mid=True, xm
     for seg in segments:
         pts = " ".join(f"{x0 + sx * x:.1f},{ymid - (ph / 2 if zero_mid else ph) * y:.1f}" for x, y in seg)
         b += f'<polyline points="{pts}" class="ln" fill="none"/>'
-    return f'<svg class="fig mini" viewBox="0 0 {w} {h}" role="img">{b}</svg>'
+    # text description for screen readers and blind checkers: axes and a few points along each line (x and y on a 0–1 scale)
+    def pick(seg):
+        k = max(1, len(seg) // 5)
+        return " → ".join(f"({x:.2g}, {y:.2g})" for x, y in (seg[::k] + ([seg[-1]] if (len(seg) - 1) % k else [])))
+    d = f"Small sketch graph of {ylabel} (vertical) against {xlabel} (horizontal), origin {'at the centre' if xmid else 'on the left'}{', zero half-way up' if zero_mid else ''}; lines: " + "; ".join(pick(seg) for seg in segments)
+    return f'<svg class="fig mini" viewBox="0 0 {w} {h}" role="img"><desc>{d}</desc>{b}</svg>'
 
 
 # ------------------------------------------------------------------ circuits (AQA symbols)

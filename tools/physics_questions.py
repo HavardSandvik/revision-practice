@@ -860,9 +860,11 @@ assert abs(5e8 * (0.4e-3) ** 2 - 80) < 1e-9
 
 # ------------------------------------------------------------------ other sections
 _here = os.path.dirname(os.path.abspath(__file__))
-for _f in ("pq_31.py", "pq_33.py", "pq_35.py", "pq_hard.py"):
-    if os.path.exists(os.path.join(_here, _f)):
-        exec(open(os.path.join(_here, _f)).read())
+# Every tools/pq_*.py file is run here, in name order, in this file's namespace (so it can use num, txt, graph, D, ...
+# and anything defined by an earlier pq_ file). Add a new section as tools/pq_<section>.py, e.g. pq_32.py.
+import glob as _glob
+for _f in sorted(_glob.glob(os.path.join(_here, "pq_*.py"))):
+    exec(open(_f).read())
 
 # ------------------------------------------------------------------ answer-letter balance
 # Non-numeric options have no natural order, so move the key to spread A–D evenly.
@@ -968,6 +970,11 @@ def main():
         q["diff"] = rated.get(q["id"], q["diff"])
     ids = [q["id"] for q in PQ]
     assert len(ids) == len(set(ids)), "duplicate id"
+    # the app's green rating needs exam-level evidence: warn where a sub-topic has fewer than 4 exam-level questions
+    from collections import Counter as _C
+    _ex = _C(q["spec"][0] for q in PQ if q["diff"] >= 2); _all = _C(q["spec"][0] for q in PQ)
+    _thin = sorted(s for s in _all if _ex[s] < 4)
+    if _thin: print("WARNING: fewer than 4 exam-level (diff >= 2) questions in", ", ".join(f"{s} ({_ex[s]})" for s in _thin))
     for q in PQ:
         assert all(s in leaves for s in q["spec"]), q["id"]
         q.update(module="aphys", level="alevel", year=12, fixed=True)

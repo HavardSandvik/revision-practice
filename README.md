@@ -10,6 +10,7 @@ Progress is kept in the browser. Optionally, anyone can **sign in with Google** 
 - "Mark as covered in class" focuses *Suggested next* on taught topics; a self-rated confidence sits alongside the score.
 - Sections with questions: 3.1 Measurements and their errors, 3.3 Waves, 3.4 Mechanics and materials, 3.5 Electricity (358 questions).
 - How to write and check new questions: `tools/WRITING_PHYSICS_QUESTIONS.md`.
+- Checking tools (exports for blind solvers, figure rendering, solver comparison, the review page, site tests) and the agent prompts: `tools/checks/`. Run all site tests with `python3 tools/checks/run_tests.py`.
 - Questions: `tools/physics_questions.py` (3.4), with `tools/pq_31.py`, `pq_33.py`, `pq_35.py` and `pq_hard.py` (spec in `tools/physics_spec.py`). The build recomputes every numerical answer, checks each wrong option against a named mistake, and writes `physics-questions.js` and `physics-spec.js`. Difficulty ratings (1 warm-up, 2 exam level, 3 challenging) come from an independent review in `tools/physics_difficulty.json`.
 - **Clock** setting (both tabs): show the 15-minute countdown, or hide the clock for untimed sessions (no time limit; time taken is still recorded and shown in the results).
 - During physics sessions, **Data booklet** opens the constants and equations from the AQA data and formulae booklet (for the sections practised), and **Calculator** opens a small scientific calculator (degrees; `tools.js`). Neither appears in ESAT sessions, which allow neither.
