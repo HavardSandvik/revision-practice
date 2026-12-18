@@ -12,6 +12,8 @@
   const UNTIMED_SECONDS = 3 * 3600; // an untimed session still closes after 3 hours
   const PACE = SESSION_SECONDS / 10; // exam pace in seconds per question (10 questions in 15 minutes)
   const SESSION_SIZE = 10;
+  // Physics practice defaults to a 5-minute blitz: 4 questions, half warm-ups and half exam level (at most 2 warm-ups).
+  const BLITZ = { size: 4, seconds: 5 * 60, warmups: 2 };
   const KEY = "esat-practice-v1";
   const LETTERS = "ABCDEFGH";
   const LEVELS = {
@@ -117,7 +119,7 @@
   }
   function timerCard() {
     const hidden = S.timer === "hidden";
-    return `<div class="card"><div class="card-head"><h2>Clock</h2><span class="small">${hidden ? "No countdown and no time limit. The time each question takes is still recorded." : "A 15-minute countdown at exam pace."}</span></div>
+    return `<div class="card"><div class="card-head"><h2>Clock</h2><span class="small">${hidden ? "No countdown and no time limit. The time each question takes is still recorded." : "A countdown at exam pace."}</span></div>
       <div class="chips"><button class="chip ${hidden ? "" : "on"}" data-act="timer" data-v="countdown">Show countdown</button><button class="chip ${hidden ? "on" : ""}" data-act="timer" data-v="hidden">Hide the clock</button></div></div>`;
   }
   function backupCard() {
@@ -283,7 +285,7 @@
     const sug = suggested().slice(0, 3);
 
     let h = `<h1>A-level Physics</h1>
-      <p class="lede">AQA specification (7408). Practise by topic in 15-minute sessions of up to ${SESSION_SIZE} multiple-choice questions. The data booklet and a calculator are available in each session.
+      <p class="lede">AQA specification (7408). Practise by topic in 5-minute blitzes of ${BLITZ.size} multiple-choice questions (half warm-up, half exam level), or a full ${SESSION_SIZE}-question set in 15 minutes. The data booklet and a calculator are available in each session.
       Each topic turns <b>green</b>, <b>amber</b> or <b>red</b> from your recent answers once you've answered at least ${RULE.minRated} questions on it. Green needs ${Math.round(RULE.green * 100)}% or more on at least ${RULE.minGreen} different questions, including exam-style ones, taking no more than about ${fmtSec(Math.round(RULE.slow * PACE))} on a typical exam-style question, and fades back to amber after ${RULE.fadeDays / 7} weeks without practice.</p>`;
     h += inProgressCard();
     h += `<div class="stats">
@@ -293,7 +295,7 @@
     </div>`;
     h += `<div class="card"><div class="card-head"><h2>Suggested next</h2><span class="small">${Object.values(S.phys.covered).some(Boolean) ? "Your weakest covered topics" : "Mark topics as covered to focus this"}</span></div>
       ${sug.length ? `<ul class="sug">${sug.map(s => `<li><span class="dotc ${s.rag}"></span>${s.id} ${esc(s.title)} <span class="small">· ${tileLine(s)}</span></li>`).join("")}</ul>
-      <button class="btn" data-act="pweak">Start 15 minutes on these</button>` : `<p class="note">No questions available for the topics shown yet.</p>`}</div>`;
+      <div class="btn-row"><button class="btn" data-act="pweak">5-minute blitz on these</button><button class="btn ghost" data-act="pweak" data-full="1">Full set (15 min)</button></div>` : `<p class="note">No questions available for the topics shown yet.</p>`}</div>`;
     h += `<div class="card"><div class="card-head"><h2>Show</h2></div>
       <div class="chips">
         <button class="chip ${S.phys.years === "12" ? "on" : ""}" data-act="years" data-v="12">Year 12 content</button>
@@ -336,7 +338,7 @@
         <span class="small">${st.n ? `${Math.round(st.acc * 100)}% on recent answers (newer answers count more) · ${right}/${total} correct overall` : "Not practised yet"}${st.n && st.n < RULE.minRated ? ` · ${RULE.minRated - st.n} more answer${RULE.minRated - st.n > 1 ? "s" : ""} for a rating` : ""}</span></div>
       ${st.why ? `<p class="note" style="margin:8px 0 0">${esc(st.why)}. Green needs ${Math.round(RULE.green * 100)}%+ on at least ${RULE.minGreen} different questions, including exam-style ones at no more than about ${fmtSec(Math.round(RULE.slow * PACE))} each, and practice in the last ${RULE.fadeDays / 7} weeks.</p>` : ""}
       <div class="btn-row" style="margin-top:14px">
-        ${qs.length ? `<button class="btn" data-act="pstart" data-id="${id}">Practise (${Math.min(qs.length, SESSION_SIZE)} questions, 15 min)</button>` : `<span class="note">Questions for this topic are coming soon.</span>`}
+        ${qs.length ? `<button class="btn" data-act="pstart" data-id="${id}">5-minute blitz (${Math.min(qs.length, BLITZ.size)} questions)</button><button class="btn ghost" data-act="pstart" data-id="${id}" data-full="1">Full set (${Math.min(qs.length, SESSION_SIZE)} questions, 15 min)</button>` : `<span class="note">Questions for this topic are coming soon.</span>`}
         <button class="btn quiet ${S.phys.covered[id] ? "on" : ""}" data-act="covered" data-id="${id}">${S.phys.covered[id] ? "✓ Covered in class" : "Mark as covered in class"}</button>
       </div></div>
       <div class="card"><div class="card-head"><h2>How confident do you feel?</h2><span class="small">Your own rating, shown next to your scores</span></div>
@@ -436,7 +438,7 @@
     if (done.length) h += `<div class="card"><div class="card-head"><h2>ESAT sets</h2></div><div class="ascroll"><table class="atable"><thead><tr><th>Set</th><th>Done</th><th>Best</th><th>Last</th></tr></thead><tbody>
       ${done.map(x => { const r = p.sets[x.id]; return `<tr><td>${esc(modName(x.module))} · ${esc(x.label)}</td><td>${r.done ? "✓ " + (r.date ? fmtDate(r.date) : "") : "–"}</td><td>${r.best != null ? r.best + "/" + x.qs.length : "–"}</td><td>${r.last != null ? r.last + "/" + x.qs.length : "–"}</td></tr>`; }).join("")}</tbody></table></div></div>`;
     const recent = p.attempts.slice().sort((a, b) => attemptAt(b) - attemptAt(a)).slice(0, 20);
-    const title = a => a.kind === "mix" ? "Quick mix" : sessionTitle(a.kind, a.setId);
+    const title = a => a.kind === "mix" ? "Quick mix" : sessionTitle(a.kind, a.setId, a.blitz);
     if (recent.length) h += `<div class="card"><div class="card-head"><h2>Recent sessions</h2><span class="small">${p.attempts.length} in total</span></div><div class="ascroll"><table class="atable"><thead><tr><th>Date</th><th>Session</th><th>Score</th><th>Time</th></tr></thead><tbody>
       ${recent.map(a => `<tr><td class="nowrap">${a.date ? fmtDate(a.date) : ""}</td><td>${esc(title(a))}</td><td>${a.score}/${a.items.length}</td><td class="nowrap">${a.used ? fmtSec(a.used) : "–"}</td></tr>`).join("")}</tbody></table></div></div>`;
     if ((p.reports || []).length) h += `<div class="card"><div class="card-head"><h2>Reported problems</h2></div><ul class="alist">${p.reports.map(r => `<li><b>${esc(r.id)}</b> · ${esc(r.date || "")}<br>${esc(r.text)}</li>`).join("")}</ul></div>`;
@@ -444,10 +446,11 @@
     window.scrollTo(0, 0);
   }
 
-  function sessionTitle(kind, setId) {
+  function sessionTitle(kind, setId, blitz) {
     if (kind === "set") { const st = setById(setId); return st ? `${modName(st.module)} · ${st.label}` : "ESAT"; }
-    if (kind === "ptopic") { const s = subById[setId]; return `A-level Physics · ${setId} ${s ? s.title : ""}`; }
-    if (kind === "pweak") return "A-level Physics · Weakest topics";
+    const b = blitz ? " · Blitz" : "";
+    if (kind === "ptopic") { const s = subById[setId]; return `A-level Physics · ${setId} ${s ? s.title : ""}${b}`; }
+    if (kind === "pweak") return "A-level Physics · Weakest topics" + b;
     return `Quick mix · ${LEVELS[mixLevel()].label}`;
   }
 
@@ -455,19 +458,29 @@
   let tick = null;
   function stopTimer() { if (tick) clearInterval(tick); tick = null; }
 
-  function pickPhys(pool) {
+  function pickPhys(pool, blitz) {
     // Unseen questions first, easier ones before harder ones; then ones last answered wrongly; then the rest.
     const score = q => { const h = S.phys.hist[q.id]; if (!h || !h.length) return 0; return h[h.length - 1].c ? 2 : 1; };
-    const picked = shuffle(pool).sort((a, b) => score(a) - score(b) || (score(a) === 0 ? (a.diff || 2) - (b.diff || 2) : 0)).slice(0, SESSION_SIZE);
+    const ranked = shuffle(pool).sort((a, b) => score(a) - score(b) || (score(a) === 0 ? (a.diff || 2) - (b.diff || 2) : 0));
+    let picked;
+    if (blitz) {
+      // half warm-up, half exam level; a topic short of exam-level questions is topped up with warm-ups
+      const warm = ranked.filter(q => (q.diff || 2) < 2), exam = ranked.filter(q => (q.diff || 2) >= 2);
+      const w = warm.slice(0, BLITZ.warmups);
+      picked = w.concat(exam.slice(0, BLITZ.size - w.length));
+      if (picked.length < BLITZ.size) picked = picked.concat(warm.slice(w.length, w.length + BLITZ.size - picked.length));
+    } else picked = ranked.slice(0, SESSION_SIZE);
     return picked.sort((a, b) => (a.diff || 2) - (b.diff || 2)).map(q => q.id);
   }
-  function startSession(kind, setId) {
+  function startSession(kind, setId, full) {
     let qs;
+    const blitz = (kind === "ptopic" || kind === "pweak") && !full;
+    const secs = blitz ? BLITZ.seconds : SESSION_SECONDS;
     if (kind === "ptopic") {
-      qs = pickPhys(PQ.filter(q => q.spec.includes(setId)));
+      qs = pickPhys(PQ.filter(q => q.spec.includes(setId)), blitz);
     } else if (kind === "pweak") {
       const subs = suggested().slice(0, 3).map(x => x.id);
-      qs = pickPhys(PQ.filter(q => q.spec.some(s => subs.includes(s))));
+      qs = pickPhys(PQ.filter(q => q.spec.some(s => subs.includes(s))), blitz);
     } else if (kind === "set") {
       qs = setById(setId).qs.map(q => q.id);
     } else {
@@ -481,8 +494,8 @@
       qs,
       order: Object.fromEntries(qs.map(id => { const o = byId[id].options.map((_, i) => i); return [id, byId[id].fixed ? o : shuffle(o)]; })),
       answers: {}, flags: {}, i: 0,
-      start: Date.now(), end: Date.now() + (S.timer === "hidden" ? UNTIMED_SECONDS : SESSION_SECONDS) * 1000,
-      untimed: S.timer === "hidden", spent: {},
+      start: Date.now(), end: Date.now() + (S.timer === "hidden" ? UNTIMED_SECONDS : secs) * 1000,
+      untimed: S.timer === "hidden", spent: {}, blitz, secs,
     };
     save();
     session();
@@ -507,7 +520,7 @@
     flushTime(c); c.shownId = q.id; c.shownAt = Date.now();
     const order = c.order[q.id];
     if (window.PhysTools) PhysTools.show(isPhys(q.id));
-    const title = sessionTitle(c.kind, c.setId);
+    const title = sessionTitle(c.kind, c.setId, c.blitz);
     document.getElementById("qcount").textContent = `${c.i + 1} / ${c.qs.length}`;
 
     let h = `<div class="dots">${c.qs.map((id, k) =>
@@ -554,8 +567,9 @@
     });
     const score = items.filter(i => i.correct).length;
     flushTime(c);
-    const used = Math.min(c.untimed ? UNTIMED_SECONDS : SESSION_SECONDS, Math.round((Date.now() - c.start) / 1000));
+    const used = Math.min(c.untimed ? UNTIMED_SECONDS : (c.secs || SESSION_SECONDS), Math.round((Date.now() - c.start) / 1000));
     const attempt = { at: Date.now(), date: today(), kind: c.kind, setId: c.setId, items, score, used, timeUp: !!timeUp && !c.untimed, untimed: !!c.untimed, order: c.order };
+    if (c.blitz) attempt.blitz = true;
     S.attempts.push(attempt);
     const tEnd = Date.now();
     items.forEach((it, k) => {
@@ -589,10 +603,10 @@
     stopTimer();
     chrome(false);
     const a = S.attempts[idx];
-    const title = sessionTitle(a.kind, a.setId);
+    const title = sessionTitle(a.kind, a.setId, a.blitz);
     const again = a.kind === "set" ? `<button class="btn ghost" data-act="start" data-id="${a.setId}">Retake this set</button>`
-      : a.kind === "ptopic" ? `<button class="btn ghost" data-act="pstart" data-id="${a.setId}">Practise this topic again</button>`
-      : a.kind === "pweak" ? `<button class="btn ghost" data-act="pweak">Another weakest-topics session</button>`
+      : a.kind === "ptopic" ? `<button class="btn ghost" data-act="pstart" data-id="${a.setId}"${a.blitz ? "" : ' data-full="1"'}>${a.blitz ? "Another blitz on this topic" : "Practise this topic again"}</button>`
+      : a.kind === "pweak" ? `<button class="btn ghost" data-act="pweak"${a.blitz ? "" : ' data-full="1"'}>${a.blitz ? "Another weakest-topics blitz" : "Another weakest-topics session"}</button>`
       : `<button class="btn ghost" data-act="mix">Another mix</button>`;
     const mm = `${Math.floor(a.used / 60)}:${String(a.used % 60).padStart(2, "0")}`;
     let h = `<div class="card"><div class="small">${esc(title)}</div>
@@ -635,8 +649,8 @@
     switch (act) {
       case "start": startSession("set", b.dataset.id); break;
       case "tab": S.tab = b.dataset.tab; save(); home(); break;
-      case "pstart": startSession("ptopic", b.dataset.id); break;
-      case "pweak": startSession("pweak"); break;
+      case "pstart": startSession("ptopic", b.dataset.id, !!b.dataset.full); break;
+      case "pweak": startSession("pweak", null, !!b.dataset.full); break;
       case "sub": subView(b.dataset.id); break;
       case "covered": { const id = b.dataset.id; S.phys.covered[id] = !S.phys.covered[id]; save(); subView(id); break; }
       case "conf": { const id = b.dataset.id; S.phys.conf[id] = S.phys.conf[id] === b.dataset.v ? null : b.dataset.v; save(); subView(id); break; }
