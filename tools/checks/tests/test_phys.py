@@ -77,7 +77,17 @@ with sync_playwright() as p:
     n13 = pg.locator(".tile").count()
     pg.click('[data-act="option"][data-v="3.9"]'); pg.wait_for_timeout(100)
     assert pg.locator(".tile").count() == n13 + 3
+    # the option picker works in the Year 12 view too, and one option shows at a time
     pg.click('[data-act="years"][data-v="12"]'); pg.wait_for_timeout(100)
+    assert pg.locator('.tile[data-id^="3.9."]').count() == 3 and pg.locator('.tile[data-id^="3.6."]').count() == 0
+    pg.click('[data-act="option"][data-v="3.12"]'); pg.wait_for_timeout(100)
+    assert pg.locator('.tile[data-id^="3.12."]').count() == 15 and pg.locator('.tile[data-id^="3.9."]').count() == 0
+    pg.click('.tile[data-id="3.12.3.3"]'); pg.wait_for_timeout(100)
+    assert "Time dilation" in pg.inner_text("body") and "coming soon" in pg.inner_text("body")
+    pg.click('[data-act="home"]'); pg.wait_for_timeout(100)
+    pg.screenshot(path=f"{OUT}/p-option.png", full_page=True)
+    pg.click('[data-act="option"][data-v="3.12"]'); pg.wait_for_timeout(100)
+    assert pg.locator('.tile[data-id^="3.12."]').count() == 0
 
     # ESAT still intact, tabs remembered
     pg.click('#tabs [data-tab="esat"]'); pg.wait_for_timeout(200)

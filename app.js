@@ -271,7 +271,7 @@
   }
   function visibleSections(C) {
     if (C.id !== "phys") return C.spec;
-    return SPEC.filter(sec => sec.option ? (S.phys.years !== "12" && S.phys.option === sec.id) : (sec.year === 12 || S.phys.years !== "12"));
+    return SPEC.filter(sec => sec.option ? S.phys.option === sec.id : (sec.year === 12 || S.phys.years !== "12"));
   }
   // Weakest first among covered topics that have questions: red, amber, not enough data, nearly secure, then greens about to fade.
   function suggested(C) {
@@ -319,7 +319,7 @@
         <button class="chip ${S.phys.years === "12" ? "on" : ""}" data-act="years" data-v="12">Year 12 content</button>
         <button class="chip ${S.phys.years !== "12" ? "on" : ""}" data-act="years" data-v="all">Year 12 and 13</button>
       </div>
-      ${S.phys.years !== "12" ? `<div class="small" style="margin:2px 0 6px">Option topic (your school takes one)</div><div class="chips">${SPEC.filter(x => x.option).map(x => `<button class="chip ${S.phys.option === x.id ? "on" : ""}" data-act="option" data-v="${x.id}">${x.id} ${x.title}</button>`).join("")}</div>` : ""}
+      <div class="small" style="margin:2px 0 6px">Option topic (your school takes one; tap to show it)</div><div class="chips">${SPEC.filter(x => x.option).map(x => `<button class="chip ${S.phys.option === x.id ? "on" : ""}" data-act="option" data-v="${x.id}">${x.id} ${x.title}</button>`).join("")}</div>
       ${legend}</div>` : `<div class="card">${legend}</div>`;
 
     for (const sec of secs) {
