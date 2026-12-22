@@ -51,7 +51,7 @@ calc("P36-109", r"The radius of the Earth is ~6.4e6 m~. What is the centripetal 
     [(6.4e6 / 86400 ** 2, "used ω = 1/T, leaving out the 2π"), (_w * 6.4e6, "found the speed ωr, not the acceleration ω²r"), (g, "gave the acceleration of free fall, which is mostly not used to keep the person in the circle")],
     r"\(\omega = \dfrac{2\pi}{24 \times 3600} = 7.27 \times 10^{-5}\text{ rad s}^{-1}\). \(a = \omega^2 r = (7.27 \times 10^{-5})^2 \times 6.4 \times 10^6 = 3.4 \times 10^{-2}\text{ m s}^{-2}\).")
 _th = math.degrees(math.atan(9.0 ** 2 / (15 * g)))
-_fig = D.svg(300, 190, D.ceiling(110, 190, 16) + D.ln(150, 16, 150, 160, "dm dash") + D.ln(150, 16, 220, 140, "sd") + '<circle cx="220" cy="140" r="8" class="bx"/>' + '<ellipse cx="150" cy="140" rx="70" ry="14" class="sd dash" fill="none"/>' + D.tx(161, 62, "θ") + D.tx(232, 144, "m", "start"),
+_fig = D.svg(300, 190, D.ceiling(110, 190, 16) + D.ln(150, 16, 150, 160, "dm dash") + D.ln(150, 16, 216, 133, "sd") + '<path d="M219.3 132 A70 14 0 1 0 219.3 148" class="sd dash" fill="none"/>' + '<circle cx="220" cy="140" r="8" class="bx"/>' + D.tx(161, 62, "θ") + D.tx(232, 144, "m", "start"),
     "A conical pendulum. A bob of mass m hangs from a string fixed at the top. The bob moves in a horizontal circle so the string makes a constant angle θ with the vertical.")
 word("P36-110", "The bob of a conical pendulum moves at constant speed in a horizontal circle. The string makes a constant angle θ with the vertical.<br>" + _fig + "<br>What is the centripetal acceleration of the bob?",
     r"\(g\tan\theta\)", [(r"\(g\sin\theta\)", "resolved the weight along the arc, as for a pendulum swinging in a plane"), (r"\(g\cos\theta\)", "used the component of g along the string"), (r"\(\dfrac{g}{\tan\theta}\)", "divided the two equations the wrong way up")],
@@ -104,7 +104,7 @@ _cs = lambda f: [(i / _n, f(2 * pi * i / _n)) for i in range(_n + 1)]
 word("P36-209", "An object moves with simple harmonic motion. The graph shows how its displacement x varies with time t over one period.<br>" + D.mini_graph([[(x, .8 * y) for x, y in _cs(cos)]], "t", "x") + "<br>Which graph shows how its velocity v varies with t over the same period?",
     D.mini_graph([[(x, -.8 * y) for x, y in _cs(sin)]], "t", "v"),
     [(D.mini_graph([[(x, .8 * y) for x, y in _cs(cos)]], "t", "v"), "copied the displacement graph; the velocity is its gradient"),
-     (D.mini_graph([[(x, .8 * y) for x, y in _cs(sin)]], "t", "v"), "the gradient of x just after t = 0 is negative, not positive"),
+     (D.mini_graph([[(x, .8 * y) for x, y in _cs(sin)]], "t", "v", xlab_up=True), "the gradient of x just after t = 0 is negative, not positive"),
      (D.mini_graph([[(x, -.8 * y) for x, y in _cs(cos)]], "t", "v"), "this is the shape of the acceleration graph")],
     "Velocity is the gradient of the displacement graph. It is zero at t = 0, then negative with its largest size a quarter of a period later.", pos="D", kind="graph")
 word("P36-210", "Two particles P and Q move with simple harmonic motion. They have the same amplitude, but the period of P is twice that of Q. What is the ratio of the maximum acceleration of P to the maximum acceleration of Q?",
@@ -188,7 +188,7 @@ _res = lambda b: (lambda f: 1 / sqrt((1 - f * f) ** 2 + (b * f) ** 2))
 _g = graph([curve(lambda f: 2 * _res(0.25)(f / 3), 0, 6, 120), curve(lambda f: 2 * _res(0.6)(f / 3), 0, 6, 60)], "driving frequency / Hz", "amplitude / cm", 6.3, 9, [0, 1, 2, 3, 4, 5, 6], [0, 2, 4, 6, 8], labels=[(3.55, 7.2, "X"), (3.0, 2.5, "Y")])
 word("P36-403", "The graph shows how the amplitude of a driven system varies with driving frequency, for two different amounts of damping.<br>" + _g + "<br>Which row is correct?",
     "natural frequency about 3 Hz; X is less damped",
-    [("natural frequency about 3 Hz; X is more damped", "more damping makes the peak lower and broader, so Y is more damped"), ("natural frequency about 6 Hz; X is less damped", "resonance is at the peak, not at the end of the axis"), ("natural frequency about 8 Hz; X is more damped", "read the peak amplitude from the vertical axis instead of the frequency")],
+    [("natural frequency about 3 Hz; X is more damped", "more damping makes the peak lower and broader, so Y is more damped"), ("natural frequency about 8 Hz; X is less damped", "read the peak amplitude from the vertical axis instead of the frequency"), ("natural frequency about 8 Hz; X is more damped", "read the peak amplitude instead of the frequency, and more damping gives a lower peak")],
     "Resonance happens when the driving frequency is close to the natural frequency, here about 3 Hz. Less damping gives a taller, sharper peak.", pos="A", kind="graph", diff=1)
 word("P36-404", "Damping on a driven oscillator is increased. Which row describes the change to its resonance curve?",
     "peak lower; peak broader; resonant frequency slightly lower",
@@ -220,7 +220,7 @@ calc("P36-410", r"A lightly damped mass–spring system resonates at ~3.0 Hz~. T
 word("P36-411", "A string fixed at both ends has a first harmonic of 60 Hz. A vibrator drives it with a small amplitude at a frequency that is slowly raised from 50 Hz to 200 Hz. At which frequencies are large-amplitude stationary waves seen?",
     "60 Hz, 120 Hz and 180 Hz", [("60 Hz only", "the string also has higher harmonics, each a natural frequency"), ("60 Hz and 180 Hz only", "odd harmonics only is wrong for a string fixed at both ends"), ("at every frequency from 60 Hz upwards", "between harmonics the string doesn't resonate, so its amplitude is small")],
     "Each harmonic is a natural frequency of the string. The string resonates at whole-number multiples of 60 Hz.", pos="C")
-word("P36-412", "A car drives over regular bumps that push its suspension at the suspension's natural frequency. The dampers are worn, so the damping is less than it should be. How does the steady vibration of the car body compare with that of a car with good dampers?",
+word("P36-412", "A car drives over regular bumps that push its suspension at the suspension's natural frequency. The dampers are worn, so the damping is less than it should be. How does the steady vibration of the car body compare with that of an identical car with good dampers, driven over the same bumps at the same speed?",
     "larger amplitude; same frequency", [("larger amplitude; higher frequency", "the frequency is set by the bumps, not by the damping"), ("smaller amplitude; same frequency", "less damping gives a larger amplitude at resonance"), ("same amplitude; lower frequency", "a forced vibration has the driving frequency, and its amplitude depends on the damping")],
     "The vibration is forced, so it has the frequency of the bumps in both cars. At resonance, lighter damping means a larger amplitude.", pos="A")
 # ================================================================== 3.6.2.1 Thermal energy transfer
@@ -285,8 +285,8 @@ calc("P36-602", r"How many moles of an ideal gas occupy ~0.024 m3~ at a pressure
 word("P36-603", "A fixed mass of an ideal gas is kept at constant temperature. Which graph is a straight line through the origin?",
     r"\(p\) against \(\dfrac1V\)", [(r"\(p\) against \(V\)", "p is inversely proportional to V, so this is a curve"), (r"\(pV\) against \(V\)", "pV is constant, so this is a horizontal line"), (r"\(\dfrac1p\) against \(\dfrac1V\)", "1/p is proportional to V, so this is a curve")],
     r"Boyle's law: \(pV\) is constant, so \(p \propto 1/V\).", diff=1, kind="recall")
-_g = graph([[(-273, 0), (100, 37.3)]], "temperature / °C", "volume / cm³", 120, 45, [-300, -200, -100, 0, 100], [0, 10, 20, 30, 40], ymin=0, xmin=-320, dashed=())
-word("P36-604", "A gas is cooled at constant pressure. Its volume is plotted against its Celsius temperature, and the line is extended back.<br>" + _g + "<br>What does the point where the line meets the temperature axis show?",
+_g = graph([[(0, 27.3), (100, 37.3)], [(-273, 0), (0, 27.3)]], "temperature / °C", "volume / cm³", 120, 45, [-300, -200, -100, 0, 100], [0, 10, 20, 30, 40], ymin=0, xmin=-320, dashed=(1,))
+word("P36-604", "A gas is cooled at constant pressure. Its volume is plotted against its Celsius temperature, and the line is extended back (dashed).<br>" + _g + "<br>What does the point where the line meets the temperature axis show?",
     "the absolute zero of temperature", [("the lowest temperature reached in the experiment", "the line is extended well beyond the measurements"), ("the freezing point of water", "that is 0 °C, where the volume isn't zero"), ("the boiling point of the substance", "a real gas would condense above this temperature; the line assumes ideal behaviour")],
     "For an ideal gas V ∝ T in kelvin (Charles's law). The line reaches zero volume at −273 °C, which is absolute zero.", diff=1, kind="graph")
 calc("P36-605", r"An ideal gas expands from ~2.0e-3 m3~ to ~5.0e-3 m3~ at a constant pressure of ~1.2e5 Pa~. How much work does the gas do?",

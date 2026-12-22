@@ -50,7 +50,7 @@
 - There are no real MCQs on 3.12: AQA examines the options with written questions in Paper 3 Section B. The multiple-choice
   questions here test the same spec points, but their level couldn't be calibrated against real ones.
 - Reviewers rated the first draft easier than AQA, above all where a sub-topic is mostly facts. Extra two-step questions
-  were added afterwards. A quarter of the replacements or fixes needed more work, so plan for a second round.
+  were added afterwards. In the second round 19 of 154 new or changed questions needed another fix, and one of 20 in the third.
 - Faults that recurred: a key that was the longest option or carried its own reason; options repeating a question from
   another section (photoelectric effect, de Broglie wavelength and decay series also occur in 3.2); and stems that gave a constant the student should derive.
 
