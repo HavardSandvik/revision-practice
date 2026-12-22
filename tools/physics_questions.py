@@ -78,6 +78,7 @@ def txt(id, sub, q, options, answer, why, solution, kind="concept", diff=2, orde
 import re as _re
 def units(u):
     """'m s-1' -> LaTeX for the unit, with a leading space: '\\text{ m}\\text{ s}^{-1}'."""
+    if u == "c": return "c"  # speeds as a fraction of the speed of light: 0.80c
     out = ""
     for t in u.split():
         if t in ("%", "°"): out += r"\%" if t == "%" else r"^\circ"; continue

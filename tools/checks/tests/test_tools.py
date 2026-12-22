@@ -35,6 +35,14 @@ with sync_playwright() as p:
         pg.click('#calc [data-k="eq"]'); out = pg.inner_text("#calc-out"); assert out == "2.4 × 10⁻¹⁹", out
         pg.click('#calc [data-k="asin("]'); pg.click('#calc [data-k="0"]'); pg.click('#calc [data-k="."]'); pg.click('#calc [data-k="5"]'); pg.click('#calc [data-k="eq"]')
         assert pg.inner_text("#calc-out") == "30", pg.inner_text("#calc-out")
+        # natural log and exponential (Year 13)
+        def keys(*ks):
+            for k in ks: pg.click(f'#calc [data-k="{k}"]')
+            pg.click('#calc [data-k="eq"]'); return pg.inner_text("#calc-out")
+        out = keys("ln(", "2", ")", "/", "4"); assert out.startswith("0.17328"), out
+        out = keys("8", "exp(", "-", "2", ")"); assert out.startswith("1.0826"), out
+        out = keys("ln(", "0"); assert pg.locator("#calc-out.err").count() == 1, out
+        pg.click('#calc [data-k="ac"]')
         pg.screenshot(path=f"{OUT}/t-{name}-calc.png")
         # keyboard: typing goes to calc, letters still answer
         pg.click('#calc [data-k="ac"]'); pg.keyboard.type("12/4"); pg.keyboard.press("Enter")

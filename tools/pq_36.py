@@ -30,10 +30,10 @@ word("P36-105", "Two children sit on a rotating roundabout. Child P is twice as 
      ("angular speed the same; acceleration of P is 4 × that of Q", "squared the radius: a = ω²r is proportional to r, not r²"),
      ("angular speed of P is 2 × that of Q; acceleration the same", "both go round once in the same time, so ω is the same")],
     "Every point on the roundabout has the same ω. Since a = ω²r, twice the radius gives twice the acceleration.", pos="B")
-calc("P36-106", r"A ~900 kg~ car crosses the top of a hump-backed bridge, which is an arc of a vertical circle of radius ~30 m~, at ~12 m s-1~. What is the normal contact force from the road on the car at the top?",
-    900 * g - 900 * 144 / 30, 2, "N",
-    [(900 * 144 / 30, "gave the resultant (centripetal) force, not the contact force"), (900 * g, "ignored the circular motion and set the contact force equal to the weight"), (900 * g + 900 * 144 / 30, "added the centripetal force; that is the case at the bottom of a dip")],
-    r"At the top the resultant force is towards the centre, so downwards: \(mg - N = \dfrac{mv^2}{r}\). \(N = 8829 - 4320 = 4.5 \times 10^3\text{ N}\).")
+calc("P36-106", r"A ~900 kg~ car crosses the top of a hump-backed bridge, which is an arc of a vertical circle of radius ~30 m~, at ~11 m s-1~. What is the normal contact force from the road on the car at the top?",
+    900 * g - 900 * 121 / 30, 2, "N",
+    [(900 * 121 / 30, "gave the resultant (centripetal) force, not the contact force"), (900 * g, "ignored the circular motion and set the contact force equal to the weight"), (900 * g + 900 * 121 / 30, "added the centripetal force; that is the case at the bottom of a dip")],
+    r"At the top the resultant force is towards the centre, so downwards: \(mg - N = \dfrac{mv^2}{r}\). \(N = 8829 - 3630 = 5.2 \times 10^3\text{ N}\).")
 _fig = D.svg(300, 200, f'<circle cx="150" cy="100" r="72" class="sd dash" fill="none"/>' + D.ln(150, 100, 150, 172) + '<circle cx="150" cy="172" r="7" class="bx"/><circle cx="150" cy="28" r="7" class="bx"/><circle cx="150" cy="100" r="3" class="pvd"/>'
     + D.tx(166, 187, "Y", "start") + D.tx(166, 26, "X", "start") + D.tx(158, 142, "0.50 m", "start") + D.tx(158, 98, "O", "start"),
     "A ball on a string moves in a vertical circle of radius 0.50 m about a fixed point O. X is the highest point of the circle and Y is the lowest point.")
@@ -127,7 +127,7 @@ calc("P36-301", r"A ~0.40 kg~ mass hangs from a light spring of stiffness ~25 N 
     2 * pi * sqrt(0.4 / 25), 2, "s", [(sqrt(0.4 / 25), "left out the 2π"), (2 * pi * 0.4 / 25, "forgot the square root"), (2 * pi * sqrt(25 / 0.4), "turned the fraction upside down")],
     r"\(T = 2\pi\sqrt{\dfrac{m}{k}} = 2\pi\sqrt{\dfrac{0.40}{25}} = 0.79\text{ s}\).", diff=1)
 calc("P36-302", r"What length of simple pendulum has a period of ~1.5 s~?",
-    g * (1.5 / (2 * pi)) ** 2, 2, "m", [(g * 1.5 / (2 * pi) ** 2, "didn't square the period"), (g * 1.5 ** 2 / (2 * pi), "squared the period but not the 2π"), (1.5 / (2 * pi) * sqrt(g), "forgot to square everything")],
+    g * (1.5 / (2 * pi)) ** 2, 2, "m", [(g * 1.5 / (2 * pi) ** 2, "didn't square the period"), (g * 1.5 ** 2 / (2 * pi), "squared the period but not the 2π"), (1.5 / (2 * pi) * sqrt(g), "found the square root of l and forgot to square it")],
     r"\(T = 2\pi\sqrt{l/g}\), so \(l = \dfrac{gT^2}{4\pi^2} = \dfrac{9.81 \times 1.5^2}{4\pi^2} = 0.56\text{ m}\).", diff=1)
 word("P36-303", "A mass–spring system and a simple pendulum have the same period on Earth. Both are taken to the Moon, where the gravitational field strength is one sixth of that on Earth. What happens to each period?",
     "mass–spring unchanged; pendulum increases",
@@ -153,13 +153,13 @@ word("P36-309", "The amplitude of a lightly damped oscillator falls from 12 cm t
     r"\(\dfrac14\)", [(r"\(\dfrac{1}{16}\)", "used the fourth power of the amplitude"), (r"\(\dfrac12\)", "took energy as proportional to amplitude"), (r"\(\dfrac34\)", "gave the fraction lost")],
     r"Total energy \(\propto A^2\), so halving the amplitude leaves \((\tfrac12)^2 = \tfrac14\).", pos="B", kind="calc")
 _L = 0.32
-calc("P36-310", r"The liquid in a U-tube oscillates with simple harmonic motion. The period is \(T = 2\pi\sqrt{\dfrac{L}{2g}}\), where \(L\) is the total length of the liquid column. The column is ~0.32 m~ long. How many complete oscillations take place in ~20 s~?",
-    20 / (2 * pi * sqrt(_L / (2 * g))), 2, "", [(20 / (2 * pi * sqrt(_L / g)), "used the pendulum formula and left out the 2 with g"), (20 / (2 * pi * sqrt(2 * _L / g)), "put the factor of 2 on the wrong side of the fraction"), (20 / sqrt(_L / (2 * g)), "left out the 2π")],
-    r"\(T = 2\pi\sqrt{\dfrac{0.32}{2 \times 9.81}} = 0.80\text{ s}\), so there are \(20/0.80 = 25\) oscillations.")
-_g = graph([[(0, 0), (1.0, 4.0)]], "l / m", "T² / s²", 1.1, 4.5, [0, 0.2, 0.4, 0.6, 0.8, 1.0], [0, 1, 2, 3, 4])
-calc("P36-311", r"A student measures the period \(T\) of a simple pendulum for several lengths \(l\) and plots \(T^2\) against \(l\).<br>" + _g + "<br>What value of the acceleration of free fall does the graph give?",
-    4 * pi ** 2 / 4, 3, "m s-2", [(4 * pi ** 2 * 4, "multiplied by the gradient instead of dividing"), (4 * pi ** 2 / 2, "used the square root of the gradient"), (4 * pi ** 2 / 4 / pi, "used 4π instead of 4π²")],
-    r"\(T^2 = \dfrac{4\pi^2}{g}l\), so the gradient is \(\dfrac{4\pi^2}{g} = 4.0\text{ s}^2\text{ m}^{-1}\). \(g = \dfrac{4\pi^2}{4.0} = 9.87\text{ m s}^{-2}\).", kind="practical")
+calc("P36-310", r"The liquid in a U-tube oscillates with simple harmonic motion. The period is \(T = 2\pi\sqrt{\dfrac{L}{2g}}\), where \(L\) is the total length of the liquid column. The column is ~0.32 m~ long. How long do 10 complete oscillations take?",
+    10 * 2 * pi * sqrt(_L / (2 * g)), 2, "s", [(10 * 2 * pi * sqrt(_L / g), "used the pendulum formula and left out the 2 with g"), (10 * 2 * pi * sqrt(2 * _L / g), "put the factor of 2 on the wrong side of the fraction"), (10 * sqrt(_L / (2 * g)), "left out the 2π")],
+    r"\(T = 2\pi\sqrt{\dfrac{0.32}{2 \times 9.81}} = 0.80\text{ s}\), so 10 oscillations take \(8.0\text{ s}\).")
+_g = graph([[(0, 0), (1.0, 10)]], "l / m", "T² / s²", 1.1, 12, [0, 0.2, 0.4, 0.6, 0.8, 1.0], [0, 2, 4, 6, 8, 10])
+calc("P36-311", r"On another planet, the period \(T\) of a simple pendulum is measured for several lengths \(l\), and \(T^2\) is plotted against \(l\).<br>" + _g + "<br>What is the acceleration of free fall on the planet?",
+    4 * pi ** 2 / 10, 2, "m s-2", [(4 * pi ** 2 * 10, "multiplied by the gradient instead of dividing"), (4 * pi ** 2 / sqrt(10), "used the square root of the gradient"), (4 * pi / 10, "used 4π instead of 4π²")],
+    r"\(T^2 = \dfrac{4\pi^2}{g}l\), so the gradient is \(\dfrac{4\pi^2}{g} = \dfrac{10}{1.0}\text{ s}^2\text{ m}^{-1}\). \(g = \dfrac{4\pi^2}{10} = 3.9\text{ m s}^{-2}\).", kind="practical")
 word("P36-312", "A student times a pendulum to find its period. Which method best reduces the percentage uncertainty in the period?",
     "Time 20 oscillations from the centre of the swing and divide by 20.",
     [("Time one oscillation with a stopwatch reading to 0.001 s.", "the uncertainty comes from the student's reaction time, not from the stopwatch"),
@@ -169,7 +169,8 @@ word("P36-312", "A student times a pendulum to find its period. Which method bes
 word("P36-313", "The formula for the period of a simple pendulum holds only for small angles θ. Which approximation, with θ in radians, is used in its derivation?",
     r"\(\sin\theta \approx \theta\)", [(r"\(\sin\theta \approx 1\)", "that is true only near 90°"), (r"\(\cos\theta \approx \theta\)", "cos θ is close to 1 for small angles"), (r"\(\tan\theta \approx 1\)", "tan θ is close to θ, not 1, for small angles")],
     r"The restoring force is \(mg\sin\theta\). For small angles \(\sin\theta \approx \theta = x/l\), which makes the acceleration proportional to displacement.", diff=1, kind="recall")
-_g = D.mini_graph([[(i / 60, .9 * exp(-1.6 * i / 60) * cos(2 * pi * 5 * i / 60)) for i in range(61)]], "t", "x")
+_g = D.mini_graph([[(i / 200, .9 * exp(-1.6 * i / 200) * cos(2 * pi * 5 * i / 200)) for i in range(201)]], "t", "x")
+_g = _re.sub(r"<desc>.*?</desc>", "<desc>Sketch graph of x against t: an oscillation of 5 complete cycles that starts at a peak. The peaks are at t = 0, 0.2, 0.4, 0.6, 0.8 and 1.0 (equally spaced), with heights 0.90, 0.65, 0.47, 0.34, 0.25 and 0.18. The curve crosses zero at equal intervals.</desc>", _g)
 word("P36-314", "The graph shows the displacement x of an oscillator against time t.<br>" + _g + "<br>Which row describes how the amplitude and the period change with time?",
     "amplitude decreases; period constant", [("amplitude decreases; period decreases", "the zero crossings are evenly spaced: light damping hardly affects the period"), ("amplitude constant; period constant", "the peaks get lower, so the amplitude falls"), ("amplitude decreases; period increases", "the zero crossings are evenly spaced, so the oscillations don't slow down")],
     "This is light damping: energy is lost, so the amplitude falls, but the period is almost unchanged.", pos="A", kind="graph", diff=1)
@@ -184,7 +185,7 @@ word("P36-402", "A system is made to vibrate by a periodic driving force. At wha
     "the frequency of the driving force", [("its natural frequency", "that is true for free vibrations"), ("the difference between the driving and natural frequencies", "no such difference frequency remains in the steady motion"), ("midway between the driving and natural frequencies", "a driven system follows the driver exactly")],
     "A forced vibration has the frequency of the driver. Its amplitude is large only when that frequency is close to the natural frequency.", diff=1, kind="recall")
 _res = lambda b: (lambda f: 1 / sqrt((1 - f * f) ** 2 + (b * f) ** 2))
-_g = graph([curve(lambda f: 2 * _res(0.25)(f / 3), 0, 6, 60), curve(lambda f: 2 * _res(0.6)(f / 3), 0, 6, 60)], "driving frequency / Hz", "amplitude / cm", 6.3, 9, [0, 1, 2, 3, 4, 5, 6], [0, 2, 4, 6, 8], labels=[(3.55, 7.2, "X"), (3.0, 2.5, "Y")])
+_g = graph([curve(lambda f: 2 * _res(0.25)(f / 3), 0, 6, 120), curve(lambda f: 2 * _res(0.6)(f / 3), 0, 6, 60)], "driving frequency / Hz", "amplitude / cm", 6.3, 9, [0, 1, 2, 3, 4, 5, 6], [0, 2, 4, 6, 8], labels=[(3.55, 7.2, "X"), (3.0, 2.5, "Y")])
 word("P36-403", "The graph shows how the amplitude of a driven system varies with driving frequency, for two different amounts of damping.<br>" + _g + "<br>Which row is correct?",
     "natural frequency about 3 Hz; X is less damped",
     [("natural frequency about 3 Hz; X is more damped", "more damping makes the peak lower and broader, so Y is more damped"), ("natural frequency about 6 Hz; X is less damped", "resonance is at the peak, not at the end of the axis"), ("natural frequency about 8 Hz; X is more damped", "read the peak amplitude from the vertical axis instead of the frequency")],
@@ -199,7 +200,7 @@ word("P36-405", "A mass on a spring is driven at its resonant frequency with lig
     "At resonance the displacement is a quarter of a cycle (π/2) behind the driving force, so the force is in phase with the velocity and transfers energy most effectively.", kind="recall")
 _g = D.svg(360, 170, D.ln(20, 30, 340, 30, "sd") + "".join(D.ln(x, 30, x, 30 + L) + f'<circle cx="{x}" cy="{30+L}" r="6" class="bx"/>' + D.tx(x, 30 + L + 22, n) for x, L, n in [(60, 90, "X"), (130, 50, "P"), (200, 90, "Q"), (270, 110, "R")]),
     "Four pendulums hang from one horizontal string. X has a heavy bob and hangs down 90 units. P is 50 units long, Q is 90 units long, the same as X, and R is 110 units long.")
-word("P36-406", "Four pendulums hang from the same horizontal string. X has a heavy bob. X is set swinging, and the light pendulums P, Q and R start to move.<br>" + _g + "<br>Which row is correct for the motion after some time?",
+word("P36-406", "Four pendulums hang from the same horizontal string. X has a heavy bob. X is set swinging, and the light pendulums P, Q and R start to move.<br>" + _g + "<br>Which row is correct for P, Q and R after some time?",
     "largest amplitude Q; all swing at the same frequency",
     [("largest amplitude Q; each swings at its own natural frequency", "forced vibrations take the frequency of the driver X"), ("largest amplitude P; all swing at the same frequency", "P is shorter than X, so its natural frequency doesn't match"), ("largest amplitude R; each swings at its own natural frequency", "R is longer than X, and driven pendulums follow the driver's frequency")],
     "X drives the others, so all swing at X's frequency. Q has the same length as X, so its natural frequency matches and it resonates.", pos="A")
@@ -219,11 +220,9 @@ calc("P36-410", r"A lightly damped mass–spring system resonates at ~3.0 Hz~. T
 word("P36-411", "A string fixed at both ends has a first harmonic of 60 Hz. A vibrator drives it with a small amplitude at a frequency that is slowly raised from 50 Hz to 200 Hz. At which frequencies are large-amplitude stationary waves seen?",
     "60 Hz, 120 Hz and 180 Hz", [("60 Hz only", "the string also has higher harmonics, each a natural frequency"), ("60 Hz and 180 Hz only", "odd harmonics only is wrong for a string fixed at both ends"), ("at every frequency from 60 Hz upwards", "between harmonics the string doesn't resonate, so its amplitude is small")],
     "Each harmonic is a natural frequency of the string. The string resonates at whole-number multiples of 60 Hz.", pos="C")
-word("P36-412", "A car's suspension is a spring with a damper. Why is the damping made close to critical?",
-    "The body returns to equilibrium in the shortest time without oscillating.",
-    [("The body oscillates at its natural frequency for as long as possible.", "that would need very light damping"), ("The body returns to equilibrium as slowly as possible.", "that is heavy (over-) damping"), ("The spring becomes stiffer, so its natural frequency is higher.", "damping doesn't change the stiffness of the spring")],
-    "With critical damping a displaced system returns to equilibrium in the shortest possible time without overshooting.", kind="recall")
-
+word("P36-412", "A car drives over regular bumps that push its suspension at the suspension's natural frequency. The dampers are worn, so the damping is less than it should be. How does the steady vibration of the car body compare with that of a car with good dampers?",
+    "larger amplitude; same frequency", [("larger amplitude; higher frequency", "the frequency is set by the bumps, not by the damping"), ("smaller amplitude; same frequency", "less damping gives a larger amplitude at resonance"), ("same amplitude; lower frequency", "a forced vibration has the driving frequency, and its amplitude depends on the damping")],
+    "The vibration is forced, so it has the frequency of the bumps in both cars. At resonance, lighter damping means a larger amplitude.", pos="A")
 # ================================================================== 3.6.2.1 Thermal energy transfer
 S = "3.6.2.1"
 word("P36-501", "What is the internal energy of a body?",
@@ -245,7 +244,7 @@ calc("P36-505", r"Water flows through an electric shower at ~0.070 kg s-1~. The 
     r"\(P = \dfrac{\Delta m}{\Delta t}c\Delta\theta\), so \(\Delta\theta = \dfrac{8500}{0.070 \times 4200} = 29\text{ °C}\). The water leaves at \(14 + 29 = 43\text{ °C}\).")
 _t = (0.15 * 390 * 95 + 0.2 * 4200 * 15) / (0.15 * 390 + 0.2 * 4200)
 calc("P36-506", r"A ~0.15 kg~ copper block at ~95 °C~ is put into ~0.20 kg~ of water at ~15 °C~ in an insulated container of negligible heat capacity. What is the final temperature?<br>specific heat capacity of copper = ~390 J kg-1 K-1~<br>specific heat capacity of water = ~4200 J kg-1 K-1~",
-    _t, 2, "°C", [(_t - 15, "gave the temperature rise of the water"), ((0.15 * 95 + 0.2 * 15) / 0.35, "averaged the temperatures by mass and ignored the heat capacities"), ((95 + 15) / 2, "took the mean of the two temperatures")],
+    _t, 2, "°C", [((.15 * 4200 * 95 + .2 * 390 * 15) / (.15 * 4200 + .2 * 390), "swapped the two specific heat capacities"), ((0.15 * 95 + 0.2 * 15) / 0.35, "averaged the temperatures by mass and ignored the heat capacities"), ((95 + 15) / 2, "took the mean of the two temperatures")],
     r"\(0.15 \times 390 \times (95 - T) = 0.20 \times 4200 \times (T - 15)\). \(58.5(95 - T) = 840(T - 15)\) gives \(T = 20\text{ °C}\).", diff=3)
 _g = graph([[(0, 20), (2, 60), (7, 60), (10, 140)]], "time / min", "temperature / °C", 11, 150, [0, 2, 4, 6, 8, 10], [0, 20, 40, 60, 80, 100, 120, 140])
 calc("P36-507", r"A ~0.50 kg~ sample of a solid is heated at a constant rate of ~60 W~. The graph shows how its temperature varies with time.<br>" + _g + "<br>What is the specific latent heat of fusion of the substance?",
@@ -259,7 +258,7 @@ word("P36-509", "In which process does the internal energy of a gas increase wit
     "The gas is compressed in an insulated cylinder.",
     [("The gas expands and pushes back a piston in an insulated cylinder.", "the gas does work, so its internal energy falls"), ("The gas is warmed in a sealed rigid container over a flame.", "here energy is transferred by heating"), ("The gas is compressed slowly at constant temperature.", "at constant temperature the internal energy of an ideal gas doesn't change")],
     "Work is done on the gas, and no energy leaves by heating, so its internal energy goes up.")
-calc("P36-510", r"Lead shot falls through ~1.2 m~ inside a closed vertical tube, which is then turned over. This is repeated 50 times. The shot gains all the energy transferred. What is its temperature rise? (specific heat capacity of lead ~130 J kg-1 K-1~)",
+calc("P36-510", r"Lead shot falls through ~1.2 m~ inside a closed vertical tube. The tube is turned over repeatedly, so that the shot falls ~1.2 m~ a total of 50 times. The shot gains all the energy transferred. What is its temperature rise? (specific heat capacity of lead ~130 J kg-1 K-1~)",
     50 * g * 1.2 / 130, 2, "K", [(g * 1.2 / 130, "used only one fall"), (50 * 1.2 / 130, "left out g"), (50 * g * 1.2 / 130 / 2, "used ½mgh for each fall")],
     r"\(50 \times mgh = mc\Delta\theta\), so \(\Delta\theta = \dfrac{50 \times 9.81 \times 1.2}{130} = 4.5\text{ K}\). The mass cancels.")
 word("P36-511", "The specific heat capacity of a metal block is found by heating it electrically and using c = Pt/(mΔθ). The block isn't insulated. How does this affect the result?",
@@ -267,10 +266,10 @@ word("P36-511", "The specific heat capacity of a metal block is found by heating
     [("The calculated value is too small, which is a systematic error.", "energy lost to the surroundings makes Δθ too small, so Pt/(mΔθ) is too large"), ("The calculated value is too large, which is a random error.", "the loss always acts in the same direction, so it isn't random"), ("The calculated value is sometimes too large and sometimes too small.", "energy is always lost to the cooler surroundings, never gained")],
     "Some energy goes to the surroundings, so the temperature rise is smaller than it should be. Dividing by a Δθ that is too small gives c too large every time.", kind="practical")
 _c = (45 * 300 - 25 * 300) / ((0.040 - 0.020) / 60 * 300 * 12)
-_m1, _m2, _P1, _P2 = 2.0e-3, 4.0e-3, 130.0, 230.0
-calc("P36-512", r"In a continuous-flow experiment a liquid passes a heater and its temperature rises by ~12 K~. When the flow rate is ~2.0e-3 kg s-1~ the heater power is ~130 W~. When the flow rate is ~4.0e-3 kg s-1~ the power needed for the same temperature rise is ~230 W~. The rate of energy loss is the same both times. What is the specific heat capacity of the liquid?",
-    100 / (2.0e-3 * 12), 2, "J kg-1 K-1", [(_P2 / (_m2 * 12), "ignored the energy losses and used the second set of readings"), (_P1 / (_m1 * 12), "ignored the energy losses and used the first set of readings"), (360 / (6.0e-3 * 12), "added the two sets of readings instead of subtracting, so the losses don't cancel")],
-    r"Subtracting the two energy equations removes the losses: \(P_2 - P_1 = (m_2 - m_1)c\Delta\theta\) with masses per second. \(c = \dfrac{230 - 130}{2.0 \times 10^{-3} \times 12} = 4.2 \times 10^3\text{ J kg}^{-1}\text{ K}^{-1}\).", diff=3, kind="practical")
+_m1, _m2, _P1, _P2 = 2.0e-3, 4.0e-3, 86.0, 152.0
+calc("P36-512", r"In a continuous-flow experiment a liquid passes a heater and its temperature rises by ~12 K~. When the flow rate is ~2.0e-3 kg s-1~ the heater power is ~86 W~. When the flow rate is ~4.0e-3 kg s-1~ the power needed for the same temperature rise is ~152 W~. The rate of energy loss is the same both times. What is the specific heat capacity of the liquid?",
+    66 / (2.0e-3 * 12), 2, "J kg-1 K-1", [(_P2 / (_m2 * 12), "ignored the energy losses and used the second set of readings"), (_P1 / (_m1 * 12), "ignored the energy losses and used the first set of readings"), (238 / (6.0e-3 * 12), "added the two sets of readings instead of subtracting, so the losses don't cancel")],
+    r"Subtracting the two energy equations removes the losses: \(P_2 - P_1 = (m_2 - m_1)c\Delta\theta\) with masses per second. \(c = \dfrac{152 - 86}{2.0 \times 10^{-3} \times 12} = 2.75 \times 10^3\text{ J kg}^{-1}\text{ K}^{-1}\).", diff=3, kind="practical")
 calc("P36-513", r"A ~1.5 kW~ heater boils water at ~100 °C~. What mass of water turns to steam in ~5.0~ minutes, if no energy is lost? (specific latent heat of vaporisation of water ~2.3e6 J kg-1~)",
     1500 * 300 / 2.3e6, 2, "kg", [(1500 * 5 / 2.3e6, "left the time in minutes"), (2.3e6 / (1500 * 300), "turned the fraction upside down"), (1500 * 300 / (4200 * 100), "used mcΔθ, although the temperature doesn't change")],
     r"\(Pt = ml\), so \(m = \dfrac{1500 \times 300}{2.3 \times 10^6} = 0.20\text{ kg}\).", diff=1)
@@ -297,7 +296,7 @@ calc("P36-606", r"A cylinder of volume ~0.012 m3~ holds nitrogen at ~2.0e7 Pa~ a
     2.0e7 * 0.012 / (R_ * 290) * 0.028, 2, "kg", [(2.0e7 * 0.012 / (R_ * 290), "gave the number of moles"), (2.0e7 * 0.012 / (R_ * 290) / 28, "divided by the molar mass in grams"), (2.0e7 * 0.012 / (R_ * 290) * 0.014, "used the molar mass of nitrogen atoms instead of molecules")],
     r"\(n = \dfrac{pV}{RT} = \dfrac{2.0 \times 10^7 \times 0.012}{8.31 \times 290} = 99.6\text{ mol}\). Mass \(= 99.6 \times 0.028 = 2.8\text{ kg}\).")
 calc("P36-607", r"A vacuum pump reduces the pressure in a chamber to ~4.0e-6 Pa~ at ~300 K~. How many gas molecules are left in each cubic metre?",
-    4.0e-6 / (k_ * 300), 2, "", [(4.0e-6 / (R_ * 300), "used R, which gives the number of moles"), (4.0e-6 / (k_ * 27), "used the temperature in °C"), (4.0e-6 * NA_ / 300, "left out R after multiplying by the Avogadro constant")],
+    4.0e-6 / (k_ * 300), 2, "", [(4.0e-6 / (R_ * 300), "used R, which gives the number of moles"), (4.0e-6 / (k_ * 27), "used the temperature in °C"), (4.0e-6 / (1.5 * k_ * 300), "used 3/2 kT instead of kT")],
     r"\(pV = NkT\), so \(\dfrac{N}{V} = \dfrac{p}{kT} = \dfrac{4.0 \times 10^{-6}}{1.38 \times 10^{-23} \times 300} = 9.7 \times 10^{14}\text{ per m}^3\).")
 _g = graph([curve(lambda v: 12 / v, 1.3, 8, 40), curve(lambda v: 24 / v, 2.6, 8, 40)], "V / 10⁻³ m³", "p / 10⁵ Pa", 8.5, 10, [0, 1, 2, 3, 4, 5, 6, 7, 8], [0, 2, 4, 6, 8, 10], labels=[(3.55, 2.4, "X"), (6.6, 4.4, "Y")], points=[(3, 4), (6, 4)])
 word("P36-608", "The graph shows pressure against volume for the same mass of an ideal gas at two constant temperatures, X and Y.<br>" + _g + "<br>The kelvin temperature for X is T. What is the temperature for Y?",
@@ -328,7 +327,7 @@ calc("P36-614", r"Two containers X and Y are joined by a thin tube with a closed
 # ================================================================== 3.6.2.3 Molecular kinetic theory
 S = "3.6.2.3"
 word("P36-701", "Smoke particles in air are seen through a microscope to move in a jerky, random way. What does this show?",
-    "Air contains fast-moving molecules that hit the smoke particles unevenly from all sides.",
+    "Fast-moving air molecules hit the smoke particles unevenly.",
     [("Smoke particles attract and repel each other as they move past.", "the motion comes from collisions with air molecules"), ("Convection currents carry the smoke particles through the air.", "convection would give a steady drift, not random jerks"), ("Air molecules are about the same size as smoke particles.", "the air molecules are far too small to be seen")],
     "This is Brownian motion. Random, unequal bombardment by tiny, fast molecules gives evidence that they exist.", diff=1, kind="recall")
 word("P36-702", r"Which is not an assumption used to derive \(pV = \tfrac13Nm(c_{rms})^2\)?",
@@ -336,7 +335,7 @@ word("P36-702", r"Which is not an assumption used to derive \(pV = \tfrac13Nm(c_
     [("The collisions are perfectly elastic.", "this is one of the assumptions"), ("The volume of the molecules is negligible compared with the volume of the gas.", "this is one of the assumptions"), ("The time of a collision is negligible compared with the time between collisions.", "this is one of the assumptions")],
     "The molecules have a range of speeds, which is why the root mean square speed is used.", diff=1, kind="recall")
 calc("P36-703", r"What is the mean kinetic energy of a molecule of an ideal gas at ~27 °C~?",
-    1.5 * k_ * 300, 2, "J", [(1.5 * k_ * 27, "used the temperature in °C"), (k_ * 300, "left out the factor of 3/2"), (1.5 * R_ * 300, "used R, which gives the energy of one mole")],
+    1.5 * k_ * 300, 2, "J", [(1.5 * k_ * 27, "used the temperature in °C"), (k_ * 300, "left out the factor of 3/2"), (.5 * k_ * 300, "used ½kT instead of 3/2 kT")],
     r"\(\tfrac32kT = 1.5 \times 1.38 \times 10^{-23} \times 300 = 6.2 \times 10^{-21}\text{ J}\).", diff=1)
 word("P36-704", "The kelvin temperature of an ideal gas is doubled. By what factor does the rms speed of its molecules increase?",
     r"\(\sqrt2\)", [("1", "the speed must rise with temperature"), ("2", "the mean square speed doubles, not the rms speed"), ("4", "squared instead of taking the square root")],
@@ -347,9 +346,9 @@ calc("P36-705", r"Four molecules have speeds of ~200 m s-1~, ~400 m s-1~, ~600 m
 calc("P36-706", r"The molar mass of oxygen is ~0.032 kg mol-1~. What is the rms speed of oxygen molecules at ~290 K~?",
     sqrt(3 * R_ * 290 / 0.032), 2, "m s-1", [(sqrt(R_ * 290 / 0.032), "left out the factor of 3"), (sqrt(3 * R_ * 290 / 32), "left the molar mass in grams"), (sqrt(3 * R_ * 17 / 0.032), "used the temperature in °C")],
     r"\(\tfrac12M(c_{rms})^2 = \tfrac32RT\) for one mole, so \(c_{rms} = \sqrt{\dfrac{3 \times 8.31 \times 290}{0.032}} = 480\text{ m s}^{-1}\).")
-calc("P36-707", r"A gas has a density of ~1.3 kg m-3~ at a pressure of ~1.0e5 Pa~. What is the rms speed of its molecules?",
-    sqrt(3e5 / 1.3), 2, "m s-1", [(sqrt(1e5 / 1.3), "left out the factor of 3"), (3e5 / 1.3, "forgot to take the square root"), (sqrt(1e5 / 3.9), "put the factor of 3 on the wrong side")],
-    r"\(p = \tfrac13\rho(c_{rms})^2\), so \(c_{rms} = \sqrt{\dfrac{3 \times 1.0 \times 10^5}{1.3}} = 480\text{ m s}^{-1}\).")
+calc("P36-707", r"A gas has a density of ~0.18 kg m-3~ at a pressure of ~1.0e5 Pa~. What is the rms speed of its molecules?",
+    sqrt(3e5 / .18), 2, "m s-1", [(sqrt(1e5 / .18), "left out the factor of 3"), (3e5 / .18, "forgot to take the square root"), (sqrt(1e5 / .54), "put the factor of 3 on the wrong side")],
+    r"\(p = \tfrac13\rho(c_{rms})^2\), so \(c_{rms} = \sqrt{\dfrac{3 \times 1.0 \times 10^5}{0.18}} = 1.3 \times 10^3\text{ m s}^{-1}\).")
 word("P36-708", "A mixture of helium and neon is in thermal equilibrium. A neon atom has five times the mass of a helium atom. Which row compares the atoms?",
     r"mean kinetic energies equal; rms speed of helium is \(\sqrt5\) times that of neon",
     [("mean kinetic energies equal; rms speed of helium is 5 times that of neon", "forgot the square root: ½mc² is the same for both"), (r"mean kinetic energy of neon is 5 times greater; rms speeds equal", "at the same temperature the mean kinetic energies are equal"), ("mean kinetic energies equal; rms speeds equal", "equal kinetic energy with different mass means different speeds")],
@@ -361,7 +360,7 @@ word("P36-710", "A fixed mass of gas is heated at constant volume. Which stateme
     "The molecules hit the walls more often, and with a greater change of momentum each time.",
     [("The molecules hit the walls more often, but with the same change of momentum each time.", "faster molecules have more momentum, so each hit changes it more"), ("The molecules hit each other more often, and this pushes them outwards.", "pressure comes from collisions with the walls"), ("The molecules expand, so there is less space between them.", "molecules don't get bigger when a gas is heated")],
     "Higher temperature means faster molecules. They reach the walls more often, and each collision changes the momentum by more, so the force on the walls increases.", diff=1)
-calc("P36-711", r"What is the total internal energy of ~2.5 mol~ of an ideal gas with single-atom molecules at ~350 K~?",
+calc("P36-711", r"What is the total internal energy of ~2.5 mol~ of a monatomic ideal gas at ~350 K~?",
     1.5 * 2.5 * R_ * 350, 2, "J", [(2.5 * R_ * 350, "used nRT, leaving out the 3/2"), (1.5 * R_ * 350, "gave the energy for one mole"), (1.5 * 2.5 * R_ * 77, "converted the temperature to °C")],
     r"The internal energy of an ideal gas is all kinetic: \(\tfrac32nRT = 1.5 \times 2.5 \times 8.31 \times 350 = 1.1 \times 10^4\text{ J}\).")
 calc("P36-712", r"The rms speed of the molecules in a sample of gas is ~420 m s-1~ at ~10 °C~. To what temperature must the gas be heated for the rms speed to be ~630 m s-1~?",
@@ -374,3 +373,33 @@ word("P36-713", "How do the gas laws differ from the kinetic theory of gases?",
 calc("P36-714", r"An ideal gas at ~1.0e5 Pa~ and volume ~0.030 m3~ is compressed to ~0.010 m3~, and its pressure rises to ~4.5e5 Pa~. By what factor does the rms speed of its molecules change?",
     sqrt(1.5), 3, "", [(1.5, "found the ratio of temperatures but not its square root"), (sqrt(4.5), "ignored the change of volume"), (sqrt(1 / 1.5), "inverted the ratio")],
     r"\(pV\) goes from \(3000\) to \(4500\text{ J}\), so the mean square speed is 1.5 times larger. The rms speed changes by \(\sqrt{1.5} = 1.22\).", diff=3)
+
+S = "3.6.1.1"
+calc("P36-114", r"A ~0.30 kg~ ball on a light string is released from rest with the string horizontal. It swings down in a vertical circle. What is the tension in the string at the lowest point?", 3 * .3 * g, 2, "N", [(.3 * g, "used only the weight, as if the ball were at rest"), (2 * .3 * g, "gave the resultant (centripetal) force, mv²/r, and left out the weight"), (5 * .3 * g, "used a fall of twice the length of the string")],
+    r"The ball falls a height \(r\): \(\tfrac12mv^2 = mgr\), so \(\dfrac{mv^2}{r} = 2mg\). \(T - mg = 2mg\), so \(T = 3mg = 3 \times 0.30 \times 9.81 = 8.8\text{ N}\).", diff=3)
+calc("P36-115", r"A coin on a horizontal turntable slips if it is more than ~160 mm~ from the axis when the turntable rotates at a certain rate. The rate of rotation is doubled. What is now the greatest distance from the axis at which the coin doesn't slip?", 40, 2, "mm", [(80, "took F ∝ ωr instead of ω²r"), (320, "multiplied by 2"), (640, "multiplied by 4 instead of dividing")],
+    r"The greatest friction force is fixed, so \(m\omega^2r\) is the same at the limit. Doubling \(\omega\) makes \(r\) four times smaller: \(40\text{ mm}\).", diff=2)
+
+S = "3.6.1.3"
+word("P36-315", "A mass on a spring moves with simple harmonic motion of amplitude A. At what displacement is its kinetic energy three times its potential energy?", r"\(\dfrac A2\)", [(r"\(\dfrac A4\)", "took the potential energy as proportional to x: a quarter of the energy is at A/2"), (r"\(\dfrac{A}{\sqrt3}\)", "set the potential energy equal to a third of the total instead of a quarter"), (r"\(\dfrac{\sqrt3A}{2}\)", "this is where the potential energy is three times the kinetic energy")],
+    r"The potential energy is a quarter of the total: \(\tfrac12kx^2 = \tfrac14 \times \tfrac12kA^2\), so \(x = \tfrac12A\).", pos="B", kind="calc", diff=3)
+calc("P36-316", r"A mass on a spring oscillates with a period of ~0.80 s~. When ~0.20 kg~ is added to it, the period becomes ~1.0 s~. What was the original mass?", .2 / .5625, 2, "kg", [(.2 / .25, "took the period as proportional to the mass"), (.2 / .5625 + .2, "gave the total mass after the addition"), (.2 * .5625, "multiplied by 0.5625 instead of dividing")],
+    r"\(T^2 \propto m\), so \(\dfrac{m + 0.20}{m} = \left(\dfrac{1.0}{0.80}\right)^2 = 1.5625\). \(m = \dfrac{0.20}{0.5625} = 0.36\text{ kg}\).", diff=3)
+
+S = "3.6.1.4"
+calc("P36-413", r"The body of an empty car has a mass of ~1200 kg~. It sinks by ~40 mm~ when a load of ~300 kg~ is added. The loaded car drives over bumps that are ~8.0 m~ apart. At what speed do the bumps make its body resonate?", 8 / (2 * pi) * sqrt(300 * g / .04 / 1500), 2, "m s-1", [(8 / (2 * pi) * sqrt(300 * g / .04 / 1200), "used the mass of the empty car"), (8 / (2 * pi) * sqrt(300 * g / .04 / 300), "used the mass of the load alone"), (8 * sqrt(300 * g / .04 / 1500), "used ω as the frequency")],
+    r"\(k = \dfrac{300 \times 9.81}{0.040} = 7.4 \times 10^4\text{ N m}^{-1}\). \(f = \dfrac{1}{2\pi}\sqrt{\dfrac{k}{1500}} = 1.1\text{ Hz}\). The car must cover \(8.0\text{ m}\) in each period: \(v = 8.0 \times 1.11 = 8.9\text{ m s}^{-1}\).", diff=3)
+word("P36-414", "A lightly damped mass–spring system is driven at a frequency that rises slowly from far below its natural frequency to far above it. How does the phase difference between the displacement of the driver and that of the mass change?", "from about zero to about π, passing π/2 at resonance", [("from about π to about zero, passing π/2 at resonance", "at low frequency the mass follows the driver, so they are in phase"), ("from about zero to about π/2, reaching it at resonance", "the phase lag goes on growing above resonance"), ("it stays at π/2 at all frequencies", "this is the value at resonance only")],
+    "Well below resonance the mass follows the driver, almost in phase. At resonance it lags by π/2, and well above resonance it is almost in antiphase.", diff=3)
+
+S = "3.6.2.2"
+calc("P36-615", r"A flask open to the air is heated from ~27 °C~ to ~127 °C~. What fraction of the air in the flask escapes?", .25, 2, "", [(100 / 300, "divided the change in temperature by the initial instead of the final kelvin temperature"), (.75, "gave the fraction that stays in the flask"), (1 - 27 / 127, "used temperatures in °C")],
+    r"\(p\) and \(V\) are constant, so \(n \propto \dfrac1T\). The fraction left is \(\dfrac{300}{400} = 0.75\), so \(0.25\) escapes.", diff=3)
+calc("P36-616", r"An ideal gas at ~300 K~ has a volume of ~0.010 m3~. It is heated at a constant pressure of ~1.0e5 Pa~ and does ~400 J~ of work as it expands. What is its final temperature?", 420, 2, "K", [(120, "gave the rise in temperature"), (300 / 1.4, "divided by the ratio of the volumes"), (300 / .6, "subtracted the increase in volume from 0.010 m³")],
+    r"\(\Delta V = \dfrac{W}{p} = \dfrac{400}{1.0 \times 10^5} = 0.0040\text{ m}^3\), so the volume becomes \(0.014\text{ m}^3\). \(T = 300 \times \dfrac{0.014}{0.010} = 420\text{ K}\).", diff=3)
+
+S = "3.6.2.3"
+calc("P36-715", r"The molar mass of helium is ~0.0040 kg mol-1~ and that of neon is ~0.020 kg mol-1~. At what temperature do neon atoms have the same rms speed as helium atoms at ~300 K~?", 1500, 2, "K", [(300, "assumed equal temperatures give equal speeds; they give equal mean kinetic energies"), (60, "divided by the ratio of the masses"), (300 * sqrt(5), "used the square root of the ratio of the masses")],
+    r"\(c_{rms}^2 = \dfrac{3RT}{M}\), so \(\dfrac TM\) must be the same. \(T = 300 \times \dfrac{0.020}{0.0040} = 1500\text{ K}\).", diff=2)
+calc("P36-716", r"A sealed rigid container holds ~1.2 mol~ of a monatomic ideal gas. The gas is given ~500 J~ of energy by heating. By how much does its temperature rise?", 500 / (1.8 * R_), 2, "K", [(500 / (1.2 * R_), "used nRT for the internal energy, leaving out the 3/2"), (500 / (1.5 * R_), "used one mole"), (500 / (.6 * R_), "used ½nRT for the internal energy")],
+    r"No work is done, so all the energy increases the internal energy: \(\tfrac32nR\Delta T = 500\). \(\Delta T = \dfrac{500}{1.5 \times 1.2 \times 8.31} = 33\text{ K}\).", diff=3)

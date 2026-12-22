@@ -13756,12 +13756,12 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.1.1"
   ],
-  "q": "A \\(900\\text{ kg}\\) car crosses the top of a hump-backed bridge, which is an arc of a vertical circle of radius \\(30\\text{ m}\\), at \\(12\\text{ m}\\text{ s}^{-1}\\). What is the normal contact force from the road on the car at the top?",
+  "q": "A \\(900\\text{ kg}\\) car crosses the top of a hump-backed bridge, which is an arc of a vertical circle of radius \\(30\\text{ m}\\), at \\(11\\text{ m}\\text{ s}^{-1}\\). What is the normal contact force from the road on the car at the top?",
   "options": [
-   "\\(4.3 \\times 10^{3}\\text{ N}\\)",
-   "\\(4.5 \\times 10^{3}\\text{ N}\\)",
+   "\\(3.6 \\times 10^{3}\\text{ N}\\)",
+   "\\(5.2 \\times 10^{3}\\text{ N}\\)",
    "\\(8.8 \\times 10^{3}\\text{ N}\\)",
-   "\\(1.3 \\times 10^{4}\\text{ N}\\)"
+   "\\(1.2 \\times 10^{4}\\text{ N}\\)"
   ],
   "answer": 1,
   "why": [
@@ -13770,7 +13770,7 @@ window.PHYS_QUESTIONS = [
    "ignored the circular motion and set the contact force equal to the weight",
    "added the centripetal force; that is the case at the bottom of a dip"
   ],
-  "solution": "At the top the resultant force is towards the centre, so downwards: \\(mg - N = \\dfrac{mv^2}{r}\\). \\(N = 8829 - 4320 = 4.5 \\times 10^3\\text{ N}\\).",
+  "solution": "At the top the resultant force is towards the centre, so downwards: \\(mg - N = \\dfrac{mv^2}{r}\\). \\(N = 8829 - 3630 = 5.2 \\times 10^3\\text{ N}\\).",
   "kind": "calc",
   "diff": 2,
   "numeric": true,
@@ -13874,17 +13874,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The bob of a conical pendulum moves at constant speed in a horizontal circle. The string makes a constant angle θ with the vertical.<br><svg class=\"fig dg\" viewBox=\"0 0 300 190\" style=\"max-width:300px\" role=\"img\" aria-label=\"A conical pendulum. A bob of mass m hangs from a string fixed at the top. The bob moves in a horizontal circle so the string makes a constant angle θ with the vertical.\"><desc>A conical pendulum. A bob of mass m hangs from a string fixed at the top. The bob moves in a horizontal circle so the string makes a constant angle θ with the vertical.</desc><defs><marker id=\"ah27\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"110.0\" y1=\"16.0\" x2=\"190.0\" y2=\"16.0\" class=\"sd\"/><line x1=\"114.0\" y1=\"16.0\" x2=\"107.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"16.0\" x2=\"117.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"16.0\" x2=\"127.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"16.0\" x2=\"137.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"16.0\" x2=\"147.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"16.0\" x2=\"157.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"16.0\" x2=\"167.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"16.0\" x2=\"177.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"150.0\" y1=\"16.0\" x2=\"150.0\" y2=\"160.0\" class=\"dm dash\"/><line x1=\"150.0\" y1=\"16.0\" x2=\"220.0\" y2=\"140.0\" class=\"sd\"/><circle cx=\"220\" cy=\"140\" r=\"8\" class=\"bx\"/><ellipse cx=\"150\" cy=\"140\" rx=\"70\" ry=\"14\" class=\"sd dash\" fill=\"none\"/><text x=\"161.0\" y=\"62.0\" class=\"lb\" text-anchor=\"middle\">θ</text><text x=\"232.0\" y=\"144.0\" class=\"lb\" text-anchor=\"start\">m</text></svg><br>What is the centripetal acceleration of the bob?",
   "options": [
-   "\\(g\\tan\\theta\\)",
-   "\\(g\\cos\\theta\\)",
    "\\(g\\sin\\theta\\)",
-   "\\(\\dfrac{g}{\\tan\\theta}\\)"
+   "\\(g\\cos\\theta\\)",
+   "\\(\\dfrac{g}{\\tan\\theta}\\)",
+   "\\(g\\tan\\theta\\)"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "used the component of g along the string",
    "resolved the weight along the arc, as for a pendulum swinging in a plane",
-   "divided the two equations the wrong way up"
+   "used the component of g along the string",
+   "divided the two equations the wrong way up",
+   null
   ],
   "solution": "Vertically \\(T\\cos\\theta = mg\\); horizontally \\(T\\sin\\theta = ma\\). Dividing gives \\(a = g\\tan\\theta\\).",
   "kind": "concept",
@@ -13990,17 +13990,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which condition defines simple harmonic motion?",
   "options": [
-   "The acceleration is proportional to the displacement from a fixed point and directed towards that point.",
    "The acceleration is constant in size and always directed towards a fixed point.",
+   "The acceleration is proportional to the displacement from a fixed point and directed away from that point.",
    "The velocity is proportional to the displacement from a fixed point and directed towards that point.",
-   "The acceleration is proportional to the displacement from a fixed point and directed away from that point."
+   "The acceleration is proportional to the displacement from a fixed point and directed towards that point."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "in SHM the acceleration changes with displacement",
+   "the acceleration must be towards the equilibrium position: hence the minus sign",
    "the condition is about acceleration; the speed is greatest at zero displacement",
-   "the acceleration must be towards the equilibrium position: hence the minus sign"
+   null
   ],
   "solution": "\\(a = -\\omega^2 x\\): the acceleration is proportional to displacement, and the minus sign shows that it acts towards the equilibrium position.",
   "kind": "recall",
@@ -14405,7 +14405,7 @@ window.PHYS_QUESTIONS = [
   "why": [
    "didn't square the period",
    null,
-   "forgot to square everything",
+   "found the square root of l and forgot to square it",
    "squared the period but not the 2π"
   ],
   "solution": "\\(T = 2\\pi\\sqrt{l/g}\\), so \\(l = \\dfrac{gT^2}{4\\pi^2} = \\dfrac{9.81 \\times 1.5^2}{4\\pi^2} = 0.56\\text{ m}\\).",
@@ -14626,21 +14626,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.1.3"
   ],
-  "q": "The liquid in a U-tube oscillates with simple harmonic motion. The period is \\(T = 2\\pi\\sqrt{\\dfrac{L}{2g}}\\), where \\(L\\) is the total length of the liquid column. The column is \\(0.32\\text{ m}\\) long. How many complete oscillations take place in \\(20\\text{ s}\\)?",
+  "q": "The liquid in a U-tube oscillates with simple harmonic motion. The period is \\(T = 2\\pi\\sqrt{\\dfrac{L}{2g}}\\), where \\(L\\) is the total length of the liquid column. The column is \\(0.32\\text{ m}\\) long. How long do 10 complete oscillations take?",
   "options": [
-   "\\(12\\)",
-   "\\(18\\)",
-   "\\(25\\)",
-   "\\(160\\)"
+   "\\(1.3\\text{ s}\\)",
+   "\\(8.0\\text{ s}\\)",
+   "\\(11\\text{ s}\\)",
+   "\\(16\\text{ s}\\)"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
-   "put the factor of 2 on the wrong side of the fraction",
-   "used the pendulum formula and left out the 2 with g",
+   "left out the 2π",
    null,
-   "left out the 2π"
+   "used the pendulum formula and left out the 2 with g",
+   "put the factor of 2 on the wrong side of the fraction"
   ],
-  "solution": "\\(T = 2\\pi\\sqrt{\\dfrac{0.32}{2 \\times 9.81}} = 0.80\\text{ s}\\), so there are \\(20/0.80 = 25\\) oscillations.",
+  "solution": "\\(T = 2\\pi\\sqrt{\\dfrac{0.32}{2 \\times 9.81}} = 0.80\\text{ s}\\), so 10 oscillations take \\(8.0\\text{ s}\\).",
   "kind": "calc",
   "diff": 2,
   "numeric": true,
@@ -14655,12 +14655,12 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.1.3"
   ],
-  "q": "A student measures the period \\(T\\) of a simple pendulum for several lengths \\(l\\) and plots \\(T^2\\) against \\(l\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"T² / s² against l / m\"><desc>Graph of T² / s² (y) against l / m (x), straight lines joining: (0, 0) → (1, 4)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"105.1\" y1=\"190\" x2=\"105.1\" y2=\"194\" class=\"ax\"/><text x=\"105.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"105.1\" y1=\"14\" x2=\"105.1\" y2=\"190\" class=\"gr\"/><line x1=\"158.2\" y1=\"190\" x2=\"158.2\" y2=\"194\" class=\"ax\"/><text x=\"158.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"158.2\" y1=\"14\" x2=\"158.2\" y2=\"190\" class=\"gr\"/><line x1=\"211.3\" y1=\"190\" x2=\"211.3\" y2=\"194\" class=\"ax\"/><text x=\"211.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"211.3\" y1=\"14\" x2=\"211.3\" y2=\"190\" class=\"gr\"/><line x1=\"264.4\" y1=\"190\" x2=\"264.4\" y2=\"194\" class=\"ax\"/><text x=\"264.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.8</text><line x1=\"264.4\" y1=\"14\" x2=\"264.4\" y2=\"190\" class=\"gr\"/><line x1=\"317.5\" y1=\"190\" x2=\"317.5\" y2=\"194\" class=\"ax\"/><text x=\"317.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"317.5\" y1=\"14\" x2=\"317.5\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"150.9\" x2=\"52\" y2=\"150.9\" class=\"ax\"/><text x=\"45\" y=\"154.9\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"150.9\" x2=\"344\" y2=\"150.9\" class=\"gr\"/><line x1=\"48\" y1=\"111.8\" x2=\"52\" y2=\"111.8\" class=\"ax\"/><text x=\"45\" y=\"115.8\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"111.8\" x2=\"344\" y2=\"111.8\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"33.6\" x2=\"52\" y2=\"33.6\" class=\"ax\"/><text x=\"45\" y=\"37.6\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"33.6\" x2=\"344\" y2=\"33.6\" class=\"gr\"/><polyline points=\"52.0,190.0 317.5,33.6\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">l / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">T² / s²</text></svg><br>What value of the acceleration of free fall does the graph give?",
+  "q": "On another planet, the period \\(T\\) of a simple pendulum is measured for several lengths \\(l\\), and \\(T^2\\) is plotted against \\(l\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"T² / s² against l / m\"><desc>Graph of T² / s² (y) against l / m (x), straight lines joining: (0, 0) → (1, 10)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"105.1\" y1=\"190\" x2=\"105.1\" y2=\"194\" class=\"ax\"/><text x=\"105.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"105.1\" y1=\"14\" x2=\"105.1\" y2=\"190\" class=\"gr\"/><line x1=\"158.2\" y1=\"190\" x2=\"158.2\" y2=\"194\" class=\"ax\"/><text x=\"158.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"158.2\" y1=\"14\" x2=\"158.2\" y2=\"190\" class=\"gr\"/><line x1=\"211.3\" y1=\"190\" x2=\"211.3\" y2=\"194\" class=\"ax\"/><text x=\"211.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"211.3\" y1=\"14\" x2=\"211.3\" y2=\"190\" class=\"gr\"/><line x1=\"264.4\" y1=\"190\" x2=\"264.4\" y2=\"194\" class=\"ax\"/><text x=\"264.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.8</text><line x1=\"264.4\" y1=\"14\" x2=\"264.4\" y2=\"190\" class=\"gr\"/><line x1=\"317.5\" y1=\"190\" x2=\"317.5\" y2=\"194\" class=\"ax\"/><text x=\"317.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"317.5\" y1=\"14\" x2=\"317.5\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"160.7\" x2=\"52\" y2=\"160.7\" class=\"ax\"/><text x=\"45\" y=\"164.7\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"160.7\" x2=\"344\" y2=\"160.7\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"43.3\" x2=\"52\" y2=\"43.3\" class=\"ax\"/><text x=\"45\" y=\"47.3\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"43.3\" x2=\"344\" y2=\"43.3\" class=\"gr\"/><polyline points=\"52.0,190.0 317.5,43.3\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">l / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">T² / s²</text></svg><br>What is the acceleration of free fall on the planet?",
   "options": [
-   "\\(3.14\\text{ m}\\text{ s}^{-2}\\)",
-   "\\(9.87\\text{ m}\\text{ s}^{-2}\\)",
-   "\\(19.7\\text{ m}\\text{ s}^{-2}\\)",
-   "\\(158\\text{ m}\\text{ s}^{-2}\\)"
+   "\\(1.3\\text{ m}\\text{ s}^{-2}\\)",
+   "\\(3.9\\text{ m}\\text{ s}^{-2}\\)",
+   "\\(12\\text{ m}\\text{ s}^{-2}\\)",
+   "\\(390\\text{ m}\\text{ s}^{-2}\\)"
   ],
   "answer": 1,
   "why": [
@@ -14669,7 +14669,7 @@ window.PHYS_QUESTIONS = [
    "used the square root of the gradient",
    "multiplied by the gradient instead of dividing"
   ],
-  "solution": "\\(T^2 = \\dfrac{4\\pi^2}{g}l\\), so the gradient is \\(\\dfrac{4\\pi^2}{g} = 4.0\\text{ s}^2\\text{ m}^{-1}\\). \\(g = \\dfrac{4\\pi^2}{4.0} = 9.87\\text{ m s}^{-2}\\).",
+  "solution": "\\(T^2 = \\dfrac{4\\pi^2}{g}l\\), so the gradient is \\(\\dfrac{4\\pi^2}{g} = \\dfrac{10}{1.0}\\text{ s}^2\\text{ m}^{-1}\\). \\(g = \\dfrac{4\\pi^2}{10} = 3.9\\text{ m s}^{-2}\\).",
   "kind": "practical",
   "diff": 2,
   "numeric": true,
@@ -14742,7 +14742,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.1.3"
   ],
-  "q": "The graph shows the displacement x of an oscillator against time t.<br><svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of x (vertical) against t (horizontal), origin on the left, zero half-way up; lines: (0, 0.9) → (0.2, 0.65) → (0.4, 0.47) → (0.6, 0.34) → (0.8, 0.25) → (1, 0.18)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">x</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,15.0 29.1,22.1 32.1,38.7 35.2,60.0 38.3,80.2 41.3,94.1 44.4,98.3 47.5,92.3 50.5,78.2 53.6,60.0 56.7,42.8 59.7,30.9 62.8,27.3 65.9,32.4 68.9,44.5 72.0,60.0 75.1,74.7 78.1,84.8 81.2,87.8 84.3,83.5 87.3,73.2 90.4,60.0 93.5,47.5 96.5,38.9 99.6,36.3 102.7,40.0 105.7,48.8 108.8,60.0 111.9,70.7 114.9,78.0 118.0,80.2 121.1,77.1 124.1,69.6 127.2,60.0 130.3,50.9 133.3,44.7 136.4,42.8 139.5,45.5 142.5,51.8 145.6,60.0 148.7,67.7 151.7,73.1 154.8,74.7 157.9,72.4 160.9,67.0 164.0,60.0 167.1,53.4 170.1,48.9 173.2,47.5 176.3,49.4 179.3,54.1 182.4,60.0 185.5,65.6 188.5,69.5 191.6,70.7 194.7,69.0 197.7,65.1 200.8,60.0 203.9,55.2 206.9,51.9 210.0,50.9\" class=\"ln\" fill=\"none\"/></svg><br>Which row describes how the amplitude and the period change with time?",
+  "q": "The graph shows the displacement x of an oscillator against time t.<br><svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Sketch graph of x against t: an oscillation of 5 complete cycles that starts at a peak. The peaks are at t = 0, 0.2, 0.4, 0.6, 0.8 and 1.0 (equally spaced), with heights 0.90, 0.65, 0.47, 0.34, 0.25 and 0.18. The curve crosses zero at equal intervals.</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">x</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,15.0 26.9,15.9 27.8,17.9 28.8,20.9 29.7,24.7 30.6,29.4 31.5,34.8 32.4,40.7 33.4,47.0 34.3,53.4 35.2,60.0 36.1,66.4 37.0,72.6 38.0,78.4 38.9,83.6 39.8,88.2 40.7,92.0 41.6,95.0 42.6,97.1 43.5,98.2 44.4,98.3 45.3,97.6 46.2,95.9 47.2,93.4 48.1,90.0 49.0,86.1 49.9,81.5 50.8,76.5 51.8,71.1 52.7,65.6 53.6,60.0 54.5,54.5 55.4,49.2 56.4,44.3 57.3,39.8 58.2,36.0 59.1,32.7 60.0,30.2 61.0,28.4 61.9,27.5 62.8,27.3 63.7,28.0 64.6,29.4 65.6,31.6 66.5,34.4 67.4,37.8 68.3,41.7 69.2,46.0 70.2,50.5 71.1,55.2 72.0,60.0 72.9,64.7 73.8,69.2 74.8,73.4 75.7,77.2 76.6,80.5 77.5,83.3 78.4,85.4 79.4,86.9 80.3,87.7 81.2,87.8 82.1,87.3 83.0,86.1 84.0,84.2 84.9,81.8 85.8,78.9 86.7,75.6 87.6,72.0 88.6,68.1 89.5,64.1 90.4,60.0 91.3,56.0 92.2,52.2 93.2,48.6 94.1,45.4 95.0,42.5 95.9,40.2 96.8,38.3 97.8,37.1 98.7,36.4 99.6,36.3 100.5,36.8 101.4,37.8 102.4,39.4 103.3,41.4 104.2,43.9 105.1,46.7 106.0,49.8 107.0,53.1 107.9,56.5 108.8,60.0 109.7,63.4 110.6,66.7 111.6,69.7 112.5,72.5 113.4,74.9 114.3,76.9 115.2,78.5 116.2,79.5 117.1,80.1 118.0,80.2 118.9,79.8 119.8,78.9 120.8,77.6 121.7,75.8 122.6,73.7 123.5,71.3 124.4,68.7 125.4,65.9 126.3,62.9 127.2,60.0 128.1,57.1 129.0,54.3 130.0,51.7 130.9,49.4 131.8,47.3 132.7,45.6 133.6,44.3 134.6,43.3 135.5,42.8 136.4,42.8 137.3,43.1 138.2,43.9 139.2,45.0 140.1,46.5 141.0,48.3 141.9,50.3 142.8,52.6 143.8,55.0 144.7,57.5 145.6,60.0 146.5,62.5 147.4,64.8 148.4,67.0 149.3,69.1 150.2,70.8 151.1,72.3 152.0,73.4 153.0,74.2 153.9,74.6 154.8,74.7 155.7,74.4 156.6,73.7 157.6,72.8 158.5,71.5 159.4,70.0 160.3,68.2 161.2,66.3 162.2,64.3 163.1,62.1 164.0,60.0 164.9,57.9 165.8,55.9 166.8,54.0 167.7,52.3 168.6,50.8 169.5,49.5 170.4,48.6 171.4,47.9 172.3,47.5 173.2,47.5 174.1,47.7 175.0,48.3 176.0,49.1 176.9,50.2 177.8,51.5 178.7,53.0 179.6,54.6 180.6,56.4 181.5,58.2 182.4,60.0 183.3,61.8 184.2,63.5 185.2,65.1 186.1,66.6 187.0,67.8 187.9,68.9 188.8,69.7 189.8,70.3 190.7,70.6 191.6,70.7 192.5,70.4 193.4,70.0 194.4,69.3 195.3,68.4 196.2,67.2 197.1,66.0 198.0,64.6 199.0,63.1 199.9,61.6 200.8,60.0 201.7,58.5 202.6,57.0 203.6,55.6 204.5,54.4 205.4,53.3 206.3,52.4 207.2,51.7 208.2,51.2 209.1,51.0 210.0,50.9\" class=\"ln\" fill=\"none\"/></svg><br>Which row describes how the amplitude and the period change with time?",
   "options": [
    "amplitude decreases; period constant",
    "amplitude decreases; period decreases",
@@ -14829,7 +14829,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.1.4"
   ],
-  "q": "The graph shows how the amplitude of a driven system varies with driving frequency, for two different amounts of damping.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"amplitude / cm against driving frequency / Hz\"><desc>Graph of amplitude / cm (y) against driving frequency / Hz (x), straight lines joining: (0, 2) → (0.1, 2.002) → (0.2, 2.009) → (0.3, 2.02) → (0.4, 2.035) → (0.5, 2.055) → (0.6, 2.081) → (0.7, 2.111) → (0.8, 2.148) → (0.9, 2.19) → (1, 2.24) → (1.1, 2.298) → (1.2, 2.364) → (1.3, 2.441) → (1.4, 2.529) → (1.5, 2.63) → (1.6, 2.748) → (1.7, 2.884) → (1.8, 3.043) → (1.9, 3.229) → (2, 3.448) → (2.1, 3.709) → (2.2, 4.022) → (2.3, 4.399) → (2.4, 4.856) → (2.5, 5.408) → (2.6, 6.061) → (2.7, 6.791) → (2.8, 7.503) → (2.9, 7.987) → (3, 8) → (3.1, 7.488) → (3.2, 6.663) → (3.3, 5.78) → (3.4, 4.982) → (3.5, 4.309) → (3.6, 3.756) → (3.7, 3.303) → (3.8, 2.931) → (3.9, 2.622) → (4, 2.364) → (4.1, 2.145) → (4.2, 1.957) → (4.3, 1.796) → (4.4, 1.655) → (4.5, 1.533) → (4.6, 1.424) → (4.7, 1.328) → (4.8, 1.242) → (4.9, 1.165) → (5, 1.095) → (5.1, 1.032) → (5.2, 0.9753) → (5.3, 0.9231) → (5.4, 0.8754) → (5.5, 0.8315) → (5.6, 0.7912) → (5.7, 0.7539) → (5.8, 0.7194) → (5.9, 0.6874) → (6, 0.6576); (0, 2) → (0.1, 2.002) → (0.2, 2.007) → (0.3, 2.017) → (0.4, 2.029) → (0.5, 2.046) → (0.6, 2.067) → (0.7, 2.092) → (0.8, 2.122) → (0.9, 2.156) → (1, 2.195) → (1.1, 2.239) → (1.2, 2.289) → (1.3, 2.345) → (1.4, 2.407) → (1.5, 2.476) → (1.6, 2.552) → (1.7, 2.634) → (1.8, 2.724) → (1.9, 2.82) → (2, 2.922) → (2.1, 3.027) → (2.2, 3.134) → (2.3, 3.238) → (2.4, 3.333) → (2.5, 3.413) → (2.6, 3.469) → (2.7, 3.494) → (2.8, 3.48) → (2.9, 3.426) → (3, 3.333) → (3.1, 3.207) → (3.2, 3.055) → (3.3, 2.888) → (3.4, 2.713) → (3.5, 2.539) → (3.6, 2.37) → (3.7, 2.21) → (3.8, 2.06) → (3.9, 1.921) → (4, 1.792) → (4.1, 1.675) → (4.2, 1.568) → (4.3, 1.47) → (4.4, 1.38) → (4.5, 1.298) → (4.6, 1.224) → (4.7, 1.155) → (4.8, 1.092) → (4.9, 1.034) → (5, 0.9805) → (5.1, 0.9312) → (5.2, 0.8857) → (5.3, 0.8434) → (5.4, 0.8043) → (5.5, 0.7678) → (5.6, 0.7339) → (5.7, 0.7022) → (5.8, 0.6726) → (5.9, 0.6449) → (6, 0.619). Labels: 'X' at (3.55, 7.2), 'Y' at (3, 2.5)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"98.3\" y1=\"190\" x2=\"98.3\" y2=\"194\" class=\"ax\"/><text x=\"98.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"98.3\" y1=\"14\" x2=\"98.3\" y2=\"190\" class=\"gr\"/><line x1=\"144.7\" y1=\"190\" x2=\"144.7\" y2=\"194\" class=\"ax\"/><text x=\"144.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"144.7\" y1=\"14\" x2=\"144.7\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"237.4\" y1=\"190\" x2=\"237.4\" y2=\"194\" class=\"ax\"/><text x=\"237.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"237.4\" y1=\"14\" x2=\"237.4\" y2=\"190\" class=\"gr\"/><line x1=\"283.7\" y1=\"190\" x2=\"283.7\" y2=\"194\" class=\"ax\"/><text x=\"283.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">5</text><line x1=\"283.7\" y1=\"14\" x2=\"283.7\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"150.9\" x2=\"52\" y2=\"150.9\" class=\"ax\"/><text x=\"45\" y=\"154.9\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"150.9\" x2=\"344\" y2=\"150.9\" class=\"gr\"/><line x1=\"48\" y1=\"111.8\" x2=\"52\" y2=\"111.8\" class=\"ax\"/><text x=\"45\" y=\"115.8\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"111.8\" x2=\"344\" y2=\"111.8\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"33.6\" x2=\"52\" y2=\"33.6\" class=\"ax\"/><text x=\"45\" y=\"37.6\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"33.6\" x2=\"344\" y2=\"33.6\" class=\"gr\"/><polyline points=\"52.0,150.9 56.6,150.8 61.3,150.7 65.9,150.5 70.5,150.2 75.2,149.8 79.8,149.3 84.4,148.7 89.1,148.0 93.7,147.2 98.3,146.2 103.0,145.1 107.6,143.8 112.3,142.3 116.9,140.5 121.5,138.6 126.2,136.3 130.8,133.6 135.4,130.5 140.1,126.9 144.7,122.6 149.3,117.5 154.0,111.3 158.6,104.0 163.2,95.0 167.9,84.2 172.5,71.5 177.1,57.2 181.8,43.3 186.4,33.8 191.0,33.6 195.7,43.6 200.3,59.7 205.0,77.0 209.6,92.6 214.2,105.7 218.9,116.5 223.5,125.4 228.1,132.7 232.8,138.7 237.4,143.8 242.0,148.1 246.7,151.7 251.3,154.9 255.9,157.6 260.6,160.0 265.2,162.2 269.8,164.0 274.5,165.7 279.1,167.2 283.7,168.6 288.4,169.8 293.0,170.9 297.7,171.9 302.3,172.9 306.9,173.7 311.6,174.5 316.2,175.3 320.8,175.9 325.5,176.6 330.1,177.1\" class=\"ln\"/><polyline points=\"52.0,150.9 56.6,150.8 61.3,150.8 65.9,150.6 70.5,150.3 75.2,150.0 79.8,149.6 84.4,149.1 89.1,148.5 93.7,147.8 98.3,147.1 103.0,146.2 107.6,145.2 112.3,144.1 116.9,142.9 121.5,141.6 126.2,140.1 130.8,138.5 135.4,136.7 140.1,134.9 144.7,132.9 149.3,130.8 154.0,128.7 158.6,126.7 163.2,124.8 167.9,123.3 172.5,122.2 177.1,121.7 181.8,121.9 186.4,123.0 191.0,124.8 195.7,127.3 200.3,130.3 205.0,133.5 209.6,136.9 214.2,140.3 218.9,143.7 223.5,146.8 228.1,149.7 232.8,152.4 237.4,155.0 242.0,157.2 246.7,159.3 251.3,161.3 255.9,163.0 260.6,164.6 265.2,166.1 269.8,167.4 274.5,168.6 279.1,169.8 283.7,170.8 288.4,171.8 293.0,172.7 297.7,173.5 302.3,174.3 306.9,175.0 311.6,175.6 316.2,176.3 320.8,176.8 325.5,177.4 330.1,177.9\" class=\"ln\"/><text x=\"216.5\" y=\"49.2\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"191.0\" y=\"141.1\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">driving frequency / Hz</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">amplitude / cm</text></svg><br>Which row is correct?",
+  "q": "The graph shows how the amplitude of a driven system varies with driving frequency, for two different amounts of damping.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"amplitude / cm against driving frequency / Hz\"><desc>Graph of amplitude / cm (y) against driving frequency / Hz (x), straight lines joining: (0, 2) → (0.05, 2.001) → (0.1, 2.002) → (0.15, 2.005) → (0.2, 2.009) → (0.25, 2.014) → (0.3, 2.02) → (0.35, 2.027) → (0.4, 2.035) → (0.45, 2.045) → (0.5, 2.055) → (0.55, 2.067) → (0.6, 2.081) → (0.65, 2.095) → (0.7, 2.111) → (0.75, 2.129) → (0.8, 2.148) → (0.85, 2.168) → (0.9, 2.19) → (0.95, 2.214) → (1, 2.24) → (1.05, 2.268) → (1.1, 2.298) → (1.15, 2.33) → (1.2, 2.364) → (1.25, 2.401) → (1.3, 2.441) → (1.35, 2.483) → (1.4, 2.529) → (1.45, 2.578) → (1.5, 2.63) → (1.55, 2.687) → (1.6, 2.748) → (1.65, 2.813) → (1.7, 2.884) → (1.75, 2.96) → (1.8, 3.043) → (1.85, 3.132) → (1.9, 3.229) → (1.95, 3.334) → (2, 3.448) → (2.05, 3.573) → (2.1, 3.709) → (2.15, 3.858) → (2.2, 4.022) → (2.25, 4.202) → (2.3, 4.399) → (2.35, 4.617) → (2.4, 4.856) → (2.45, 5.12) → (2.5, 5.408) → (2.55, 5.722) → (2.6, 6.061) → (2.65, 6.42) → (2.7, 6.791) → (2.75, 7.16) → (2.8, 7.503) → (2.85, 7.79) → (2.9, 7.987) → (2.95, 8.063) → (3, 8) → (3.05, 7.801) → (3.1, 7.488) → (3.15, 7.097) → (3.2, 6.663) → (3.25, 6.217) → (3.3, 5.78) → (3.35, 5.366) → (3.4, 4.982) → (3.45, 4.629) → (3.5, 4.309) → (3.55, 4.018) → (3.6, 3.756) → (3.65, 3.518) → (3.7, 3.303) → (3.75, 3.108) → (3.8, 2.931) → (3.85, 2.77) → (3.9, 2.622) → (3.95, 2.487) → (4, 2.364) → (4.05, 2.25) → (4.1, 2.145) → (4.15, 2.047) → (4.2, 1.957) → (4.25, 1.874) → (4.3, 1.796) → (4.35, 1.723) → (4.4, 1.655) → (4.45, 1.592) → (4.5, 1.533) → (4.55, 1.477) → (4.6, 1.424) → (4.65, 1.375) → (4.7, 1.328) → (4.75, 1.284) → (4.8, 1.242) → (4.85, 1.202) → (4.9, 1.165) → (4.95, 1.129) → (5, 1.095) → (5.05, 1.063) → (5.1, 1.032) → (5.15, 1.003) → (5.2, 0.9753) → (5.25, 0.9486) → (5.3, 0.9231) → (5.35, 0.8987) → (5.4, 0.8754) → (5.45, 0.853) → (5.5, 0.8315) → (5.55, 0.8109) → (5.6, 0.7912) → (5.65, 0.7722) → (5.7, 0.7539) → (5.75, 0.7363) → (5.8, 0.7194) → (5.85, 0.7031) → (5.9, 0.6874) → (5.95, 0.6722) → (6, 0.6576); (0, 2) → (0.1, 2.002) → (0.2, 2.007) → (0.3, 2.017) → (0.4, 2.029) → (0.5, 2.046) → (0.6, 2.067) → (0.7, 2.092) → (0.8, 2.122) → (0.9, 2.156) → (1, 2.195) → (1.1, 2.239) → (1.2, 2.289) → (1.3, 2.345) → (1.4, 2.407) → (1.5, 2.476) → (1.6, 2.552) → (1.7, 2.634) → (1.8, 2.724) → (1.9, 2.82) → (2, 2.922) → (2.1, 3.027) → (2.2, 3.134) → (2.3, 3.238) → (2.4, 3.333) → (2.5, 3.413) → (2.6, 3.469) → (2.7, 3.494) → (2.8, 3.48) → (2.9, 3.426) → (3, 3.333) → (3.1, 3.207) → (3.2, 3.055) → (3.3, 2.888) → (3.4, 2.713) → (3.5, 2.539) → (3.6, 2.37) → (3.7, 2.21) → (3.8, 2.06) → (3.9, 1.921) → (4, 1.792) → (4.1, 1.675) → (4.2, 1.568) → (4.3, 1.47) → (4.4, 1.38) → (4.5, 1.298) → (4.6, 1.224) → (4.7, 1.155) → (4.8, 1.092) → (4.9, 1.034) → (5, 0.9805) → (5.1, 0.9312) → (5.2, 0.8857) → (5.3, 0.8434) → (5.4, 0.8043) → (5.5, 0.7678) → (5.6, 0.7339) → (5.7, 0.7022) → (5.8, 0.6726) → (5.9, 0.6449) → (6, 0.619). Labels: 'X' at (3.55, 7.2), 'Y' at (3, 2.5)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"98.3\" y1=\"190\" x2=\"98.3\" y2=\"194\" class=\"ax\"/><text x=\"98.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"98.3\" y1=\"14\" x2=\"98.3\" y2=\"190\" class=\"gr\"/><line x1=\"144.7\" y1=\"190\" x2=\"144.7\" y2=\"194\" class=\"ax\"/><text x=\"144.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"144.7\" y1=\"14\" x2=\"144.7\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"237.4\" y1=\"190\" x2=\"237.4\" y2=\"194\" class=\"ax\"/><text x=\"237.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"237.4\" y1=\"14\" x2=\"237.4\" y2=\"190\" class=\"gr\"/><line x1=\"283.7\" y1=\"190\" x2=\"283.7\" y2=\"194\" class=\"ax\"/><text x=\"283.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">5</text><line x1=\"283.7\" y1=\"14\" x2=\"283.7\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"150.9\" x2=\"52\" y2=\"150.9\" class=\"ax\"/><text x=\"45\" y=\"154.9\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"150.9\" x2=\"344\" y2=\"150.9\" class=\"gr\"/><line x1=\"48\" y1=\"111.8\" x2=\"52\" y2=\"111.8\" class=\"ax\"/><text x=\"45\" y=\"115.8\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"111.8\" x2=\"344\" y2=\"111.8\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"33.6\" x2=\"52\" y2=\"33.6\" class=\"ax\"/><text x=\"45\" y=\"37.6\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"33.6\" x2=\"344\" y2=\"33.6\" class=\"gr\"/><polyline points=\"52.0,150.9 54.3,150.9 56.6,150.8 59.0,150.8 61.3,150.7 63.6,150.6 65.9,150.5 68.2,150.4 70.5,150.2 72.9,150.0 75.2,149.8 77.5,149.6 79.8,149.3 82.1,149.0 84.4,148.7 86.8,148.4 89.1,148.0 91.4,147.6 93.7,147.2 96.0,146.7 98.3,146.2 100.7,145.6 103.0,145.1 105.3,144.4 107.6,143.8 109.9,143.0 112.3,142.3 114.6,141.4 116.9,140.5 119.2,139.6 121.5,138.6 123.8,137.5 126.2,136.3 128.5,135.0 130.8,133.6 133.1,132.1 135.4,130.5 137.7,128.8 140.1,126.9 142.4,124.8 144.7,122.6 147.0,120.1 149.3,117.5 151.7,114.6 154.0,111.3 156.3,107.8 158.6,104.0 160.9,99.7 163.2,95.0 165.6,89.9 167.9,84.2 170.2,78.1 172.5,71.5 174.8,64.5 177.1,57.2 179.5,50.0 181.8,43.3 184.1,37.7 186.4,33.8 188.7,32.3 191.0,33.6 193.4,37.4 195.7,43.6 198.0,51.2 200.3,59.7 202.6,68.4 205.0,77.0 207.3,85.1 209.6,92.6 211.9,99.5 214.2,105.7 216.5,111.4 218.9,116.5 221.2,121.2 223.5,125.4 225.8,129.2 228.1,132.7 230.4,135.8 232.8,138.7 235.1,141.4 237.4,143.8 239.7,146.0 242.0,148.1 244.3,150.0 246.7,151.7 249.0,153.4 251.3,154.9 253.6,156.3 255.9,157.6 258.3,158.9 260.6,160.0 262.9,161.1 265.2,162.2 267.5,163.1 269.8,164.0 272.2,164.9 274.5,165.7 276.8,166.5 279.1,167.2 281.4,167.9 283.7,168.6 286.1,169.2 288.4,169.8 290.7,170.4 293.0,170.9 295.3,171.4 297.7,171.9 300.0,172.4 302.3,172.9 304.6,173.3 306.9,173.7 309.2,174.1 311.6,174.5 313.9,174.9 316.2,175.3 318.5,175.6 320.8,175.9 323.1,176.3 325.5,176.6 327.8,176.9 330.1,177.1\" class=\"ln\"/><polyline points=\"52.0,150.9 56.6,150.8 61.3,150.8 65.9,150.6 70.5,150.3 75.2,150.0 79.8,149.6 84.4,149.1 89.1,148.5 93.7,147.8 98.3,147.1 103.0,146.2 107.6,145.2 112.3,144.1 116.9,142.9 121.5,141.6 126.2,140.1 130.8,138.5 135.4,136.7 140.1,134.9 144.7,132.9 149.3,130.8 154.0,128.7 158.6,126.7 163.2,124.8 167.9,123.3 172.5,122.2 177.1,121.7 181.8,121.9 186.4,123.0 191.0,124.8 195.7,127.3 200.3,130.3 205.0,133.5 209.6,136.9 214.2,140.3 218.9,143.7 223.5,146.8 228.1,149.7 232.8,152.4 237.4,155.0 242.0,157.2 246.7,159.3 251.3,161.3 255.9,163.0 260.6,164.6 265.2,166.1 269.8,167.4 274.5,168.6 279.1,169.8 283.7,170.8 288.4,171.8 293.0,172.7 297.7,173.5 302.3,174.3 306.9,175.0 311.6,175.6 316.2,176.3 320.8,176.8 325.5,177.4 330.1,177.9\" class=\"ln\"/><text x=\"216.5\" y=\"49.2\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"191.0\" y=\"141.1\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">driving frequency / Hz</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">amplitude / cm</text></svg><br>Which row is correct?",
   "options": [
    "natural frequency about 3 Hz; X is less damped",
    "natural frequency about 3 Hz; X is more damped",
@@ -14916,7 +14916,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.1.4"
   ],
-  "q": "Four pendulums hang from the same horizontal string. X has a heavy bob. X is set swinging, and the light pendulums P, Q and R start to move.<br><svg class=\"fig dg\" viewBox=\"0 0 360 170\" style=\"max-width:360px\" role=\"img\" aria-label=\"Four pendulums hang from one horizontal string. X has a heavy bob and hangs down 90 units. P is 50 units long, Q is 90 units long, the same as X, and R is 110 units long.\"><desc>Four pendulums hang from one horizontal string. X has a heavy bob and hangs down 90 units. P is 50 units long, Q is 90 units long, the same as X, and R is 110 units long.</desc><defs><marker id=\"ah28\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"30.0\" x2=\"340.0\" y2=\"30.0\" class=\"sd\"/><line x1=\"60.0\" y1=\"30.0\" x2=\"60.0\" y2=\"120.0\" class=\"sd\"/><circle cx=\"60\" cy=\"120\" r=\"6\" class=\"bx\"/><text x=\"60.0\" y=\"142.0\" class=\"lb\" text-anchor=\"middle\">X</text><line x1=\"130.0\" y1=\"30.0\" x2=\"130.0\" y2=\"80.0\" class=\"sd\"/><circle cx=\"130\" cy=\"80\" r=\"6\" class=\"bx\"/><text x=\"130.0\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\">P</text><line x1=\"200.0\" y1=\"30.0\" x2=\"200.0\" y2=\"120.0\" class=\"sd\"/><circle cx=\"200\" cy=\"120\" r=\"6\" class=\"bx\"/><text x=\"200.0\" y=\"142.0\" class=\"lb\" text-anchor=\"middle\">Q</text><line x1=\"270.0\" y1=\"30.0\" x2=\"270.0\" y2=\"140.0\" class=\"sd\"/><circle cx=\"270\" cy=\"140\" r=\"6\" class=\"bx\"/><text x=\"270.0\" y=\"162.0\" class=\"lb\" text-anchor=\"middle\">R</text></svg><br>Which row is correct for the motion after some time?",
+  "q": "Four pendulums hang from the same horizontal string. X has a heavy bob. X is set swinging, and the light pendulums P, Q and R start to move.<br><svg class=\"fig dg\" viewBox=\"0 0 360 170\" style=\"max-width:360px\" role=\"img\" aria-label=\"Four pendulums hang from one horizontal string. X has a heavy bob and hangs down 90 units. P is 50 units long, Q is 90 units long, the same as X, and R is 110 units long.\"><desc>Four pendulums hang from one horizontal string. X has a heavy bob and hangs down 90 units. P is 50 units long, Q is 90 units long, the same as X, and R is 110 units long.</desc><defs><marker id=\"ah28\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"30.0\" x2=\"340.0\" y2=\"30.0\" class=\"sd\"/><line x1=\"60.0\" y1=\"30.0\" x2=\"60.0\" y2=\"120.0\" class=\"sd\"/><circle cx=\"60\" cy=\"120\" r=\"6\" class=\"bx\"/><text x=\"60.0\" y=\"142.0\" class=\"lb\" text-anchor=\"middle\">X</text><line x1=\"130.0\" y1=\"30.0\" x2=\"130.0\" y2=\"80.0\" class=\"sd\"/><circle cx=\"130\" cy=\"80\" r=\"6\" class=\"bx\"/><text x=\"130.0\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\">P</text><line x1=\"200.0\" y1=\"30.0\" x2=\"200.0\" y2=\"120.0\" class=\"sd\"/><circle cx=\"200\" cy=\"120\" r=\"6\" class=\"bx\"/><text x=\"200.0\" y=\"142.0\" class=\"lb\" text-anchor=\"middle\">Q</text><line x1=\"270.0\" y1=\"30.0\" x2=\"270.0\" y2=\"140.0\" class=\"sd\"/><circle cx=\"270\" cy=\"140\" r=\"6\" class=\"bx\"/><text x=\"270.0\" y=\"162.0\" class=\"lb\" text-anchor=\"middle\">R</text></svg><br>Which row is correct for P, Q and R after some time?",
   "options": [
    "largest amplitude Q; all swing at the same frequency",
    "largest amplitude Q; each swings at its own natural frequency",
@@ -15090,24 +15090,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.1.4"
   ],
-  "q": "A car's suspension is a spring with a damper. Why is the damping made close to critical?",
+  "q": "A car drives over regular bumps that push its suspension at the suspension's natural frequency. The dampers are worn, so the damping is less than it should be. How does the steady vibration of the car body compare with that of a car with good dampers?",
   "options": [
-   "The body oscillates at its natural frequency for as long as possible.",
-   "The body returns to equilibrium as slowly as possible.",
-   "The spring becomes stiffer, so its natural frequency is higher.",
-   "The body returns to equilibrium in the shortest time without oscillating."
+   "larger amplitude; same frequency",
+   "larger amplitude; higher frequency",
+   "smaller amplitude; same frequency",
+   "same amplitude; lower frequency"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "that would need very light damping",
-   "that is heavy (over-) damping",
-   "damping doesn't change the stiffness of the spring",
-   null
+   null,
+   "the frequency is set by the bumps, not by the damping",
+   "less damping gives a larger amplitude at resonance",
+   "a forced vibration has the driving frequency, and its amplitude depends on the damping"
   ],
-  "solution": "With critical damping a displaced system returns to equilibrium in the shortest possible time without overshooting.",
-  "kind": "recall",
+  "solution": "The vibration is forced, so it has the frequency of the bumps in both cars. At resonance, lighter damping means a larger amplitude.",
+  "kind": "concept",
   "diff": 2,
-  "ordered": false,
+  "ordered": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -15266,17 +15266,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A \\(0.15\\text{ kg}\\) copper block at \\(95\\text{ °C}\\) is put into \\(0.20\\text{ kg}\\) of water at \\(15\\text{ °C}\\) in an insulated container of negligible heat capacity. What is the final temperature?<br>specific heat capacity of copper = \\(390\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\)<br>specific heat capacity of water = \\(4200\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\)",
   "options": [
-   "\\(5.2\\text{ °C}\\)",
    "\\(20\\text{ °C}\\)",
    "\\(49\\text{ °C}\\)",
-   "\\(55\\text{ °C}\\)"
+   "\\(55\\text{ °C}\\)",
+   "\\(86\\text{ °C}\\)"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "gave the temperature rise of the water",
    null,
    "averaged the temperatures by mass and ignored the heat capacities",
-   "took the mean of the two temperatures"
+   "took the mean of the two temperatures",
+   "swapped the two specific heat capacities"
   ],
   "solution": "\\(0.15 \\times 390 \\times (95 - T) = 0.20 \\times 4200 \\times (T - 15)\\). \\(58.5(95 - T) = 840(T - 15)\\) gives \\(T = 20\\text{ °C}\\).",
   "kind": "calc",
@@ -15380,7 +15380,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.2.1"
   ],
-  "q": "Lead shot falls through \\(1.2\\text{ m}\\) inside a closed vertical tube, which is then turned over. This is repeated 50 times. The shot gains all the energy transferred. What is its temperature rise? (specific heat capacity of lead \\(130\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\))",
+  "q": "Lead shot falls through \\(1.2\\text{ m}\\) inside a closed vertical tube. The tube is turned over repeatedly, so that the shot falls \\(1.2\\text{ m}\\) a total of 50 times. The shot gains all the energy transferred. What is its temperature rise? (specific heat capacity of lead \\(130\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\))",
   "options": [
    "\\(0.091\\text{ K}\\)",
    "\\(0.46\\text{ K}\\)",
@@ -15411,17 +15411,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The specific heat capacity of a metal block is found by heating it electrically and using c = Pt/(mΔθ). The block isn't insulated. How does this affect the result?",
   "options": [
-   "The calculated value is too large, which is a systematic error.",
    "The calculated value is too small, which is a systematic error.",
    "The calculated value is too large, which is a random error.",
-   "The calculated value is sometimes too large and sometimes too small."
+   "The calculated value is sometimes too large and sometimes too small.",
+   "The calculated value is too large, which is a systematic error."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "energy lost to the surroundings makes Δθ too small, so Pt/(mΔθ) is too large",
    "the loss always acts in the same direction, so it isn't random",
-   "energy is always lost to the cooler surroundings, never gained"
+   "energy is always lost to the cooler surroundings, never gained",
+   null
   ],
   "solution": "Some energy goes to the surroundings, so the temperature rise is smaller than it should be. Dividing by a Δθ that is too small gives c too large every time.",
   "kind": "practical",
@@ -15438,12 +15438,12 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.2.1"
   ],
-  "q": "In a continuous-flow experiment a liquid passes a heater and its temperature rises by \\(12\\text{ K}\\). When the flow rate is \\(2.0 \\times 10^{-3}\\text{ kg}\\text{ s}^{-1}\\) the heater power is \\(130\\text{ W}\\). When the flow rate is \\(4.0 \\times 10^{-3}\\text{ kg}\\text{ s}^{-1}\\) the power needed for the same temperature rise is \\(230\\text{ W}\\). The rate of energy loss is the same both times. What is the specific heat capacity of the liquid?",
+  "q": "In a continuous-flow experiment a liquid passes a heater and its temperature rises by \\(12\\text{ K}\\). When the flow rate is \\(2.0 \\times 10^{-3}\\text{ kg}\\text{ s}^{-1}\\) the heater power is \\(86\\text{ W}\\). When the flow rate is \\(4.0 \\times 10^{-3}\\text{ kg}\\text{ s}^{-1}\\) the power needed for the same temperature rise is \\(152\\text{ W}\\). The rate of energy loss is the same both times. What is the specific heat capacity of the liquid?",
   "options": [
-   "\\(4200\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\)",
-   "\\(4800\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\)",
-   "\\(5000\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\)",
-   "\\(5400\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\)"
+   "\\(2800\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\)",
+   "\\(3200\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\)",
+   "\\(3300\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\)",
+   "\\(3600\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\)"
   ],
   "answer": 0,
   "why": [
@@ -15452,7 +15452,7 @@ window.PHYS_QUESTIONS = [
    "added the two sets of readings instead of subtracting, so the losses don't cancel",
    "ignored the energy losses and used the first set of readings"
   ],
-  "solution": "Subtracting the two energy equations removes the losses: \\(P_2 - P_1 = (m_2 - m_1)c\\Delta\\theta\\) with masses per second. \\(c = \\dfrac{230 - 130}{2.0 \\times 10^{-3} \\times 12} = 4.2 \\times 10^3\\text{ J kg}^{-1}\\text{ K}^{-1}\\).",
+  "solution": "Subtracting the two energy equations removes the losses: \\(P_2 - P_1 = (m_2 - m_1)c\\Delta\\theta\\) with masses per second. \\(c = \\dfrac{152 - 86}{2.0 \\times 10^{-3} \\times 12} = 2.75 \\times 10^3\\text{ J kg}^{-1}\\text{ K}^{-1}\\).",
   "kind": "practical",
   "diff": 3,
   "numeric": true,
@@ -15673,15 +15673,15 @@ window.PHYS_QUESTIONS = [
   "q": "A vacuum pump reduces the pressure in a chamber to \\(4.0 \\times 10^{-6}\\text{ Pa}\\) at \\(300\\text{ K}\\). How many gas molecules are left in each cubic metre?",
   "options": [
    "\\(1.6 \\times 10^{-9}\\)",
+   "\\(6.4 \\times 10^{14}\\)",
    "\\(9.7 \\times 10^{14}\\)",
-   "\\(8.0 \\times 10^{15}\\)",
    "\\(1.1 \\times 10^{16}\\)"
   ],
-  "answer": 1,
+  "answer": 2,
   "why": [
    "used R, which gives the number of moles",
+   "used 3/2 kT instead of kT",
    null,
-   "left out R after multiplying by the Avogadro constant",
    "used the temperature in °C"
   ],
   "solution": "\\(pV = NkT\\), so \\(\\dfrac{N}{V} = \\dfrac{p}{kT} = \\dfrac{4.0 \\times 10^{-6}}{1.38 \\times 10^{-23} \\times 300} = 9.7 \\times 10^{14}\\text{ per m}^3\\).",
@@ -15788,17 +15788,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "An ideal gas has pressure p, molar mass M and temperature T. What is its density?",
   "options": [
+   "\\(\\dfrac{pM}{RT}\\)",
    "\\(\\dfrac{RT}{pM}\\)",
    "\\(\\dfrac{pRT}{M}\\)",
-   "\\(\\dfrac{p}{MRT}\\)",
-   "\\(\\dfrac{pM}{RT}\\)"
+   "\\(\\dfrac{p}{MRT}\\)"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "turned the expression upside down",
    "RT belongs below: a hotter gas is less dense",
-   "a larger molar mass makes the gas denser, so M belongs on top",
-   null
+   "a larger molar mass makes the gas denser, so M belongs on top"
   ],
   "solution": "\\(n = m/M\\), so \\(pV = \\dfrac{m}{M}RT\\) and \\(\\rho = \\dfrac{m}{V} = \\dfrac{pM}{RT}\\).",
   "kind": "calc",
@@ -15904,17 +15904,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Smoke particles in air are seen through a microscope to move in a jerky, random way. What does this show?",
   "options": [
-   "Air contains fast-moving molecules that hit the smoke particles unevenly from all sides.",
    "Smoke particles attract and repel each other as they move past.",
    "Convection currents carry the smoke particles through the air.",
-   "Air molecules are about the same size as smoke particles."
+   "Air molecules are about the same size as smoke particles.",
+   "Fast-moving air molecules hit the smoke particles unevenly."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "the motion comes from collisions with air molecules",
    "convection would give a steady drift, not random jerks",
-   "the air molecules are far too small to be seen"
+   "the air molecules are far too small to be seen",
+   null
   ],
   "solution": "This is Brownian motion. Random, unequal bombardment by tiny, fast molecules gives evidence that they exist.",
   "kind": "recall",
@@ -15933,17 +15933,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which is not an assumption used to derive \\(pV = \\tfrac13Nm(c_{rms})^2\\)?",
   "options": [
+   "All the molecules move at the same speed.",
    "The collisions are perfectly elastic.",
-   "The time of a collision is negligible compared with the time between collisions.",
    "The volume of the molecules is negligible compared with the volume of the gas.",
-   "All the molecules move at the same speed."
+   "The time of a collision is negligible compared with the time between collisions."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "this is one of the assumptions",
    "this is one of the assumptions",
-   "this is one of the assumptions",
-   null
+   "this is one of the assumptions"
   ],
   "solution": "The molecules have a range of speeds, which is why the root mean square speed is used.",
   "kind": "recall",
@@ -15963,16 +15963,16 @@ window.PHYS_QUESTIONS = [
   "q": "What is the mean kinetic energy of a molecule of an ideal gas at \\(27\\text{ °C}\\)?",
   "options": [
    "\\(5.6 \\times 10^{-22}\\text{ J}\\)",
+   "\\(2.1 \\times 10^{-21}\\text{ J}\\)",
    "\\(4.1 \\times 10^{-21}\\text{ J}\\)",
-   "\\(6.2 \\times 10^{-21}\\text{ J}\\)",
-   "\\(3.7 \\times 10^{3}\\text{ J}\\)"
+   "\\(6.2 \\times 10^{-21}\\text{ J}\\)"
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "used the temperature in °C",
+   "used ½kT instead of 3/2 kT",
    "left out the factor of 3/2",
-   null,
-   "used R, which gives the energy of one mole"
+   null
   ],
   "solution": "\\(\\tfrac32kT = 1.5 \\times 1.38 \\times 10^{-23} \\times 300 = 6.2 \\times 10^{-21}\\text{ J}\\).",
   "kind": "calc",
@@ -16076,12 +16076,12 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.2.3"
   ],
-  "q": "A gas has a density of \\(1.3\\text{ kg}\\text{ m}^{-3}\\) at a pressure of \\(1.0 \\times 10^{5}\\text{ Pa}\\). What is the rms speed of its molecules?",
+  "q": "A gas has a density of \\(0.18\\text{ kg}\\text{ m}^{-3}\\) at a pressure of \\(1.0 \\times 10^{5}\\text{ Pa}\\). What is the rms speed of its molecules?",
   "options": [
-   "\\(1.6 \\times 10^{2}\\text{ m}\\text{ s}^{-1}\\)",
-   "\\(2.8 \\times 10^{2}\\text{ m}\\text{ s}^{-1}\\)",
-   "\\(4.8 \\times 10^{2}\\text{ m}\\text{ s}^{-1}\\)",
-   "\\(2.3 \\times 10^{5}\\text{ m}\\text{ s}^{-1}\\)"
+   "\\(4.3 \\times 10^{2}\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(7.5 \\times 10^{2}\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(1.3 \\times 10^{3}\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(1.7 \\times 10^{6}\\text{ m}\\text{ s}^{-1}\\)"
   ],
   "answer": 2,
   "why": [
@@ -16090,7 +16090,7 @@ window.PHYS_QUESTIONS = [
    null,
    "forgot to take the square root"
   ],
-  "solution": "\\(p = \\tfrac13\\rho(c_{rms})^2\\), so \\(c_{rms} = \\sqrt{\\dfrac{3 \\times 1.0 \\times 10^5}{1.3}} = 480\\text{ m s}^{-1}\\).",
+  "solution": "\\(p = \\tfrac13\\rho(c_{rms})^2\\), so \\(c_{rms} = \\sqrt{\\dfrac{3 \\times 1.0 \\times 10^5}{0.18}} = 1.3 \\times 10^3\\text{ m s}^{-1}\\).",
   "kind": "calc",
   "diff": 2,
   "numeric": true,
@@ -16136,17 +16136,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A molecule of mass m moves at right angles to a wall with speed u and rebounds elastically. The opposite walls of the box are a distance l apart. What is the average force that this molecule exerts on the wall?",
   "options": [
-   "\\(\\dfrac{mu^2}{l}\\)",
    "\\(\\dfrac{mu^2}{2l}\\)",
+   "\\(\\dfrac{mu^2}{3l}\\)",
    "\\(\\dfrac{2mu^2}{l}\\)",
-   "\\(\\dfrac{mu^2}{3l}\\)"
+   "\\(\\dfrac{mu^2}{l}\\)"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "used a momentum change of mu instead of 2mu",
+   "included the ⅓ that comes from averaging over three directions",
    "used a time l/u between hits instead of 2l/u",
-   "included the ⅓ that comes from averaging over three directions"
+   null
   ],
   "solution": "The momentum change per hit is \\(2mu\\), and the time between hits on the same wall is \\(2l/u\\). Force \\(= \\dfrac{2mu}{2l/u} = \\dfrac{mu^2}{l}\\).",
   "kind": "calc",
@@ -16165,17 +16165,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A fixed mass of gas is heated at constant volume. Which statement explains the increase in pressure?",
   "options": [
+   "The molecules hit the walls more often, and with a greater change of momentum each time.",
    "The molecules hit the walls more often, but with the same change of momentum each time.",
    "The molecules hit each other more often, and this pushes them outwards.",
-   "The molecules expand, so there is less space between them.",
-   "The molecules hit the walls more often, and with a greater change of momentum each time."
+   "The molecules expand, so there is less space between them."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "faster molecules have more momentum, so each hit changes it more",
    "pressure comes from collisions with the walls",
-   "molecules don't get bigger when a gas is heated",
-   null
+   "molecules don't get bigger when a gas is heated"
   ],
   "solution": "Higher temperature means faster molecules. They reach the walls more often, and each collision changes the momentum by more, so the force on the walls increases.",
   "kind": "concept",
@@ -16192,7 +16192,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.6.2.3"
   ],
-  "q": "What is the total internal energy of \\(2.5\\text{ mol}\\) of an ideal gas with single-atom molecules at \\(350\\text{ K}\\)?",
+  "q": "What is the total internal energy of \\(2.5\\text{ mol}\\) of a monatomic ideal gas at \\(350\\text{ K}\\)?",
   "options": [
    "\\(2.4 \\times 10^{3}\\text{ J}\\)",
    "\\(4.4 \\times 10^{3}\\text{ J}\\)",
@@ -16252,17 +16252,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "How do the gas laws differ from the kinetic theory of gases?",
   "options": [
-   "The gas laws come from experiments; the kinetic theory is a model derived from assumptions.",
-   "The gas laws apply to ideal gases; the kinetic theory applies only to real gases.",
    "The gas laws are derived from the kinetic theory; the kinetic theory comes from experiments.",
-   "The gas laws describe molecules; the kinetic theory describes pressure, volume and temperature only."
+   "The gas laws apply to ideal gases; the kinetic theory applies only to real gases.",
+   "The gas laws describe molecules; the kinetic theory describes pressure, volume and temperature only.",
+   "The gas laws come from experiments; the kinetic theory is a model derived from assumptions."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "the kinetic theory model describes an ideal gas",
    "this is the wrong way round",
-   "it is the kinetic theory that describes molecules"
+   "the kinetic theory model describes an ideal gas",
+   "it is the kinetic theory that describes molecules",
+   null
   ],
   "solution": "Boyle's and Charles's laws are empirical: they summarise measurements. The kinetic theory explains them using a model of moving molecules.",
   "kind": "recall",
@@ -16294,6 +16294,296 @@ window.PHYS_QUESTIONS = [
    "ignored the change of volume"
   ],
   "solution": "\\(pV\\) goes from \\(3000\\) to \\(4500\\text{ J}\\), so the mean square speed is 1.5 times larger. The rms speed changes by \\(\\sqrt{1.5} = 1.22\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Molecular kinetic theory model"
+ },
+ {
+  "id": "P36-114",
+  "spec": [
+   "3.6.1.1"
+  ],
+  "q": "A \\(0.30\\text{ kg}\\) ball on a light string is released from rest with the string horizontal. It swings down in a vertical circle. What is the tension in the string at the lowest point?",
+  "options": [
+   "\\(2.9\\text{ N}\\)",
+   "\\(5.9\\text{ N}\\)",
+   "\\(8.8\\text{ N}\\)",
+   "\\(15\\text{ N}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "used only the weight, as if the ball were at rest",
+   "gave the resultant (centripetal) force, mv²/r, and left out the weight",
+   null,
+   "used a fall of twice the length of the string"
+  ],
+  "solution": "The ball falls a height \\(r\\): \\(\\tfrac12mv^2 = mgr\\), so \\(\\dfrac{mv^2}{r} = 2mg\\). \\(T - mg = 2mg\\), so \\(T = 3mg = 3 \\times 0.30 \\times 9.81 = 8.8\\text{ N}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Circular motion"
+ },
+ {
+  "id": "P36-115",
+  "spec": [
+   "3.6.1.1"
+  ],
+  "q": "A coin on a horizontal turntable slips if it is more than \\(160\\text{ mm}\\) from the axis when the turntable rotates at a certain rate. The rate of rotation is doubled. What is now the greatest distance from the axis at which the coin doesn't slip?",
+  "options": [
+   "\\(40\\text{ mm}\\)",
+   "\\(80\\text{ mm}\\)",
+   "\\(320\\text{ mm}\\)",
+   "\\(640\\text{ mm}\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "took F ∝ ωr instead of ω²r",
+   "multiplied by 2",
+   "multiplied by 4 instead of dividing"
+  ],
+  "solution": "The greatest friction force is fixed, so \\(m\\omega^2r\\) is the same at the limit. Doubling \\(\\omega\\) makes \\(r\\) four times smaller: \\(40\\text{ mm}\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Circular motion"
+ },
+ {
+  "id": "P36-315",
+  "spec": [
+   "3.6.1.3"
+  ],
+  "q": "A mass on a spring moves with simple harmonic motion of amplitude A. At what displacement is its kinetic energy three times its potential energy?",
+  "options": [
+   "\\(\\dfrac A4\\)",
+   "\\(\\dfrac A2\\)",
+   "\\(\\dfrac{A}{\\sqrt3}\\)",
+   "\\(\\dfrac{\\sqrt3A}{2}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "took the potential energy as proportional to x: a quarter of the energy is at A/2",
+   null,
+   "set the potential energy equal to a third of the total instead of a quarter",
+   "this is where the potential energy is three times the kinetic energy"
+  ],
+  "solution": "The potential energy is a quarter of the total: \\(\\tfrac12kx^2 = \\tfrac14 \\times \\tfrac12kA^2\\), so \\(x = \\tfrac12A\\).",
+  "kind": "calc",
+  "diff": 3,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Simple harmonic systems"
+ },
+ {
+  "id": "P36-316",
+  "spec": [
+   "3.6.1.3"
+  ],
+  "q": "A mass on a spring oscillates with a period of \\(0.80\\text{ s}\\). When \\(0.20\\text{ kg}\\) is added to it, the period becomes \\(1.0\\text{ s}\\). What was the original mass?",
+  "options": [
+   "\\(0.11\\text{ kg}\\)",
+   "\\(0.36\\text{ kg}\\)",
+   "\\(0.56\\text{ kg}\\)",
+   "\\(0.80\\text{ kg}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "multiplied by 0.5625 instead of dividing",
+   null,
+   "gave the total mass after the addition",
+   "took the period as proportional to the mass"
+  ],
+  "solution": "\\(T^2 \\propto m\\), so \\(\\dfrac{m + 0.20}{m} = \\left(\\dfrac{1.0}{0.80}\\right)^2 = 1.5625\\). \\(m = \\dfrac{0.20}{0.5625} = 0.36\\text{ kg}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Simple harmonic systems"
+ },
+ {
+  "id": "P36-413",
+  "spec": [
+   "3.6.1.4"
+  ],
+  "q": "The body of an empty car has a mass of \\(1200\\text{ kg}\\). It sinks by \\(40\\text{ mm}\\) when a load of \\(300\\text{ kg}\\) is added. The loaded car drives over bumps that are \\(8.0\\text{ m}\\) apart. At what speed do the bumps make its body resonate?",
+  "options": [
+   "\\(8.9\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(10\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(20\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(56\\text{ m}\\text{ s}^{-1}\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "used the mass of the empty car",
+   "used the mass of the load alone",
+   "used ω as the frequency"
+  ],
+  "solution": "\\(k = \\dfrac{300 \\times 9.81}{0.040} = 7.4 \\times 10^4\\text{ N m}^{-1}\\). \\(f = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{1500}} = 1.1\\text{ Hz}\\). The car must cover \\(8.0\\text{ m}\\) in each period: \\(v = 8.0 \\times 1.11 = 8.9\\text{ m s}^{-1}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Forced vibrations and resonance"
+ },
+ {
+  "id": "P36-414",
+  "spec": [
+   "3.6.1.4"
+  ],
+  "q": "A lightly damped mass–spring system is driven at a frequency that rises slowly from far below its natural frequency to far above it. How does the phase difference between the displacement of the driver and that of the mass change?",
+  "options": [
+   "from about zero to about π, passing π/2 at resonance",
+   "from about zero to about π/2, reaching it at resonance",
+   "from about π to about zero, passing π/2 at resonance",
+   "it stays at π/2 at all frequencies"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "the phase lag goes on growing above resonance",
+   "at low frequency the mass follows the driver, so they are in phase",
+   "this is the value at resonance only"
+  ],
+  "solution": "Well below resonance the mass follows the driver, almost in phase. At resonance it lags by π/2, and well above resonance it is almost in antiphase.",
+  "kind": "concept",
+  "diff": 3,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Forced vibrations and resonance"
+ },
+ {
+  "id": "P36-615",
+  "spec": [
+   "3.6.2.2"
+  ],
+  "q": "A flask open to the air is heated from \\(27\\text{ °C}\\) to \\(127\\text{ °C}\\). What fraction of the air in the flask escapes?",
+  "options": [
+   "\\(0.25\\)",
+   "\\(0.33\\)",
+   "\\(0.75\\)",
+   "\\(0.79\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "divided the change in temperature by the initial instead of the final kelvin temperature",
+   "gave the fraction that stays in the flask",
+   "used temperatures in °C"
+  ],
+  "solution": "\\(p\\) and \\(V\\) are constant, so \\(n \\propto \\dfrac1T\\). The fraction left is \\(\\dfrac{300}{400} = 0.75\\), so \\(0.25\\) escapes.",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Ideal gases"
+ },
+ {
+  "id": "P36-616",
+  "spec": [
+   "3.6.2.2"
+  ],
+  "q": "An ideal gas at \\(300\\text{ K}\\) has a volume of \\(0.010\\text{ m}^{3}\\). It is heated at a constant pressure of \\(1.0 \\times 10^{5}\\text{ Pa}\\) and does \\(400\\text{ J}\\) of work as it expands. What is its final temperature?",
+  "options": [
+   "\\(120\\text{ K}\\)",
+   "\\(210\\text{ K}\\)",
+   "\\(420\\text{ K}\\)",
+   "\\(500\\text{ K}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "gave the rise in temperature",
+   "divided by the ratio of the volumes",
+   null,
+   "subtracted the increase in volume from 0.010 m³"
+  ],
+  "solution": "\\(\\Delta V = \\dfrac{W}{p} = \\dfrac{400}{1.0 \\times 10^5} = 0.0040\\text{ m}^3\\), so the volume becomes \\(0.014\\text{ m}^3\\). \\(T = 300 \\times \\dfrac{0.014}{0.010} = 420\\text{ K}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Ideal gases"
+ },
+ {
+  "id": "P36-715",
+  "spec": [
+   "3.6.2.3"
+  ],
+  "q": "The molar mass of helium is \\(0.0040\\text{ kg}\\text{ mol}^{-1}\\) and that of neon is \\(0.020\\text{ kg}\\text{ mol}^{-1}\\). At what temperature do neon atoms have the same rms speed as helium atoms at \\(300\\text{ K}\\)?",
+  "options": [
+   "\\(60\\text{ K}\\)",
+   "\\(300\\text{ K}\\)",
+   "\\(670\\text{ K}\\)",
+   "\\(1500\\text{ K}\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "divided by the ratio of the masses",
+   "assumed equal temperatures give equal speeds; they give equal mean kinetic energies",
+   "used the square root of the ratio of the masses",
+   null
+  ],
+  "solution": "\\(c_{rms}^2 = \\dfrac{3RT}{M}\\), so \\(\\dfrac TM\\) must be the same. \\(T = 300 \\times \\dfrac{0.020}{0.0040} = 1500\\text{ K}\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Molecular kinetic theory model"
+ },
+ {
+  "id": "P36-716",
+  "spec": [
+   "3.6.2.3"
+  ],
+  "q": "A sealed rigid container holds \\(1.2\\text{ mol}\\) of a monatomic ideal gas. The gas is given \\(500\\text{ J}\\) of energy by heating. By how much does its temperature rise?",
+  "options": [
+   "\\(33\\text{ K}\\)",
+   "\\(40\\text{ K}\\)",
+   "\\(50\\text{ K}\\)",
+   "\\(100\\text{ K}\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "used one mole",
+   "used nRT for the internal energy, leaving out the 3/2",
+   "used ½nRT for the internal energy"
+  ],
+  "solution": "No work is done, so all the energy increases the internal energy: \\(\\tfrac32nR\\Delta T = 500\\). \\(\\Delta T = \\dfrac{500}{1.5 \\times 1.2 \\times 8.31} = 33\\text{ K}\\).",
   "kind": "calc",
   "diff": 3,
   "numeric": true,
@@ -16685,7 +16975,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.2.1"
   ],
-  "q": "The mass of the Earth is 81 times the mass of the Moon. Their centres are \\(3.84 \\times 10^{8}\\text{ m}\\) apart. At what distance from the centre of the Earth is the resultant gravitational force on a spacecraft zero?",
+  "q": "The mass of the Earth is 81 times the mass of the Moon. Their centres are \\(3.84 \\times 10^{8}\\text{ m}\\) apart. At what distance from the centre of the Earth is the resultant gravitational force on a spacecraft, due to the Earth and the Moon, zero?",
   "options": [
    "\\(3.84 \\times 10^{7}\\text{ m}\\)",
    "\\(1.92 \\times 10^{8}\\text{ m}\\)",
@@ -16803,14 +17093,14 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which is an estimate of the gravitational force between two students sitting next to each other?",
   "options": [
-   "\\(10^{-11}\\text{ N}\\)",
+   "\\(10^{-10}\\text{ N}\\)",
    "\\(10^{-7}\\text{ N}\\)",
    "\\(10^{-3}\\text{ N}\\)",
    "\\(10^{3}\\text{ N}\\)"
   ],
   "answer": 1,
   "why": [
-   "used masses of about 1 kg",
+   "used masses of 1 kg, or left the masses out",
    null,
    "used 10⁻⁷ for G",
    "gave the weight of a student"
@@ -17091,21 +17381,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.2.2"
   ],
-  "q": "Two spheres of mass 4M and M have their centres a distance d apart.<br><svg class=\"fig dg\" viewBox=\"0 0 330 90\" style=\"max-width:330px\" role=\"img\" aria-label=\"Two spheres of mass 4M (left) and M (right) with their centres a distance d apart.\"><desc>Two spheres of mass 4M (left) and M (right) with their centres a distance d apart.</desc><defs><marker id=\"ah30\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><circle cx=\"40\" cy=\"45\" r=\"16\" class=\"bx\"/><circle cx=\"290\" cy=\"45\" r=\"10\" class=\"bx\"/><text x=\"40.0\" y=\"50.0\" class=\"lb\" text-anchor=\"middle\">4M</text><text x=\"290.0\" y=\"50.0\" class=\"lbs\" text-anchor=\"middle\">M</text><line x1=\"56.0\" y1=\"45.0\" x2=\"280.0\" y2=\"45.0\" class=\"dm dash\"/><line x1=\"40.0\" y1=\"78.0\" x2=\"290.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"40.0\" y1=\"73.0\" x2=\"40.0\" y2=\"83.0\" class=\"dm\"/><line x1=\"290.0\" y1=\"73.0\" x2=\"290.0\" y2=\"83.0\" class=\"dm\"/><rect x=\"157.4\" y=\"70.0\" width=\"15.2\" height=\"15\" class=\"lbg\"/><text x=\"165.0\" y=\"82.0\" class=\"lb\" text-anchor=\"middle\">d</text></svg><br>At what distance from the centre of the 4M sphere is the resultant gravitational field strength zero?",
+  "q": "Two spheres of mass 4M and M have their centres a distance d apart.<br><svg class=\"fig dg\" viewBox=\"0 0 330 90\" style=\"max-width:330px\" role=\"img\" aria-label=\"Two spheres of mass 4M (left) and M (right) with their centres a distance d apart.\"><desc>Two spheres of mass 4M (left) and M (right) with their centres a distance d apart.</desc><defs><marker id=\"ah30\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><circle cx=\"40\" cy=\"45\" r=\"16\" class=\"bx\"/><circle cx=\"290\" cy=\"45\" r=\"10\" class=\"bx\"/><text x=\"40.0\" y=\"50.0\" class=\"lb\" text-anchor=\"middle\">4M</text><text x=\"290.0\" y=\"50.0\" class=\"lbs\" text-anchor=\"middle\">M</text><line x1=\"56.0\" y1=\"45.0\" x2=\"280.0\" y2=\"45.0\" class=\"dm dash\"/><line x1=\"40.0\" y1=\"78.0\" x2=\"290.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"40.0\" y1=\"73.0\" x2=\"40.0\" y2=\"83.0\" class=\"dm\"/><line x1=\"290.0\" y1=\"73.0\" x2=\"290.0\" y2=\"83.0\" class=\"dm\"/><rect x=\"157.4\" y=\"70.0\" width=\"15.2\" height=\"15\" class=\"lbg\"/><text x=\"165.0\" y=\"82.0\" class=\"lb\" text-anchor=\"middle\">d</text></svg><br>What is the magnitude of the resultant gravitational field strength at the midpoint of the line joining their centres?",
   "options": [
-   "\\(\\dfrac{d}{3}\\)",
-   "\\(\\dfrac{d}{2}\\)",
-   "\\(\\dfrac{2d}{3}\\)",
-   "\\(\\dfrac{4d}{5}\\)"
+   "\\(\\dfrac{3GM}{d^2}\\)",
+   "\\(\\dfrac{6GM}{d^2}\\)",
+   "\\(\\dfrac{12GM}{d^2}\\)",
+   "\\(\\dfrac{20GM}{d^2}\\)"
   ],
   "answer": 2,
   "why": [
-   "gave the distance from the smaller mass",
-   "chose the midpoint, but the larger mass has the stronger field there",
+   "used d instead of d/2",
+   "didn't square the ½ in d/2",
    null,
-   "used the ratio of the masses without the square root"
+   "added the two fields, but they act in opposite directions"
   ],
-  "solution": "\\(\\dfrac{4M}{x^2} = \\dfrac{M}{(d - x)^2}\\) gives \\(x = 2(d - x)\\), so \\(x = \\tfrac23d\\).",
+  "solution": "Each centre is \\(d/2\\) away. The fields act in opposite directions: \\(\\dfrac{4GM}{(d/2)^2} - \\dfrac{GM}{(d/2)^2} = \\dfrac{12GM}{d^2}\\).",
   "kind": "calc",
   "diff": 2,
   "ordered": true,
@@ -17180,17 +17470,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the definition of gravitational potential at a point?",
   "options": [
-   "the work done per unit mass in bringing a small mass from infinity to the point",
-   "the work done in bringing any mass from infinity to the point",
    "the force per unit mass on a small mass placed at the point",
-   "the work done per unit mass in bringing a small mass from the Earth's surface to the point"
+   "the work done in bringing any mass from infinity to the point",
+   "the work done per unit mass in bringing a small mass from the Earth's surface to the point",
+   "the work done per unit mass in bringing a small mass from infinity to the point"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "potential is work done per unit mass",
    "this defines gravitational field strength",
-   "the zero of potential is at infinity"
+   "potential is work done per unit mass",
+   "the zero of potential is at infinity",
+   null
   ],
   "solution": "Potential is zero at infinity, and it is the work done per unit mass, with unit J kg⁻¹.",
   "kind": "recall",
@@ -17325,17 +17615,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The graph shows how the gravitational potential V varies with distance r from the centre of a planet.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"V / MJ kg⁻¹ against r / 10⁶ m\"><desc>Graph of V / MJ kg⁻¹ (y) against r / 10⁶ m (x), straight lines joining: (6.4, -60) → (7.04, -54.55) → (7.68, -50) → (8.32, -46.15) → (8.96, -42.86) → (9.6, -40) → (10.24, -37.5) → (10.88, -35.29) → (11.52, -33.33) → (12.16, -31.58) → (12.8, -30) → (13.44, -28.57) → (14.08, -27.27) → (14.72, -26.09) → (15.36, -25) → (16, -24) → (16.64, -23.08) → (17.28, -22.22) → (17.92, -21.43) → (18.56, -20.69) → (19.2, -20) → (19.84, -19.35) → (20.48, -18.75) → (21.12, -18.18) → (21.76, -17.65) → (22.4, -17.14) → (23.04, -16.67) → (23.68, -16.22) → (24.32, -15.79) → (24.96, -15.38) → (25.6, -15) → (26.24, -14.63) → (26.88, -14.29) → (27.52, -13.95) → (28.16, -13.64) → (28.8, -13.33) → (29.44, -13.04) → (30.08, -12.77) → (30.72, -12.5) → (31.36, -12.24) → (32, -12)</desc><line x1=\"52\" y1=\"26.6\" x2=\"344\" y2=\"26.6\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"108.6\" y1=\"190\" x2=\"108.6\" y2=\"194\" class=\"ax\"/><text x=\"108.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6.4</text><line x1=\"108.6\" y1=\"14\" x2=\"108.6\" y2=\"190\" class=\"gr\"/><line x1=\"165.3\" y1=\"190\" x2=\"165.3\" y2=\"194\" class=\"ax\"/><text x=\"165.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">12.8</text><line x1=\"165.3\" y1=\"14\" x2=\"165.3\" y2=\"190\" class=\"gr\"/><line x1=\"221.9\" y1=\"190\" x2=\"221.9\" y2=\"194\" class=\"ax\"/><text x=\"221.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">19.2</text><line x1=\"221.9\" y1=\"14\" x2=\"221.9\" y2=\"190\" class=\"gr\"/><line x1=\"278.5\" y1=\"190\" x2=\"278.5\" y2=\"194\" class=\"ax\"/><text x=\"278.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">25.6</text><line x1=\"278.5\" y1=\"14\" x2=\"278.5\" y2=\"190\" class=\"gr\"/><line x1=\"335.2\" y1=\"190\" x2=\"335.2\" y2=\"194\" class=\"ax\"/><text x=\"335.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">32</text><line x1=\"335.2\" y1=\"14\" x2=\"335.2\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"177.4\" x2=\"52\" y2=\"177.4\" class=\"ax\"/><text x=\"45\" y=\"181.4\" class=\"tk\" text-anchor=\"end\">-60</text><line x1=\"52\" y1=\"177.4\" x2=\"344\" y2=\"177.4\" class=\"gr\"/><line x1=\"48\" y1=\"152.3\" x2=\"52\" y2=\"152.3\" class=\"ax\"/><text x=\"45\" y=\"156.3\" class=\"tk\" text-anchor=\"end\">-50</text><line x1=\"52\" y1=\"152.3\" x2=\"344\" y2=\"152.3\" class=\"gr\"/><line x1=\"48\" y1=\"127.1\" x2=\"52\" y2=\"127.1\" class=\"ax\"/><text x=\"45\" y=\"131.1\" class=\"tk\" text-anchor=\"end\">-40</text><line x1=\"52\" y1=\"127.1\" x2=\"344\" y2=\"127.1\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">-30</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"76.9\" x2=\"52\" y2=\"76.9\" class=\"ax\"/><text x=\"45\" y=\"80.9\" class=\"tk\" text-anchor=\"end\">-20</text><line x1=\"52\" y1=\"76.9\" x2=\"344\" y2=\"76.9\" class=\"gr\"/><line x1=\"48\" y1=\"51.7\" x2=\"52\" y2=\"51.7\" class=\"ax\"/><text x=\"45\" y=\"55.7\" class=\"tk\" text-anchor=\"end\">-10</text><line x1=\"52\" y1=\"51.7\" x2=\"344\" y2=\"51.7\" class=\"gr\"/><line x1=\"48\" y1=\"26.6\" x2=\"52\" y2=\"26.6\" class=\"ax\"/><text x=\"45\" y=\"30.6\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"26.6\" x2=\"344\" y2=\"26.6\" class=\"gr\"/><polyline points=\"108.6,177.4 114.3,163.7 120.0,152.3 125.6,142.6 131.3,134.3 136.9,127.1 142.6,120.9 148.3,115.3 153.9,110.4 159.6,106.0 165.3,102.0 170.9,98.4 176.6,95.1 182.2,92.2 187.9,89.4 193.6,86.9 199.2,84.6 204.9,82.4 210.6,80.5 216.2,78.6 221.9,76.9 227.6,75.2 233.2,73.7 238.9,72.3 244.5,70.9 250.2,69.7 255.9,68.5 261.5,67.4 267.2,66.3 272.9,65.2 278.5,64.3 284.2,63.4 289.8,62.5 295.5,61.6 301.2,60.9 306.8,60.1 312.5,59.4 318.2,58.7 323.8,58.0 329.5,57.3 335.2,56.7\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">r / 10⁶ m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">V / MJ kg⁻¹</text></svg><br>How can the gravitational field strength at a particular distance be found from the graph?",
   "options": [
-   "from the gradient of the curve at that distance",
    "from the area between the curve and the r axis",
+   "from the value of V where the curve meets the axis",
    "from the value of V divided by r²",
-   "from the value of V where the curve meets the axis"
+   "from the gradient of the curve at that distance"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "area is used on a graph of g against r, to find ΔV",
+   "the curve approaches the axis but doesn't meet it",
    "g = GM/r², so its size is V/r, not V/r²",
-   "the curve approaches the axis but doesn't meet it"
+   null
   ],
   "solution": "\\(g = -\\dfrac{\\Delta V}{\\Delta r}\\), so the magnitude of \\(g\\) is the gradient of the V–r graph.",
   "kind": "graph",
@@ -17384,15 +17674,15 @@ window.PHYS_QUESTIONS = [
   "q": "A 5.0 kg mass moves 200 m along an equipotential surface where the gravitational potential is −40 MJ kg⁻¹. How much work is done against the gravitational field?",
   "options": [
    "zero",
-   "\\(8.0\\text{ kJ}\\)",
    "\\(9.8\\text{ kJ}\\)",
+   "\\(40\\text{ MJ}\\)",
    "\\(200\\text{ MJ}\\)"
   ],
   "answer": 0,
   "why": [
    null,
-   "divided the potential by the mass and scaled the units",
    "used mgh as if the mass were lifted 200 m",
+   "used the potential itself and left out the mass",
    "multiplied the mass by the potential instead of the change in potential"
   ],
   "solution": "The potential doesn't change along an equipotential surface, so ΔW = mΔV = 0.",
@@ -17410,7 +17700,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.2.3"
   ],
-  "q": "The diagram shows equipotentials around a planet, labelled in MJ kg⁻¹.<br><svg class=\"fig dg\" viewBox=\"0 0 300 236\" style=\"max-width:300px\" role=\"img\" aria-label=\"A planet M surrounded by three circular equipotentials labelled, from the inside out, −60, −40 and −20 (in MJ per kg). The gap between −60 and −40 is smaller than the gap between −40 and −20.\"><desc>A planet M surrounded by three circular equipotentials labelled, from the inside out, −60, −40 and −20 (in MJ per kg). The gap between −60 and −40 is smaller than the gap between −40 and −20.</desc><defs><marker id=\"ah31\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><circle cx=\"150\" cy=\"120\" r=\"14\" class=\"bx\"/><circle cx=\"150\" cy=\"120\" r=\"35\" class=\"sd dash\" fill=\"none\"/><circle cx=\"150\" cy=\"120\" r=\"55\" class=\"sd dash\" fill=\"none\"/><circle cx=\"150\" cy=\"120\" r=\"100\" class=\"sd dash\" fill=\"none\"/><text x=\"150.0\" y=\"125.0\" class=\"lb\" text-anchor=\"middle\">M</text><text x=\"150.0\" y=\"82.0\" class=\"lbs\" text-anchor=\"middle\">−60</text><text x=\"150.0\" y=\"62.0\" class=\"lbs\" text-anchor=\"middle\">−40</text><text x=\"150.0\" y=\"17.0\" class=\"lbs\" text-anchor=\"middle\">−20</text></svg><br>Why are the equipotentials further apart at greater distances from the planet?",
+  "q": "The diagram shows equipotentials around a planet, labelled in MJ kg⁻¹.<br><svg class=\"fig dg\" viewBox=\"0 0 300 236\" style=\"max-width:300px\" role=\"img\" aria-label=\"A planet M surrounded by three circular equipotentials labelled, from the inside out, −60, −40 and −20 (in MJ per kg). The gap between −60 and −40 is smaller than the gap between −40 and −20.\"><desc>A planet M surrounded by three circular equipotentials labelled, from the inside out, −60, −40 and −20 (in MJ per kg). The gap between −60 and −40 is smaller than the gap between −40 and −20.</desc><defs><marker id=\"ah31\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><circle cx=\"150\" cy=\"120\" r=\"14\" class=\"bx\"/><circle cx=\"150\" cy=\"120\" r=\"33\" class=\"sd dash\" fill=\"none\"/><circle cx=\"150\" cy=\"120\" r=\"50\" class=\"sd dash\" fill=\"none\"/><circle cx=\"150\" cy=\"120\" r=\"100\" class=\"sd dash\" fill=\"none\"/><text x=\"150.0\" y=\"125.0\" class=\"lb\" text-anchor=\"middle\">M</text><text x=\"150.0\" y=\"84.0\" class=\"lbs\" text-anchor=\"middle\">−60</text><text x=\"150.0\" y=\"67.0\" class=\"lbs\" text-anchor=\"middle\">−40</text><text x=\"150.0\" y=\"17.0\" class=\"lbs\" text-anchor=\"middle\">−20</text></svg><br>Why are the equipotentials further apart at greater distances from the planet?",
   "options": [
    "The potential is smaller, so less work is done in moving between them.",
    "The field strength is larger, so a mass moves further for the same energy.",
@@ -17508,7 +17798,7 @@ window.PHYS_QUESTIONS = [
   "why": [
    "multiplied instead of dividing",
    "divided by an extra factor of R",
-   "introduced a factor of 2 that isn't there",
+   "used the diameter of the planet instead of its radius",
    null
   ],
   "solution": "\\(|V| = \\dfrac{GM}{R}\\) and \\(g = \\dfrac{GM}{R^2}\\), so \\(g = \\dfrac{|V|}{R}\\).",
@@ -17528,17 +17818,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which statement is correct for a satellite in a geostationary orbit?",
   "options": [
-   "It orbits above the equator, in the direction of the Earth's rotation, with a period of 24 hours.",
-   "It orbits above the equator, against the Earth's rotation, with a period of 24 hours.",
    "It orbits above the poles, with a period of 24 hours.",
-   "It is at rest because no resultant force acts on it."
+   "It orbits above the equator, against the Earth's rotation, with a period of 24 hours.",
+   "It is at rest because no resultant force acts on it.",
+   "It orbits above the equator, in the direction of the Earth's rotation, with a period of 24 hours."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "it must turn the same way as the Earth to stay above one point",
    "it must stay above a fixed point, so it orbits in the plane of the equator",
-   "it only looks at rest from the ground: gravity provides its centripetal force"
+   "it must turn the same way as the Earth to stay above one point",
+   "it only looks at rest from the ground: gravity provides its centripetal force",
+   null
   ],
   "solution": "To stay above one point on the Earth, it needs a period of one day, in the plane of the equator, moving in the same direction as the Earth turns.",
   "kind": "recall",
@@ -17557,17 +17847,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The period of a satellite in a circular orbit of radius r is T. Which graph is a straight line through the origin?",
   "options": [
+   "\\(T^2\\) against \\(r^3\\)",
    "\\(T\\) against \\(r\\)",
-   "\\(T^2\\) against \\(r^{-3}\\)",
    "\\(T^3\\) against \\(r^2\\)",
-   "\\(T^2\\) against \\(r^3\\)"
+   "\\(T^2\\) against \\(r^{-3}\\)"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "T isn't proportional to r",
-   "the period increases with radius",
    "swapped the powers",
-   null
+   "the period increases with radius"
   ],
   "solution": "\\(\\dfrac{GMm}{r^2} = m\\left(\\dfrac{2\\pi}{T}\\right)^2r\\) gives \\(T^2 = \\dfrac{4\\pi^2}{GM}r^3\\).",
   "kind": "recall",
@@ -17729,23 +18019,23 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.2.4"
   ],
-  "q": "A rocket is launched from the surface of a planet with half of the escape velocity. Its fuel is used up at once and there is no atmosphere. What fraction of the energy needed to escape does it have?",
+  "q": "A projectile is launched vertically from the surface of a planet of radius R at half of the escape velocity. There is no atmosphere. What is its greatest distance from the centre of the planet?",
   "options": [
-   "\\(\\dfrac{1}{16}\\)",
-   "\\(\\dfrac14\\)",
-   "\\(\\dfrac12\\)",
-   "\\(\\dfrac{1}{\\sqrt2}\\)"
+   "\\(\\dfrac{5R}{4}\\)",
+   "\\(\\dfrac{4R}{3}\\)",
+   "\\(2R\\)",
+   "\\(4R\\)"
   ],
   "answer": 1,
   "why": [
-   "squared twice",
+   "added a height of R/4, taking the height as proportional to the energy",
    null,
-   "took energy as proportional to speed",
-   "took the square root instead of squaring"
+   "used half of the escape energy; at half the speed it has a quarter",
+   "left the projectile with a quarter of the energy still needed, instead of three quarters"
   ],
-  "solution": "Kinetic energy \\(\\propto v^2\\), so half the speed gives \\(\\tfrac14\\) of the energy.",
+  "solution": "At half the escape velocity the kinetic energy is a quarter of \\(\\dfrac{GMm}{R}\\). At the highest point \\(-\\dfrac{GMm}{r} = -\\dfrac{GMm}{R} + \\dfrac{GMm}{4R} = -\\dfrac{3GMm}{4R}\\), so \\(r = \\tfrac43R\\).",
   "kind": "calc",
-  "diff": 2,
+  "diff": 3,
   "ordered": true,
   "module": "aphys",
   "level": "alevel",
@@ -17963,17 +18253,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A conducting sphere of radius a carries a charge Q spread evenly over its surface. A point charge q is a distance x from the surface of the sphere. What is the force on q?",
   "options": [
-   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0(a + x)^2}\\)",
-   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0a^2}\\)",
    "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0x^2}\\)",
-   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0(a + x)}\\)"
+   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0a^2}\\)",
+   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0(a + x)}\\)",
+   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0(a + x)^2}\\)"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "used the radius as the distance",
    "measured the distance from the surface, not the centre",
-   "forgot to square the distance"
+   "used the radius as the distance",
+   "forgot to square the distance",
+   null
   ],
   "solution": "Outside a charged sphere, the charge can be taken to be at its centre. The distance is a + x.",
   "kind": "calc",
@@ -17990,22 +18280,22 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.3.1"
   ],
-  "q": "What does the permittivity of free space, ε₀, show in Coulomb's law?",
+  "q": "Which is a unit of the permittivity of free space, ε₀?",
   "options": [
-   "how strongly masses interact through a vacuum",
-   "the speed at which charges move in a vacuum",
-   "the charge on each point object",
-   "how strongly charges interact through a vacuum"
+   "\\(\\text{C}^2\\text{ N}^{-1}\\text{ m}^{-2}\\)",
+   "\\(\\text{N m}^2\\text{ C}^{-2}\\)",
+   "\\(\\text{C}^2\\text{ N}^{-1}\\text{ m}^{-1}\\)",
+   "\\(\\text{C N}^{-1}\\text{ m}^{-2}\\)"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "that is the gravitational constant G",
-   "ε₀ isn't a speed",
-   "the charges are Q₁ and Q₂",
-   null
+   null,
+   "inverted: this is the unit of 1/4πε₀",
+   "didn't square the distance",
+   "included only one of the two charges"
   ],
-  "solution": "The constant \\(1/4\\pi\\varepsilon_0\\) sets the size of the force between charges in a vacuum.",
-  "kind": "recall",
+  "solution": "\\(\\varepsilon_0 = \\dfrac{Q_1Q_2}{4\\pi Fr^2}\\), so the unit is \\(\\dfrac{\\text{C}^2}{\\text{N m}^2}\\).",
+  "kind": "concept",
   "diff": 1,
   "ordered": false,
   "module": "aphys",
@@ -18282,17 +18572,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "An electron moving horizontally at \\(2.0 \\times 10^{7}\\text{ m}\\text{ s}^{-1}\\) enters a uniform vertical electric field of strength \\(5.0 \\times 10^{3}\\text{ V}\\text{ m}^{-1}\\). The field region is \\(60\\text{ mm}\\) long. How far is the electron deflected vertically by the time it leaves?",
   "options": [
+   "\\(2.2 \\times 10^{-6}\\text{ m}\\)",
    "\\(9.9 \\times 10^{-4}\\text{ m}\\)",
    "\\(4.0 \\times 10^{-3}\\text{ m}\\)",
-   "\\(7.9 \\times 10^{-3}\\text{ m}\\)",
-   "\\(1.3 \\times 10^{6}\\text{ m}\\)"
+   "\\(7.9 \\times 10^{-3}\\text{ m}\\)"
   ],
-  "answer": 1,
+  "answer": 2,
   "why": [
+   "used the mass of a proton",
    "used half the length of the field region",
    null,
-   "left out the ½ in ½at²",
-   "forgot to square the time"
+   "left out the ½ in ½at²"
   ],
   "solution": "\\(t = \\dfrac{0.060}{2.0 \\times 10^7} = 3.0 \\times 10^{-9}\\text{ s}\\). \\(a = \\dfrac{eE}{m} = 8.8 \\times 10^{14}\\text{ m s}^{-2}\\). \\(s = \\tfrac12at^2 = 4.0 \\times 10^{-3}\\text{ m}\\).",
   "kind": "calc",
@@ -18427,17 +18717,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "In the space between two charges +Q and −Q, which statement about the electric field is correct?",
   "options": [
-   "The field at every point on the line joining them is towards the negative charge.",
-   "The field at every point on the line joining them is towards the positive charge.",
    "The field at the midpoint is zero because the charges cancel.",
-   "The field at the midpoint is the weakest anywhere around the charges."
+   "The field at every point on the line joining them is towards the positive charge.",
+   "The field at the midpoint is the weakest anywhere around the charges.",
+   "The field at every point on the line joining them is towards the negative charge."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "field lines run from positive to negative",
    "both charges give a field in the same direction there, so the fields add",
-   "it is the weakest on the line between them, but further away the field is weaker still"
+   "field lines run from positive to negative",
+   "it is the weakest on the line between them, but further away the field is weaker still",
+   null
   ],
   "solution": "The field of +Q points away from it and the field of −Q points towards it. Between them these are the same direction, so they add.",
   "kind": "concept",
@@ -18456,17 +18746,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A charge +Q is moved a distance d from one parallel plate to the other by the field between them. Which relationship leads directly to E = V/d?",
   "options": [
+   "\\(Fd = Q\\Delta V\\)",
    "\\(F = \\dfrac{Q_1Q_2}{4\\pi\\varepsilon_0r^2}\\)",
-   "\\(Q = C\\Delta V\\)",
    "\\(\\tfrac12mv^2 = Q\\Delta V\\)",
-   "\\(Fd = Q\\Delta V\\)"
+   "\\(Q = C\\Delta V\\)"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "Coulomb's law gives the field of a point charge",
-   "this relates the charge on the plates to the pd",
    "this gives the speed, not the field strength",
-   null
+   "this relates the charge on the plates to the pd"
   ],
   "solution": "The work done is \\(Fd = Q\\Delta V\\). Since \\(F = QE\\), this gives \\(QEd = Q\\Delta V\\) and \\(E = \\Delta V/d\\).",
   "kind": "concept",
@@ -18514,17 +18804,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the definition of absolute electric potential at a point?",
   "options": [
-   "the work done per unit positive charge in bringing a small charge from infinity to the point",
    "the force per unit positive charge on a small charge at the point",
+   "the energy stored by a charge at the point",
    "the work done in moving an electron from the negative plate to the point",
-   "the energy stored by a charge at the point"
+   "the work done per unit positive charge in bringing a small charge from infinity to the point"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "this defines electric field strength",
+   "potential is energy per unit charge",
    "the zero of absolute potential is at infinity",
-   "potential is energy per unit charge"
+   null
   ],
   "solution": "Absolute potential is zero at infinity, and its unit is J C⁻¹ (V).",
   "kind": "recall",
@@ -18686,24 +18976,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.3.3"
   ],
-  "q": "Which quantity is given by the area under a graph of electric field strength E against distance r from a point charge?",
+  "q": "The graph shows how the electric field strength E between two shaped electrodes varies with distance x from one of them. The electrodes are 60 mm apart.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"E / kV m⁻¹ against x / mm\"><desc>Graph of E / kV m⁻¹ (y) against x / mm (x), straight lines joining: (0, 8) → (60, 2)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"96.2\" y1=\"190\" x2=\"96.2\" y2=\"194\" class=\"ax\"/><text x=\"96.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"96.2\" y1=\"14\" x2=\"96.2\" y2=\"190\" class=\"gr\"/><line x1=\"140.5\" y1=\"190\" x2=\"140.5\" y2=\"194\" class=\"ax\"/><text x=\"140.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"140.5\" y1=\"14\" x2=\"140.5\" y2=\"190\" class=\"gr\"/><line x1=\"184.7\" y1=\"190\" x2=\"184.7\" y2=\"194\" class=\"ax\"/><text x=\"184.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">30</text><line x1=\"184.7\" y1=\"14\" x2=\"184.7\" y2=\"190\" class=\"gr\"/><line x1=\"229.0\" y1=\"190\" x2=\"229.0\" y2=\"194\" class=\"ax\"/><text x=\"229.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"229.0\" y1=\"14\" x2=\"229.0\" y2=\"190\" class=\"gr\"/><line x1=\"273.2\" y1=\"190\" x2=\"273.2\" y2=\"194\" class=\"ax\"/><text x=\"273.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">50</text><line x1=\"273.2\" y1=\"14\" x2=\"273.2\" y2=\"190\" class=\"gr\"/><line x1=\"317.5\" y1=\"190\" x2=\"317.5\" y2=\"194\" class=\"ax\"/><text x=\"317.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"317.5\" y1=\"14\" x2=\"317.5\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"150.9\" x2=\"52\" y2=\"150.9\" class=\"ax\"/><text x=\"45\" y=\"154.9\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"150.9\" x2=\"344\" y2=\"150.9\" class=\"gr\"/><line x1=\"48\" y1=\"111.8\" x2=\"52\" y2=\"111.8\" class=\"ax\"/><text x=\"45\" y=\"115.8\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"111.8\" x2=\"344\" y2=\"111.8\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"33.6\" x2=\"52\" y2=\"33.6\" class=\"ax\"/><text x=\"45\" y=\"37.6\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"33.6\" x2=\"344\" y2=\"33.6\" class=\"gr\"/><polyline points=\"52.0,33.6 317.5,150.9\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">x / mm</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">E / kV m⁻¹</text></svg><br>What is the potential difference between the electrodes?",
   "options": [
-   "the potential difference between two points",
-   "the force on a unit charge",
-   "the charge producing the field",
-   "the energy stored in the field"
+   "\\(120\\text{ V}\\)",
+   "\\(180\\text{ V}\\)",
+   "\\(300\\text{ V}\\)",
+   "\\(480\\text{ V}\\)"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
+   "used the lowest field strength for the whole distance",
+   "found the area of the triangle above 2.0 kV m⁻¹ only",
    null,
-   "force per unit charge is the height of the graph",
-   "the charge isn't an area on this graph",
-   "the area is work done per unit charge"
+   "used the greatest field strength for the whole distance"
   ],
-  "solution": "Area \\(= \\sum E\\,\\Delta r = \\Delta V\\).",
-  "kind": "recall",
-  "diff": 1,
-  "ordered": false,
+  "solution": "The pd is the area under the graph: \\(\\tfrac12(8.0 + 2.0) \\times 10^3 \\times 0.060 = 300\\text{ V}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -18717,17 +19007,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The diagram shows equipotentials in a uniform field. An electron moves from X to Y.<br><svg class=\"fig dg\" viewBox=\"0 0 330 160\" style=\"max-width:330px\" role=\"img\" aria-label=\"Four vertical, parallel, equally spaced equipotentials labelled 0 V, 20 V, 40 V and 60 V from left to right. An electron moves in a straight line to the right, from X on the 20 V line to Y on the 60 V line.\"><desc>Four vertical, parallel, equally spaced equipotentials labelled 0 V, 20 V, 40 V and 60 V from left to right. An electron moves in a straight line to the right, from X on the 20 V line to Y on the 60 V line.</desc><defs><marker id=\"ah36\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"50.0\" y1=\"20.0\" x2=\"50.0\" y2=\"130.0\" class=\"sd dash\"/><text x=\"50.0\" y=\"150.0\" class=\"lb\" text-anchor=\"middle\">0 V</text><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"130.0\" class=\"sd dash\"/><text x=\"120.0\" y=\"150.0\" class=\"lb\" text-anchor=\"middle\">20 V</text><line x1=\"190.0\" y1=\"20.0\" x2=\"190.0\" y2=\"130.0\" class=\"sd dash\"/><text x=\"190.0\" y=\"150.0\" class=\"lb\" text-anchor=\"middle\">40 V</text><line x1=\"260.0\" y1=\"20.0\" x2=\"260.0\" y2=\"130.0\" class=\"sd dash\"/><text x=\"260.0\" y=\"150.0\" class=\"lb\" text-anchor=\"middle\">60 V</text><line x1=\"120.0\" y1=\"75.0\" x2=\"260.0\" y2=\"75.0\" class=\"ar\" marker-end=\"url(#ah36)\"/><text x=\"112.0\" y=\"70.0\" class=\"lb\" text-anchor=\"end\">X</text><text x=\"268.0\" y=\"70.0\" class=\"lb\" text-anchor=\"start\">Y</text></svg><br>Which statement is correct?",
   "options": [
+   "The electron gains 40 eV of kinetic energy, and the field acts to the left.",
    "The electron gains 40 eV of kinetic energy, and the field acts to the right.",
    "The electron loses 40 eV of kinetic energy, and the field acts to the left.",
-   "The electron gains 60 eV of kinetic energy, and the field acts to the left.",
-   "The electron gains 40 eV of kinetic energy, and the field acts to the left."
+   "The electron gains 60 eV of kinetic energy, and the field acts to the left."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "the field points from high to low potential, which is to the left",
    "an electron speeds up as it moves to a higher potential",
-   "used the potential at Y instead of the change from X to Y",
-   null
+   "used the potential at Y instead of the change from X to Y"
   ],
   "solution": "The field points from high to low potential, to the left. The force on the negative electron is to the right, so it gains e × 40 V = 40 eV.",
   "kind": "graph",
@@ -18950,15 +19240,15 @@ window.PHYS_QUESTIONS = [
   "q": "Which combination of units is equivalent to the farad?",
   "options": [
    "\\(\\text{J C}^{-1}\\)",
-   "\\(\\text{C s}^{-1}\\)",
    "\\(\\text{V C}^{-1}\\)",
+   "\\(\\text{C s}^{-1}\\)",
    "\\(\\text{C}^2\\text{ J}^{-1}\\)"
   ],
   "answer": 3,
   "why": [
    "this is the volt",
-   "this is the ampere",
    "inverted: the farad is C V⁻¹",
+   "this is the ampere",
    null
   ],
   "solution": "1 F = 1 C V⁻¹. Since 1 V = 1 J C⁻¹, 1 F = 1 C² J⁻¹.",
@@ -19063,7 +19353,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.4.1"
   ],
-  "q": "A \\(4.7\\ \\mu\\text{F}\\) capacitor is charged and discharged 50 times each second from a \\(6.0\\text{ V}\\) supply. What is the average current drawn from the supply?",
+  "q": "A \\(4.7\\ \\mu\\text{F}\\) capacitor is fully charged from a \\(6.0\\text{ V}\\) supply and then completely discharged, 50 times each second. What is the average current drawn from the supply?",
   "options": [
    "\\(5.6 \\times 10^{-7}\\text{ A}\\)",
    "\\(2.8 \\times 10^{-5}\\text{ A}\\)",
@@ -19152,17 +19442,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What happens to polar molecules in a dielectric when it is placed between charged plates?",
   "options": [
+   "They rotate so that their negative ends face the positive plate.",
    "They rotate so that their positive ends face the positive plate.",
    "They break into ions, which flow to the plates.",
-   "They rotate so that they lie parallel to the plates.",
-   "They rotate so that their negative ends face the positive plate."
+   "They rotate so that they lie parallel to the plates."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "like charges repel, so the negative end faces the positive plate",
    "the dielectric is an insulator: no charge flows",
-   "the forces on the two ends line the molecules up with the field",
-   null
+   "the forces on the two ends line the molecules up with the field"
   ],
   "solution": "The field exerts a turning effect on each polar molecule until it lines up with the field, with its negative end towards the positive plate.",
   "kind": "recall",
@@ -19210,17 +19500,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A capacitor has square plates of side \\(0.10\\text{ m}\\), separated by a sheet of plastic \\(0.20\\text{ mm}\\) thick. Its capacitance is \\(1.1\\text{ nF}\\). What is the relative permittivity of the plastic?",
   "options": [
-   "\\(0.25\\)",
-   "\\(0.40\\)",
    "\\(1.2\\)",
-   "\\(2.5\\)"
+   "\\(2.5\\)",
+   "\\(3.2\\)",
+   "\\(9.9\\)"
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
-   "used the side length as the area",
-   "turned the fraction upside down",
    "used half the thickness",
-   null
+   null,
+   "treated the plates as circles of diameter 0.10 m",
+   "used half the side length"
   ],
   "solution": "\\(\\varepsilon_r = \\dfrac{Cd}{A\\varepsilon_0} = \\dfrac{1.1 \\times 10^{-9} \\times 2.0 \\times 10^{-4}}{0.010 \\times 8.85 \\times 10^{-12}} = 2.5\\).",
   "kind": "calc",
@@ -19355,17 +19645,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the relative permittivity of a dielectric?",
   "options": [
-   "the capacitance with the dielectric divided by the capacitance with a vacuum between the plates",
-   "the permittivity of the dielectric multiplied by the permittivity of free space",
    "the capacitance with a vacuum between the plates divided by the capacitance with the dielectric",
-   "the charge stored per unit area of the plates"
+   "the permittivity of the dielectric multiplied by the permittivity of free space",
+   "the charge stored per unit area of the plates",
+   "the capacitance with the dielectric divided by the capacitance with a vacuum between the plates"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "it is a ratio, not a product",
    "inverted: the value is greater than 1",
-   "this isn't a ratio of permittivities"
+   "it is a ratio, not a product",
+   "this isn't a ratio of permittivities",
+   null
   ],
   "solution": "\\(\\varepsilon_r = \\dfrac{\\varepsilon}{\\varepsilon_0} = \\dfrac{C}{C_0}\\). It has no unit.",
   "kind": "recall",
@@ -19385,16 +19675,16 @@ window.PHYS_QUESTIONS = [
   "q": "Air breaks down when the field strength exceeds 3 × 10⁶ V m⁻¹. An air-filled parallel plate capacitor has plates of area A and separation d. Which single change increases the greatest charge it can hold without breakdown?",
   "options": [
    "increasing d",
-   "increasing A",
    "decreasing d",
-   "increasing the pd of the supply"
+   "increasing the pd of the supply",
+   "increasing A"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "the greatest pd rises with d, but C falls in the same proportion, so the greatest charge is unchanged",
-   null,
    "C rises, but the greatest pd falls in the same proportion",
-   "this makes breakdown more likely; it doesn't raise the limit"
+   "this makes breakdown more likely; it doesn't raise the limit",
+   null
   ],
   "solution": "\\(Q_{max} = CV_{max} = \\dfrac{A\\varepsilon_0}{d} \\times E_{max}d = A\\varepsilon_0E_{max}\\). It depends on \\(A\\) but not on \\(d\\).",
   "kind": "concept",
@@ -19498,7 +19788,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.4.3"
   ],
-  "q": "A battery of emf V charges a capacitor through a resistor until the capacitor stores a charge Q. How much energy is transferred to the resistor and wires as heat?",
+  "q": "A battery of emf V fully charges a capacitor through a resistor. The final charge on the capacitor is Q. How much energy is transferred to the resistor and wires as heat?",
   "options": [
    "zero",
    "\\(\\tfrac12QV\\)",
@@ -19587,10 +19877,10 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "An isolated parallel plate capacitor carries a fixed charge. The plates are pulled apart until their separation is doubled. What happens to the energy stored?",
   "options": [
-   "It doubles, because work is done against the attraction between the plates.",
+   "It doubles, because work is done separating the plates.",
    "It halves, because the capacitance is halved.",
    "It is unchanged, because the charge is unchanged.",
-   "It becomes four times larger, because the pd is squared."
+   "It quadruples, because it depends on the pd squared."
   ],
   "answer": 0,
   "why": [
@@ -19759,7 +20049,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.4.4"
   ],
-  "q": "The graph shows the pd across a capacitor as it discharges through a 50 kΩ resistor.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"V / V against t / s\"><desc>Graph of V / V (y) against t / s (x), straight lines joining: (0, 12) → (1.333, 11.23) → (2.667, 10.5) → (4, 9.825) → (5.333, 9.191) → (6.667, 8.598) → (8, 8.044) → (9.333, 7.525) → (10.67, 7.04) → (12, 6.586) → (13.33, 6.161) → (14.67, 5.764) → (16, 5.392) → (17.33, 5.044) → (18.67, 4.719) → (20, 4.415) → (21.33, 4.13) → (22.67, 3.863) → (24, 3.614) → (25.33, 3.381) → (26.67, 3.163) → (28, 2.959) → (29.33, 2.768) → (30.67, 2.59) → (32, 2.423) → (33.33, 2.267) → (34.67, 2.12) → (36, 1.984) → (37.33, 1.856) → (38.67, 1.736) → (40, 1.624) → (41.33, 1.519) → (42.67, 1.421) → (44, 1.33) → (45.33, 1.244) → (46.67, 1.164) → (48, 1.089) → (49.33, 1.018) → (50.67, 0.9527) → (52, 0.8913) → (53.33, 0.8338) → (54.67, 0.78) → (56, 0.7297) → (57.33, 0.6827) → (58.67, 0.6386) → (60, 0.5974) → (61.33, 0.5589) → (62.67, 0.5229) → (64, 0.4891) → (65.33, 0.4576) → (66.67, 0.4281) → (68, 0.4005) → (69.33, 0.3747) → (70.67, 0.3505) → (72, 0.3279) → (73.33, 0.3067) → (74.67, 0.287) → (76, 0.2684) → (77.33, 0.2511) → (78.67, 0.2349) → (80, 0.2198). Marked points: (20, 4.41455)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"86.4\" y1=\"190\" x2=\"86.4\" y2=\"194\" class=\"ax\"/><text x=\"86.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"86.4\" y1=\"14\" x2=\"86.4\" y2=\"190\" class=\"gr\"/><line x1=\"120.7\" y1=\"190\" x2=\"120.7\" y2=\"194\" class=\"ax\"/><text x=\"120.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"120.7\" y1=\"14\" x2=\"120.7\" y2=\"190\" class=\"gr\"/><line x1=\"155.1\" y1=\"190\" x2=\"155.1\" y2=\"194\" class=\"ax\"/><text x=\"155.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">30</text><line x1=\"155.1\" y1=\"14\" x2=\"155.1\" y2=\"190\" class=\"gr\"/><line x1=\"189.4\" y1=\"190\" x2=\"189.4\" y2=\"194\" class=\"ax\"/><text x=\"189.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"189.4\" y1=\"14\" x2=\"189.4\" y2=\"190\" class=\"gr\"/><line x1=\"223.8\" y1=\"190\" x2=\"223.8\" y2=\"194\" class=\"ax\"/><text x=\"223.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">50</text><line x1=\"223.8\" y1=\"14\" x2=\"223.8\" y2=\"190\" class=\"gr\"/><line x1=\"258.1\" y1=\"190\" x2=\"258.1\" y2=\"194\" class=\"ax\"/><text x=\"258.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"258.1\" y1=\"14\" x2=\"258.1\" y2=\"190\" class=\"gr\"/><line x1=\"292.5\" y1=\"190\" x2=\"292.5\" y2=\"194\" class=\"ax\"/><text x=\"292.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">70</text><line x1=\"292.5\" y1=\"14\" x2=\"292.5\" y2=\"190\" class=\"gr\"/><line x1=\"326.8\" y1=\"190\" x2=\"326.8\" y2=\"194\" class=\"ax\"/><text x=\"326.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">80</text><line x1=\"326.8\" y1=\"14\" x2=\"326.8\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"162.9\" x2=\"52\" y2=\"162.9\" class=\"ax\"/><text x=\"45\" y=\"166.9\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"162.9\" x2=\"344\" y2=\"162.9\" class=\"gr\"/><line x1=\"48\" y1=\"135.8\" x2=\"52\" y2=\"135.8\" class=\"ax\"/><text x=\"45\" y=\"139.8\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"135.8\" x2=\"344\" y2=\"135.8\" class=\"gr\"/><line x1=\"48\" y1=\"108.8\" x2=\"52\" y2=\"108.8\" class=\"ax\"/><text x=\"45\" y=\"112.8\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"108.8\" x2=\"344\" y2=\"108.8\" class=\"gr\"/><line x1=\"48\" y1=\"81.7\" x2=\"52\" y2=\"81.7\" class=\"ax\"/><text x=\"45\" y=\"85.7\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"81.7\" x2=\"344\" y2=\"81.7\" class=\"gr\"/><line x1=\"48\" y1=\"54.6\" x2=\"52\" y2=\"54.6\" class=\"ax\"/><text x=\"45\" y=\"58.6\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"54.6\" x2=\"344\" y2=\"54.6\" class=\"gr\"/><line x1=\"48\" y1=\"27.5\" x2=\"52\" y2=\"27.5\" class=\"ax\"/><text x=\"45\" y=\"31.5\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"27.5\" x2=\"344\" y2=\"27.5\" class=\"gr\"/><polyline points=\"52.0,27.5 56.6,38.0 61.2,47.8 65.7,57.0 70.3,65.6 74.9,73.6 79.5,81.1 84.1,88.1 88.7,94.7 93.2,100.8 97.8,106.6 102.4,112.0 107.0,117.0 111.5,121.7 116.1,126.1 120.7,130.2 125.3,134.1 129.9,137.7 134.4,141.1 139.0,144.2 143.6,147.2 148.2,149.9 152.8,152.5 157.4,154.9 161.9,157.2 166.5,159.3 171.1,161.3 175.7,163.1 180.2,164.9 184.8,166.5 189.4,168.0 194.0,169.4 198.6,170.8 203.2,172.0 207.7,173.2 212.3,174.2 216.9,175.3 221.5,176.2 226.1,177.1 230.6,177.9 235.2,178.7 239.8,179.4 244.4,180.1 248.9,180.8 253.5,181.4 258.1,181.9 262.7,182.4 267.3,182.9 271.9,183.4 276.4,183.8 281.0,184.2 285.6,184.6 290.2,184.9 294.8,185.3 299.3,185.6 303.9,185.8 308.5,186.1 313.1,186.4 317.7,186.6 322.3,186.8 326.8,187.0\" class=\"ln\"/><path d=\"M116.7,126.2 L124.7,134.2 M116.7,134.2 L124.7,126.2\" class=\"pt\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">t / s</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">V / V</text></svg><br>What is the capacitance?",
+  "q": "The graph shows the pd across a capacitor as it discharges through a 50 kΩ resistor.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"V / V against t / s\"><desc>Graph of V / V (y) against t / s (x), straight lines joining: (0, 12) → (1.333, 11.23) → (2.667, 10.5) → (4, 9.825) → (5.333, 9.191) → (6.667, 8.598) → (8, 8.044) → (9.333, 7.525) → (10.67, 7.04) → (12, 6.586) → (13.33, 6.161) → (14.67, 5.764) → (16, 5.392) → (17.33, 5.044) → (18.67, 4.719) → (20, 4.415) → (21.33, 4.13) → (22.67, 3.863) → (24, 3.614) → (25.33, 3.381) → (26.67, 3.163) → (28, 2.959) → (29.33, 2.768) → (30.67, 2.59) → (32, 2.423) → (33.33, 2.267) → (34.67, 2.12) → (36, 1.984) → (37.33, 1.856) → (38.67, 1.736) → (40, 1.624) → (41.33, 1.519) → (42.67, 1.421) → (44, 1.33) → (45.33, 1.244) → (46.67, 1.164) → (48, 1.089) → (49.33, 1.018) → (50.67, 0.9527) → (52, 0.8913) → (53.33, 0.8338) → (54.67, 0.78) → (56, 0.7297) → (57.33, 0.6827) → (58.67, 0.6386) → (60, 0.5974) → (61.33, 0.5589) → (62.67, 0.5229) → (64, 0.4891) → (65.33, 0.4576) → (66.67, 0.4281) → (68, 0.4005) → (69.33, 0.3747) → (70.67, 0.3505) → (72, 0.3279) → (73.33, 0.3067) → (74.67, 0.287) → (76, 0.2684) → (77.33, 0.2511) → (78.67, 0.2349) → (80, 0.2198)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"86.4\" y1=\"190\" x2=\"86.4\" y2=\"194\" class=\"ax\"/><text x=\"86.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"86.4\" y1=\"14\" x2=\"86.4\" y2=\"190\" class=\"gr\"/><line x1=\"120.7\" y1=\"190\" x2=\"120.7\" y2=\"194\" class=\"ax\"/><text x=\"120.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"120.7\" y1=\"14\" x2=\"120.7\" y2=\"190\" class=\"gr\"/><line x1=\"155.1\" y1=\"190\" x2=\"155.1\" y2=\"194\" class=\"ax\"/><text x=\"155.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">30</text><line x1=\"155.1\" y1=\"14\" x2=\"155.1\" y2=\"190\" class=\"gr\"/><line x1=\"189.4\" y1=\"190\" x2=\"189.4\" y2=\"194\" class=\"ax\"/><text x=\"189.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"189.4\" y1=\"14\" x2=\"189.4\" y2=\"190\" class=\"gr\"/><line x1=\"223.8\" y1=\"190\" x2=\"223.8\" y2=\"194\" class=\"ax\"/><text x=\"223.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">50</text><line x1=\"223.8\" y1=\"14\" x2=\"223.8\" y2=\"190\" class=\"gr\"/><line x1=\"258.1\" y1=\"190\" x2=\"258.1\" y2=\"194\" class=\"ax\"/><text x=\"258.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"258.1\" y1=\"14\" x2=\"258.1\" y2=\"190\" class=\"gr\"/><line x1=\"292.5\" y1=\"190\" x2=\"292.5\" y2=\"194\" class=\"ax\"/><text x=\"292.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">70</text><line x1=\"292.5\" y1=\"14\" x2=\"292.5\" y2=\"190\" class=\"gr\"/><line x1=\"326.8\" y1=\"190\" x2=\"326.8\" y2=\"194\" class=\"ax\"/><text x=\"326.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">80</text><line x1=\"326.8\" y1=\"14\" x2=\"326.8\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"162.9\" x2=\"52\" y2=\"162.9\" class=\"ax\"/><text x=\"45\" y=\"166.9\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"162.9\" x2=\"344\" y2=\"162.9\" class=\"gr\"/><line x1=\"48\" y1=\"135.8\" x2=\"52\" y2=\"135.8\" class=\"ax\"/><text x=\"45\" y=\"139.8\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"135.8\" x2=\"344\" y2=\"135.8\" class=\"gr\"/><line x1=\"48\" y1=\"108.8\" x2=\"52\" y2=\"108.8\" class=\"ax\"/><text x=\"45\" y=\"112.8\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"108.8\" x2=\"344\" y2=\"108.8\" class=\"gr\"/><line x1=\"48\" y1=\"81.7\" x2=\"52\" y2=\"81.7\" class=\"ax\"/><text x=\"45\" y=\"85.7\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"81.7\" x2=\"344\" y2=\"81.7\" class=\"gr\"/><line x1=\"48\" y1=\"54.6\" x2=\"52\" y2=\"54.6\" class=\"ax\"/><text x=\"45\" y=\"58.6\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"54.6\" x2=\"344\" y2=\"54.6\" class=\"gr\"/><line x1=\"48\" y1=\"27.5\" x2=\"52\" y2=\"27.5\" class=\"ax\"/><text x=\"45\" y=\"31.5\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"27.5\" x2=\"344\" y2=\"27.5\" class=\"gr\"/><polyline points=\"52.0,27.5 56.6,38.0 61.2,47.8 65.7,57.0 70.3,65.6 74.9,73.6 79.5,81.1 84.1,88.1 88.7,94.7 93.2,100.8 97.8,106.6 102.4,112.0 107.0,117.0 111.5,121.7 116.1,126.1 120.7,130.2 125.3,134.1 129.9,137.7 134.4,141.1 139.0,144.2 143.6,147.2 148.2,149.9 152.8,152.5 157.4,154.9 161.9,157.2 166.5,159.3 171.1,161.3 175.7,163.1 180.2,164.9 184.8,166.5 189.4,168.0 194.0,169.4 198.6,170.8 203.2,172.0 207.7,173.2 212.3,174.2 216.9,175.3 221.5,176.2 226.1,177.1 230.6,177.9 235.2,178.7 239.8,179.4 244.4,180.1 248.9,180.8 253.5,181.4 258.1,181.9 262.7,182.4 267.3,182.9 271.9,183.4 276.4,183.8 281.0,184.2 285.6,184.6 290.2,184.9 294.8,185.3 299.3,185.6 303.9,185.8 308.5,186.1 313.1,186.4 317.7,186.6 322.3,186.8 326.8,187.0\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">t / s</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">V / V</text></svg><br>What is the capacitance?",
   "options": [
    "\\(280\\ \\mu\\text{F}\\)",
    "\\(400\\ \\mu\\text{F}\\)",
@@ -19935,17 +20225,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A \\(330\\ \\mu\\text{F}\\) capacitor discharges through a resistor, and the pd across it halves in \\(16\\text{ s}\\). What is the resistance?",
   "options": [
-   "\\(21\\text{ k}\\Omega\\)",
    "\\(34\\text{ k}\\Omega\\)",
    "\\(48\\text{ k}\\Omega\\)",
-   "\\(70\\text{ k}\\Omega\\)"
+   "\\(70\\text{ k}\\Omega\\)",
+   "\\(160\\text{ k}\\Omega\\)"
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
-   "turned the fraction upside down",
    "multiplied by 0.69 instead of dividing",
    "used the time to halve as the time constant",
-   null
+   null,
+   "used log₁₀ 2 instead of ln 2"
   ],
   "solution": "\\(T_{1/2} = 0.69RC\\), so \\(R = \\dfrac{16}{0.69 \\times 330 \\times 10^{-6}} = 7.0 \\times 10^4\\ \\Omega = 70\\text{ k}\\Omega\\).",
   "kind": "calc",
@@ -20109,17 +20399,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which is the definition of a magnetic flux density of one tesla?",
   "options": [
+   "It gives a force of 1 N on a 1 m wire carrying 1 A at right angles to the field.",
    "It gives a force of 1 N on a 1 m wire carrying 1 A parallel to the field.",
    "It gives a force of 1 N on a charge of 1 C at rest.",
-   "It gives an emf of 1 V in a wire of length 1 m at rest.",
-   "It gives a force of 1 N on a 1 m wire carrying 1 A at right angles to the field."
+   "It gives an emf of 1 V in a wire of length 1 m at rest."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "there is no force on a wire parallel to the field",
    "a magnetic field exerts no force on a charge at rest",
-   "no emf is induced unless the flux linkage changes",
-   null
+   "no emf is induced unless the flux linkage changes"
   ],
   "solution": "From \\(F = BIl\\), \\(1\\text{ T} = 1\\text{ N A}^{-1}\\text{ m}^{-1}\\) with the current at right angles to the field.",
   "kind": "recall",
@@ -20197,16 +20487,16 @@ window.PHYS_QUESTIONS = [
   "q": "A current-carrying wire is fixed between the poles of a magnet that rests on a top-pan balance. The balance reading goes up when the current is switched on. What happens to the reading if the current is reversed?",
   "options": [
    "It goes up by the same amount.",
-   "It falls below the reading with no current.",
    "It returns to the reading with no current.",
-   "It goes up by twice as much."
+   "It goes up by twice as much.",
+   "It falls below the reading with no current."
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "reversing the current reverses the force",
-   null,
    "there is still a force, now in the opposite direction",
-   "the force has the same size but the opposite direction"
+   "the force has the same size but the opposite direction",
+   null
   ],
   "solution": "The force on the wire reverses, so by Newton's third law the force on the magnet reverses too. The magnet is now pulled up and the reading falls.",
   "kind": "practical",
@@ -20283,15 +20573,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A rectangular coil PQRS carries a current I in a uniform magnetic field B that is parallel to PQ.<br><svg class=\"fig dg\" viewBox=\"0 0 330 190\" style=\"max-width:330px\" role=\"img\" aria-label=\"A rectangular coil PQRS lies in the plane of the page, with PQ at the top and SR at the bottom, both horizontal. PS and QR are vertical. The current flows from P to Q, to R, to S. The uniform magnetic field B is horizontal, to the right, parallel to PQ.\"><desc>A rectangular coil PQRS lies in the plane of the page, with PQ at the top and SR at the bottom, both horizontal. PS and QR are vertical. The current flows from P to Q, to R, to S. The uniform magnetic field B is horizontal, to the right, parallel to PQ.</desc><defs><marker id=\"ah38\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"15.0\" y1=\"30.0\" x2=\"315.0\" y2=\"30.0\" class=\"dm\" marker-end=\"url(#ah38)\"/><line x1=\"15.0\" y1=\"160.0\" x2=\"315.0\" y2=\"160.0\" class=\"dm\" marker-end=\"url(#ah38)\"/><rect x=\"95.0\" y=\"50.0\" width=\"140.0\" height=\"90.0\" class=\"sd\" fill=\"none\"/><text x=\"88.0\" y=\"48.0\" class=\"lb\" text-anchor=\"end\">P</text><text x=\"242.0\" y=\"48.0\" class=\"lb\" text-anchor=\"start\">Q</text><text x=\"242.0\" y=\"150.0\" class=\"lb\" text-anchor=\"start\">R</text><text x=\"88.0\" y=\"150.0\" class=\"lb\" text-anchor=\"end\">S</text><line x1=\"140.0\" y1=\"50.0\" x2=\"190.0\" y2=\"50.0\" class=\"ar\" marker-end=\"url(#ah38)\"/><text x=\"165.0\" y=\"44.0\" class=\"lb\" text-anchor=\"middle\">I</text><text x=\"300.0\" y=\"22.0\" class=\"lb\" text-anchor=\"middle\">B</text></svg><br>Which row describes the magnetic forces on the sides?",
   "options": [
-   "PQ and SR: no force; PS and QR: equal and opposite forces",
    "PQ and SR: equal and opposite forces; PS and QR: no force",
+   "PQ and SR: no force; PS and QR: equal and opposite forces",
    "PQ and SR: no force; PS and QR: forces in the same direction",
    "all four sides: equal forces"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "PQ and SR are parallel to the field, so they feel no force",
+   null,
    "the current is up in one and down in the other, so the forces are opposite",
    "the sides parallel to the field feel no force"
   ],
@@ -20399,17 +20689,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "An electron moving to the right enters a uniform magnetic field directed into the page.<br><svg class=\"fig dg\" viewBox=\"0 0 300 180\" style=\"max-width:300px\" role=\"img\" aria-label=\"A magnetic field directed into the page, shown by crosses, fills the region on the right. An electron moves to the right and enters the field.\"><desc>A magnetic field directed into the page, shown by crosses, fills the region on the right. An electron moves to the right and enters the field.</desc><defs><marker id=\"ah39\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"96.0\" y1=\"22.0\" x2=\"104.0\" y2=\"30.0\" class=\"dm\"/><line x1=\"96.0\" y1=\"30.0\" x2=\"104.0\" y2=\"22.0\" class=\"dm\"/><line x1=\"128.0\" y1=\"22.0\" x2=\"136.0\" y2=\"30.0\" class=\"dm\"/><line x1=\"128.0\" y1=\"30.0\" x2=\"136.0\" y2=\"22.0\" class=\"dm\"/><line x1=\"160.0\" y1=\"22.0\" x2=\"168.0\" y2=\"30.0\" class=\"dm\"/><line x1=\"160.0\" y1=\"30.0\" x2=\"168.0\" y2=\"22.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"22.0\" x2=\"200.0\" y2=\"30.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"30.0\" x2=\"200.0\" y2=\"22.0\" class=\"dm\"/><line x1=\"224.0\" y1=\"22.0\" x2=\"232.0\" y2=\"30.0\" class=\"dm\"/><line x1=\"224.0\" y1=\"30.0\" x2=\"232.0\" y2=\"22.0\" class=\"dm\"/><line x1=\"256.0\" y1=\"22.0\" x2=\"264.0\" y2=\"30.0\" class=\"dm\"/><line x1=\"256.0\" y1=\"30.0\" x2=\"264.0\" y2=\"22.0\" class=\"dm\"/><line x1=\"96.0\" y1=\"54.0\" x2=\"104.0\" y2=\"62.0\" class=\"dm\"/><line x1=\"96.0\" y1=\"62.0\" x2=\"104.0\" y2=\"54.0\" class=\"dm\"/><line x1=\"128.0\" y1=\"54.0\" x2=\"136.0\" y2=\"62.0\" class=\"dm\"/><line x1=\"128.0\" y1=\"62.0\" x2=\"136.0\" y2=\"54.0\" class=\"dm\"/><line x1=\"160.0\" y1=\"54.0\" x2=\"168.0\" y2=\"62.0\" class=\"dm\"/><line x1=\"160.0\" y1=\"62.0\" x2=\"168.0\" y2=\"54.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"54.0\" x2=\"200.0\" y2=\"62.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"62.0\" x2=\"200.0\" y2=\"54.0\" class=\"dm\"/><line x1=\"224.0\" y1=\"54.0\" x2=\"232.0\" y2=\"62.0\" class=\"dm\"/><line x1=\"224.0\" y1=\"62.0\" x2=\"232.0\" y2=\"54.0\" class=\"dm\"/><line x1=\"256.0\" y1=\"54.0\" x2=\"264.0\" y2=\"62.0\" class=\"dm\"/><line x1=\"256.0\" y1=\"62.0\" x2=\"264.0\" y2=\"54.0\" class=\"dm\"/><line x1=\"96.0\" y1=\"86.0\" x2=\"104.0\" y2=\"94.0\" class=\"dm\"/><line x1=\"96.0\" y1=\"94.0\" x2=\"104.0\" y2=\"86.0\" class=\"dm\"/><line x1=\"128.0\" y1=\"86.0\" x2=\"136.0\" y2=\"94.0\" class=\"dm\"/><line x1=\"128.0\" y1=\"94.0\" x2=\"136.0\" y2=\"86.0\" class=\"dm\"/><line x1=\"160.0\" y1=\"86.0\" x2=\"168.0\" y2=\"94.0\" class=\"dm\"/><line x1=\"160.0\" y1=\"94.0\" x2=\"168.0\" y2=\"86.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"86.0\" x2=\"200.0\" y2=\"94.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"94.0\" x2=\"200.0\" y2=\"86.0\" class=\"dm\"/><line x1=\"224.0\" y1=\"86.0\" x2=\"232.0\" y2=\"94.0\" class=\"dm\"/><line x1=\"224.0\" y1=\"94.0\" x2=\"232.0\" y2=\"86.0\" class=\"dm\"/><line x1=\"256.0\" y1=\"86.0\" x2=\"264.0\" y2=\"94.0\" class=\"dm\"/><line x1=\"256.0\" y1=\"94.0\" x2=\"264.0\" y2=\"86.0\" class=\"dm\"/><line x1=\"96.0\" y1=\"118.0\" x2=\"104.0\" y2=\"126.0\" class=\"dm\"/><line x1=\"96.0\" y1=\"126.0\" x2=\"104.0\" y2=\"118.0\" class=\"dm\"/><line x1=\"128.0\" y1=\"118.0\" x2=\"136.0\" y2=\"126.0\" class=\"dm\"/><line x1=\"128.0\" y1=\"126.0\" x2=\"136.0\" y2=\"118.0\" class=\"dm\"/><line x1=\"160.0\" y1=\"118.0\" x2=\"168.0\" y2=\"126.0\" class=\"dm\"/><line x1=\"160.0\" y1=\"126.0\" x2=\"168.0\" y2=\"118.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"118.0\" x2=\"200.0\" y2=\"126.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"126.0\" x2=\"200.0\" y2=\"118.0\" class=\"dm\"/><line x1=\"224.0\" y1=\"118.0\" x2=\"232.0\" y2=\"126.0\" class=\"dm\"/><line x1=\"224.0\" y1=\"126.0\" x2=\"232.0\" y2=\"118.0\" class=\"dm\"/><line x1=\"256.0\" y1=\"118.0\" x2=\"264.0\" y2=\"126.0\" class=\"dm\"/><line x1=\"256.0\" y1=\"126.0\" x2=\"264.0\" y2=\"118.0\" class=\"dm\"/><line x1=\"96.0\" y1=\"150.0\" x2=\"104.0\" y2=\"158.0\" class=\"dm\"/><line x1=\"96.0\" y1=\"158.0\" x2=\"104.0\" y2=\"150.0\" class=\"dm\"/><line x1=\"128.0\" y1=\"150.0\" x2=\"136.0\" y2=\"158.0\" class=\"dm\"/><line x1=\"128.0\" y1=\"158.0\" x2=\"136.0\" y2=\"150.0\" class=\"dm\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"168.0\" y2=\"158.0\" class=\"dm\"/><line x1=\"160.0\" y1=\"158.0\" x2=\"168.0\" y2=\"150.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"150.0\" x2=\"200.0\" y2=\"158.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"158.0\" x2=\"200.0\" y2=\"150.0\" class=\"dm\"/><line x1=\"224.0\" y1=\"150.0\" x2=\"232.0\" y2=\"158.0\" class=\"dm\"/><line x1=\"224.0\" y1=\"158.0\" x2=\"232.0\" y2=\"150.0\" class=\"dm\"/><line x1=\"256.0\" y1=\"150.0\" x2=\"264.0\" y2=\"158.0\" class=\"dm\"/><line x1=\"256.0\" y1=\"158.0\" x2=\"264.0\" y2=\"150.0\" class=\"dm\"/><line x1=\"20.0\" y1=\"90.0\" x2=\"98.0\" y2=\"90.0\" class=\"ar\" marker-end=\"url(#ah39)\"/><text x=\"50.0\" y=\"80.0\" class=\"lb\" text-anchor=\"middle\">electron</text></svg><br>In which direction is the force on the electron as it enters?",
   "options": [
+   "down the page",
    "up the page",
    "into the page",
-   "to the left",
-   "down the page"
+   "to the left"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "this is the force on a positive charge; the electron's conventional current is to the left",
    "the force is at right angles to the field",
-   "a magnetic force never acts along the line of motion",
-   null
+   "a magnetic force never acts along the line of motion"
   ],
   "solution": "The electron moving right is a conventional current to the left. With the field into the page, Fleming's left-hand rule gives a force down the page.",
   "kind": "graph",
@@ -20428,17 +20718,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why does a charged particle move in a circle at constant speed when it moves at right angles to a uniform magnetic field?",
   "options": [
-   "The force is always at right angles to its velocity.",
-   "The force is zero once the particle is inside the field.",
    "The force is always in the direction of its velocity.",
-   "The force has a constant direction."
+   "The force is zero once the particle is inside the field.",
+   "The force has a constant direction.",
+   "The force is always at right angles to its velocity."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "with no force it would move in a straight line",
    "this would increase its speed",
-   "this gives a parabola, as in a uniform electric field"
+   "with no force it would move in a straight line",
+   "this gives a parabola, as in a uniform electric field",
+   null
   ],
   "solution": "The force BQv has constant size and always points to the centre. It does no work, so the speed doesn't change.",
   "kind": "concept",
@@ -20515,17 +20805,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The speed of a charged particle moving in a circle in a uniform magnetic field is doubled. What happens to the time it takes to complete one circle?",
   "options": [
-   "It is halved.",
+   "It is unchanged.",
    "It is doubled.",
-   "It becomes four times longer.",
-   "It is unchanged."
+   "It is halved.",
+   "It becomes four times longer."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "the radius doubles too, so the distance doubles",
+   null,
    "the particle travels twice the distance but at twice the speed",
-   "the period doesn't depend on the speed",
-   null
+   "the radius doubles too, so the distance doubles",
+   "the period doesn't depend on the speed"
   ],
   "solution": "\\(T = \\dfrac{2\\pi r}{v} = \\dfrac{2\\pi m}{BQ}\\), which doesn't contain the speed. The cyclotron depends on this.",
   "kind": "concept",
@@ -20658,19 +20948,19 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.5.2"
   ],
-  "q": "In a velocity selector, ions pass undeflected through an electric field E and a magnetic field B that are at right angles to each other and to the ions' motion. An ion moving faster than this enters. What happens?",
+  "q": "In a velocity selector, ions of speed v pass undeflected through an electric field E and a magnetic field B that are at right angles to each other and to the ions' motion. An ion with a speed greater than v enters. What happens to it?",
   "options": [
    "It is deflected in the direction of the electric force.",
-   "It is deflected in the direction of the magnetic force.",
    "It passes through undeflected.",
-   "It moves in a circle at constant speed."
+   "It moves in a circle at constant speed.",
+   "It is deflected in the direction of the magnetic force."
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "the magnetic force BQv is larger for a faster ion; the electric force doesn't change",
-   null,
    "the forces balance at only one speed, E/B",
-   "the electric force also acts, so the resultant isn't a pure centripetal force"
+   "the electric force also acts, so the resultant isn't a pure centripetal force",
+   null
   ],
   "solution": "The forces balance when \\(QE = BQv\\). For a larger \\(v\\) the magnetic force \\(BQv\\) is greater than \\(QE\\).",
   "kind": "concept",
@@ -20687,17 +20977,17 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.5.2"
   ],
-  "q": "Two isotopes of an element are singly ionised, accelerated from rest through the same pd, and then enter a uniform magnetic field at right angles. The heavier ion moves in a path of larger radius. How does the radius r depend on the mass m of the ion?",
+  "q": "Two isotopes of an element are singly ionised, accelerated from rest through the same pd, and then enter a uniform magnetic field at right angles to it. How does the radius r of an ion's path depend on its mass m?",
   "options": [
-   "\\(r \\propto \\sqrt m\\)",
    "\\(r \\propto m\\)",
+   "\\(r \\propto \\sqrt m\\)",
    "\\(r \\propto m^2\\)",
    "\\(r \\propto \\dfrac{1}{\\sqrt m}\\)"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "true only if the ions have the same speed",
+   null,
    "the speed falls as the mass increases",
    "this is how the speed depends on mass"
   ],
@@ -20718,7 +21008,7 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A uniform magnetic field of flux density \\(0.12\\text{ T}\\) passes at right angles through a coil of 80 turns and area \\(2.5 \\times 10^{-3}\\text{ m}^{2}\\). What is the flux linkage?",
   "options": [
-   "\\(3.7 \\times 10^{-6}\\text{ Wb}\\)",
+   "\\(3.8 \\times 10^{-6}\\text{ Wb}\\)",
    "\\(3.0 \\times 10^{-4}\\text{ Wb}\\)",
    "\\(2.4 \\times 10^{-2}\\text{ Wb}\\)",
    "\\(9.6\\text{ Wb}\\)"
@@ -20747,17 +21037,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which unit is equivalent to the weber?",
   "options": [
+   "\\(\\text{T m}^2\\)",
    "\\(\\text{T m}^{-2}\\)",
    "\\(\\text{T m}\\)",
-   "\\(\\text{V s}^{-1}\\)",
-   "\\(\\text{T m}^2\\)"
+   "\\(\\text{V s}^{-1}\\)"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "flux is flux density multiplied by area",
    "area is in m²",
-   "the weber is a volt second: emf = rate of change of flux linkage",
-   null
+   "the weber is a volt second: emf = rate of change of flux linkage"
   ],
   "solution": "\\(\\Phi = BA\\).",
   "kind": "recall",
@@ -20834,17 +21124,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A coil rotates in a uniform magnetic field. Its flux linkage is a maximum when the plane of the coil is",
   "options": [
-   "at right angles to the field.",
-   "at 45° to the field.",
    "parallel to the field.",
-   "at any angle to the field."
+   "at 45° to the field.",
+   "at any angle to the field.",
+   "at right angles to the field."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "the flux linkage is then 0.71 of its maximum",
    "then no flux passes through the coil",
-   "the flux linkage changes as the coil turns"
+   "the flux linkage is then 0.71 of its maximum",
+   "the flux linkage changes as the coil turns",
+   null
   ],
   "solution": "When the plane of the coil is at right angles to the field, the most field lines pass through it.",
   "kind": "concept",
@@ -20892,16 +21182,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "In an experiment, a search coil is turned in an alternating magnetic field, and the peak-to-peak pd V across it is measured with an oscilloscope. The angle θ is between the normal to the coil and the field. Which graph should be a straight line through the origin?",
   "options": [
-   "\\(V\\) against \\(\\theta\\)",
    "\\(V\\) against \\(\\cos\\theta\\)",
    "\\(V\\) against \\(\\sin\\theta\\)",
+   "\\(V\\) against \\(\\theta\\)",
    "\\(V\\) against \\(\\dfrac{1}{\\cos\\theta}\\)"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "V follows a cosine curve",
    null,
    "V is zero when θ = 90°, so it follows cos θ",
+   "V follows a cosine curve",
    "V falls as cos θ falls"
   ],
   "solution": "The induced emf is proportional to the flux linkage amplitude, \\(BAN\\cos\\theta\\).",
@@ -21037,15 +21327,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What does Lenz's law state?",
   "options": [
-   "The direction of an induced emf is such as to oppose the change that causes it.",
    "The magnitude of an induced emf equals the rate of change of flux linkage.",
+   "The direction of an induced emf is such as to oppose the change that causes it.",
    "The direction of an induced emf is the same as the direction of the magnetic field.",
    "The direction of an induced emf is such as to increase the change that causes it."
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "this is Faraday's law",
+   null,
    "the induced effect opposes the change; it needn't lie along the field",
    "this would break conservation of energy"
   ],
@@ -21240,17 +21530,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A coil rotates steadily in a uniform magnetic field. At the moment when the flux linkage is a maximum, what is the induced emf?",
   "options": [
+   "zero, because the flux linkage isn't changing at that instant",
    "a maximum, because the flux linkage is a maximum",
    "half of its maximum, because the coil is halfway between its extremes",
-   "a maximum, because the flux linkage is changing most quickly at that instant",
-   "zero, because the flux linkage isn't changing at that instant"
+   "a maximum, because the flux linkage is changing most quickly at that instant"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "emf depends on the rate of change of flux linkage, not on its value",
    "at maximum flux linkage the rate of change is zero",
-   "the flux linkage changes most quickly when it is zero",
-   null
+   "the flux linkage changes most quickly when it is zero"
   ],
   "solution": "The emf is the rate of change of flux linkage. At a maximum the gradient is zero.",
   "kind": "concept",
@@ -21296,7 +21586,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.5.4"
   ],
-  "q": "A metal rod slides at constant speed v along two rails joined by a resistor R. A uniform field B acts into the page.<br><svg class=\"fig dg\" viewBox=\"0 0 340 180\" style=\"max-width:340px\" role=\"img\" aria-label=\"Two horizontal conducting rails joined at the left by a resistor R. A vertical rod rests across the rails and moves to the right at speed v. The magnetic field is directed into the page, shown by crosses.\"><desc>Two horizontal conducting rails joined at the left by a resistor R. A vertical rod rests across the rails and moves to the right at speed v. The magnetic field is directed into the page, shown by crosses.</desc><defs><marker id=\"ah42\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"56.0\" y1=\"36.0\" x2=\"64.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"44.0\" x2=\"64.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"36.0\" x2=\"98.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"44.0\" x2=\"98.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"36.0\" x2=\"132.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"44.0\" x2=\"132.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"36.0\" x2=\"166.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"44.0\" x2=\"166.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"36.0\" x2=\"200.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"44.0\" x2=\"200.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"36.0\" x2=\"234.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"44.0\" x2=\"234.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"36.0\" x2=\"268.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"44.0\" x2=\"268.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"36.0\" x2=\"302.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"44.0\" x2=\"302.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"70.0\" x2=\"64.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"78.0\" x2=\"64.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"70.0\" x2=\"98.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"78.0\" x2=\"98.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"70.0\" x2=\"132.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"78.0\" x2=\"132.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"70.0\" x2=\"166.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"78.0\" x2=\"166.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"70.0\" x2=\"200.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"78.0\" x2=\"200.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"70.0\" x2=\"234.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"78.0\" x2=\"234.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"70.0\" x2=\"268.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"78.0\" x2=\"268.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"70.0\" x2=\"302.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"78.0\" x2=\"302.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"104.0\" x2=\"64.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"112.0\" x2=\"64.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"104.0\" x2=\"98.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"112.0\" x2=\"98.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"104.0\" x2=\"132.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"112.0\" x2=\"132.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"104.0\" x2=\"166.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"112.0\" x2=\"166.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"104.0\" x2=\"200.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"112.0\" x2=\"200.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"104.0\" x2=\"234.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"112.0\" x2=\"234.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"104.0\" x2=\"268.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"112.0\" x2=\"268.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"104.0\" x2=\"302.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"112.0\" x2=\"302.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"138.0\" x2=\"64.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"146.0\" x2=\"64.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"138.0\" x2=\"98.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"146.0\" x2=\"98.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"138.0\" x2=\"132.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"146.0\" x2=\"132.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"138.0\" x2=\"166.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"146.0\" x2=\"166.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"138.0\" x2=\"200.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"146.0\" x2=\"200.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"138.0\" x2=\"234.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"146.0\" x2=\"234.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"138.0\" x2=\"268.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"146.0\" x2=\"268.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"138.0\" x2=\"302.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"146.0\" x2=\"302.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"40.0\" y1=\"25.0\" x2=\"310.0\" y2=\"25.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"310.0\" y2=\"160.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"25.0\" x2=\"40.0\" y2=\"160.0\" class=\"sd\"/><line x1=\"190.0\" y1=\"25.0\" x2=\"190.0\" y2=\"160.0\" class=\"sd\"/><line x1=\"192.0\" y1=\"90.0\" x2=\"250.0\" y2=\"90.0\" class=\"ar\" marker-end=\"url(#ah42)\"/><text x=\"222.0\" y=\"82.0\" class=\"lb\" text-anchor=\"middle\">v</text><rect x=\"32.0\" y=\"72.0\" width=\"16.0\" height=\"40.0\" class=\"bx\" /><text x=\"26.0\" y=\"97.0\" class=\"lb\" text-anchor=\"end\">R</text><text x=\"196.0\" y=\"20.0\" class=\"lbs\" text-anchor=\"start\">rod</text></svg><br>The speed of the rod is doubled. By what factor must the power supplied to keep it moving increase? Friction is negligible.",
+  "q": "A metal rod slides at constant speed v along two rails joined by a resistor R. A uniform field B acts into the page.<br><svg class=\"fig dg\" viewBox=\"0 0 340 180\" style=\"max-width:340px\" role=\"img\" aria-label=\"Two horizontal conducting rails joined at the left by a resistor R. A vertical rod rests across the rails and moves to the right at speed v. The magnetic field is directed into the page, shown by crosses.\"><desc>Two horizontal conducting rails joined at the left by a resistor R. A vertical rod rests across the rails and moves to the right at speed v. The magnetic field is directed into the page, shown by crosses.</desc><defs><marker id=\"ah42\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"56.0\" y1=\"36.0\" x2=\"64.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"44.0\" x2=\"64.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"36.0\" x2=\"98.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"44.0\" x2=\"98.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"36.0\" x2=\"132.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"44.0\" x2=\"132.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"36.0\" x2=\"166.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"44.0\" x2=\"166.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"36.0\" x2=\"200.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"44.0\" x2=\"200.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"36.0\" x2=\"234.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"44.0\" x2=\"234.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"36.0\" x2=\"268.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"44.0\" x2=\"268.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"36.0\" x2=\"302.0\" y2=\"44.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"44.0\" x2=\"302.0\" y2=\"36.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"70.0\" x2=\"64.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"78.0\" x2=\"64.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"70.0\" x2=\"98.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"78.0\" x2=\"98.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"70.0\" x2=\"132.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"78.0\" x2=\"132.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"70.0\" x2=\"166.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"78.0\" x2=\"166.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"70.0\" x2=\"200.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"78.0\" x2=\"200.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"70.0\" x2=\"234.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"78.0\" x2=\"234.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"70.0\" x2=\"268.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"78.0\" x2=\"268.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"70.0\" x2=\"302.0\" y2=\"78.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"78.0\" x2=\"302.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"104.0\" x2=\"64.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"112.0\" x2=\"64.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"104.0\" x2=\"98.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"112.0\" x2=\"98.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"104.0\" x2=\"132.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"112.0\" x2=\"132.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"104.0\" x2=\"166.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"112.0\" x2=\"166.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"104.0\" x2=\"200.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"112.0\" x2=\"200.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"104.0\" x2=\"234.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"112.0\" x2=\"234.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"104.0\" x2=\"268.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"112.0\" x2=\"268.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"104.0\" x2=\"302.0\" y2=\"112.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"112.0\" x2=\"302.0\" y2=\"104.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"138.0\" x2=\"64.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"56.0\" y1=\"146.0\" x2=\"64.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"138.0\" x2=\"98.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"146.0\" x2=\"98.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"138.0\" x2=\"132.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"124.0\" y1=\"146.0\" x2=\"132.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"138.0\" x2=\"166.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"158.0\" y1=\"146.0\" x2=\"166.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"138.0\" x2=\"200.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"192.0\" y1=\"146.0\" x2=\"200.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"138.0\" x2=\"234.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"226.0\" y1=\"146.0\" x2=\"234.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"138.0\" x2=\"268.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"260.0\" y1=\"146.0\" x2=\"268.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"138.0\" x2=\"302.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"294.0\" y1=\"146.0\" x2=\"302.0\" y2=\"138.0\" class=\"dm\"/><line x1=\"40.0\" y1=\"25.0\" x2=\"310.0\" y2=\"25.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"310.0\" y2=\"160.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"25.0\" x2=\"40.0\" y2=\"160.0\" class=\"sd\"/><line x1=\"190.0\" y1=\"25.0\" x2=\"190.0\" y2=\"160.0\" class=\"sd\"/><line x1=\"192.0\" y1=\"91.0\" x2=\"246.0\" y2=\"91.0\" class=\"ar\" marker-end=\"url(#ah42)\"/><text x=\"256.0\" y=\"95.0\" class=\"lb\" text-anchor=\"middle\">v</text><rect x=\"32.0\" y=\"72.0\" width=\"16.0\" height=\"40.0\" class=\"bx\" /><text x=\"26.0\" y=\"97.0\" class=\"lb\" text-anchor=\"end\">R</text><text x=\"196.0\" y=\"20.0\" class=\"lbs\" text-anchor=\"start\">rod</text></svg><br>The speed of the rod is doubled. By what factor must the power supplied to keep it moving increase? Friction is negligible.",
   "options": [
    "1",
    "2",
@@ -21444,16 +21734,16 @@ window.PHYS_QUESTIONS = [
   "q": "What is the rms value of an alternating current?",
   "options": [
    "the mean value of the current over one complete cycle",
-   "the direct current that gives the same average power in the same resistor",
    "half of the peak-to-peak current",
-   "the peak current divided by 2"
+   "the peak current divided by 2",
+   "the direct current that gives the same average power in the same resistor"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "the mean over a whole cycle is zero",
-   null,
    "this is the peak current",
-   "for a sine wave, divide by √2"
+   "for a sine wave, divide by √2",
+   null
   ],
   "solution": "The rms current heats a resistor at the same average rate as a direct current of the same value.",
   "kind": "recall",
@@ -21675,15 +21965,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why does a transformer not work with a steady direct current in its primary coil?",
   "options": [
-   "The flux in the core is constant, so no emf is induced in the secondary.",
    "The resistance of the primary is too high for direct current.",
+   "The flux in the core is constant, so no emf is induced in the secondary.",
    "There is no magnetic flux in the core with direct current.",
    "The secondary has too few turns to pick up the flux."
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "the resistance of the coil is low",
+   null,
    "there is flux, but it doesn't change",
    "the number of turns isn't the problem: the flux must change"
   ],
@@ -21704,17 +21994,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why is the core of a transformer made from thin insulated sheets (laminations)?",
   "options": [
+   "to reduce the size of eddy currents in the core",
    "to reduce the resistance of the coils",
    "to increase the number of turns on the coils",
-   "to stop the magnetic flux from reversing",
-   "to reduce the size of eddy currents in the core"
+   "to stop the magnetic flux from reversing"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "laminating the core doesn't change the wire",
    "the number of turns doesn't depend on the laminations",
-   "the flux must keep changing for the transformer to work",
-   null
+   "the flux must keep changing for the transformer to work"
   ],
   "solution": "The changing flux induces eddy currents in the core, which heat it. Insulated layers increase the resistance of their paths, so the currents are smaller.",
   "kind": "recall",
@@ -21762,17 +22052,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Electrical power is transmitted over long distances at high voltage. What is the reason?",
   "options": [
-   "The current is smaller for the same power, so less energy is wasted heating the cables.",
-   "The resistance of the cables is smaller at high voltage.",
    "The current is larger for the same power, so the energy arrives more quickly.",
-   "High voltage reduces eddy currents in the cables."
+   "The resistance of the cables is smaller at high voltage.",
+   "High voltage reduces eddy currents in the cables.",
+   "The current is smaller for the same power, so less energy is wasted heating the cables."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "the resistance depends on the cable, not on the voltage",
    "P = IV, so a higher voltage means a smaller current",
-   "the main loss is I²R heating"
+   "the resistance depends on the cable, not on the voltage",
+   "the main loss is I²R heating",
+   null
   ],
   "solution": "\\(I = P/V\\), and the power wasted is \\(I^2R\\).",
   "kind": "recall",
@@ -21820,22 +22110,22 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The voltage used to transmit a fixed amount of power along a cable is increased by a factor of 10. By what factor does the power wasted in the cable fall?",
   "options": [
-   "10",
    "\\(\\sqrt{10}\\)",
-   "1000",
-   "100"
+   "10",
+   "100",
+   "1000"
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
-   "forgot to square the current",
    "took a square root instead of squaring",
-   "cubed the factor",
-   null
+   "forgot to square the current",
+   null,
+   "cubed the factor"
   ],
   "solution": "The current falls by a factor of 10, and the loss is \\(I^2R\\), so it falls by \\(10^2 = 100\\).",
   "kind": "calc",
   "diff": 2,
-  "ordered": false,
+  "ordered": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -21934,21 +22224,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.5.6"
   ],
-  "q": "A village needs \\(400\\text{ kW}\\). The cables to it have a total resistance of \\(2.0\\ \\Omega\\) and carry a current of \\(40\\text{ A}\\). What fraction of the power sent out by the generator is wasted in the cables?",
+  "q": "A village needs \\(400\\text{ kW}\\). The cables to it have a total resistance of \\(2.0\\ \\Omega\\) and carry a current of \\(40\\text{ A}\\). What percentage of the power sent out by the generator is wasted in the cables?",
   "options": [
    "\\(0.020\\%\\)",
    "\\(0.40\\%\\)",
    "\\(0.79\\%\\)",
-   "\\(9.1\\%\\)"
+   "\\(1.6\\%\\)"
   ],
   "answer": 2,
   "why": [
    "used IR instead of I²R",
    "left out the resistance of 2.0 Ω",
    null,
-   "compared the current with the power"
+   "doubled the resistance, although 2.0 Ω is already the total"
   ],
-  "solution": "Loss \\(= I^2R = 40^2 \\times 2.0 = 3.2\\text{ kW}\\). Fraction \\(= \\dfrac{3.2}{400 + 3.2} = 0.79\\%\\).",
+  "solution": "Loss \\(= I^2R = 40^2 \\times 2.0 = 3.2\\text{ kW}\\). Percentage \\(= \\dfrac{3.2}{400 + 3.2} = 0.79\\%\\).",
   "kind": "calc",
   "diff": 2,
   "numeric": true,
@@ -21963,24 +22253,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.1"
   ],
-  "q": "The gravitational force between two electrons is compared with the electric force between them. The electrons are moved twice as far apart. What happens to the ratio of the electric force to the gravitational force?",
+  "q": "A small sphere of weight \\(4.0 \\times 10^{-3}\\text{ N}\\) and charge \\(2.0 \\times 10^{-8}\\text{ C}\\) hangs from a light insulating thread in a horizontal electric field of strength \\(1.5 \\times 10^{5}\\text{ N}\\text{ C}^{-1}\\). What angle does the thread make with the vertical when the sphere is at rest?",
   "options": [
-   "It is halved.",
-   "It stays the same.",
-   "It is four times larger.",
-   "It falls to a quarter."
+   "\\(37^\\circ\\)",
+   "\\(41^\\circ\\)",
+   "\\(49^\\circ\\)",
+   "\\(53^\\circ\\)"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "both forces change by the same factor",
    null,
-   "both forces fall to a quarter, so their ratio doesn't change",
-   "each force falls to a quarter, but not the ratio"
+   "took the ratio of the forces as cos θ",
+   "took the ratio of the forces as sin θ",
+   "found the angle to the horizontal"
   ],
-  "solution": "Both forces follow an inverse square law, so r² cancels in the ratio.",
-  "kind": "concept",
-  "diff": 2,
-  "ordered": false,
+  "solution": "Electric force \\(= EQ = 3.0 \\times 10^{-3}\\text{ N}\\), horizontal. \\(\\tan\\theta = \\dfrac{3.0 \\times 10^{-3}}{4.0 \\times 10^{-3}} = 0.75\\), so \\(\\theta = 37^\\circ\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -21992,23 +22282,23 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.7.4.1"
   ],
-  "q": "A \\(6.0\\ \\mu\\text{F}\\) capacitor is charged to \\(12\\text{ V}\\) and disconnected from the supply. It is then connected across an uncharged \\(3.0\\ \\mu\\text{F}\\) capacitor. What is the final pd across them?",
+  "q": "Capacitor P is charged by a constant current of \\(30\\ \\mu\\text{A}\\), and its pd rises at \\(0.20\\text{ V}\\text{ s}^{-1}\\). Capacitor Q is charged by a constant current of \\(45\\ \\mu\\text{A}\\), and its pd rises at \\(0.10\\text{ V}\\text{ s}^{-1}\\). What is the ratio \\(\\dfrac{C_Q}{C_P}\\)?",
   "options": [
-   "\\(4.0\\text{ V}\\)",
-   "\\(6.0\\text{ V}\\)",
-   "\\(8.0\\text{ V}\\)",
-   "\\(12\\text{ V}\\)"
+   "\\(0.33\\)",
+   "\\(0.75\\)",
+   "\\(2.0\\)",
+   "\\(3.0\\)"
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
-   "used the ratio of the uncharged capacitor to the total",
-   "shared the pd equally",
-   null,
-   "assumed the pd doesn't change"
+   "inverted the ratio",
+   "multiplied each current by its rate instead of dividing",
+   "used only the rates and ignored the currents",
+   null
   ],
-  "solution": "Charge is conserved: \\(Q = 6.0 \\times 12 = 72\\ \\mu\\text{C}\\). Both have the same pd, so \\(72 = (6.0 + 3.0)V\\) and \\(V = 8.0\\text{ V}\\).",
+  "solution": "\\(C = \\dfrac{\\Delta Q}{\\Delta V} = \\dfrac{I}{\\Delta V/\\Delta t}\\). \\(C_P = 150\\ \\mu\\text{F}\\) and \\(C_Q = 450\\ \\mu\\text{F}\\), so the ratio is 3.0.",
   "kind": "calc",
-  "diff": 3,
+  "diff": 2,
   "numeric": true,
   "module": "aphys",
   "level": "alevel",
@@ -22017,23 +22307,458 @@ window.PHYS_QUESTIONS = [
   "topic": "Capacitance"
  },
  {
+  "id": "P37-911",
+  "spec": [
+   "3.7.4.1"
+  ],
+  "q": "An uncharged \\(200\\ \\mu\\text{F}\\) capacitor is charged by a constant current of \\(40\\ \\mu\\text{A}\\) for \\(20\\text{ s}\\). The current is then \\(80\\ \\mu\\text{A}\\) for another \\(10\\text{ s}\\). What is the final pd across the capacitor?",
+  "options": [
+   "\\(4.0\\text{ V}\\)",
+   "\\(6.0\\text{ V}\\)",
+   "\\(8.0\\text{ V}\\)",
+   "\\(12\\text{ V}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "used only one of the two intervals",
+   "used 40 μA for the whole 30 s",
+   null,
+   "used 80 μA for the whole 30 s"
+  ],
+  "solution": "\\(Q = 40 \\times 20 + 80 \\times 10 = 1600\\ \\mu\\text{C}\\). \\(V = \\dfrac QC = \\dfrac{1600}{200} = 8.0\\text{ V}\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Capacitance"
+ },
+ {
+  "id": "P37-111",
+  "spec": [
+   "3.7.1"
+  ],
+  "q": "A proton and an alpha particle are released from rest, first in a uniform electric field and then in a uniform gravitational field. How do their accelerations compare in each field?",
+  "options": [
+   "electric: proton's is twice as large; gravitational: equal",
+   "electric: equal; gravitational: equal",
+   "electric: alpha particle's is twice as large; gravitational: equal",
+   "electric: proton's is twice as large; gravitational: alpha particle's is four times as large"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "the electric force is proportional to charge, not mass, so the accelerations depend on Q/m",
+   "the alpha particle has twice the force but four times the mass",
+   "the gravitational force is proportional to mass, so the acceleration is g for both"
+  ],
+  "solution": "Electric: \\(a = \\dfrac{EQ}{m}\\). The alpha particle has \\(2e\\) and about \\(4m_p\\), so half the acceleration. Gravitational: \\(a = \\dfrac{mg}{m} = g\\) for both.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Fields"
+ },
+ {
+  "id": "P37-112",
+  "spec": [
+   "3.7.1"
+  ],
+  "q": "A point object has mass and charge. The distance from it is doubled. By what factors do the field strengths and the potentials of its two fields change?",
+  "options": [
+   "both field strengths: \\(\\tfrac14\\); both potentials: \\(\\tfrac12\\)",
+   "both field strengths: \\(\\tfrac12\\); both potentials: \\(\\tfrac14\\)",
+   "both field strengths: \\(\\tfrac14\\); both potentials: \\(\\tfrac14\\)",
+   "electric field strength and potential: \\(\\tfrac14\\); gravitational field strength and potential: \\(\\tfrac12\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "swapped the two: field strength is an inverse square, potential isn't",
+   "potential varies as 1/r",
+   "the two fields follow the same laws"
+  ],
+  "solution": "For both fields of a point object, field strength \\(\\propto \\dfrac{1}{r^2}\\) and potential \\(\\propto \\dfrac1r\\).",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Fields"
+ },
+ {
+  "id": "P37-413",
+  "spec": [
+   "3.7.2.3"
+  ],
+  "q": "The centres of the Earth and the Moon are \\(3.8 \\times 10^{8}\\text{ m}\\) apart. A spacecraft is between them, \\(3.4 \\times 10^{8}\\text{ m}\\) from the centre of the Earth. What is the magnitude of the gravitational potential at the spacecraft?<br>mass of the Earth = \\(6.0 \\times 10^{24}\\text{ kg}\\)<br>mass of the Moon = \\(7.3 \\times 10^{22}\\text{ kg}\\)",
+  "options": [
+   "\\(1.06 \\times 10^{6}\\text{ J}\\text{ kg}^{-1}\\)",
+   "\\(1.18 \\times 10^{6}\\text{ J}\\text{ kg}^{-1}\\)",
+   "\\(1.30 \\times 10^{6}\\text{ J}\\text{ kg}^{-1}\\)",
+   "\\(1.00 \\times 10^{7}\\text{ J}\\text{ kg}^{-1}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "subtracted the potentials, as if they were field strengths",
+   "ignored the potential due to the Moon",
+   null,
+   "swapped the two distances"
+  ],
+  "solution": "Potential is a scalar, and both are negative, so they add: \\(V = -6.67 \\times 10^{-11}\\left(\\dfrac{6.0 \\times 10^{24}}{3.4 \\times 10^8} + \\dfrac{7.3 \\times 10^{22}}{0.40 \\times 10^8}\\right) = -1.30 \\times 10^6\\text{ J kg}^{-1}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Gravitational potential"
+ },
+ {
+  "id": "P37-513",
+  "spec": [
+   "3.7.2.4"
+  ],
+  "q": "A \\(500\\text{ kg}\\) satellite is moved from a circular orbit of radius \\(7.0 \\times 10^{6}\\text{ m}\\) to one of radius \\(2.1 \\times 10^{7}\\text{ m}\\) around the Earth (mass \\(6.0 \\times 10^{24}\\text{ kg}\\)). By how much must its total energy increase?",
+  "options": [
+   "\\(4.8 \\times 10^{9}\\text{ J}\\)",
+   "\\(9.5 \\times 10^{9}\\text{ J}\\)",
+   "\\(1.4 \\times 10^{10}\\text{ J}\\)",
+   "\\(1.9 \\times 10^{10}\\text{ J}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "gave the magnitude of the total energy in the final orbit",
+   null,
+   "gave the magnitude of the total energy in the first orbit",
+   "found the increase in potential energy only: the kinetic energy falls"
+  ],
+  "solution": "The total energy in orbit is \\(-\\dfrac{GMm}{2r}\\). Increase \\(= \\dfrac{GMm}{2}\\left(\\dfrac{1}{7.0 \\times 10^6} - \\dfrac{1}{2.1 \\times 10^7}\\right) = 9.5 \\times 10^9\\text{ J}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Orbits of planets and satellites"
+ },
+ {
+  "id": "P37-713",
+  "spec": [
+   "3.7.3.2"
+  ],
+  "q": "Electrons are accelerated from rest through a pd V₁. They then pass between two parallel plates with a pd V₂ between them and are deflected sideways by a distance y. Both V₁ and V₂ are doubled. What is the new deflection?",
+  "options": [
+   "\\(\\dfrac y2\\)",
+   "\\(y\\)",
+   "\\(2y\\)",
+   "\\(4y\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "allowed for the smaller time between the plates but not for the larger force",
+   null,
+   "allowed for the larger force but not for the smaller time between the plates",
+   "multiplied the two factors of 2"
+  ],
+  "solution": "The sideways acceleration doubles. The kinetic energy \\(eV_1\\) doubles, so \\(v^2\\) doubles and \\(t^2\\) halves. \\(y = \\tfrac12at^2\\) is unchanged.",
+  "kind": "calc",
+  "diff": 3,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Electric field strength"
+ },
+ {
+  "id": "P37-812",
+  "spec": [
+   "3.7.3.3"
+  ],
+  "q": "Point charges of \\(4.0\\text{ nC}\\) and \\(-1.0\\text{ nC}\\) are \\(60\\text{ mm}\\) apart. At what distance from the \\(4.0\\text{ nC}\\) charge, on the line between them, is the electric potential zero?",
+  "options": [
+   "\\(12\\text{ mm}\\)",
+   "\\(30\\text{ mm}\\)",
+   "\\(40\\text{ mm}\\)",
+   "\\(48\\text{ mm}\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "gave the distance from the −1.0 nC charge",
+   "chose the midpoint, as for charges of equal size",
+   "used 1/r² instead of 1/r",
+   null
+  ],
+  "solution": "\\(\\dfrac{4.0}{x} = \\dfrac{1.0}{60 - x}\\), so \\(x = 4(60 - x)\\) and \\(x = 48\\text{ mm}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Electric potential"
+ },
+ {
+  "id": "P37-1111",
+  "spec": [
+   "3.7.4.3"
+  ],
+  "q": "A \\(0.10\\text{ F}\\) capacitor charged to \\(20\\text{ V}\\) is discharged completely through a heating coil in a \\(5.0\\text{ g}\\) block of metal of specific heat capacity \\(900\\text{ J}\\text{ kg}^{-1}\\text{ K}^{-1}\\). All of the energy stored is transferred to the block. What is its temperature rise?",
+  "options": [
+   "\\(4.4 \\times 10^{-3}\\text{ K}\\)",
+   "\\(2.2 \\times 10^{-1}\\text{ K}\\)",
+   "\\(4.4\\text{ K}\\)",
+   "\\(8.9\\text{ K}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "didn't convert grams to kilograms",
+   "used ½CV: forgot to square the pd",
+   null,
+   "used QV, leaving out the ½"
+  ],
+  "solution": "\\(\\tfrac12CV^2 = \\tfrac12 \\times 0.10 \\times 20^2 = 20\\text{ J}\\). \\(\\Delta\\theta = \\dfrac{20}{0.0050 \\times 900} = 4.4\\text{ K}\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Energy stored by a capacitor"
+ },
+ {
+  "id": "P37-1214",
+  "spec": [
+   "3.7.4.4"
+  ],
+  "q": "A capacitor discharges through a resistor with a time constant of \\(20\\text{ s}\\). How long does it take for the energy stored to fall to half of its initial value?",
+  "options": [
+   "\\(6.9\\text{ s}\\)",
+   "\\(10\\text{ s}\\)",
+   "\\(14\\text{ s}\\)",
+   "\\(28\\text{ s}\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "took half of the time constant",
+   "found the time for the charge to halve",
+   "doubled the time instead of halving it"
+  ],
+  "solution": "\\(E \\propto V^2\\), so \\(E = E_0e^{-2t/RC}\\). \\(\\tfrac12 = e^{-2t/20}\\) gives \\(t = 10\\ln2 = 6.9\\text{ s}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Capacitor charge and discharge"
+ },
+ {
+  "id": "P37-1311",
+  "spec": [
+   "3.7.5.1"
+  ],
+  "q": "A metal rod of mass \\(0.050\\text{ kg}\\) lies across two smooth rails \\(0.20\\text{ m}\\) apart that slope at 30° to the horizontal. A uniform magnetic field of flux density \\(0.40\\text{ T}\\) acts vertically. What current in the rod keeps it at rest?",
+  "options": [
+   "\\(3.1\\text{ A}\\)",
+   "\\(3.5\\text{ A}\\)",
+   "\\(5.3\\text{ A}\\)",
+   "\\(6.1\\text{ A}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "took the magnetic force as acting along the slope: it is horizontal",
+   null,
+   "used mg cos θ",
+   "set the magnetic force equal to the weight"
+  ],
+  "solution": "The magnetic force \\(BIl\\) is horizontal. Along the slope: \\(BIl\\cos30^\\circ = mg\\sin30^\\circ\\). \\(I = \\dfrac{0.050 \\times 9.81 \\times \\tan30^\\circ}{0.40 \\times 0.20} = 3.5\\text{ A}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Magnetic flux density"
+ },
+ {
+  "id": "P37-1413",
+  "spec": [
+   "3.7.5.2"
+  ],
+  "q": "Singly charged ions pass undeflected through crossed fields of \\(6.0 \\times 10^{4}\\text{ V}\\text{ m}^{-1}\\) and \\(0.30\\text{ T}\\). They then enter a region with only the \\(0.30\\text{ T}\\) field and move in a circle of radius \\(83\\text{ mm}\\). What is the mass of an ion?",
+  "options": [
+   "\\(1.0 \\times 10^{-26}\\text{ kg}\\)",
+   "\\(2.0 \\times 10^{-26}\\text{ kg}\\)",
+   "\\(4.0 \\times 10^{-26}\\text{ kg}\\)",
+   "\\(2.2 \\times 10^{-25}\\text{ kg}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "used half of the radius",
+   null,
+   "used the diameter of the circle",
+   "multiplied E by B to find the speed"
+  ],
+  "solution": "\\(v = \\dfrac EB = 2.0 \\times 10^5\\text{ m s}^{-1}\\). \\(m = \\dfrac{BQr}{v} = \\dfrac{0.30 \\times 1.60 \\times 10^{-19} \\times 0.083}{2.0 \\times 10^5} = 2.0 \\times 10^{-26}\\text{ kg}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Moving charges in a magnetic field"
+ },
+ {
+  "id": "P37-1511",
+  "spec": [
+   "3.7.5.3"
+  ],
+  "q": "The flux linkage of a flat coil is a maximum when its plane is at right angles to a uniform field. The coil is turned until its flux linkage is 25% of the maximum. What is now the angle between the plane of the coil and the field?",
+  "options": [
+   "\\(14^\\circ\\)",
+   "\\(23^\\circ\\)",
+   "\\(68^\\circ\\)",
+   "\\(76^\\circ\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "took 25% of 90°",
+   "took 75% of 90°",
+   "gave the angle between the normal to the coil and the field"
+  ],
+  "solution": "\\(N\\Phi = BAN\\cos\\theta\\), where \\(\\theta\\) is measured from the normal: \\(\\cos\\theta = 0.25\\), so \\(\\theta = 75.5^\\circ\\). The plane makes \\(90 - 75.5 = 14^\\circ\\) with the field.",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Magnetic flux and flux linkage"
+ },
+ {
+  "id": "P37-1613",
+  "spec": [
+   "3.7.5.4"
+  ],
+  "q": "A square coil of side \\(40\\text{ mm}\\) with 200 turns is pulled at a steady \\(0.10\\text{ m}\\text{ s}^{-1}\\) out of a region of uniform magnetic field of flux density \\(0.50\\text{ T}\\). The field is at right angles to the plane of the coil. What emf is induced while the coil is leaving the field?",
+  "options": [
+   "\\(2.0 \\times 10^{-3}\\text{ V}\\)",
+   "\\(1.6 \\times 10^{-2}\\text{ V}\\)",
+   "\\(4.0 \\times 10^{-1}\\text{ V}\\)",
+   "\\(8.0 \\times 10^{-1}\\text{ V}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "left out the number of turns",
+   "used the area instead of the length of one side",
+   null,
+   "counted an emf in two sides, but only one is moving in the field"
+  ],
+  "solution": "The coil takes \\(\\dfrac{0.040}{0.10} = 0.40\\text{ s}\\) to leave. \\(\\varepsilon = \\dfrac{NBA}{t} = \\dfrac{200 \\times 0.50 \\times 0.040^2}{0.40} = 0.40\\text{ V}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Electromagnetic induction"
+ },
+ {
+  "id": "P37-1711",
+  "spec": [
+   "3.7.5.5"
+  ],
+  "q": "The sinusoidal pd across a \\(50\\ \\Omega\\) resistor is shown on an oscilloscope with a y-gain of \\(5.0\\text{ V}\\) per division. The trace is 4.8 divisions from its highest to its lowest point. What is the average power dissipated in the resistor?",
+  "options": [
+   "\\(0.72\\text{ W}\\)",
+   "\\(1.4\\text{ W}\\)",
+   "\\(2.9\\text{ W}\\)",
+   "\\(5.8\\text{ W}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "divided by 2 again after finding the rms pd",
+   null,
+   "used the peak pd instead of the rms pd",
+   "used the peak-to-peak pd as the peak pd"
+  ],
+  "solution": "Peak-to-peak \\(= 24\\text{ V}\\), so the peak is \\(12\\text{ V}\\) and \\(V_{rms} = 8.5\\text{ V}\\). \\(P = \\dfrac{8.5^2}{50} = 1.4\\text{ W}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Alternating currents"
+ },
+ {
+  "id": "P37-1812",
+  "spec": [
+   "3.7.5.6"
+  ],
+  "q": "A power station loses 4% of its output in the transmission cables. The output power and the transmission voltage are both doubled. What percentage of the output is now lost?",
+  "options": [
+   "1%",
+   "2%",
+   "4%",
+   "8%"
+  ],
+  "answer": 1,
+  "why": [
+   "assumed the output power was unchanged while the voltage doubled",
+   null,
+   "assumed the lost power doubles with the output",
+   "doubled the percentage"
+  ],
+  "solution": "\\(I = P/V\\) is unchanged, so the power lost, \\(I^2R\\), is unchanged. It is now half as large a fraction of the output.",
+  "kind": "calc",
+  "diff": 3,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "The operation of a transformer"
+ },
+ {
   "id": "P38-101",
   "spec": [
    "3.8.1.1"
   ],
   "q": "In the alpha scattering experiment, most alpha particles pass through the gold foil with little or no deflection. What does this show?",
   "options": [
-   "Alpha particles are uncharged.",
    "The nucleus is positively charged.",
    "The nucleus contains neutrons.",
-   "Most of the atom is empty space."
+   "Most of the atom is empty space.",
+   "Alpha particles are uncharged."
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
-   "alpha particles have a charge of +2e",
    "this follows from the repulsion of the few that come close",
    "the experiment gives no evidence about neutrons",
-   null
+   null,
+   "alpha particles have a charge of +2e"
   ],
   "solution": "Most alpha particles don't pass close enough to a nucleus to be deflected much, so the nucleus must be very small compared with the atom.",
   "kind": "recall",
@@ -22054,15 +22779,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "The positive charge is spread evenly through the atom.",
    "The electrons in the atom have most of its mass.",
-   "The nucleus and the electrons attract each other strongly.",
-   "The positive charge and most of the mass of the atom are in a very small nucleus."
+   "Most of the atom's mass is in a small, positively charged nucleus.",
+   "The nucleus and the electrons attract each other strongly."
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
    "a spread-out charge couldn't exert a large enough force to turn alpha particles back",
    "electrons are far too light to turn an alpha particle back",
-   "the scattering is caused by the nucleus repelling the alpha particle",
-   null
+   null,
+   "the scattering is caused by the nucleus repelling the alpha particle"
   ],
   "solution": "Only a tiny, massive, positively charged centre can exert enough force to send an alpha particle back.",
   "kind": "recall",
@@ -22082,15 +22807,15 @@ window.PHYS_QUESTIONS = [
   "q": "Why must the gold foil in the alpha scattering experiment be very thin?",
   "options": [
    "so that the gold nuclei are further apart",
-   "so that the foil becomes radioactive",
    "so that the alpha particles are all absorbed",
-   "so that each alpha particle is deflected by no more than one nucleus"
+   "so that the electrons don't deflect the alpha particles",
+   "so that alpha particles are scattered only once"
   ],
   "answer": 3,
   "why": [
    "the spacing doesn't depend on the thickness of the foil",
-   "the alpha particles don't make the foil radioactive, and this isn't the aim",
    "they must pass through to be detected",
+   "electrons are far too light to deflect alpha particles much in any foil",
    null
   ],
   "solution": "A single scattering can be interpreted. In a thick foil, alpha particles would be scattered many times and lose energy or be absorbed.",
@@ -22110,17 +22835,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why is the alpha scattering experiment carried out in a vacuum?",
   "options": [
+   "Air molecules would become radioactive.",
    "Air molecules would be attracted to the gold foil.",
-   "Alpha particles move faster than light in air.",
-   "Alpha particles are stopped by a few centimetres of air.",
-   "Gold nuclei decay in contact with air."
+   "Air would increase the background count rate.",
+   "Alpha particles are stopped by a few centimetres of air."
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
+   "alpha particles ionise the air but don't make it radioactive",
    "this isn't the problem: the alpha particles would lose energy in the air",
-   "alpha particles emitted by a source move at only a few per cent of the speed of light",
-   null,
-   "the gold used is stable"
+   "the background count is small and has nothing to do with the vacuum",
+   null
   ],
   "solution": "Alpha particles ionise air strongly and lose their energy within a few centimetres. They could also be scattered by air molecules.",
   "kind": "practical",
@@ -22140,15 +22865,15 @@ window.PHYS_QUESTIONS = [
   "q": "The diagram shows the paths of three alpha particles with the same initial kinetic energy near a gold nucleus.<br><svg class=\"fig dg\" viewBox=\"0 0 340 220\" style=\"max-width:340px\" role=\"img\" aria-label=\"Three alpha particles P, Q and R with the same energy travel to the right towards a nucleus. P is aimed closest to the nucleus and is turned back. Q is aimed further away and is deflected by about 30 degrees. R is aimed furthest away and is deflected very slightly.\"><desc>Three alpha particles P, Q and R with the same energy travel to the right towards a nucleus. P is aimed closest to the nucleus and is turned back. Q is aimed further away and is deflected by about 30 degrees. R is aimed furthest away and is deflected very slightly.</desc><defs><marker id=\"ah43\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><circle cx=\"180\" cy=\"170\" r=\"5\" class=\"pvd\"/><text x=\"180.0\" y=\"192.0\" class=\"lb\" text-anchor=\"middle\">nucleus</text><path d=\"M20,163 C165,163 165,150 60,112\" class=\"sd\" fill=\"none\" marker-end=\"url(#ah43)\"/><path d=\"M20,85 C150,85 190,82 245,56\" class=\"sd\" fill=\"none\" marker-end=\"url(#ah43)\"/><path d=\"M20,40 C160,40 220,37 325,20\" class=\"sd\" fill=\"none\" marker-end=\"url(#ah43)\"/><text x=\"14.0\" y=\"167.0\" class=\"lb\" text-anchor=\"end\">P</text><text x=\"14.0\" y=\"89.0\" class=\"lb\" text-anchor=\"end\">Q</text><text x=\"14.0\" y=\"44.0\" class=\"lb\" text-anchor=\"end\">R</text></svg><br>Which statement is correct?",
   "options": [
    "R has the least kinetic energy at its closest approach.",
-   "All three have the same kinetic energy at their closest approach.",
    "P has the least potential energy at its closest approach.",
+   "All three have the same kinetic energy at their closest approach.",
    "P has the least kinetic energy at its closest approach."
   ],
   "answer": 3,
   "why": [
    "R stays furthest away, so it gains the least potential energy",
-   "they come to different distances from the nucleus",
    "P gets closest, where the potential energy is greatest",
+   "they come to different distances from the nucleus",
    null
   ],
   "solution": "P gets closest, so it gains the most electric potential energy and is left with the least kinetic energy.",
@@ -22168,16 +22893,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The gold foil is replaced by an aluminium foil with the same number of atoms per unit area. The alpha particles have the same energy. How does the number scattered through more than 90° change, and why?",
   "options": [
-   "It rises, because aluminium has fewer electrons.",
    "It rises, because an aluminium nucleus has less mass.",
    "It is unchanged, because the number of nuclei is the same.",
+   "It rises, because aluminium has fewer electrons.",
    "It falls, because an aluminium nucleus has less charge."
   ],
   "answer": 3,
   "why": [
-   "electrons have almost no effect on the paths of alpha particles",
    "the smaller charge gives a weaker repulsion, so fewer are turned back",
    "the force on each alpha particle also depends on the charge of the nucleus",
+   "electrons have almost no effect on the paths of alpha particles",
    null
   ],
   "solution": "Aluminium has Z = 13 and gold has Z = 79. A smaller nuclear charge gives a weaker repulsive force at any distance.",
@@ -22197,17 +22922,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The energy of the alpha particles in the scattering experiment is increased. What happens to the fraction scattered through large angles?",
   "options": [
-   "It increases, because more alpha particles reach the foil.",
    "It increases, because faster alpha particles get closer to the nucleus.",
    "It is unchanged, because the charge on the nucleus is the same.",
-   "It decreases, because faster alpha particles are deflected less at a given distance."
+   "It decreases, because faster alpha particles are deflected less at a given distance.",
+   "It increases, because more alpha particles reach the foil."
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
-   "a fraction doesn't depend on the number of particles",
    "they get closer, but must be aimed more nearly head-on to be turned back",
    "the deflection also depends on the energy of the alpha particle",
-   null
+   null,
+   "a fraction doesn't depend on the number of particles"
   ],
   "solution": "The same force acts for a shorter time on a particle with more momentum, so the deflection is smaller.",
   "kind": "concept",
@@ -22227,15 +22952,15 @@ window.PHYS_QUESTIONS = [
   "q": "Before the alpha scattering experiment, the 'plum pudding' model described the atom as a sphere of positive charge with electrons embedded in it. What did this model predict for alpha particles aimed at a thin foil?",
   "options": [
    "They would all be absorbed by the foil.",
-   "About half would bounce back.",
    "They would pass through with no deflection at all.",
+   "About half would bounce back.",
    "They would all pass through with only small deflections."
   ],
   "answer": 3,
   "why": [
    "the foil was known to be thin enough for alpha particles to pass through",
-   "a spread-out charge can't exert a large force",
    "small deflections were expected from the spread-out charge",
+   "a spread-out charge can't exert a large force",
    null
   ],
   "solution": "Spread-out positive charge gives only a weak field. The large deflections seen couldn't be explained, so the model was replaced by the nuclear model.",
@@ -22282,21 +23007,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.1"
   ],
-  "q": "Which feature of the results shows that the force on the alpha particles comes from a charge concentrated at a point rather than from direct contact?",
+  "q": "Suppose that the positive charge of a gold atom were spread over a sphere much larger than the closest approach of the alpha particles, with the same total charge. How would the number scattered through more than 90° change, and why?",
   "options": [
-   "Most alpha particles are not deflected at all.",
-   "The alpha particles are detected by flashes on a screen.",
-   "The number scattered at each angle agrees with an inverse-square law of repulsion.",
-   "The scattering is the same for foils of every metal."
+   "It would fall, because fewer alpha particles would reach the foil.",
+   "It would rise, because the target would be larger.",
+   "It would stay the same, because the total charge would be the same.",
+   "It would fall, because the greatest force on an alpha particle would be smaller."
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
-   "this shows that the atom is mostly empty, not what the force law is",
-   "this describes the detector",
-   null,
-   "the scattering depends on the nuclear charge"
+   "the number reaching the foil doesn't depend on the structure of the atom",
+   "a larger, less concentrated charge gives a weaker maximum force",
+   "the force near the charge depends on how concentrated it is",
+   null
   ],
-  "solution": "Rutherford worked out the scattering expected from Coulomb repulsion by a point charge, and the measured numbers agreed with it.",
+  "solution": "Scattering through large angles needs a very large force, which exists only very close to a concentrated charge. This is why the results ruled out a spread-out charge.",
   "kind": "concept",
   "diff": 2,
   "ordered": false,
@@ -22342,15 +23067,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A source is placed near a detector. A sheet of paper has no effect on the count rate. A 5 mm sheet of aluminium reduces it, but not to the background rate. Which radiation does the source emit?",
   "options": [
-   "α and β",
    "α and γ",
+   "α and β",
    "β only",
    "β and γ"
   ],
   "answer": 3,
   "why": [
-   "paper would stop the α, and the aluminium would then reduce the count to background",
    "paper would stop the α and reduce the count rate",
+   "paper would stop the α, and the aluminium would then reduce the count to background",
    "5 mm of aluminium would stop all the β",
    null
   ],
@@ -22430,16 +23155,16 @@ window.PHYS_QUESTIONS = [
   "q": "In an experiment to test the inverse-square law for gamma radiation, the corrected count rate C is measured for several distances d from the front of the source container to the detector. The source is a small, unknown distance e inside its container. Which graph gives a straight line from which e can be found?",
   "options": [
    "\\(C\\) against \\(\\dfrac{1}{d^2}\\)",
-   "\\(\\dfrac{1}{\\sqrt C}\\) against \\(d\\)",
    "\\(\\sqrt C\\) against \\(d\\)",
-   "\\(\\ln C\\) against \\(d\\)"
+   "\\(\\ln C\\) against \\(d\\)",
+   "\\(\\dfrac{1}{\\sqrt C}\\) against \\(d\\)"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "this isn't straight, because the true distance is d + e",
-   null,
    "the square root of C is inversely proportional to the true distance",
-   "this would test an exponential law"
+   "this would test an exponential law",
+   null
   ],
   "solution": "\\(C = \\dfrac{k}{(d + e)^2}\\), so \\(\\dfrac{1}{\\sqrt C} = \\dfrac{d + e}{\\sqrt k}\\): a straight line that meets the \\(d\\) axis at \\(-e\\).",
   "kind": "practical",
@@ -22458,16 +23183,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The thickness of paper is monitored as it is made, using a radioactive source on one side and a detector on the other. Which type of radiation should be used?",
   "options": [
-   "β, because some is absorbed and the amount depends on the thickness",
    "α, because it is completely stopped by the paper",
    "γ, because it passes through without being absorbed",
+   "β, because some is absorbed and the amount depends on the thickness",
    "α, because it is the most ionising"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
    "if nothing gets through, small changes can't be detected",
    "if everything gets through, small changes can't be detected",
+   null,
    "ionising power isn't what makes it useful here"
   ],
   "solution": "The radiation must be partly absorbed, so that the count rate changes with the thickness. Beta radiation is suitable for paper and thin foil.",
@@ -22488,15 +23213,15 @@ window.PHYS_QUESTIONS = [
   "q": "A source of alpha radiation is far more dangerous inside the body than outside it. Why?",
   "options": [
    "Alpha particles have a long range in tissue, so they reach every organ.",
-   "Alpha particles change into gamma photons inside the body.",
    "Alpha sources have a longer half-life inside the body.",
+   "Alpha particles change into gamma photons inside the body.",
    "Alpha particles are strongly ionising, and living tissue inside the body absorbs all their energy."
   ],
   "answer": 3,
   "why": [
    "their range in tissue is much less than 1 mm",
-   "alpha particles don't change into photons",
    "the half-life isn't affected by the surroundings",
+   "alpha particles don't change into photons",
    null
   ],
   "solution": "Outside, the dead outer layer of skin stops alpha particles. Inside, all of their energy is deposited in a small volume of living cells.",
@@ -22517,15 +23242,15 @@ window.PHYS_QUESTIONS = [
   "q": "Which is a source of background radiation that comes mainly from rocks?",
   "options": [
    "cosmic rays",
-   "carbon-14 in the atmosphere",
    "radon gas",
+   "carbon-14 in the atmosphere",
    "medical X-rays"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
    "these come from space",
-   "this is made by cosmic rays in the atmosphere",
    null,
+   "this is made by cosmic rays in the atmosphere",
    "these come from X-ray machines"
   ],
   "solution": "Radon is a radioactive gas produced by the decay of uranium in rocks. It is the largest source of background radiation in the UK.",
@@ -22574,17 +23299,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which action reduces a worker's dose from a gamma source most?",
   "options": [
+   "moving from 0.5 m to 1 m from the source",
    "halving the time spent near the source",
    "standing behind lead that absorbs 75% of the radiation",
-   "moving from 0.5 m to 2 m from the source",
-   "moving from 0.5 m to 1 m from the source"
+   "moving from 0.5 m to 2 m from the source"
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
+   "this divides the dose by 4",
    "this halves the dose; moving four times further away divides it by 16",
    "this divides the dose by 4",
-   null,
-   "this divides the dose by 4"
+   null
   ],
   "solution": "The intensity follows an inverse-square law. Four times the distance reduces it by a factor of 16.",
   "kind": "concept",
@@ -22633,16 +23358,16 @@ window.PHYS_QUESTIONS = [
   "q": "A patient is given a gamma-emitting tracer for a scan. Which argument best supports its use?",
   "options": [
    "Gamma radiation causes no damage to living cells.",
-   "The benefit of an accurate diagnosis outweighs the small extra risk from the dose.",
    "The tracer stays in the body for many years, so scans can be repeated.",
-   "Gamma radiation is completely absorbed by the body, so it can't affect others."
+   "Gamma radiation is completely absorbed by the body, so it can't affect others.",
+   "The benefit of an accurate diagnosis outweighs the small extra risk from the dose."
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "gamma radiation is ionising, so it carries some risk",
-   null,
    "a long-lasting tracer would increase the dose",
-   "it must leave the body to be detected"
+   "it must leave the body to be detected",
+   null
   ],
   "solution": "All ionising radiation carries a risk. Its use in medicine is justified when the expected benefit is greater than the risk.",
   "kind": "concept",
@@ -22661,16 +23386,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is meant by the decay constant λ of a nuclide?",
   "options": [
-   "the probability that a given nucleus decays per unit time",
    "the number of nuclei that decay per unit time",
    "the time for half of the nuclei to decay",
+   "the probability that a given nucleus decays per unit time",
    "the fraction of nuclei left after one second"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
    "this is the activity",
    "this is the half-life",
+   null,
    "λ gives the fraction that decays per unit time, not what is left"
   ],
   "solution": "\\(\\dfrac{\\Delta N}{\\Delta t} = -\\lambda N\\): each nucleus has the same constant chance of decaying per second.",
@@ -22746,23 +23471,23 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.3"
   ],
-  "q": "A sample contains \\(2.0 \\times 10^{18}\\) atoms of a nuclide with a decay constant of \\(4.2 \\times 10^{-9}\\text{ s}^{-1}\\). What is its activity?",
+  "q": "A sample contains \\(2.0 \\times 10^{18}\\) atoms of a nuclide with a half-life of \\(5.3\\) years. What is its activity? (1 year = \\(3.15 \\times 10^{7}\\text{ s}\\))",
   "options": [
-   "\\(2.1 \\times 10^{-27}\\text{ Bq}\\)",
-   "\\(5.8 \\times 10^{9}\\text{ Bq}\\)",
-   "\\(8.4 \\times 10^{9}\\text{ Bq}\\)",
-   "\\(4.8 \\times 10^{26}\\text{ Bq}\\)"
+   "\\(8.3 \\times 10^{9}\\text{ Bq}\\)",
+   "\\(1.2 \\times 10^{10}\\text{ Bq}\\)",
+   "\\(3.0 \\times 10^{13}\\text{ Bq}\\)",
+   "\\(2.6 \\times 10^{17}\\text{ Bq}\\)"
   ],
-  "answer": 2,
+  "answer": 0,
   "why": [
-   "divided the wrong way round",
-   "multiplied by ln 2, as if λ were a half-life",
    null,
-   "divided by the decay constant"
+   "used 1/T as the decay constant, leaving out ln 2",
+   "converted years to hours instead of seconds",
+   "didn't convert years to seconds"
   ],
-  "solution": "\\(A = \\lambda N = 4.2 \\times 10^{-9} \\times 2.0 \\times 10^{18} = 8.4 \\times 10^9\\text{ Bq}\\).",
+  "solution": "\\(\\lambda = \\dfrac{\\ln2}{5.3 \\times 3.15 \\times 10^7} = 4.15 \\times 10^{-9}\\text{ s}^{-1}\\). \\(A = \\lambda N = 8.3 \\times 10^9\\text{ Bq}\\).",
   "kind": "calc",
-  "diff": 1,
+  "diff": 2,
   "numeric": true,
   "module": "aphys",
   "level": "alevel",
@@ -22900,7 +23625,7 @@ window.PHYS_QUESTIONS = [
   ],
   "answer": 3,
   "why": [
-   "assumed the activity falls at a steady rate",
+   "multiplied the fraction decayed by the half-life",
    "used the fraction decayed instead of the fraction left",
    "left out ln 2",
    null
@@ -22924,15 +23649,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "The half-life of a nuclide changes from sample to sample.",
    "The decay constant of a nuclide changes with temperature.",
-   "The type of radiation emitted by a nuclide can't be predicted.",
-   "It is impossible to predict which nucleus will decay next, or when."
+   "It is impossible to predict which nucleus will decay next, or when.",
+   "The type of radiation emitted by a nuclide can't be predicted."
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
    "the half-life is a fixed property of the nuclide",
    "the decay constant isn't affected by physical conditions",
-   "the possible decays of a nuclide are known",
-   null
+   null,
+   "the possible decays of a nuclide are known"
   ],
   "solution": "Each nucleus has the same fixed probability of decay per second, but the moment of decay can't be predicted.",
   "kind": "recall",
@@ -22954,14 +23679,14 @@ window.PHYS_QUESTIONS = [
    "2 at the start; 2 after 2T",
    "2 at the start; 1 after 2T",
    "1 at the start; 0.5 after 2T",
-   "0.5 at the start; 1 after 2T"
+   "0.5 at the start; 0.25 after 2T"
   ],
   "answer": 1,
   "why": [
    "X decays faster, so the ratio changes",
    null,
    "equal numbers of nuclei don't have equal activities: A = λN",
-   "X has the shorter half-life and so the larger decay constant"
+   "inverted the ratio of the decay constants: X has the shorter half-life"
   ],
   "solution": "\\(A = \\lambda N\\), and \\(\\lambda_X = 2\\lambda_Y\\), so the ratio starts at 2. After \\(2T\\), \\(N_X\\) has fallen to \\(\\tfrac14\\) and \\(N_Y\\) to \\(\\tfrac12\\), so the ratio is \\(2 \\times \\tfrac12 = 1\\).",
   "kind": "calc",
@@ -22981,16 +23706,16 @@ window.PHYS_QUESTIONS = [
   "q": "Used nuclear fuel contains some nuclides with half-lives of a few days and others with half-lives of thousands of years. Why must it be stored safely for a very long time?",
   "options": [
    "The nuclides with short half-lives keep emitting radiation for thousands of years.",
+   "The nuclides with long half-lives keep emitting radiation for thousands of years.",
    "The nuclides with long half-lives have the highest activity per nucleus.",
-   "The half-lives of all the nuclides increase with time.",
-   "The nuclides with long half-lives keep emitting radiation for thousands of years."
+   "The half-lives of all the nuclides increase with time."
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "these have almost all decayed after a few weeks or months",
+   null,
    "a long half-life means a small decay constant and a low activity per nucleus",
-   "half-life is constant",
-   null
+   "half-life is constant"
   ],
   "solution": "After many half-lives the short-lived nuclides have gone. The long-lived ones have a lower activity but remain radioactive for thousands of years.",
   "kind": "concept",
@@ -23007,21 +23732,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.3"
   ],
-  "q": "A source of half-life \\(2.6\\) years must be replaced when its activity falls below 15% of its original value. How long can it be used?",
+  "q": "The activity of a source falls to 15% of its original value in \\(7.0\\) years. What is its half-life?",
   "options": [
-   "\\(0.61\\text{ years}\\)",
-   "\\(4.4\\text{ years}\\)",
-   "\\(4.9\\text{ years}\\)",
-   "\\(7.1\\text{ years}\\)"
+   "\\(2.6\\text{ years}\\)",
+   "\\(3.7\\text{ years}\\)",
+   "\\(5.9\\text{ years}\\)",
+   "\\(30\\text{ years}\\)"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "used the fraction decayed",
-   "assumed the activity falls at a steady rate to zero in two half-lives",
-   "left out ln 2",
-   null
+   null,
+   "found 1/λ, leaving out ln 2",
+   "mixed ln and log₁₀",
+   "used the fraction decayed"
   ],
-  "solution": "\\(0.15 = e^{-\\lambda t}\\) with \\(\\lambda = \\dfrac{0.693}{2.6} = 0.267\\text{ year}^{-1}\\). \\(t = \\dfrac{\\ln(1/0.15)}{0.267} = 7.1\\) years.",
+  "solution": "\\(\\lambda = \\dfrac{\\ln(1/0.15)}{7.0} = 0.271\\text{ year}^{-1}\\). \\(T_{1/2} = \\dfrac{0.693}{0.271} = 2.6\\) years.",
   "kind": "calc",
   "diff": 2,
   "numeric": true,
@@ -23067,17 +23792,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The solid line shows the positions of stable nuclei on a graph of N against Z. P and Q are unstable nuclides.<br><svg class=\"fig\" viewBox=\"0 0 380 270\" style=\"max-width:380px\" role=\"img\" aria-label=\"neutron number N against proton number Z\"><desc>Graph of neutron number N (y) against proton number Z (x), straight lines joining: (0, 0) → (20, 20) → (40, 50) → (60, 84) → (80, 121) → (83, 126); (0, 0) → (90, 90). Labels: 'P' at (38, 66), 'Q' at (62, 72), 'N = Z' at (76, 92), 'stable' at (46, 78). Marked points: (42, 66), (58, 72)</desc><line x1=\"52\" y1=\"230.0\" x2=\"364\" y2=\"230.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"230\" class=\"ax\"/><line x1=\"52.0\" y1=\"230\" x2=\"52.0\" y2=\"234\" class=\"ax\"/><text x=\"52.0\" y=\"246\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"230\" class=\"gr\"/><line x1=\"117.7\" y1=\"230\" x2=\"117.7\" y2=\"234\" class=\"ax\"/><text x=\"117.7\" y=\"246\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"117.7\" y1=\"14\" x2=\"117.7\" y2=\"230\" class=\"gr\"/><line x1=\"183.4\" y1=\"230\" x2=\"183.4\" y2=\"234\" class=\"ax\"/><text x=\"183.4\" y=\"246\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"183.4\" y1=\"14\" x2=\"183.4\" y2=\"230\" class=\"gr\"/><line x1=\"249.1\" y1=\"230\" x2=\"249.1\" y2=\"234\" class=\"ax\"/><text x=\"249.1\" y=\"246\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"249.1\" y1=\"14\" x2=\"249.1\" y2=\"230\" class=\"gr\"/><line x1=\"314.7\" y1=\"230\" x2=\"314.7\" y2=\"234\" class=\"ax\"/><text x=\"314.7\" y=\"246\" class=\"tk\" text-anchor=\"middle\">80</text><line x1=\"314.7\" y1=\"14\" x2=\"314.7\" y2=\"230\" class=\"gr\"/><line x1=\"48\" y1=\"230.0\" x2=\"52\" y2=\"230.0\" class=\"ax\"/><text x=\"45\" y=\"234.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"230.0\" x2=\"364\" y2=\"230.0\" class=\"gr\"/><line x1=\"48\" y1=\"199.1\" x2=\"52\" y2=\"199.1\" class=\"ax\"/><text x=\"45\" y=\"203.1\" class=\"tk\" text-anchor=\"end\">20</text><line x1=\"52\" y1=\"199.1\" x2=\"364\" y2=\"199.1\" class=\"gr\"/><line x1=\"48\" y1=\"168.3\" x2=\"52\" y2=\"168.3\" class=\"ax\"/><text x=\"45\" y=\"172.3\" class=\"tk\" text-anchor=\"end\">40</text><line x1=\"52\" y1=\"168.3\" x2=\"364\" y2=\"168.3\" class=\"gr\"/><line x1=\"48\" y1=\"137.4\" x2=\"52\" y2=\"137.4\" class=\"ax\"/><text x=\"45\" y=\"141.4\" class=\"tk\" text-anchor=\"end\">60</text><line x1=\"52\" y1=\"137.4\" x2=\"364\" y2=\"137.4\" class=\"gr\"/><line x1=\"48\" y1=\"106.6\" x2=\"52\" y2=\"106.6\" class=\"ax\"/><text x=\"45\" y=\"110.6\" class=\"tk\" text-anchor=\"end\">80</text><line x1=\"52\" y1=\"106.6\" x2=\"364\" y2=\"106.6\" class=\"gr\"/><line x1=\"48\" y1=\"75.7\" x2=\"52\" y2=\"75.7\" class=\"ax\"/><text x=\"45\" y=\"79.7\" class=\"tk\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"75.7\" x2=\"364\" y2=\"75.7\" class=\"gr\"/><line x1=\"48\" y1=\"44.9\" x2=\"52\" y2=\"44.9\" class=\"ax\"/><text x=\"45\" y=\"48.9\" class=\"tk\" text-anchor=\"end\">120</text><line x1=\"52\" y1=\"44.9\" x2=\"364\" y2=\"44.9\" class=\"gr\"/><polyline points=\"52.0,230.0 117.7,199.1 183.4,152.9 249.1,100.4 314.7,43.3 324.6,35.6\" class=\"ln\"/><polyline points=\"52.0,230.0 347.6,91.1\" class=\"ln dash\"/><text x=\"176.8\" y=\"128.2\" class=\"lb\" text-anchor=\"middle\">P</text><text x=\"255.6\" y=\"118.9\" class=\"lb\" text-anchor=\"middle\">Q</text><text x=\"301.6\" y=\"88.1\" class=\"lb\" text-anchor=\"middle\">N = Z</text><text x=\"203.1\" y=\"109.7\" class=\"lb\" text-anchor=\"middle\">stable</text><path d=\"M185.9,124.2 L193.9,132.2 M185.9,132.2 L193.9,124.2\" class=\"pt\"/><path d=\"M238.5,114.9 L246.5,122.9 M238.5,122.9 L246.5,114.9\" class=\"pt\"/><text x=\"208.0\" y=\"266\" class=\"lb\" text-anchor=\"middle\">proton number Z</text><text x=\"12\" y=\"122.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 122.0)\">neutron number N</text></svg><br>How are P and Q most likely to decay?",
   "options": [
+   "P by β⁻ emission; Q by γ emission",
    "P by β⁺ emission; Q by β⁻ emission",
    "P by α emission; Q by α emission",
-   "P by β⁻ emission; Q by β⁺ emission",
-   "P by β⁻ emission; Q by γ emission"
+   "P by β⁻ emission; Q by β⁺ emission"
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
+   "γ emission doesn't change N or Z, so it can't bring Q nearer the line",
    "P has too many neutrons, so a neutron must change into a proton",
    "α decay is mostly seen in nuclei with Z above about 82",
-   null,
-   "γ emission doesn't change N or Z, so it can't bring Q nearer the line"
+   null
   ],
   "solution": "P is above the line, so it is neutron-rich: β⁻ emission changes a neutron to a proton. Q is below the line, so it is proton-rich: β⁺ emission (or electron capture) changes a proton to a neutron.",
   "kind": "graph",
@@ -23097,16 +23822,16 @@ window.PHYS_QUESTIONS = [
   "q": "Why do heavy stable nuclei have more neutrons than protons?",
   "options": [
    "Neutrons are attracted electrostatically to protons.",
-   "Extra neutrons give strong-force attraction without adding electrostatic repulsion.",
    "Neutrons reduce the charge on each proton.",
-   "The strong force acts only between neutrons."
+   "The strong force acts between neutrons but not between protons.",
+   "Extra neutrons add attraction but no repulsion."
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "neutrons have no charge",
-   null,
    "the charge on a proton doesn't change",
-   "the strong force acts between all nucleons"
+   "the strong force acts between all nucleons",
+   null
   ],
   "solution": "The strong force has a short range, but every proton repels every other proton. More neutrons are needed to hold a large nucleus together.",
   "kind": "concept",
@@ -23152,24 +23877,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.4"
   ],
-  "q": "A nucleus of \\({}^{238}_{92}\\text{U}\\) decays through a series of α and β⁻ emissions to \\({}^{206}_{82}\\text{Pb}\\). How many β⁻ particles are emitted?",
+  "q": "A thorium-232 nucleus (proton number 90) decays through a series that includes 6 α emissions and 4 β⁻ emissions. How many neutrons does the final nucleus have?",
   "options": [
-   "4",
-   "6",
-   "8",
-   "10"
+   "130",
+   "134",
+   "82",
+   "126"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
-   "subtracted the decay numbers without following the proton number",
-   null,
-   "this is the number of alpha particles",
-   "used the change in proton number and ignored the alpha particles"
+   "ignored the neutron lost in each β⁻ decay",
+   "added a neutron for each β⁻ decay",
+   "gave the proton number of the final nucleus",
+   null
   ],
-  "solution": "\\(\\dfrac{238 - 206}{4} = 8\\) alpha particles, which lower Z by 16 to 76. To reach 82, 6 β⁻ decays are needed.",
+  "solution": "At first \\(N = 232 - 90 = 142\\). Each α removes 2 neutrons, and each β⁻ changes a neutron into a proton: \\(142 - 12 - 4 = 126\\).",
   "kind": "calc",
   "diff": 2,
-  "ordered": true,
+  "ordered": false,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -23212,16 +23937,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why is technetium-99m, a gamma emitter, suitable as a tracer in medical diagnosis?",
   "options": [
-   "Its half-life is about 6 hours, and its gamma radiation passes out of the body.",
    "Its half-life is about 6 years, so one dose can be used for many scans.",
    "It emits α particles, which are easily absorbed by the body.",
+   "Its half-life is about 6 hours, and its gamma radiation passes out of the body.",
    "It emits no ionising radiation, so there is no risk."
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
    "a long half-life would give the patient a large dose",
    "it is used because it emits γ radiation, which can be detected outside the body",
+   null,
    "gamma radiation is ionising, though weakly"
   ],
   "solution": "The half-life is long enough for the scan but short enough to limit the dose. Gamma photons leave the body and can be detected outside it.",
@@ -23241,15 +23966,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What does the emission of gamma photons with a few definite energies show about a nucleus?",
   "options": [
-   "It has discrete energy levels.",
    "It contains electrons in shells.",
+   "It has discrete energy levels.",
    "It has a constant density.",
    "It loses nucleons when it emits a photon."
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "the photons come from the nucleus, not from the atom's electrons",
+   null,
    "this comes from the dependence of radius on nucleon number",
    "a photon carries away energy, not nucleons"
   ],
@@ -23270,17 +23995,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A nucleus \\({}^{22}_{11}\\text{Na}\\) decays by emitting a β⁺ particle. Which nucleus is formed?",
   "options": [
-   "\\({}^{22}_{12}\\text{Mg}\\)",
    "\\({}^{21}_{10}\\text{Ne}\\)",
-   "\\({}^{18}_{9}\\text{F}\\)",
-   "\\({}^{22}_{10}\\text{Ne}\\)"
+   "\\({}^{22}_{12}\\text{Mg}\\)",
+   "\\({}^{22}_{10}\\text{Ne}\\)",
+   "\\({}^{18}_{9}\\text{F}\\)"
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
-   "this is formed in β⁻ decay",
    "the nucleon number doesn't change in β decay",
-   "this is formed in α decay",
-   null
+   "this is formed in β⁻ decay",
+   null,
+   "this is formed in α decay"
   ],
   "solution": "A proton changes to a neutron, so Z falls by 1 and A is unchanged.",
   "kind": "concept",
@@ -23297,24 +24022,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.4"
   ],
-  "q": "A nuclide X decays by α emission, and its daughter then decays by two β⁻ emissions to form Y. How are X and Y related?",
+  "q": "A nuclide decays by α emission, and its daughter then decays by β⁺ emission. How do the neutron number N and the proton number Z of the final nucleus compare with those of the original?",
   "options": [
-   "They have the same number of neutrons.",
-   "They have the same nucleon number.",
-   "They are isotopes of the same element.",
-   "They are the same nuclide in different energy states."
+   "N is 1 smaller; Z is 3 smaller",
+   "N is 3 smaller; Z is 1 smaller",
+   "N is 2 smaller; Z is 3 smaller",
+   "N is 1 larger; Z is 1 smaller"
   ],
-  "answer": 2,
+  "answer": 0,
   "why": [
-   "N falls by 2 and then by 1 for each β⁻ decay: 4 fewer in total",
-   "the nucleon number falls by 4 in the α decay",
    null,
-   "they have different nucleon numbers"
+   "used β⁻ emission, which changes a neutron into a proton",
+   "forgot that β⁺ emission turns a proton into a neutron",
+   "ignored the α emission"
   ],
-  "solution": "α decay lowers Z by 2, and two β⁻ decays raise it by 2. Z is the same, but A is 4 smaller, so they are isotopes.",
+  "solution": "α emission lowers N and Z by 2 each. β⁺ emission lowers Z by 1 and raises N by 1.",
   "kind": "concept",
   "diff": 2,
-  "ordered": false,
+  "ordered": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -23328,17 +24053,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A nucleus above the line of stability on a graph of N against Z emits a β⁻ particle. In which direction does its position on the graph move?",
   "options": [
+   "one down in N with no change in Z",
    "one up in N and one to the left in Z",
-   "one down in N and one to the right in Z",
    "two down in N and two to the left in Z",
-   "one down in N with no change in Z"
+   "one down in N and one to the right in Z"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
+   "a neutron becomes a proton, so Z increases",
    "this is the change in β⁺ decay or electron capture",
-   null,
    "this is the change in α decay",
-   "a neutron becomes a proton, so Z increases"
+   null
   ],
   "solution": "A neutron changes into a proton, so N falls by 1 and Z rises by 1. This moves the nucleus towards the line of stability.",
   "kind": "concept",
@@ -23445,16 +24170,16 @@ window.PHYS_QUESTIONS = [
   "q": "What does the relationship R = R₀A^(1/3) show about nuclear matter?",
   "options": [
    "Larger nuclei are denser than smaller nuclei.",
-   "All nuclei have about the same density.",
    "All nuclei have about the same radius.",
-   "Nucleons in larger nuclei are further apart."
+   "Nucleons in larger nuclei are further apart.",
+   "All nuclei have about the same density."
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "the volume increases in proportion to the number of nucleons",
-   null,
    "the radius increases with A",
-   "the volume per nucleon is constant, so the spacing is the same"
+   "the volume per nucleon is constant, so the spacing is the same",
+   null
   ],
   "solution": "Volume \\(= \\tfrac43\\pi R^3 = \\tfrac43\\pi R_0^3A\\), so volume is proportional to the mass and the density is constant.",
   "kind": "concept",
@@ -23502,16 +24227,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "High-energy electrons are diffracted by nuclei of one element. The graph shows how the intensity of the electron beam varies with angle.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"intensity / arbitrary units against angle / degrees\"><desc>Graph of intensity / arbitrary units (y) against angle / degrees (x), straight lines joining: (0, 10) → (1.25, 9.946) → (2.5, 9.786) → (3.75, 9.525) → (5, 9.171) → (6.25, 8.736) → (7.5, 8.231) → (8.75, 7.673) → (10, 7.075) → (11.25, 6.454) → (12.5, 5.824) → (13.75, 5.199) → (15, 4.591) → (16.25, 4.01) → (17.5, 3.466) → (18.75, 2.963) → (20, 2.506) → (21.25, 2.096) → (22.5, 1.735) → (23.75, 1.421) → (25, 1.151) → (26.25, 0.9233) → (27.5, 0.734) → (28.75, 0.5798) → (30, 0.4578) → (31.25, 0.3655) → (32.5, 0.302) → (33.75, 0.2671) → (35, 0.2624) → (36.25, 0.2901) → (37.5, 0.3531) → (38.75, 0.4537) → (40, 0.5922) → (41.25, 0.7661) → (42.5, 0.9681) → (43.75, 1.186) → (45, 1.404) → (46.25, 1.603) → (47.5, 1.763) → (48.75, 1.866) → (50, 1.902) → (51.25, 1.865) → (52.5, 1.76) → (53.75, 1.598) → (55, 1.396) → (56.25, 1.173) → (57.5, 0.9489) → (58.75, 0.7384) → (60, 0.5529) → (61.25, 0.3983) → (62.5, 0.2761) → (63.75, 0.1841) → (65, 0.1181) → (66.25, 0.07294) → (67.5, 0.04333) → (68.75, 0.02476) → (70, 0.01362) → (71.25, 0.007205) → (72.5, 0.003668) → (73.75, 0.001797) → (75, 0.0008467)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"89.4\" y1=\"190\" x2=\"89.4\" y2=\"194\" class=\"ax\"/><text x=\"89.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"89.4\" y1=\"14\" x2=\"89.4\" y2=\"190\" class=\"gr\"/><line x1=\"126.9\" y1=\"190\" x2=\"126.9\" y2=\"194\" class=\"ax\"/><text x=\"126.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"126.9\" y1=\"14\" x2=\"126.9\" y2=\"190\" class=\"gr\"/><line x1=\"164.3\" y1=\"190\" x2=\"164.3\" y2=\"194\" class=\"ax\"/><text x=\"164.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">30</text><line x1=\"164.3\" y1=\"14\" x2=\"164.3\" y2=\"190\" class=\"gr\"/><line x1=\"201.7\" y1=\"190\" x2=\"201.7\" y2=\"194\" class=\"ax\"/><text x=\"201.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"201.7\" y1=\"14\" x2=\"201.7\" y2=\"190\" class=\"gr\"/><line x1=\"239.2\" y1=\"190\" x2=\"239.2\" y2=\"194\" class=\"ax\"/><text x=\"239.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">50</text><line x1=\"239.2\" y1=\"14\" x2=\"239.2\" y2=\"190\" class=\"gr\"/><line x1=\"276.6\" y1=\"190\" x2=\"276.6\" y2=\"194\" class=\"ax\"/><text x=\"276.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"276.6\" y1=\"14\" x2=\"276.6\" y2=\"190\" class=\"gr\"/><line x1=\"314.1\" y1=\"190\" x2=\"314.1\" y2=\"194\" class=\"ax\"/><text x=\"314.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">70</text><line x1=\"314.1\" y1=\"14\" x2=\"314.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"158.0\" x2=\"52\" y2=\"158.0\" class=\"ax\"/><text x=\"45\" y=\"162.0\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"158.0\" x2=\"344\" y2=\"158.0\" class=\"gr\"/><line x1=\"48\" y1=\"126.0\" x2=\"52\" y2=\"126.0\" class=\"ax\"/><text x=\"45\" y=\"130.0\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"126.0\" x2=\"344\" y2=\"126.0\" class=\"gr\"/><line x1=\"48\" y1=\"94.0\" x2=\"52\" y2=\"94.0\" class=\"ax\"/><text x=\"45\" y=\"98.0\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"94.0\" x2=\"344\" y2=\"94.0\" class=\"gr\"/><line x1=\"48\" y1=\"62.0\" x2=\"52\" y2=\"62.0\" class=\"ax\"/><text x=\"45\" y=\"66.0\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"62.0\" x2=\"344\" y2=\"62.0\" class=\"gr\"/><line x1=\"48\" y1=\"30.0\" x2=\"52\" y2=\"30.0\" class=\"ax\"/><text x=\"45\" y=\"34.0\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"30.0\" x2=\"344\" y2=\"30.0\" class=\"gr\"/><polyline points=\"52.0,30.0 56.7,30.9 61.4,33.4 66.0,37.6 70.7,43.3 75.4,50.2 80.1,58.3 84.8,67.2 89.4,76.8 94.1,86.7 98.8,96.8 103.5,106.8 108.2,116.5 112.8,125.8 117.5,134.5 122.2,142.6 126.9,149.9 131.6,156.5 136.2,162.2 140.9,167.3 145.6,171.6 150.3,175.2 154.9,178.3 159.6,180.7 164.3,182.7 169.0,184.2 173.7,185.2 178.3,185.7 183.0,185.8 187.7,185.4 192.4,184.4 197.1,182.7 201.7,180.5 206.4,177.7 211.1,174.5 215.8,171.0 220.5,167.5 225.1,164.4 229.8,161.8 234.5,160.1 239.2,159.6 243.9,160.2 248.5,161.8 253.2,164.4 257.9,167.7 262.6,171.2 267.3,174.8 271.9,178.2 276.6,181.2 281.3,183.6 286.0,185.6 290.7,187.1 295.3,188.1 300.0,188.8 304.7,189.3 309.4,189.6 314.1,189.8 318.7,189.9 323.4,189.9 328.1,190.0 332.8,190.0\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">angle / degrees</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">intensity / arbitrary units</text></svg><br>What can be calculated from the angle of the first minimum, if the de Broglie wavelength is known?",
   "options": [
-   "the radius of the nucleus",
    "the charge of the nucleus",
    "the binding energy of the nucleus",
+   "the radius of the nucleus",
    "the distance between atoms"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
    "the diffraction pattern depends on size",
    "this needs masses, not a diffraction angle",
+   null,
    "that needs a much longer wavelength, similar to the atomic spacing"
   ],
   "solution": "The nucleus diffracts the electrons rather like a small disc diffracts light. The angle of the first minimum depends on λ and on the nuclear radius.",
@@ -23531,17 +24256,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why are high-energy electrons, rather than alpha particles, used for accurate measurements of nuclear radius?",
   "options": [
-   "Electrons have no charge, so they aren't deflected.",
-   "Electrons have a larger mass, so they get closer.",
-   "Electrons have a longer de Broglie wavelength than atoms.",
-   "Electrons are not affected by the strong nuclear force."
+   "Electrons are not affected by the charge of the nucleus.",
+   "Electrons are not affected by the strong nuclear force.",
+   "Electrons are repelled less strongly by the nucleus.",
+   "Electrons can't be scattered by neutrons."
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
-   "electrons are charged",
-   "electrons have a much smaller mass",
-   "a short wavelength, similar to the size of the nucleus, is needed",
-   null
+   "electrons are charged, so the nucleus attracts them",
+   null,
+   "electrons are negative, so they are attracted",
+   "this would be a drawback; the advantage is that only the well-understood electromagnetic force matters"
   ],
   "solution": "Electrons are leptons, so the strong force doesn't affect them. Closest approach of alpha particles gives only an upper limit, and the strong force complicates results at short range.",
   "kind": "concept",
@@ -23561,15 +24286,15 @@ window.PHYS_QUESTIONS = [
   "q": "Electrons used to measure nuclear radii by diffraction have energies of several hundred MeV. Why are such high energies needed?",
   "options": [
    "The electrons must have enough energy to split the nucleus.",
-   "The electrons must overcome the repulsion of the nucleus.",
    "The de Broglie wavelength must be about the size of a nucleus.",
+   "The electrons must overcome the repulsion of the nucleus.",
    "The de Broglie wavelength must be about the size of an atom."
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
    "diffraction leaves the nucleus whole",
-   "electrons are attracted by the nucleus",
    null,
+   "electrons are attracted by the nucleus",
    "that needs an energy of only about 100 eV"
   ],
   "solution": "Clear diffraction needs a wavelength of about \\(10^{-15}\\text{ m}\\). Since \\(\\lambda = h/p\\), this needs a very large momentum.",
@@ -23589,16 +24314,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why does the distance of closest approach of an alpha particle give only an upper limit for the radius of a nucleus?",
   "options": [
+   "The alpha particle stops before it reaches the surface of the nucleus.",
    "The alpha particle passes straight through the nucleus.",
    "The alpha particle is larger than the nucleus.",
-   "The alpha particle stops before it reaches the surface of the nucleus.",
    "The nucleus moves towards the alpha particle."
   ],
-  "answer": 2,
+  "answer": 0,
   "why": [
+   null,
    "it is turned back by electrostatic repulsion",
    "an alpha particle is smaller than a gold nucleus",
-   null,
    "the nucleus is repelled and recoils very slightly away"
   ],
   "solution": "The alpha particle is stopped by electrostatic repulsion at some distance outside the nucleus, so the true radius must be smaller.",
@@ -23706,16 +24431,16 @@ window.PHYS_QUESTIONS = [
   "q": "What is the binding energy of a nucleus?",
   "options": [
    "the energy needed to remove one neutron from it",
-   "the energy needed to separate it completely into its protons and neutrons",
    "the energy needed to remove all the electrons from the atom",
-   "the energy released when it decays"
+   "the energy released when it decays",
+   "the energy needed to separate it completely into its protons and neutrons"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "binding energy is for separating all the nucleons",
-   null,
    "this is about ionising the atom, not the nucleus",
-   "decay energy is the difference between binding energies"
+   "decay energy is the difference between binding energies",
+   null
   ],
   "solution": "It is also the energy released when the nucleus forms from separate nucleons, equal to the mass difference × c².",
   "kind": "recall",
@@ -23732,12 +24457,12 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.6"
   ],
-  "q": "The mass difference of a nucleus is \\(0.0304\\text{ u}\\). What is its binding energy?",
+  "q": "The mass difference of a nucleus is \\(0.0421\\text{ u}\\). What is its binding energy?",
   "options": [
-   "\\(0.0155\\text{ MeV}\\)",
-   "\\(14.2\\text{ MeV}\\)",
-   "\\(28.3\\text{ MeV}\\)",
-   "\\(903\\text{ MeV}\\)"
+   "\\(0.0215\\text{ MeV}\\)",
+   "\\(19.6\\text{ MeV}\\)",
+   "\\(39.2\\text{ MeV}\\)",
+   "\\(892\\text{ MeV}\\)"
   ],
   "answer": 2,
   "why": [
@@ -23746,7 +24471,7 @@ window.PHYS_QUESTIONS = [
    null,
    "subtracted the mass difference from 1 u"
   ],
-  "solution": "\\(1\\text{ u} = 931.5\\text{ MeV}\\), so \\(0.0304 \\times 931.5 = 28.3\\text{ MeV}\\).",
+  "solution": "\\(1\\text{ u} = 931.5\\text{ MeV}\\), so \\(0.0421 \\times 931.5 = 39.2\\text{ MeV}\\).",
   "kind": "calc",
   "diff": 1,
   "numeric": true,
@@ -23908,16 +24633,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "To which energy changes does the equation E = mc² apply?",
   "options": [
-   "all energy changes",
    "only nuclear reactions",
    "only changes in which particles are created or destroyed",
+   "all energy changes",
    "only changes at speeds near the speed of light"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
    "the mass change is just too small to notice in other changes",
    "any change in energy goes with a change in mass",
+   null,
    "it applies at any speed"
   ],
   "solution": "Every energy change goes with a mass change Δm = ΔE/c². In chemical and everyday changes it is far too small to measure.",
@@ -23939,15 +24664,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "They must overcome the strong force, which repels them at large distances.",
    "They must overcome their gravitational attraction to each other.",
-   "They must gain enough mass to become unstable.",
-   "They must overcome their electrostatic repulsion to get within range of the strong force."
+   "They must overcome their electrostatic repulsion to get within range of the strong force.",
+   "They must gain enough mass to become unstable."
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
    "the strong force attracts at about 1 to 3 fm and is negligible at larger distances",
    "gravity between nuclei is negligible, and it is attractive",
-   "fusion needs them to come close, not to become unstable",
-   null
+   null,
+   "fusion needs them to come close, not to become unstable"
   ],
   "solution": "Both nuclei are positive. They must come within a few femtometres before the strong force can pull them together.",
   "kind": "concept",
@@ -23964,7 +24689,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.6"
   ],
-  "q": "A power station has an output of \\(1.2\\text{ GW}\\) and an efficiency of 35%. Each fission releases \\(200\\text{ MeV}\\). How many fissions take place each second?",
+  "q": "A nuclear power station has an electrical power output of \\(1.2\\text{ GW}\\) and an efficiency of 35%. Each fission releases \\(200\\text{ MeV}\\). How many fissions take place each second?",
   "options": [
    "\\(1.3 \\times 10^{19}\\text{ s}^{-1}\\)",
    "\\(3.8 \\times 10^{19}\\text{ s}^{-1}\\)",
@@ -23996,16 +24721,16 @@ window.PHYS_QUESTIONS = [
   "q": "Nucleus X has a larger total binding energy than nucleus Y, but a smaller average binding energy per nucleon. Which conclusion is correct?",
   "options": [
    "X has fewer nucleons than Y, but X is more stable.",
+   "X has more nucleons than Y, but Y is more stable.",
    "X has more nucleons than Y, and X is more stable.",
-   "X has fewer nucleons than Y, and Y is more stable.",
-   "X has more nucleons than Y, but Y is more stable."
+   "X has fewer nucleons than Y, and Y is more stable."
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "a larger total with a smaller average means more nucleons",
+   null,
    "stability goes with binding energy per nucleon",
-   "a larger total with a smaller average means more nucleons",
-   null
+   "a larger total with a smaller average means more nucleons"
   ],
   "solution": "Total = average × A, so X must have a larger A. The higher the average binding energy per nucleon, the more stable the nucleus.",
   "kind": "concept",
@@ -24053,16 +24778,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the function of the moderator in a thermal nuclear reactor?",
   "options": [
+   "to slow down the neutrons released in fission",
    "to absorb neutrons so that the reaction can be controlled",
    "to transfer energy from the core to the heat exchanger",
-   "to slow down the neutrons released in fission",
    "to stop radiation escaping from the core"
   ],
-  "answer": 2,
+  "answer": 0,
   "why": [
+   null,
    "this is the function of the control rods",
    "this is the function of the coolant",
-   null,
    "this is the function of the shielding"
   ],
   "solution": "Slow (thermal) neutrons are much more likely to cause fission of uranium-235 than fast ones.",
@@ -24083,16 +24808,16 @@ window.PHYS_QUESTIONS = [
   "q": "Which material is suitable for the control rods in a nuclear reactor?",
   "options": [
    "graphite",
-   "boron",
    "water",
-   "uranium-238"
+   "uranium-238",
+   "boron"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "graphite is used as a moderator: it absorbs few neutrons",
-   null,
    "water is used as a moderator and coolant",
-   "this is part of the fuel"
+   "this is part of the fuel",
+   null
   ],
   "solution": "Control rods must absorb neutrons well without splitting. Boron and cadmium are used.",
   "kind": "recall",
@@ -24111,17 +24836,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is meant by the critical mass of a fissile material?",
   "options": [
-   "the smallest mass in which a chain reaction can sustain itself",
    "the largest mass that can be stored safely in one place",
    "the mass that is converted to energy in one fission",
-   "the mass at which every neutron causes a further fission"
+   "the mass at which every neutron causes a further fission",
+   "the smallest mass in which a chain reaction can sustain itself"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "a safe store must hold less than the critical mass, but that isn't the definition",
    "critical mass is about sustaining a chain reaction",
-   "only one neutron per fission, on average, needs to do so"
+   "only one neutron per fission, on average, needs to do so",
+   null
   ],
   "solution": "Below the critical mass, too many neutrons escape from the surface for the reaction to continue.",
   "kind": "recall",
@@ -24141,16 +24866,16 @@ window.PHYS_QUESTIONS = [
   "q": "A reactor is running at a steady power. On average, how many of the neutrons released in each fission go on to cause another fission?",
   "options": [
    "0",
-   "exactly 1",
-   "between 2 and 3",
-   "exactly 2"
+   "1",
+   "2",
+   "between 2 and 3"
   ],
   "answer": 1,
   "why": [
    "the reaction would stop",
    null,
-   "this is the number released: the power would rise very quickly",
-   "the reaction rate would double with each generation"
+   "the reaction rate would double with each generation",
+   "this is the number released: the power would rise very quickly"
   ],
   "solution": "For a steady rate, each fission must lead to one more. The other neutrons are absorbed or escape.",
   "kind": "concept",
@@ -24169,16 +24894,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why is a material with a small nucleon number chosen as a moderator?",
   "options": [
-   "A neutron loses more kinetic energy in an elastic collision with a nucleus of similar mass.",
    "A neutron loses more kinetic energy in an elastic collision with a much heavier nucleus.",
    "Light nuclei absorb neutrons more strongly.",
+   "A neutron loses more kinetic energy in an elastic collision with a nucleus of similar mass.",
    "Light nuclei split when struck by neutrons."
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
    "a neutron bounces off a heavy nucleus with almost all of its kinetic energy",
    "a good moderator should absorb few neutrons",
+   null,
    "a moderator slows neutrons and doesn't undergo fission"
   ],
   "solution": "The closer the masses, the larger the fraction of kinetic energy transferred, so fewer collisions are needed.",
@@ -24225,19 +24950,19 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.7"
   ],
-  "q": "Which property is not needed in a reactor coolant?",
+  "q": "Which property would make a material <b>unsuitable</b> as a reactor coolant?",
   "options": [
    "a high specific heat capacity",
+   "a high probability of absorbing neutrons",
    "being able to flow easily",
-   "being chemically unreactive with the core materials",
-   "a high probability of absorbing neutrons"
+   "being chemically unreactive with the core materials"
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "this lets it carry away a lot of energy",
+   null,
    "it is pumped through the core",
-   "it must not corrode the reactor",
-   null
+   "it must not corrode the reactor"
   ],
   "solution": "A coolant that absorbed many neutrons would reduce the number available for fission and would become radioactive.",
   "kind": "concept",
@@ -24256,16 +24981,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The control rods of a reactor running at steady power are pushed a little further into the core and left there. What happens to the power output at first?",
   "options": [
+   "It falls, because more neutrons are absorbed.",
    "It falls, because the neutrons move more slowly.",
    "It rises, because more neutrons are released in each fission.",
-   "It falls, because more neutrons are absorbed.",
    "It is unchanged, because the amount of fuel is the same."
   ],
-  "answer": 2,
+  "answer": 0,
   "why": [
+   null,
    "control rods absorb neutrons; the moderator slows them",
    "the number released per fission doesn't depend on the rods",
-   null,
    "the rate of fission depends on the number of neutrons available"
   ],
   "solution": "With fewer neutrons to cause fission, each fission leads on average to less than one more, so the rate falls.",
@@ -24343,15 +25068,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Uranium fuel for a thermal reactor is enriched. What does this mean, and why is it done?",
   "options": [
-   "The proportion of uranium-238 is increased, because it undergoes fission with thermal neutrons.",
    "The proportion of uranium-235 is increased, because it undergoes fission with thermal neutrons.",
+   "The proportion of uranium-238 is increased, because it undergoes fission with thermal neutrons.",
    "The uranium is mixed with a moderator, so that its neutrons are slower.",
    "The uranium is purified, to remove radioactive waste."
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "uranium-238 mostly absorbs neutrons without fission",
    null,
+   "uranium-238 mostly absorbs neutrons without fission",
    "enrichment changes the proportions of the isotopes",
    "enrichment changes the proportions of the isotopes"
   ],
@@ -24402,16 +25127,16 @@ window.PHYS_QUESTIONS = [
   "q": "How is a nuclear reactor shut down in an emergency?",
   "options": [
    "The control rods are taken fully out of the core.",
-   "The control rods are dropped fully into the core.",
    "The coolant is drained from the core.",
-   "More moderator is added to the core."
+   "More moderator is added to the core.",
+   "The control rods are dropped fully into the core."
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "this would increase the rate of fission",
-   null,
    "the core still produces heat and must be cooled",
-   "this slows more neutrons and doesn't stop the reaction"
+   "this slows more neutrons and doesn't stop the reaction",
+   null
   ],
   "solution": "The control rods absorb the neutrons, so the chain reaction stops.",
   "kind": "recall",
@@ -24430,16 +25155,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why are used fuel rods much more dangerous to handle than new ones?",
   "options": [
-   "They contain fission products that emit β and γ radiation.",
    "They contain more uranium-235 than new rods.",
    "They emit only α radiation, which is very penetrating.",
+   "They contain fission products that emit β and γ radiation.",
    "They keep undergoing a chain reaction after they are removed."
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
    "uranium-235 is used up in the reactor",
    "α radiation has a short range; new rods emit mainly α",
+   null,
    "the chain reaction stops; the fission products go on decaying"
   ],
   "solution": "Uranium emits α particles, which are easily stopped. The fission products are neutron-rich and highly radioactive.",
@@ -24457,19 +25182,19 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.8"
   ],
-  "q": "What is done with used fuel rods first after they are removed from the reactor core?",
+  "q": "What is the first stage in dealing with used fuel rods after they are removed from a reactor core?",
   "options": [
    "They are buried deep underground at once.",
+   "They are stored under water in cooling ponds.",
    "They are put back into the core with new fuel.",
-   "They are melted and mixed with glass at once.",
-   "They are stored under water in cooling ponds."
+   "They are melted and mixed with glass at once."
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "they are too hot and too active to be buried straight away",
+   null,
    "used rods contain fission products that absorb neutrons",
-   "vitrification is used later, for the separated high-level waste",
-   null
+   "vitrification is used later, for the separated high-level waste"
   ],
   "solution": "Water removes the heat produced by radioactive decay and also absorbs radiation. The rods stay there for months or years.",
   "kind": "recall",
@@ -24489,15 +25214,15 @@ window.PHYS_QUESTIONS = [
   "q": "What is the main purpose of the thick concrete around a reactor core?",
   "options": [
    "to absorb alpha and beta radiation from the fuel",
-   "to slow down neutrons so that they cause more fission",
    "to absorb neutrons and gamma radiation that escape from the core",
+   "to slow down neutrons so that they cause more fission",
    "to transfer heat from the core to the turbines"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
    "alpha and beta radiation are stopped by the fuel cladding and the steel vessel",
-   "this is the job of the moderator inside the core",
    null,
+   "this is the job of the moderator inside the core",
    "this is the job of the coolant"
   ],
   "solution": "Neutrons and gamma photons are penetrating, so several metres of concrete are used as shielding.",
@@ -24515,24 +25240,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.8"
   ],
-  "q": "Why are used fuel rods moved by remote control?",
+  "q": "Used fuel rods are moved by remote control and then kept under water for years. Which row gives the main reason for each?",
   "options": [
-   "to stop the rods starting a chain reaction",
-   "to keep the rods at a constant temperature",
-   "to keep workers at a distance from intense gamma radiation",
-   "to stop the rods absorbing neutrons from workers"
+   "remote control: intense gamma radiation; water: heat from radioactive decay",
+   "remote control: heat from fission; water: alpha radiation",
+   "remote control: alpha radiation; water: heat from fission",
+   "remote control: risk of a chain reaction; water: slowing down neutrons"
   ],
-  "answer": 2,
+  "answer": 0,
   "why": [
-   "distance from people doesn't affect this",
-   "cooling is done by the water in the pond",
    null,
-   "people don't emit neutrons"
+   "fission has almost stopped, and alpha radiation can't escape from the casing",
+   "alpha particles are stopped by the casing, and the heat now comes from decay",
+   "distance from people doesn't affect a chain reaction, and moderation isn't wanted"
   ],
-  "solution": "Handling them from a distance, behind shielding, keeps the dose to workers low.",
+  "solution": "Fission products emit penetrating gamma radiation, so people must keep away. Their decay goes on releasing energy, which the water carries away.",
   "kind": "concept",
-  "diff": 1,
-  "ordered": false,
+  "diff": 2,
+  "ordered": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -24546,17 +25271,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "High-level liquid waste from reprocessing is vitrified: mixed with molten glass and sealed in steel containers. Why?",
   "options": [
+   "The waste can't easily leak or dissolve in water.",
    "Glass makes the nuclides decay more quickly.",
-   "Radioactive nuclides held in solid glass can't easily leak or dissolve into water.",
    "Glass absorbs all the gamma radiation from the waste.",
-   "Glass turns the waste into a new fuel for the reactor."
+   "Glass stops the waste from releasing heat."
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "the half-life isn't affected by physical or chemical changes",
    null,
+   "the half-life isn't affected by physical or chemical changes",
    "thick shielding is still needed",
-   "vitrified waste is stored, not reused"
+   "the nuclides go on decaying and releasing energy"
   ],
   "solution": "A solid, unreactive form keeps the waste in place for the long time that it stays dangerous.",
   "kind": "concept",
@@ -24575,17 +25300,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "After a reactor is shut down, the coolant must keep flowing through the core. Why?",
   "options": [
-   "Radioactive decay of the fission products goes on releasing energy.",
    "The chain reaction goes on at full power for several days.",
    "The control rods release energy as they absorb neutrons.",
-   "The moderator must be kept cold so that it can absorb neutrons."
+   "The moderator must be kept cold so that it can absorb neutrons.",
+   "Radioactive decay of the fission products goes on releasing energy."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "the control rods stop the chain reaction almost at once",
    "this is small and stops soon after shut-down",
-   "the moderator's job is to slow neutrons"
+   "the moderator's job is to slow neutrons",
+   null
   ],
   "solution": "Fission stops, but the decay heat from the fission products can melt the core if it isn't removed.",
   "kind": "concept",
@@ -24633,17 +25358,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Caesium-137 in reactor waste has a half-life of 30 years. For how long must it be stored for its activity to fall to 0.10% of its initial value?",
   "options": [
-   "\\(1.0 \\times 10^{2}\\text{ years}\\)",
-   "\\(2.1 \\times 10^{2}\\text{ years}\\)",
-   "\\(3.0 \\times 10^{2}\\text{ years}\\)",
-   "\\(1.5 \\times 10^{4}\\text{ years}\\)"
+   "\\(60\\text{ years}\\)",
+   "\\(100\\text{ years}\\)",
+   "\\(210\\text{ years}\\)",
+   "\\(300\\text{ years}\\)"
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
+   "assumed the activity falls to zero at a steady rate, in two half-lives",
    "used a fall to 10%",
    "left out ln 2",
-   null,
-   "assumed the activity falls at a steady rate"
+   null
   ],
   "solution": "\\(1.0 \\times 10^{-3} = e^{-\\lambda t}\\), so \\(t = \\dfrac{\\ln1000}{\\ln2} \\times 30 = 9.97 \\times 30 = 300\\) years. (Ten half-lives give \\(1/1024\\).)",
   "kind": "calc",
@@ -24664,15 +25389,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "After one year, almost all of the activity comes from P.",
    "After one year, P and Q still have equal activities.",
-   "After 29 years, half of the activity comes from P.",
-   "After one year, almost all of the activity comes from Q."
+   "After one year, almost all of the activity comes from Q.",
+   "After 29 years, half of the activity comes from P."
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
    "one year is about 46 half-lives of P, so almost none is left",
    "P decays much more quickly",
-   "by then the activity of P is effectively zero",
-   null
+   null,
+   "by then the activity of P is effectively zero"
   ],
   "solution": "P falls by a factor of about 2⁴⁶ in a year, while Q keeps about 98% of its activity.",
   "kind": "concept",
@@ -24693,15 +25418,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "benefit: no radioactive waste is produced; risk: a lot of carbon dioxide is released",
    "benefit: uranium is a renewable fuel; risk: power output depends on the weather",
-   "benefit: a small mass of fuel gives a lot of energy; risk: the reactor can explode like a nuclear bomb",
-   "benefit: very little carbon dioxide is released; risk: some waste stays radioactive for thousands of years"
+   "benefit: very little carbon dioxide is released; risk: some waste stays radioactive for thousands of years",
+   "benefit: a small mass of fuel gives a lot of energy; risk: the reactor can explode like a nuclear bomb"
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
    "fission produces radioactive waste, and the reactor releases almost no carbon dioxide",
    "uranium is not renewable, and output doesn't depend on the weather",
-   "the fuel isn't enriched enough for a nuclear explosion",
-   null
+   null,
+   "the fuel isn't enriched enough for a nuclear explosion"
   ],
   "solution": "Decisions about nuclear power weigh a large, steady, low-carbon supply against the risk of accidents and the need to store waste.",
   "kind": "concept",
@@ -24718,29 +25443,203 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.8.1.8"
   ],
-  "q": "The power released by the decay of fission products in a used fuel rod is \\(8.0\\text{ kW}\\). It halves every 5.0 years. How long must the rod be stored under water before the power falls to \\(0.50\\text{ kW}\\)?",
+  "q": "A small gamma source gives a dose rate of \\(800\\) units at a distance of \\(1.0\\text{ m}\\). Every \\(60\\text{ mm}\\) of concrete halves the gamma intensity. What thickness of concrete reduces the dose rate to \\(5.0\\) units at a distance of \\(2.0\\text{ m}\\)?",
   "options": [
-   "\\(15\\text{ years}\\)",
-   "\\(20\\text{ years}\\)",
-   "\\(25\\text{ years}\\)",
-   "\\(80\\text{ years}\\)"
+   "\\(220\\text{ mm}\\)",
+   "\\(320\\text{ mm}\\)",
+   "\\(380\\text{ mm}\\)",
+   "\\(440\\text{ mm}\\)"
   ],
   "answer": 1,
   "why": [
-   "used one half-life too few",
+   "left out ln 2",
    null,
-   "used one half-life too many",
-   "multiplied the half-life by the ratio of the powers"
+   "halved the dose rate when the distance doubled, instead of dividing by 4",
+   "ignored the effect of the greater distance"
   ],
-  "solution": "\\(\\dfrac{8.0}{0.50} = 16 = 2^4\\), so four half-lives: \\(4 \\times 5.0 = 20\\text{ years}\\).",
+  "solution": "At \\(2.0\\text{ m}\\) without concrete the rate is \\(\\dfrac{800}{2^2} = 200\\) units. It must fall by a further factor of 40. \\(2^n = 40\\) gives \\(n = 5.32\\), and \\(5.32 \\times 60 = 320\\text{ mm}\\).",
   "kind": "calc",
-  "diff": 2,
+  "diff": 3,
   "numeric": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
   "fixed": true,
   "topic": "Safety aspects"
+ },
+ {
+  "id": "P38-213",
+  "spec": [
+   "3.8.1.2"
+  ],
+  "q": "A gamma source is sealed a distance \\(e\\) behind the front face of its holder. With the detector \\(100\\text{ mm}\\) from the front face the corrected count rate is \\(1600\\) counts per minute. At \\(200\\text{ mm}\\) it is \\(484\\) counts per minute. What is \\(e\\)?",
+  "options": [
+   "\\(18\\text{ mm}\\)",
+   "\\(22\\text{ mm}\\)",
+   "\\(78\\text{ mm}\\)",
+   "\\(120\\text{ mm}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "found 200 − 182 and forgot to divide by 0.82",
+   null,
+   "subtracted e from the first distance",
+   "gave the total distance from the source"
+  ],
+  "solution": "\\(C \\propto \\dfrac{1}{(d + e)^2}\\), so \\(\\dfrac{200 + e}{100 + e} = \\sqrt{\\dfrac{1600}{484}} = \\dfrac{40}{22} = 1.818\\). \\(200 + e = 181.8 + 1.818e\\), so \\(e = 22\\text{ mm}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "α, β and γ radiation"
+ },
+ {
+  "id": "P38-314",
+  "spec": [
+   "3.8.1.3"
+  ],
+  "q": "What is the activity of \\(1.0\\ \\mu\\text{g}\\) of cobalt-60? Its half-life is \\(1.67 \\times 10^{8}\\text{ s}\\) and its molar mass is \\(0.060\\text{ kg}\\text{ mol}^{-1}\\).",
+  "options": [
+   "\\(4.2 \\times 10^{4}\\text{ Bq}\\)",
+   "\\(4.2 \\times 10^{7}\\text{ Bq}\\)",
+   "\\(6.0 \\times 10^{7}\\text{ Bq}\\)",
+   "\\(4.2 \\times 10^{10}\\text{ Bq}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "used a molar mass of 60 kg",
+   null,
+   "left out ln 2",
+   "used the mass in grams with the molar mass in kilograms"
+  ],
+  "solution": "\\(N = \\dfrac{1.0 \\times 10^{-9}}{0.060} \\times 6.02 \\times 10^{23} = 1.0 \\times 10^{16}\\). \\(A = \\dfrac{\\ln2}{1.67 \\times 10^8} \\times 1.0 \\times 10^{16} = 4.2 \\times 10^7\\text{ Bq}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Radioactive decay"
+ },
+ {
+  "id": "P38-520",
+  "spec": [
+   "3.8.1.5"
+  ],
+  "q": "An alpha particle of energy E moves directly towards a gold nucleus (Z = 79). Its closest approach is r. Another, of energy 2E, moves directly towards an aluminium nucleus (Z = 13). What is its closest approach?",
+  "options": [
+   "0.08r",
+   "0.16r",
+   "0.33r",
+   "3.0r"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "ignored the change in energy",
+   "multiplied by the ratio of the energies instead of dividing",
+   "inverted the ratio of the proton numbers"
+  ],
+  "solution": "\\(E_k = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{2Ze^2}{r}\\), so \\(r \\propto \\dfrac{Z}{E_k}\\). \\(\\dfrac{13}{79} \\times \\dfrac12 = 0.082\\).",
+  "kind": "calc",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Nuclear radius"
+ },
+ {
+  "id": "P38-613",
+  "spec": [
+   "3.8.1.6"
+  ],
+  "q": "Polonium-210 decays by α emission to lead-206. How much energy is released in each decay?<br>binding energy of polonium-210 = \\(1645.2\\text{ MeV}\\)<br>binding energy of lead-206 = \\(1622.3\\text{ MeV}\\)<br>binding energy of the alpha particle = \\(28.3\\text{ MeV}\\)",
+  "options": [
+   "\\(5.4\\text{ MeV}\\)",
+   "\\(23\\text{ MeV}\\)",
+   "\\(28\\text{ MeV}\\)",
+   "\\(51\\text{ MeV}\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "ignored the binding energy of the alpha particle",
+   "gave the binding energy of the alpha particle",
+   "added the alpha particle's binding energy to the difference"
+  ],
+  "solution": "Energy released = increase in total binding energy \\(= (1622.3 + 28.3) - 1645.2 = 5.4\\text{ MeV}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Mass and energy"
+ },
+ {
+  "id": "P38-713",
+  "spec": [
+   "3.8.1.7"
+  ],
+  "q": "Fission in a reactor releases energy at a rate of \\(3.0\\text{ GW}\\). Each fission of a uranium-235 nucleus releases \\(3.2 \\times 10^{-11}\\text{ J}\\). What mass of uranium-235 is used in one day? (molar mass of uranium-235 = \\(0.235\\text{ kg}\\text{ mol}^{-1}\\))",
+  "options": [
+   "\\(3.7 \\times 10^{-5}\\text{ kg}\\)",
+   "\\(1.3 \\times 10^{-2}\\text{ kg}\\)",
+   "\\(1.3 \\times 10^{-1}\\text{ kg}\\)",
+   "\\(3.2\\text{ kg}\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "found the mass used in one second",
+   "used a mass of 1 u for each nucleus",
+   "used one hour instead of one day",
+   null
+  ],
+  "solution": "Fissions in a day \\(= \\dfrac{3.0 \\times 10^9 \\times 86\\,400}{3.2 \\times 10^{-11}} = 8.1 \\times 10^{24}\\). Mass \\(= \\dfrac{8.1 \\times 10^{24}}{6.02 \\times 10^{23}} \\times 0.235 = 3.2\\text{ kg}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Induced fission"
+ },
+ {
+  "id": "P38-714",
+  "spec": [
+   "3.8.1.7"
+  ],
+  "q": "In a certain reactor each fission releases 2.5 neutrons on average. Of these, 40% escape or are absorbed without causing fission. The control rods absorb a fraction of the neutrons that are left, and the rest cause fission. What fraction must the rods absorb to keep the power steady?",
+  "options": [
+   "\\(0.20\\)",
+   "\\(0.33\\)",
+   "\\(0.60\\)",
+   "\\(0.67\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "gave the 0.5 neutrons absorbed as a fraction of 2.5, not of 1.5",
+   null,
+   "found the fraction of all 2.5 neutrons that doesn't cause fission",
+   "gave the fraction that causes fission"
+  ],
+  "solution": "Neutrons left \\(= 0.60 \\times 2.5 = 1.5\\) per fission. One must cause another fission, so the rods absorb \\(0.5\\) of the \\(1.5\\): a fraction of \\(0.33\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Induced fission"
  },
  {
   "id": "P312-101",
@@ -24750,16 +25649,16 @@ window.PHYS_QUESTIONS = [
   "q": "Which conditions are needed to produce cathode rays in a discharge tube?",
   "options": [
    "gas at high pressure and a high pd between the electrodes",
+   "gas at low pressure and a high pd between the electrodes",
    "gas at low pressure and a low pd between the electrodes",
-   "a perfect vacuum and a low pd between the electrodes",
-   "gas at low pressure and a high pd between the electrodes"
+   "a perfect vacuum and a low pd between the electrodes"
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "at high pressure, electrons and ions collide too often to gain enough energy",
+   null,
    "a high pd is needed to ionise the gas and accelerate the ions",
-   "with no gas there are no ions to release electrons from the cathode",
-   null
+   "with no gas there are no ions to release electrons from the cathode"
   ],
   "solution": "At low pressure, ions and electrons travel far enough between collisions to gain a lot of energy from the strong field.",
   "kind": "recall",
@@ -24778,17 +25677,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "How are electrons released from the cathode of a gas discharge tube?",
   "options": [
+   "The anode pulls negative ions out of the cathode.",
    "The cathode is heated by a separate filament supply.",
-   "Positive ions of the gas hit the cathode and knock them out.",
    "Ultraviolet light from outside the tube shines on the cathode.",
-   "The anode pulls negative ions out of the cathode."
+   "Positive ions of the gas hit the cathode and knock them out."
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
+   "cathode rays are electrons, and the cathode releases no negative ions",
    "that is thermionic emission, used in later tubes",
-   null,
    "that is photoelectric emission",
-   "cathode rays are electrons, and the cathode releases no negative ions"
+   null
   ],
   "solution": "The strong field ionises the gas. Positive ions are accelerated to the cathode, and their impact releases electrons.",
   "kind": "concept",
@@ -24807,16 +25706,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why does the gas in a discharge tube glow?",
   "options": [
-   "The electrodes reflect light into the gas.",
-   "Electrons emit light as they move at constant speed.",
+   "Electrons from the cathode emit photons as they hit the anode.",
    "The gas becomes hot enough to glow like a filament.",
-   "Excited gas atoms and recombining ions and electrons emit photons."
+   "Photons from the cathode are reflected by the gas atoms.",
+   "Excited gas atoms emit photons as they return to lower energy levels."
   ],
   "answer": 3,
   "why": [
-   "the gas itself emits the light",
    "the light comes from atoms and ions of the gas",
    "the glow is from excitation, with a line spectrum, not from heating",
+   "the gas itself emits the light",
    null
   ],
   "solution": "Atoms excited by collisions return to lower levels, and ions recombine with electrons. Both processes emit photons.",
@@ -24836,17 +25735,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A paddle wheel in a discharge tube turns when cathode rays hit it. What was this taken to show?",
   "options": [
-   "Cathode rays carry momentum.",
    "Cathode rays have a negative charge.",
    "Cathode rays are electromagnetic waves.",
-   "Cathode rays travel in straight lines."
+   "Cathode rays travel in straight lines.",
+   "Cathode rays carry momentum."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "charge is shown by deflection in a field",
    "the paddle wheel was taken as evidence for particles",
-   "this is shown by the sharp shadow of an object"
+   "this is shown by the sharp shadow of an object",
+   null
   ],
   "solution": "The rays exert a force on the paddles, so they have momentum, as a stream of particles would.",
   "kind": "concept",
@@ -24895,16 +25794,16 @@ window.PHYS_QUESTIONS = [
   "q": "Thomson found that the properties of cathode rays were the same whichever gas was in the tube and whichever metal was used for the cathode. What did he conclude?",
   "options": [
    "The particles in cathode rays are ions of the gas.",
+   "The particles in cathode rays are found in all atoms.",
    "Cathode rays are a type of gamma radiation.",
-   "All atoms have the same mass.",
-   "The particles in cathode rays are found in all atoms."
+   "All atoms have the same mass."
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "ions of different gases would have different properties",
+   null,
    "gamma radiation isn't deflected by fields",
-   "the result is about the rays, not about whole atoms",
-   null
+   "the result is about the rays, not about whole atoms"
   ],
   "solution": "The same particle came from every material, so it must be a part of all atoms. It was later called the electron.",
   "kind": "concept",
@@ -24923,17 +25822,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The pressure of the gas in a discharge tube is gradually reduced from atmospheric pressure. The high pd between the electrodes doesn't change. Why does the tube begin to conduct at low pressure?",
   "options": [
+   "The gas atoms become easier to ionise at low pressure.",
    "There are more atoms in the tube to be ionised.",
-   "Charged particles travel further between collisions, so they gain enough energy to ionise atoms.",
    "The electric field strength between the electrodes increases.",
-   "The gas atoms become easier to ionise at low pressure."
+   "Charged particles travel further between collisions, so they gain enough energy to ionise atoms."
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
+   "the ionisation energy of an atom doesn't depend on the pressure",
    "there are fewer atoms at low pressure",
-   null,
    "the pd and the separation of the electrodes are unchanged",
-   "the ionisation energy of an atom doesn't depend on the pressure"
+   null
   ],
   "solution": "The energy gained between collisions is the force multiplied by the distance travelled. At low pressure this distance is longer.",
   "kind": "concept",
@@ -24981,17 +25880,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A discharge tube at very low pressure has a hole in its anode. A spot is seen on a fluorescent screen beyond the anode. What happens to the spot when a magnet is brought near the tube?",
   "options": [
+   "It disappears, because the magnet stops the discharge.",
    "It gets brighter, because the magnet speeds up the rays.",
-   "It moves, because the rays are moving charged particles.",
    "It doesn't move, because the rays travel in straight lines.",
-   "It disappears, because the magnet stops the discharge."
+   "It moves, because the rays are moving charged particles."
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
+   "the discharge depends on the pd and the pressure",
    "a magnetic force can't change the speed of a charged particle",
-   null,
    "they travel in straight lines only if no field acts on them",
-   "the discharge depends on the pd and the pressure"
+   null
   ],
   "solution": "A moving charge in a magnetic field feels a force at right angles to its velocity, so the beam bends.",
   "kind": "concept",
@@ -25010,17 +25909,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Before 1897 some physicists thought that cathode rays were waves, and others thought that they were particles. Which observation is hardest to explain if they are electromagnetic waves?",
   "options": [
-   "They are deflected by a magnetic field.",
    "They travel in straight lines.",
    "They carry energy to a screen.",
-   "They can pass through a vacuum."
+   "They can pass through a vacuum.",
+   "They are deflected by a magnetic field."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "light also travels in straight lines",
    "electromagnetic waves carry energy too",
-   "electromagnetic waves can also pass through a vacuum"
+   "electromagnetic waves can also pass through a vacuum",
+   null
   ],
   "solution": "Electromagnetic waves aren't deflected by magnetic or electric fields. Charged particles are.",
   "kind": "concept",
@@ -25126,17 +26025,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why must an electron gun be in an evacuated tube?",
   "options": [
-   "so that the filament can be heated to a higher temperature by the current",
+   "so that the anode isn't cooled by the gas",
+   "so that electrons aren't scattered by gas atoms",
    "so that the electrons are attracted more strongly to the anode",
-   "so that the work function of the metal is lower",
-   "so that electrons don't lose energy or change direction in collisions with gas atoms"
+   "so that the work function of the metal is lower"
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
-   "the vacuum does stop the filament burning, but it isn't there to raise the temperature",
+   "the temperature of the anode doesn't matter for the beam",
+   null,
    "the force depends on the field, not on the gas",
-   "the work function is a property of the metal",
-   null
+   "the work function is a property of the metal"
   ],
   "solution": "In air, electrons would collide with molecules and be scattered. A hot filament would also react with the oxygen.",
   "kind": "concept",
@@ -25211,23 +26110,23 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.1.2"
   ],
-  "q": "The beam current in a tube is \\(0.80\\text{ mA}\\). How many electrons reach the anode each second?",
+  "q": "The electrons in a beam are accelerated from rest through \\(2.5\\text{ kV}\\) and transfer energy to a target at a rate of \\(6.0\\text{ W}\\). How many electrons hit the target each second?",
   "options": [
-   "\\(1.3 \\times 10^{-22}\\text{ s}^{-1}\\)",
-   "\\(2.5 \\times 10^{15}\\text{ s}^{-1}\\)",
-   "\\(5.0 \\times 10^{15}\\text{ s}^{-1}\\)",
-   "\\(5.0 \\times 10^{18}\\text{ s}^{-1}\\)"
+   "\\(7.5 \\times 10^{15}\\text{ s}^{-1}\\)",
+   "\\(1.5 \\times 10^{16}\\text{ s}^{-1}\\)",
+   "\\(1.5 \\times 10^{19}\\text{ s}^{-1}\\)",
+   "\\(3.8 \\times 10^{19}\\text{ s}^{-1}\\)"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
-   "multiplied by the charge",
    "used a charge of 2e",
    null,
-   "didn't convert mA to A"
+   "didn't convert kV to V",
+   "divided the power by e, as if each electron had 1 eV"
   ],
-  "solution": "\\(\\dfrac{I}{e} = \\dfrac{0.80 \\times 10^{-3}}{1.60 \\times 10^{-19}} = 5.0 \\times 10^{15}\\) per second.",
+  "solution": "Each electron transfers \\(eV = 1.60 \\times 10^{-19} \\times 2500 = 4.0 \\times 10^{-16}\\text{ J}\\). \\(\\dfrac{6.0}{4.0 \\times 10^{-16}} = 1.5 \\times 10^{16}\\) per second.",
   "kind": "calc",
-  "diff": 1,
+  "diff": 2,
   "numeric": true,
   "module": "aphys",
   "level": "alevel",
@@ -25242,14 +26141,14 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What pd is needed to accelerate electrons from rest to \\(3.0 \\times 10^{7}\\text{ m}\\text{ s}^{-1}\\)? Ignore relativistic effects.",
   "options": [
-   "\\(8.5 \\times 10^{-5}\\text{ V}\\)",
+   "\\(1.3 \\times 10^{3}\\text{ V}\\)",
    "\\(2.6 \\times 10^{3}\\text{ V}\\)",
    "\\(5.1 \\times 10^{3}\\text{ V}\\)",
    "\\(4.7 \\times 10^{6}\\text{ V}\\)"
   ],
   "answer": 1,
   "why": [
-   "forgot to square the speed",
+   "included the factor of ½ twice",
    null,
    "left out the ½",
    "used the mass of a proton"
@@ -25301,16 +26200,16 @@ window.PHYS_QUESTIONS = [
   "q": "Which change to a metal cathode makes thermionic emission easier at a given temperature?",
   "options": [
    "coating it with a material of higher work function",
+   "coating it with a material of lower work function",
    "connecting it to the positive terminal of the supply",
-   "reducing its surface area",
-   "coating it with a material of lower work function"
+   "reducing its surface area"
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "electrons would then need more energy to leave",
+   null,
    "a positive cathode would attract the electrons back",
-   "a smaller area would emit fewer electrons",
-   null
+   "a smaller area would emit fewer electrons"
   ],
   "solution": "The work function is the least energy an electron needs to leave the surface.",
   "kind": "concept",
@@ -25329,15 +26228,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the specific charge of the electron?",
   "options": [
-   "its mass divided by its charge",
    "its charge divided by its mass",
+   "its mass divided by its charge",
    "its charge multiplied by its mass",
    "its charge divided by the charge of a proton"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "inverted",
    null,
+   "inverted",
    "specific means per unit mass",
    "specific charge is charge per unit mass"
   ],
@@ -25358,17 +26257,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Thomson found that the specific charge of the electron was about 1800 times greater than that of the hydrogen ion. Which conclusion, later confirmed, did this suggest?",
   "options": [
-   "The electron has a much smaller mass than the hydrogen ion.",
    "The electron has a much larger mass than the hydrogen ion.",
-   "The electron has a charge exactly 1800 times that of the hydrogen ion.",
-   "The electron and the hydrogen ion have the same mass."
+   "The electron has a much larger charge than the hydrogen ion.",
+   "The electron has a much smaller charge than the hydrogen ion.",
+   "The electron has a much smaller mass than the hydrogen ion."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "a larger mass would give a smaller specific charge",
    "this would also fit the ratio, but the charges were later shown to be equal in size",
-   "their specific charges are very different"
+   "a smaller charge would give a smaller specific charge",
+   null
   ],
   "solution": "Specific charge is Q/m. Either the charge is much larger or the mass is much smaller. Millikan's later measurement of e showed that it is the mass.",
   "kind": "concept",
@@ -25385,23 +26284,23 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.1.3"
   ],
-  "q": "Electrons move in a circle of radius \\(50\\text{ mm}\\) in a magnetic field of flux density \\(2.1\\text{ mT}\\), after being accelerated through \\(970\\text{ V}\\). What value do these results give for the specific charge of the electron?",
+  "q": "In an experiment, electrons move in a circle of radius \\(52\\text{ mm}\\) in a magnetic field of flux density \\(2.1\\text{ mT}\\), after being accelerated through \\(970\\text{ V}\\). What value do these results give for the specific charge of the electron?",
   "options": [
-   "\\(1.85 \\times 10^{7}\\text{ C}\\text{ kg}^{-1}\\)",
-   "\\(4.40 \\times 10^{10}\\text{ C}\\text{ kg}^{-1}\\)",
-   "\\(8.80 \\times 10^{10}\\text{ C}\\text{ kg}^{-1}\\)",
-   "\\(1.76 \\times 10^{11}\\text{ C}\\text{ kg}^{-1}\\)"
+   "\\(4.1 \\times 10^{10}\\text{ C}\\text{ kg}^{-1}\\)",
+   "\\(8.1 \\times 10^{10}\\text{ C}\\text{ kg}^{-1}\\)",
+   "\\(1.6 \\times 10^{11}\\text{ C}\\text{ kg}^{-1}\\)",
+   "\\(1.8 \\times 10^{11}\\text{ C}\\text{ kg}^{-1}\\)"
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
-   "forgot to square Br",
    "used the diameter as the radius",
    "left out the factor of 2",
-   null
+   null,
+   "quoted the accepted value instead of using the results"
   ],
-  "solution": "\\(eV = \\tfrac12mv^2\\) and \\(Bev = \\dfrac{mv^2}{r}\\) give \\(\\dfrac em = \\dfrac{2V}{B^2r^2} = \\dfrac{2 \\times 970}{(2.1 \\times 10^{-3} \\times 0.050)^2} = 1.76 \\times 10^{11}\\text{ C kg}^{-1}\\).",
+  "solution": "\\(eV = \\tfrac12mv^2\\) and \\(Bev = \\dfrac{mv^2}{r}\\) give \\(\\dfrac em = \\dfrac{2V}{B^2r^2} = \\dfrac{2 \\times 970}{(2.1 \\times 10^{-3} \\times 0.052)^2} = 1.6 \\times 10^{11}\\text{ C kg}^{-1}\\).",
   "kind": "calc",
-  "diff": 2,
+  "diff": 3,
   "numeric": true,
   "module": "aphys",
   "level": "alevel",
@@ -25501,23 +26400,23 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.1.3"
   ],
-  "q": "Why was Thomson's result for e/m described as significant?",
+  "q": "Thomson's value of e/m for the electron was much greater than that of any ion. Why couldn't he conclude from this alone that the electron has a very small mass?",
   "options": [
-   "It showed that the charge on the electron is exactly equal to that on the proton.",
-   "It showed that atoms can't be divided.",
-   "It showed that electrons behave as waves.",
-   "It showed that a particle much lighter than any atom exists inside atoms."
+   "Its speed was close to the speed of light.",
+   "Its charge might have been positive.",
+   "Its mass might depend on the gas in the tube.",
+   "Its charge might have been very large."
   ],
   "answer": 3,
   "why": [
-   "it gave only the ratio of charge to mass",
-   "it showed the opposite: atoms have smaller parts",
-   "this came much later, from electron diffraction",
+   "his electrons moved at about a tenth of the speed of light, and e/m allowed for the speed",
+   "the direction of deflection had shown that it is negative",
+   "he found the same e/m for every gas",
    null
   ],
-  "solution": "The electron was the first subatomic particle to be discovered.",
+  "solution": "A large value of e/m could come from a large e or a small m. Millikan's measurement of e settled the question.",
   "kind": "concept",
-  "diff": 1,
+  "diff": 2,
   "ordered": false,
   "module": "aphys",
   "level": "alevel",
@@ -25530,24 +26429,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.1.3"
   ],
-  "q": "The specific charge of the electron is \\(1.76 \\times 10^{11}\\text{ C}\\text{ kg}^{-1}\\). What is the ratio of this to the specific charge of a hydrogen ion?",
+  "q": "An electron and a hydrogen ion are each accelerated from rest through the same pd and then move at right angles to the same magnetic field. What is the ratio of the radius of the ion's path to that of the electron's? The ion has 1840 times the mass of the electron.",
   "options": [
-   "\\(5.44 \\times 10^{-4}\\)",
-   "\\(42.9\\)",
-   "\\(9.19 \\times 10^{2}\\)",
-   "\\(1.84 \\times 10^{3}\\)"
+   "0.023",
+   "1",
+   "43",
+   "1840"
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
    "inverted the ratio",
-   "took the square root",
-   "treated the hydrogen ion as having a charge of 2e",
-   null
+   "their kinetic energies are equal, but their momenta aren't",
+   null,
+   "assumed that they have the same speed"
   ],
-  "solution": "The hydrogen ion is a proton, with \\(\\dfrac{e}{m_p} = 9.58 \\times 10^7\\text{ C kg}^{-1}\\). \\(\\dfrac{1.76 \\times 10^{11}}{9.58 \\times 10^7} = 1840\\).",
+  "solution": "\\(r = \\dfrac{mv}{Be} = \\dfrac{\\sqrt{2meV}}{Be} \\propto \\sqrt m\\). \\(\\sqrt{1840} = 43\\).",
   "kind": "calc",
-  "diff": 1,
-  "numeric": true,
+  "diff": 2,
+  "ordered": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -25559,21 +26458,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.1.3"
   ],
-  "q": "Electrons moving horizontally at \\(2.6 \\times 10^{7}\\text{ m}\\text{ s}^{-1}\\) enter a uniform vertical electric field of \\(2.5 \\times 10^{4}\\text{ V}\\text{ m}^{-1}\\) between plates \\(50\\text{ mm}\\) long. They are deflected by \\(8.0\\text{ mm}\\) as they leave. What value does this give for \\(\\dfrac em\\)?",
+  "q": "In an experiment, electrons moving horizontally at \\(2.6 \\times 10^{7}\\text{ m}\\text{ s}^{-1}\\) enter a uniform vertical electric field of \\(2.5 \\times 10^{4}\\text{ V}\\text{ m}^{-1}\\) between plates \\(50\\text{ mm}\\) long. They are deflected by \\(9.2\\text{ mm}\\) as they leave. What value does this give for \\(\\dfrac em\\)?",
   "options": [
-   "\\(3.3 \\times 10^{2}\\text{ C}\\text{ kg}^{-1}\\)",
-   "\\(4.3 \\times 10^{10}\\text{ C}\\text{ kg}^{-1}\\)",
-   "\\(8.7 \\times 10^{10}\\text{ C}\\text{ kg}^{-1}\\)",
-   "\\(1.7 \\times 10^{11}\\text{ C}\\text{ kg}^{-1}\\)"
+   "\\(5.0 \\times 10^{10}\\text{ C}\\text{ kg}^{-1}\\)",
+   "\\(1.0 \\times 10^{11}\\text{ C}\\text{ kg}^{-1}\\)",
+   "\\(1.8 \\times 10^{11}\\text{ C}\\text{ kg}^{-1}\\)",
+   "\\(2.0 \\times 10^{11}\\text{ C}\\text{ kg}^{-1}\\)"
   ],
   "answer": 3,
   "why": [
-   "forgot to square the time",
    "used twice the length of the plates",
    "left out the 2 from s = ½at²",
+   "quoted the accepted value instead of using the results",
    null
   ],
-  "solution": "\\(t = \\dfrac{0.050}{2.6 \\times 10^7} = 1.92 \\times 10^{-9}\\text{ s}\\). \\(a = \\dfrac{2s}{t^2} = 4.3 \\times 10^{15}\\text{ m s}^{-2}\\). \\(\\dfrac em = \\dfrac aE = 1.7 \\times 10^{11}\\text{ C kg}^{-1}\\).",
+  "solution": "\\(t = \\dfrac{0.050}{2.6 \\times 10^7} = 1.92 \\times 10^{-9}\\text{ s}\\). \\(a = \\dfrac{2s}{t^2} = 5.0 \\times 10^{15}\\text{ m s}^{-2}\\). \\(\\dfrac em = \\dfrac aE = 2.0 \\times 10^{11}\\text{ C kg}^{-1}\\).",
   "kind": "calc",
   "diff": 3,
   "numeric": true,
@@ -25588,21 +26487,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.1.3"
   ],
-  "q": "In a fine-beam tube, electrons move in a circle in a uniform magnetic field. The accelerating pd is doubled and the flux density is unchanged. By what factor does the radius of the circle change?",
+  "q": "In a fine-beam tube, electrons move in a circle in a uniform magnetic field. The accelerating pd and the flux density are both doubled. By what factor does the radius of the circle change?",
   "options": [
    "\\(\\dfrac{1}{\\sqrt2}\\)",
+   "1",
    "\\(\\sqrt2\\)",
-   "2",
-   "4"
+   "\\(2\\sqrt2\\)"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "faster electrons follow a larger circle",
    null,
-   "forgot that the speed is proportional to √V",
-   "squared instead of taking the square root"
+   "took the radius as proportional to V/B",
+   "ignored the change in flux density",
+   "multiplied by the change in flux density instead of dividing"
   ],
-  "solution": "\\(r = \\dfrac{mv}{Be}\\) and \\(v \\propto \\sqrt V\\), so \\(r\\) increases by \\(\\sqrt2\\).",
+  "solution": "\\(r = \\dfrac{mv}{Be} \\propto \\dfrac{\\sqrt V}{B}\\), so the factor is \\(\\dfrac{\\sqrt2}{2} = \\dfrac{1}{\\sqrt2}\\).",
   "kind": "calc",
   "diff": 2,
   "ordered": true,
@@ -25675,19 +26574,19 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.1.4"
   ],
-  "q": "With no electric field, an oil droplet falls through air at a constant terminal speed. What is measured by timing this fall, and why?",
+  "q": "With no electric field, an oil droplet falls through air at a constant terminal speed. Which quantity can be found directly from the measured terminal speed, if the densities and the viscosity of air are known?",
   "options": [
-   "the acceleration, to find the charge on the droplet",
-   "the terminal speed, to find the charge on the droplet directly",
-   "the acceleration, to find the value of g",
-   "the terminal speed, to find the radius and so the mass of the droplet"
+   "the charge on the droplet",
+   "the radius of the droplet",
+   "the number of electrons on the droplet",
+   "the pd needed to hold the droplet at rest"
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
-   "at terminal speed the acceleration is zero",
    "with no field, the fall doesn't depend on the charge",
-   "at terminal speed the acceleration is zero",
-   null
+   null,
+   "this needs a measurement with a field",
+   "this depends on the charge, which isn't yet known"
   ],
   "solution": "At terminal speed \\(6\\pi\\eta rv = \\tfrac43\\pi r^3\\rho g\\), which gives \\(r\\) and then the mass.",
   "kind": "concept",
@@ -25735,15 +26634,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The charges on several oil droplets, in units of 10⁻¹⁹ C, are measured as 3.2, 4.8, 8.0 and 11.2. What do these results suggest?",
   "options": [
-   "Charge comes in whole-number multiples of 3.2 × 10⁻¹⁹ C.",
    "Charge comes in whole-number multiples of 1.6 × 10⁻¹⁹ C.",
+   "Charge comes in whole-number multiples of 3.2 × 10⁻¹⁹ C.",
    "Charge can have any value above 3.2 × 10⁻¹⁹ C.",
    "Charge comes in whole-number multiples of 0.8 × 10⁻¹⁹ C, and each droplet has an odd number."
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "4.8 isn't a multiple of 3.2",
    null,
+   "4.8 isn't a multiple of 3.2",
    "the values fit a pattern of equal steps",
    "all the values are even multiples of 0.8, so the larger step of 1.6 fits"
   ],
@@ -25764,17 +26663,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A charged oil droplet is held at rest between two plates. The pd between the plates is then switched off. Which statement describes the motion of the droplet?",
   "options": [
-   "It accelerates briefly, then falls at a constant speed.",
    "It falls with constant acceleration g until it reaches the lower plate.",
    "It falls at a constant speed from the instant the pd is switched off.",
-   "It stays at rest because it is so light."
+   "It stays at rest because it is so light.",
+   "It accelerates briefly, then falls at a constant speed."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "the viscous force increases with speed until it balances the weight",
    "it must accelerate from rest first",
-   "its weight is no longer balanced"
+   "its weight is no longer balanced",
+   null
   ],
   "solution": "The only forces are the weight and the viscous drag, 6πηrv. The drag grows until it equals the weight.",
   "kind": "concept",
@@ -25820,24 +26719,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.1.4"
   ],
-  "q": "Two spherical oil droplets fall through air at their terminal speeds. Droplet X has twice the radius of droplet Y. What is the ratio of the terminal speed of X to that of Y?",
+  "q": "Two spherical droplets of the same oil fall through air at their terminal speeds. Droplet X has twice the radius of droplet Y. What is the ratio of the terminal speed of X to that of Y? Ignore upthrust.",
   "options": [
-   "4",
-   "2",
    "\\(\\sqrt2\\)",
+   "2",
+   "4",
    "8"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
-   "forgot that the weight depends on r³ and the drag on r",
    "took a square root instead of squaring",
+   "forgot that the weight depends on r³ and the drag on r",
+   null,
    "used the ratio of the weights only"
   ],
   "solution": "\\(6\\pi\\eta rv = \\tfrac43\\pi r^3\\rho g\\), so \\(v \\propto r^2\\).",
   "kind": "calc",
   "diff": 2,
-  "ordered": false,
+  "ordered": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -25851,15 +26750,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What was the significance of Millikan's result, together with Thomson's value for e/m?",
   "options": [
-   "The mass of the proton could be shown to be the same as that of the electron.",
-   "The speed of light could be calculated.",
+   "The radius of the electron could be calculated.",
+   "The mass of the neutron could be calculated.",
    "The electron could be shown to behave as a wave.",
    "The mass of the electron could be calculated."
   ],
   "answer": 3,
   "why": [
-   "the proton's mass is about 1800 times larger",
-   "neither result involves the speed of light",
+   "neither result depends on the size of the electron",
+   "the neutron was not yet known, and it has no charge",
    "this came from electron diffraction",
    null
   ],
@@ -25881,16 +26780,16 @@ window.PHYS_QUESTIONS = [
   "q": "A droplet of weight \\(3.2 \\times 10^{-14}\\text{ N}\\) is held at rest between horizontal plates by an electric field of strength \\(4.0 \\times 10^{4}\\text{ V}\\text{ m}^{-1}\\). How many excess electrons does it carry?",
   "options": [
    "\\(1\\)",
-   "\\(2\\)",
    "\\(5\\)",
-   "\\(8\\)"
+   "\\(8\\)",
+   "\\(50\\)"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
    "assumed the droplet has one extra electron",
-   "halved the number of electrons, as if each had a charge of 2e",
    null,
-   "gave the charge in units of 10⁻¹⁹ C"
+   "gave the charge in units of 10⁻¹⁹ C",
+   "treated the weight as a mass and multiplied by g again"
   ],
   "solution": "\\(Q = \\dfrac{mg}{E} = \\dfrac{3.2 \\times 10^{-14}}{4.0 \\times 10^4} = 8.0 \\times 10^{-19}\\text{ C}\\). \\(\\dfrac{8.0 \\times 10^{-19}}{1.60 \\times 10^{-19}} = 5\\).",
   "kind": "calc",
@@ -25911,15 +26810,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "as a wave made of wavelets from every point of a wavefront",
    "as oscillating electric and magnetic fields",
-   "as photons of energy hf",
-   "as a stream of tiny particles"
+   "as a stream of tiny particles",
+   "as photons of energy hf"
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
    "this is Huygens' theory",
    "this is Maxwell's theory",
-   "this is Einstein's theory",
-   null
+   null,
+   "this is Einstein's theory"
   ],
   "solution": "Newton thought of light as particles, which he called corpuscles, travelling in straight lines.",
   "kind": "recall",
@@ -25996,19 +26895,19 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why was Newton's theory of light preferred to Huygens' theory during the eighteenth century?",
   "options": [
-   "The speed of light in water had been measured and agreed with Newton's theory.",
-   "Newton's reputation was greater, and no diffraction or interference of light had been clearly seen.",
-   "Newton's theory explained interference, and Huygens' theory did not.",
-   "Huygens' theory could not explain reflection or refraction."
+   "Newton had the greater reputation as a scientist.",
+   "Measurements of the speed of light in water agreed with Newton.",
+   "Only Newton's theory could explain interference.",
+   "Only Newton's theory could explain refraction."
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "this measurement wasn't made until 1850, and it disagreed with Newton",
    null,
+   "this measurement wasn't made until 1850, and it disagreed with Newton",
    "it is the wave theory that explains interference",
-   "it could explain both"
+   "both theories could explain it"
   ],
-  "solution": "Both theories explained reflection and refraction. Newton's success in mechanics gave his view more authority.",
+  "solution": "Both theories explained reflection and refraction. Newton's success in mechanics gave his view more authority, and there was no accepted evidence of interference.",
   "kind": "concept",
   "diff": 1,
   "ordered": false,
@@ -26113,15 +27012,15 @@ window.PHYS_QUESTIONS = [
   "q": "Light passes from air into glass and bends towards the normal. In Newton's theory, which component of the corpuscles' velocity changes?",
   "options": [
    "only the component at right angles to the boundary, which decreases",
-   "only the component parallel to the boundary, which increases",
    "only the component at right angles to the boundary, which increases",
+   "only the component parallel to the boundary, which increases",
    "only the component parallel to the boundary, which decreases"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
    "this would bend the light away from the normal",
-   "this would bend the light away from the normal",
    null,
+   "this would bend the light away from the normal",
    "there is no force along the boundary"
   ],
   "solution": "The glass attracts the corpuscles at right angles to its surface. The parallel component doesn't change, so the path bends towards the normal.",
@@ -26230,15 +27129,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "Other scientists repeated the experiment and saw no fringes.",
    "The wave theory couldn't explain interference.",
-   "Einstein had already shown that light is made of photons.",
-   "Newton's authority was great, and it was thought that light would have to be a longitudinal wave, which couldn't explain polarisation."
+   "Newton's authority was great, and his theory was widely accepted.",
+   "The speed of light in water had been found to be greater than in air."
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
    "the fringes could be repeated",
    "interference is what the wave theory explains",
-   "Einstein's explanation came a century later",
-   null
+   null,
+   "it was measured only in 1850, and it was found to be smaller"
   ],
   "solution": "The wave theory gained support when Fresnel explained diffraction and showed that light is a transverse wave.",
   "kind": "concept",
@@ -26284,7 +27183,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.2"
   ],
-  "q": "In Young's original experiment, light from a source passed through a single narrow slit before reaching the double slits. What was the purpose of the single slit?",
+  "q": "In a double-slit experiment with a lamp, the light passes through a single narrow slit before it reaches the double slits. What is the purpose of the single slit?",
   "options": [
    "to make the light brighter at the two slits",
    "to make the light from the two slits coherent",
@@ -26316,14 +27215,14 @@ window.PHYS_QUESTIONS = [
   "q": "Which part of Young's experiment shows that light is diffracted?",
   "options": [
    "Light from each slit spreads out and overlaps with light from the other.",
-   "Some fringes are brighter than others.",
+   "The fringes are parallel to the slits.",
    "The fringes are evenly spaced.",
    "The central fringe is white when white light is used."
   ],
   "answer": 0,
   "why": [
    null,
-   "variations in brightness don't show the overlap that makes fringes possible",
+   "the direction of the fringes follows from the direction of the slits",
    "this follows from interference",
    "this shows that all colours are in phase at the centre"
   ],
@@ -26344,17 +27243,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "In a double-slit experiment with corpuscles as described by Newton, one slit is covered. What change would his theory predict on the screen?",
   "options": [
-   "One of two bright bands would disappear.",
    "The dark fringes would become bright.",
    "All the light on the screen would disappear.",
-   "The bands would move closer together."
+   "The bands would move closer together.",
+   "One of two bright bands would disappear."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "this is what happens with waves; Newton's theory has no fringes",
    "corpuscles still pass through the open slit",
-   "the position of the remaining band doesn't change"
+   "the position of the remaining band doesn't change",
+   null
   ],
   "solution": "In a particle theory each slit makes its own bright band, independent of the other. In fact, covering one slit makes the fringes vanish and some dark places become bright.",
   "kind": "concept",
@@ -26374,14 +27273,14 @@ window.PHYS_QUESTIONS = [
   "q": "A student says: 'Adding more light can't make a place darker.' Which observation from Young's experiment contradicts this?",
   "options": [
    "The central fringe is brighter with both slits open than with one.",
-   "The fringes disappear when one slit is covered.",
+   "Red light gives more widely spaced fringes than blue light.",
    "The pattern is dimmer when the source is further away.",
    "A point that is bright with one slit open can be dark with both open."
   ],
   "answer": 3,
   "why": [
    "this agrees with the statement",
-   "this alone doesn't show that a place became darker",
+   "this shows that the spacing depends on wavelength",
    "this has nothing to do with interference",
    null
   ],
@@ -26458,23 +27357,23 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.3"
   ],
-  "q": "Maxwell's theory gives the speed of electromagnetic waves in a vacuum. Which expression is correct?",
+  "q": "What is the unit of the product μ₀ε₀?",
   "options": [
-   "\\(\\sqrt{\\mu_0\\varepsilon_0}\\)",
-   "\\(\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}\\)",
-   "\\(\\dfrac{1}{\\mu_0\\varepsilon_0}\\)",
-   "\\(\\sqrt{\\dfrac{\\mu_0}{\\varepsilon_0}}\\)"
+   "\\(\\text{s m}^{-1}\\)",
+   "\\(\\text{s}^2\\text{ m}^{-2}\\)",
+   "\\(\\text{m s}^{-1}\\)",
+   "\\(\\text{m}^2\\text{ s}^{-2}\\)"
   ],
   "answer": 1,
   "why": [
-   "inverted",
+   "this is the unit of the square root of the product",
    null,
-   "this is c², not c",
-   "the constants multiply under the root"
+   "this is the unit of c, not of the product",
+   "inverted: this is the unit of c²"
   ],
-  "solution": "\\(\\dfrac{1}{\\sqrt{4\\pi \\times 10^{-7} \\times 8.85 \\times 10^{-12}}} = 3.00 \\times 10^8\\text{ m s}^{-1}\\).",
-  "kind": "recall",
-  "diff": 1,
+  "solution": "\\(c = \\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}\\), so \\(\\mu_0\\varepsilon_0 = \\dfrac{1}{c^2}\\), with the unit \\(\\text{s}^2\\text{ m}^{-2}\\).",
+  "kind": "concept",
+  "diff": 2,
   "ordered": false,
   "module": "aphys",
   "level": "alevel",
@@ -26489,15 +27388,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why was Maxwell's calculated value for the speed of electromagnetic waves so significant?",
   "options": [
-   "It was greater than the measured speed of light, which suggested that radio waves are faster.",
    "It matched the measured speed of light, which suggested that light is an electromagnetic wave.",
+   "It was greater than the measured speed of light, which suggested that radio waves are faster.",
    "It depended on the frequency, which explained the colours of light.",
    "It proved that light is made of particles."
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "the two speeds agreed",
    null,
+   "the two speeds agreed",
    "the speed in a vacuum is the same for all frequencies",
    "it supported a wave model"
   ],
@@ -26545,21 +27444,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.3"
   ],
-  "q": "Hertz found the wavelength of radio waves by reflecting them from a metal sheet. The crosses mark neighbouring positions of minimum signal.<br><svg class=\"fig dg\" viewBox=\"0 0 350 140\" style=\"max-width:350px\" role=\"img\" aria-label=\"A radio transmitter on the left sends waves to a flat metal sheet on the right, which reflects them. Crosses between them mark neighbouring positions of minimum signal, 0.33 m apart.\"><desc>A radio transmitter on the left sends waves to a flat metal sheet on the right, which reflects them. Crosses between them mark neighbouring positions of minimum signal, 0.33 m apart.</desc><defs><marker id=\"ah48\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><circle cx=\"30\" cy=\"70\" r=\"7\" class=\"bx\"/><text x=\"30.0\" y=\"98.0\" class=\"lbs\" text-anchor=\"middle\">transmitter</text><line x1=\"40.0\" y1=\"70.0\" x2=\"300.0\" y2=\"70.0\" class=\"dm\" marker-end=\"url(#ah48)\"/><rect x=\"305.0\" y=\"25.0\" width=\"10.0\" height=\"90.0\" class=\"sl\" /><text x=\"300.0\" y=\"20.0\" class=\"lbs\" text-anchor=\"middle\">metal sheet</text><text x=\"90.0\" y=\"74.0\" class=\"lb\" text-anchor=\"middle\">×</text><text x=\"140.0\" y=\"74.0\" class=\"lb\" text-anchor=\"middle\">×</text><text x=\"190.0\" y=\"74.0\" class=\"lb\" text-anchor=\"middle\">×</text><text x=\"240.0\" y=\"74.0\" class=\"lb\" text-anchor=\"middle\">×</text><line x1=\"90.0\" y1=\"100.0\" x2=\"140.0\" y2=\"100.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"95.0\" x2=\"90.0\" y2=\"105.0\" class=\"dm\"/><line x1=\"140.0\" y1=\"95.0\" x2=\"140.0\" y2=\"105.0\" class=\"dm\"/><text x=\"115.0\" y=\"120.0\" class=\"lb\" text-anchor=\"middle\">0.33 m</text></svg><br>The frequency was \\(4.5 \\times 10^{8}\\text{ Hz}\\). What speed do these results give?",
+  "q": "Radio waves are reflected from a metal sheet, as in one of Hertz's experiments. The crosses mark neighbouring positions of minimum signal.<br><svg class=\"fig dg\" viewBox=\"0 0 350 140\" style=\"max-width:350px\" role=\"img\" aria-label=\"A radio transmitter on the left sends waves to a flat metal sheet on the right, which reflects them. Crosses between them mark neighbouring positions of minimum signal, 0.33 m apart.\"><desc>A radio transmitter on the left sends waves to a flat metal sheet on the right, which reflects them. Crosses between them mark neighbouring positions of minimum signal, 0.33 m apart.</desc><defs><marker id=\"ah48\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><circle cx=\"30\" cy=\"70\" r=\"7\" class=\"bx\"/><text x=\"30.0\" y=\"98.0\" class=\"lbs\" text-anchor=\"middle\">transmitter</text><line x1=\"40.0\" y1=\"70.0\" x2=\"303.0\" y2=\"70.0\" class=\"dm\" marker-end=\"url(#ah48)\"/><rect x=\"305.0\" y=\"25.0\" width=\"10.0\" height=\"90.0\" class=\"sl\" /><text x=\"300.0\" y=\"20.0\" class=\"lbs\" text-anchor=\"middle\">metal sheet</text><text x=\"105.0\" y=\"74.0\" class=\"lb\" text-anchor=\"middle\">×</text><text x=\"155.0\" y=\"74.0\" class=\"lb\" text-anchor=\"middle\">×</text><text x=\"205.0\" y=\"74.0\" class=\"lb\" text-anchor=\"middle\">×</text><text x=\"255.0\" y=\"74.0\" class=\"lb\" text-anchor=\"middle\">×</text><line x1=\"105.0\" y1=\"100.0\" x2=\"155.0\" y2=\"100.0\" class=\"dm\"/><line x1=\"105.0\" y1=\"95.0\" x2=\"105.0\" y2=\"105.0\" class=\"dm\"/><line x1=\"155.0\" y1=\"95.0\" x2=\"155.0\" y2=\"105.0\" class=\"dm\"/><text x=\"130.0\" y=\"120.0\" class=\"lb\" text-anchor=\"middle\">0.33 m</text></svg><br>What is the frequency of the waves?",
   "options": [
-   "\\(1.5 \\times 10^{8}\\text{ m}\\text{ s}^{-1}\\)",
-   "\\(3.0 \\times 10^{8}\\text{ m}\\text{ s}^{-1}\\)",
-   "\\(5.9 \\times 10^{8}\\text{ m}\\text{ s}^{-1}\\)",
-   "\\(6.8 \\times 10^{8}\\text{ m}\\text{ s}^{-1}\\)"
+   "\\(9.9 \\times 10^{7}\\text{ Hz}\\)",
+   "\\(2.3 \\times 10^{8}\\text{ Hz}\\)",
+   "\\(4.5 \\times 10^{8}\\text{ Hz}\\)",
+   "\\(9.1 \\times 10^{8}\\text{ Hz}\\)"
   ],
-  "answer": 1,
+  "answer": 2,
   "why": [
-   "used the distance between minima as the wavelength; it is half a wavelength",
-   null,
+   "multiplied by the distance instead of dividing",
    "used the distance between minima as a quarter of a wavelength",
-   "divided by the wavelength"
+   null,
+   "used the distance between minima as the wavelength; it is half a wavelength"
   ],
-  "solution": "A stationary wave forms, with nodes half a wavelength apart: \\(\\lambda = 0.66\\text{ m}\\). \\(c = f\\lambda = 4.5 \\times 10^8 \\times 0.66 = 3.0 \\times 10^8\\text{ m s}^{-1}\\).",
+  "solution": "A stationary wave forms, with nodes half a wavelength apart: \\(\\lambda = 0.66\\text{ m}\\). \\(f = \\dfrac c\\lambda = \\dfrac{3.00 \\times 10^8}{0.66} = 4.5 \\times 10^8\\text{ Hz}\\).",
   "kind": "practical",
   "diff": 2,
   "numeric": true,
@@ -26603,21 +27502,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.3"
   ],
-  "q": "In Fizeau's method, light passes through a gap in a toothed wheel, travels to a mirror \\(8630\\text{ m}\\) away and returns. The wheel has \\(720\\) teeth. At \\(12.6\\) revolutions per second the returning light is first blocked by the next tooth. What value does this give for the speed of light?",
+  "q": "In Fizeau's method, light passes through a gap in a toothed wheel, travels to a distant mirror and returns. A wheel with 720 teeth and 720 equal gaps first blocks the returning light when it turns at \\(12.6\\) revolutions per second. The speed of light is \\(3.00 \\times 10^{8}\\text{ m}\\text{ s}^{-1}\\). How far is the mirror from the wheel?",
   "options": [
-   "\\(7.83 \\times 10^{7}\\text{ m}\\text{ s}^{-1}\\)",
-   "\\(1.57 \\times 10^{8}\\text{ m}\\text{ s}^{-1}\\)",
-   "\\(3.13 \\times 10^{8}\\text{ m}\\text{ s}^{-1}\\)",
-   "\\(6.26 \\times 10^{8}\\text{ m}\\text{ s}^{-1}\\)"
+   "\\(4.13 \\times 10^{3}\\text{ m}\\)",
+   "\\(8.27 \\times 10^{3}\\text{ m}\\)",
+   "\\(1.65 \\times 10^{4}\\text{ m}\\)",
+   "\\(3.31 \\times 10^{4}\\text{ m}\\)"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
-   "used the one-way distance and the time to the next gap instead of the next tooth",
-   "used the one-way distance",
+   "halved the distance twice",
    null,
-   "used a quarter of the time between gaps"
+   "gave the total distance there and back",
+   "used the time to the next gap, and forgot that the light travels both ways"
   ],
-  "solution": "The wheel turns from a gap to the next tooth in \\(t = \\dfrac{1}{2 \\times 720 \\times 12.6} = 5.51 \\times 10^{-5}\\text{ s}\\). \\(c = \\dfrac{2 \\times 8630}{t} = 3.13 \\times 10^8\\text{ m s}^{-1}\\).",
+  "solution": "The wheel turns from a gap to the next tooth in \\(t = \\dfrac{1}{2 \\times 720 \\times 12.6} = 5.51 \\times 10^{-5}\\text{ s}\\). Distance \\(= \\tfrac12ct = 8.27 \\times 10^3\\text{ m}\\).",
   "kind": "calc",
   "diff": 3,
   "numeric": true,
@@ -26693,15 +27592,15 @@ window.PHYS_QUESTIONS = [
   "q": "Hertz's experiments supported Maxwell's theory. Which result gave the strongest support?",
   "options": [
    "The radio waves had a much longer wavelength than light.",
-   "The radio waves were produced by a spark.",
    "The radio waves travelled at the speed of light.",
+   "The radio waves were produced by a spark.",
    "The radio waves were absorbed by the metal sheet."
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
    "a different wavelength doesn't confirm the theory by itself",
-   "this describes the source",
    null,
+   "this describes the source",
    "metal sheets reflect radio waves"
   ],
   "solution": "Maxwell predicted electromagnetic waves beyond the visible spectrum, all travelling at the same speed in a vacuum.",
@@ -26724,16 +27623,16 @@ window.PHYS_QUESTIONS = [
    "Classical theory predicted that no ultraviolet radiation is emitted.",
    "Classical theory predicted an intensity that rises without limit at short wavelengths.",
    "Measurements showed that the intensity rises without limit at short wavelengths.",
-   "Ultraviolet radiation was found to damage the measuring instruments."
+   "Classical theory predicted a peak in the ultraviolet."
   ],
   "answer": 1,
   "why": [
    "it predicted far too much, not too little",
    null,
    "the measured curve has a peak and falls at short wavelengths",
-   "it is the failure of a theory, not of an instrument"
+   "the classical curve has no peak"
   ],
-  "solution": "Theory and measurement agree at long wavelengths. At short wavelengths, such as the ultraviolet, the prediction is far too large.",
+  "solution": "The prediction gets closer to the measurements as the wavelength increases. At short wavelengths, such as the ultraviolet, the prediction is far too large.",
   "kind": "graph",
   "diff": 1,
   "ordered": false,
@@ -26810,15 +27709,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "Wave energy would arrive all at once, so every electron should leave together.",
    "Waves can't transfer energy to electrons.",
-   "Dim light has a lower frequency than bright light.",
-   "Wave energy would be spread over the surface, so an electron would need time to gather enough."
+   "Wave energy would be spread over the surface, so an electron would need time to gather enough.",
+   "Dim light has a lower frequency than bright light."
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
    "a wave delivers its energy continuously",
    "waves do transfer energy to charges",
-   "brightness and frequency are independent",
-   null
+   null,
+   "brightness and frequency are independent"
   ],
   "solution": "On the photon model, one photon gives all its energy to one electron at once, so there is no delay.",
   "kind": "concept",
@@ -26893,24 +27792,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.4"
   ],
-  "q": "The stopping potential for photoelectrons is measured at several frequencies of light.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"stopping potential / V against frequency / 10¹⁴ Hz\"><desc>Graph of stopping potential / V (y) against frequency / 10¹⁴ Hz (x), straight lines joining: (4.6, 0) → (12, 3.06)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"96.9\" y1=\"190\" x2=\"96.9\" y2=\"194\" class=\"ax\"/><text x=\"96.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"96.9\" y1=\"14\" x2=\"96.9\" y2=\"190\" class=\"gr\"/><line x1=\"141.8\" y1=\"190\" x2=\"141.8\" y2=\"194\" class=\"ax\"/><text x=\"141.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"141.8\" y1=\"14\" x2=\"141.8\" y2=\"190\" class=\"gr\"/><line x1=\"186.8\" y1=\"190\" x2=\"186.8\" y2=\"194\" class=\"ax\"/><text x=\"186.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"186.8\" y1=\"14\" x2=\"186.8\" y2=\"190\" class=\"gr\"/><line x1=\"231.7\" y1=\"190\" x2=\"231.7\" y2=\"194\" class=\"ax\"/><text x=\"231.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">8</text><line x1=\"231.7\" y1=\"14\" x2=\"231.7\" y2=\"190\" class=\"gr\"/><line x1=\"276.6\" y1=\"190\" x2=\"276.6\" y2=\"194\" class=\"ax\"/><text x=\"276.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"276.6\" y1=\"14\" x2=\"276.6\" y2=\"190\" class=\"gr\"/><line x1=\"321.5\" y1=\"190\" x2=\"321.5\" y2=\"194\" class=\"ax\"/><text x=\"321.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">12</text><line x1=\"321.5\" y1=\"14\" x2=\"321.5\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">0.5</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">1.5</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">2.5</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><polyline points=\"155.3,190.0 321.5,36.1\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">frequency / 10¹⁴ Hz</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">stopping potential / V</text></svg><br>What do the gradient and the intercept on the frequency axis represent?",
+  "q": "The stopping potential for photoelectrons is measured with light of different frequencies and intensities. Which result can't be explained by classical wave theory?",
   "options": [
-   "gradient: \\(\\dfrac he\\); intercept: threshold frequency",
-   "gradient: \\(h\\); intercept: threshold frequency",
-   "gradient: \\(\\dfrac he\\); intercept: work function",
-   "gradient: \\(\\dfrac eh\\); intercept: threshold frequency"
+   "It depends on the frequency but not on the intensity.",
+   "It is a measure of the maximum kinetic energy of the photoelectrons.",
+   "It has the opposite direction to a pd that would speed up the electrons.",
+   "It is different for different metals."
   ],
   "answer": 0,
   "why": [
    null,
-   "the vertical axis is a potential, so the gradient is h/e",
-   "the work function is h times the threshold frequency",
-   "inverted: eV = hf − φ"
+   "this is true on any theory: work eV is needed to stop them",
+   "this follows from the charge on the electron",
+   "different metals could hold electrons more or less strongly on any theory"
   ],
-  "solution": "\\(eV_s = hf - \\phi\\), so \\(V_s = \\dfrac hef - \\dfrac\\phi e\\).",
-  "kind": "graph",
-  "diff": 3,
-  "ordered": true,
+  "solution": "In wave theory a more intense wave delivers energy faster, so it should give electrons more kinetic energy. Photons explain the result: each has energy hf.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -26922,24 +27821,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.4"
   ],
-  "q": "Light of frequency \\(8.0 \\times 10^{14}\\text{ Hz}\\) shines on a metal of work function \\(2.1\\text{ eV}\\). What stopping potential is needed?",
+  "q": "In Planck's theory, an oscillator in a black body has a frequency of \\(6.0 \\times 10^{14}\\text{ Hz}\\). Which of these amounts of energy could it emit?",
   "options": [
-   "\\(1.2\\text{ V}\\)",
-   "\\(2.1\\text{ V}\\)",
-   "\\(3.3\\text{ V}\\)",
-   "\\(5.4\\text{ V}\\)"
+   "\\(1.2\\text{ eV}\\)",
+   "\\(3.7\\text{ eV}\\)",
+   "\\(5.0\\text{ eV}\\)",
+   "\\(6.2\\text{ eV}\\)"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
+   "this is half of a quantum",
+   "this is one and a half quanta",
    null,
-   "gave the work function",
-   "didn't subtract the work function",
-   "added the work function"
+   "this is two and a half quanta"
   ],
-  "solution": "\\(hf = \\dfrac{6.63 \\times 10^{-34} \\times 8.0 \\times 10^{14}}{1.60 \\times 10^{-19}} = 3.3\\text{ eV}\\). \\(E_{k(max)} = 3.3 - 2.1 = 1.2\\text{ eV}\\), so the stopping potential is \\(1.2\\text{ V}\\).",
+  "solution": "One quantum is \\(hf = \\dfrac{6.63 \\times 10^{-34} \\times 6.0 \\times 10^{14}}{1.60 \\times 10^{-19}} = 2.5\\text{ eV}\\). Only whole-number multiples can be emitted, and \\(5.0\\text{ eV} = 2hf\\).",
   "kind": "calc",
   "diff": 2,
-  "numeric": true,
+  "ordered": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -26953,17 +27852,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What was the significance of Einstein's explanation of photoelectricity?",
   "options": [
-   "It showed that electromagnetic radiation has a particle nature as well as a wave nature.",
    "It showed that Newton's corpuscular theory had been correct in every detail.",
    "It showed that light is not an electromagnetic wave.",
-   "It showed that electrons have wave properties."
+   "It showed that electrons have wave properties.",
+   "It showed that electromagnetic radiation has a particle nature as well as a wave nature."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "photons don't behave as Newton's corpuscles: they don't speed up in glass",
    "the wave model is still needed for interference and diffraction",
-   "this came from de Broglie and electron diffraction"
+   "this came from de Broglie and electron diffraction",
+   null
   ],
   "solution": "Light shows wave behaviour in interference and particle behaviour when it interacts with electrons.",
   "kind": "concept",
@@ -26980,22 +27879,22 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.5"
   ],
-  "q": "What was de Broglie's hypothesis?",
+  "q": "An electron and a proton have the same de Broglie wavelength. Which quantity must be the same for both?",
   "options": [
-   "All particles have a wavelength equal to h divided by their momentum.",
-   "All particles have a wavelength equal to their momentum divided by h.",
-   "All waves travel at the speed of light.",
-   "Only charged particles have a wavelength."
+   "speed",
+   "kinetic energy",
+   "the pd through which they were accelerated",
+   "momentum"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "inverted: λ = h/p",
-   "de Broglie's idea was about matter",
-   "uncharged particles such as neutrons also show diffraction"
+   "at the same speed, the proton has far more momentum",
+   "with equal momenta, the lighter electron has more kinetic energy",
+   "the same pd gives equal kinetic energies, not equal momenta",
+   null
   ],
-  "solution": "\\(p = \\dfrac h\\lambda\\), for matter as well as for light.",
-  "kind": "recall",
+  "solution": "λ = h/p for every particle, so equal wavelengths mean equal momenta.",
+  "kind": "concept",
   "diff": 1,
   "ordered": false,
   "module": "aphys",
@@ -27009,53 +27908,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.5"
   ],
-  "q": "Electrons are accelerated from rest through \\(54\\text{ V}\\). What is their de Broglie wavelength?",
+  "q": "Electrons are accelerated from rest through \\(100\\text{ V}\\). By how much must the pd be raised to reduce their de Broglie wavelength to 80% of its value?",
   "options": [
-   "\\(3.9 \\times 10^{-12}\\text{ m}\\)",
-   "\\(1.2 \\times 10^{-10}\\text{ m}\\)",
-   "\\(1.7 \\times 10^{-10}\\text{ m}\\)",
-   "\\(2.4 \\times 10^{-10}\\text{ m}\\)"
-  ],
-  "answer": 2,
-  "why": [
-   "used the mass of a proton",
-   "used an extra factor of 2 under the root",
-   null,
-   "left out the 2 in √(2meV)"
-  ],
-  "solution": "\\(\\lambda = \\dfrac{h}{\\sqrt{2meV}} = \\dfrac{6.63 \\times 10^{-34}}{\\sqrt{2 \\times 9.11 \\times 10^{-31} \\times 1.60 \\times 10^{-19} \\times 54}} = 1.7 \\times 10^{-10}\\text{ m}\\).",
-  "kind": "calc",
-  "diff": 1,
-  "numeric": true,
-  "module": "aphys",
-  "level": "alevel",
-  "year": 13,
-  "fixed": true,
-  "topic": "Wave-particle duality"
- },
- {
-  "id": "P312-903",
-  "spec": [
-   "3.12.2.5"
-  ],
-  "q": "The accelerating pd for a beam of electrons is made nine times larger. What happens to their de Broglie wavelength? Ignore relativistic effects.",
-  "options": [
-   "It is divided by 9.",
-   "It is multiplied by 3.",
-   "It is divided by 81.",
-   "It is divided by 3."
+   "\\(20\\text{ V}\\)",
+   "\\(25\\text{ V}\\)",
+   "\\(36\\text{ V}\\)",
+   "\\(56\\text{ V}\\)"
   ],
   "answer": 3,
   "why": [
-   "λ is proportional to 1/√V, not 1/V",
-   "faster electrons have a shorter wavelength",
-   "squared instead of taking the square root",
+   "raised the pd by the percentage by which the wavelength falls",
+   "used λ ∝ 1/V instead of 1/√V",
+   "found 1 − 0.80², the change in the wrong quantity",
    null
   ],
-  "solution": "\\(\\lambda = \\dfrac{h}{\\sqrt{2meV}} \\propto \\dfrac{1}{\\sqrt V}\\).",
+  "solution": "\\(\\lambda \\propto \\dfrac{1}{\\sqrt V}\\), so \\(V = \\dfrac{100}{0.80^2} = 156\\text{ V}\\), an increase of \\(56\\text{ V}\\).",
   "kind": "calc",
-  "diff": 1,
-  "ordered": false,
+  "diff": 3,
+  "numeric": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -27067,24 +27937,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.5"
   ],
-  "q": "Electrons pass through a thin layer of graphite and form this pattern on a screen.<br><svg class=\"fig dg\" viewBox=\"0 0 260 180\" style=\"max-width:260px\" role=\"img\" aria-label=\"A diffraction pattern on a screen: a bright central spot surrounded by three bright rings with the same centre.\"><desc>A diffraction pattern on a screen: a bright central spot surrounded by three bright rings with the same centre.</desc><defs><marker id=\"ah49\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><circle cx=\"130\" cy=\"90\" r=\"30\" class=\"sd\" fill=\"none\"/><circle cx=\"130\" cy=\"90\" r=\"52\" class=\"sd\" fill=\"none\"/><circle cx=\"130\" cy=\"90\" r=\"78\" class=\"sd\" fill=\"none\"/><circle cx=\"130\" cy=\"90\" r=\"5\" class=\"pvd\"/></svg><br>The speed of the electrons is increased. What happens to the rings?",
+  "q": "Electrons pass through a thin layer of graphite and form this pattern on a screen.<br><svg class=\"fig dg\" viewBox=\"0 0 260 180\" style=\"max-width:260px\" role=\"img\" aria-label=\"A diffraction pattern on a screen: a bright central spot surrounded by three bright rings with the same centre.\"><desc>A diffraction pattern on a screen: a bright central spot surrounded by three bright rings with the same centre.</desc><defs><marker id=\"ah49\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><circle cx=\"130\" cy=\"90\" r=\"30\" class=\"sd\" fill=\"none\"/><circle cx=\"130\" cy=\"90\" r=\"52\" class=\"sd\" fill=\"none\"/><circle cx=\"130\" cy=\"90\" r=\"78\" class=\"sd\" fill=\"none\"/><circle cx=\"130\" cy=\"90\" r=\"5\" class=\"pvd\"/></svg><br>The accelerating pd is changed, and the rings become larger. Which row describes the change?",
   "options": [
-   "They get larger, because the wavelength is longer.",
-   "They get larger, because the electrons have more energy.",
-   "They get smaller, because the wavelength is shorter.",
-   "They stay the same size but get brighter."
+   "pd decreased; momentum of electrons smaller",
+   "pd decreased; momentum of electrons larger",
+   "pd increased; momentum of electrons larger",
+   "pd increased; momentum of electrons smaller"
   ],
-  "answer": 2,
+  "answer": 0,
   "why": [
-   "faster electrons have more momentum and so a shorter wavelength",
-   "a shorter wavelength is diffracted through smaller angles",
    null,
-   "the diffraction angle depends on the wavelength"
+   "a smaller pd gives slower electrons with less momentum",
+   "this gives a shorter wavelength and smaller rings",
+   "a larger pd gives electrons more momentum"
   ],
-  "solution": "\\(\\lambda = h/p\\). A shorter wavelength is diffracted through smaller angles.",
+  "solution": "Larger rings mean larger diffraction angles, so a longer wavelength. \\(\\lambda = h/p\\), so the momentum is smaller, which needs a smaller pd.",
   "kind": "graph",
-  "diff": 1,
-  "ordered": false,
+  "diff": 2,
+  "ordered": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -27100,14 +27970,14 @@ window.PHYS_QUESTIONS = [
   "options": [
    "wave: a pattern of rings; particle: deflection of the pattern by a magnet",
    "wave: deflection of the pattern by a magnet; particle: a pattern of rings",
-   "wave: a glow on the screen; particle: a pattern of rings",
+   "wave: a pattern of rings; particle: the rings get smaller when the pd is increased",
    "wave: deflection of the pattern by a magnet; particle: a glow on the screen"
   ],
   "answer": 0,
   "why": [
    null,
    "swapped: rings come from diffraction, and deflection shows charged particles",
-   "rings are a result of diffraction, a wave property",
+   "the size of the rings depends on the wavelength, a wave property",
    "deflection by a magnet shows moving charge, a particle property"
   ],
   "solution": "Diffraction is a wave property. Being deflected as a moving charge is a particle property.",
@@ -27157,16 +28027,16 @@ window.PHYS_QUESTIONS = [
   "q": "Low-energy electrons directed at a crystal surface are scattered strongly at certain angles. How is this explained?",
   "options": [
    "Electrons bounce off atoms like balls, and only certain angles are possible.",
-   "Electron waves reflected from regularly spaced atoms interfere constructively at those angles.",
    "Photons released by the electrons are refracted by the crystal.",
-   "Atoms in the crystal repel electrons only at those angles."
+   "Electron waves scattered by regularly spaced atoms interfere.",
+   "Electron waves are refracted as they enter the crystal."
   ],
-  "answer": 1,
+  "answer": 2,
   "why": [
    "particle collisions would give a smooth spread of angles",
-   null,
    "electrons are detected, not photons",
-   "the strong scattering comes from interference"
+   null,
+   "refraction would give one direction, not several strong maxima"
   ],
   "solution": "The rows of atoms act like a diffraction grating for electron waves whose wavelength is similar to the atomic spacing.",
   "kind": "concept",
@@ -27183,21 +28053,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.5"
   ],
-  "q": "Electrons and protons are accelerated from rest through the same pd. What is the ratio of the de Broglie wavelength of the electrons to that of the protons? The proton mass is 1840 times the electron mass.",
+  "q": "An alpha particle and a proton are accelerated from rest through the same pd. What is the ratio of the de Broglie wavelength of the alpha particle to that of the proton? The alpha particle has 4 times the mass of the proton.",
   "options": [
-   "0.023",
-   "1",
-   "43",
-   "1840"
+   "0.13",
+   "0.35",
+   "0.50",
+   "0.71"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
-   "inverted the ratio",
-   "the energies are equal, but the momenta aren't",
+   "forgot to take the square root",
    null,
-   "forgot the square root"
+   "ignored the larger charge of the alpha particle",
+   "ignored the larger mass of the alpha particle"
   ],
-  "solution": "\\(\\lambda = \\dfrac{h}{\\sqrt{2mE}}\\), so the ratio is \\(\\sqrt{1840} = 43\\).",
+  "solution": "\\(\\lambda = \\dfrac{h}{\\sqrt{2mQV}}\\). The alpha particle has \\(4\\times\\) the mass and \\(2\\times\\) the charge, so the ratio is \\(\\dfrac{1}{\\sqrt8} = 0.35\\).",
   "kind": "calc",
   "diff": 2,
   "ordered": true,
@@ -27212,24 +28082,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.5"
   ],
-  "q": "Why is the wave nature of a moving tennis ball never noticed?",
+  "q": "Neutrons are diffracted strongly by a crystal when their de Broglie wavelength is about the same as the spacing of its atoms, \\(1.8 \\times 10^{-10}\\text{ m}\\). What is the kinetic energy of these neutrons?<br>mass of a neutron = \\(1.67 \\times 10^{-27}\\text{ kg}\\)",
   "options": [
-   "It has no charge, so it has no de Broglie wavelength.",
-   "Its de Broglie wavelength is far too small for diffraction to be seen.",
-   "Its de Broglie wavelength is much larger than the ball.",
-   "It moves too slowly to have a de Broglie wavelength."
+   "\\(4.1 \\times 10^{-21}\\text{ J}\\)",
+   "\\(8.1 \\times 10^{-21}\\text{ J}\\)",
+   "\\(7.4 \\times 10^{-18}\\text{ J}\\)",
+   "\\(1.1 \\times 10^{-15}\\text{ J}\\)"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "all matter has a de Broglie wavelength",
    null,
-   "a large momentum gives a very small wavelength",
-   "any moving object has one"
+   "left out the ½",
+   "used the mass of an electron",
+   "used the photon energy equation"
   ],
-  "solution": "With a momentum of about \\(1\\text{ kg m s}^{-1}\\), \\(\\lambda \\approx 10^{-33}\\text{ m}\\), much smaller than any gap.",
-  "kind": "concept",
-  "diff": 1,
-  "ordered": false,
+  "solution": "\\(p = \\dfrac h\\lambda = 3.7 \\times 10^{-24}\\text{ kg m s}^{-1}\\). \\(E_k = \\dfrac{p^2}{2m} = \\dfrac{(3.7 \\times 10^{-24})^2}{2 \\times 1.67 \\times 10^{-27}} = 4.1 \\times 10^{-21}\\text{ J}\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -27272,15 +28142,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why can an electron microscope show finer detail than an optical microscope?",
   "options": [
-   "Electrons can have a much shorter wavelength than visible light.",
    "Electrons travel faster than light.",
+   "Electrons can have a much shorter wavelength than visible light.",
    "Electrons can have a much longer wavelength than visible light.",
    "Electrons aren't diffracted."
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "nothing travels faster than light in a vacuum",
+   null,
    "a longer wavelength gives more diffraction and less detail",
    "electrons are diffracted, but less when their wavelength is short"
   ],
@@ -27301,17 +28171,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the function of the magnetic lenses in a transmission electron microscope (TEM)?",
   "options": [
+   "to bend and focus the electron beam",
    "to speed up the electrons",
    "to release electrons from the cathode",
-   "to turn electrons into light at the screen",
-   "to bend and focus the electron beam"
+   "to turn electrons into light at the screen"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "magnetic forces don't change the speed: the anode pd does this",
    "the cathode is heated to release them",
-   "the fluorescent screen does this",
-   null
+   "the fluorescent screen does this"
   ],
   "solution": "Coils produce magnetic fields that deflect electrons, much as glass lenses refract light.",
   "kind": "recall",
@@ -27357,21 +28227,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.6"
   ],
-  "q": "A scanning tunnelling microscope (STM) has a fine metal tip about 1 nm above a surface, with a small pd between them. How do electrons cross the gap?",
+  "q": "In a scanning tunnelling microscope (STM), electrons cross a gap of about 1 nm although they don't have enough energy to do so classically. Which property of electrons explains this?",
   "options": [
-   "by thermionic emission from the heated tip",
-   "by conduction through air in the gap",
-   "by quantum tunnelling, because of their wave nature",
-   "by photoelectric emission from the surface"
+   "their wave nature",
+   "their negative charge",
+   "their thermal kinetic energy",
+   "their magnetic deflection"
   ],
-  "answer": 2,
+  "answer": 0,
   "why": [
-   "the tip isn't heated",
-   "the gap is an insulator, often a vacuum",
    null,
-   "no light is used"
+   "the charge gives the direction of the current, but it doesn't let electrons cross the barrier",
+   "this isn't enough for them to cross the gap",
+   "an STM doesn't deflect electrons with a magnetic field"
   ],
-  "solution": "Electrons don't have enough energy to cross the gap classically. Their wave nature gives a small probability of being found on the other side.",
+  "solution": "The electron wave extends a little way across the gap, so there is a small probability of finding an electron on the other side.",
   "kind": "recall",
   "diff": 1,
   "ordered": false,
@@ -27390,15 +28260,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "It decreases, because the gap is narrower.",
    "It decreases, because the atom blocks the electrons.",
-   "It increases, because the gap is narrower.",
-   "It is constant, because the pd is constant."
+   "It is constant, because the pd is constant.",
+   "It increases, because the gap is narrower."
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "tunnelling is more likely across a narrower gap",
    "electrons tunnel more easily when the atom is closer",
-   null,
-   "the current depends very strongly on the width of the gap"
+   "the current depends very strongly on the width of the gap",
+   null
   ],
   "solution": "The probability of tunnelling rises rapidly as the gap narrows, so changes smaller than the size of an atom can be detected.",
   "kind": "concept",
@@ -27418,15 +28288,15 @@ window.PHYS_QUESTIONS = [
   "q": "In constant-current mode, how does an STM build up a picture of the surface?",
   "options": [
    "The pd is adjusted to keep the tip at rest, and the pd is recorded.",
-   "The height of the tip is adjusted to keep the current constant, and the height is recorded.",
    "The speed of the electrons is adjusted, and their diffraction pattern is recorded.",
+   "The height of the tip is adjusted to keep the current constant, and the height is recorded.",
    "The tip touches the surface, and the force on it is recorded."
   ],
-  "answer": 1,
+  "answer": 2,
   "why": [
    "the tip moves up and down; the pd is kept constant",
-   null,
    "an STM doesn't use a diffraction pattern",
+   null,
    "the tip doesn't touch the surface"
   ],
   "solution": "A constant current means a constant gap, so the movement of the tip follows the shape of the surface.",
@@ -27444,24 +28314,24 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.6"
   ],
-  "q": "Estimate the anode voltage that gives electrons a wavelength of \\(1.0 \\times 10^{-10}\\text{ m}\\), about the size of an atom.",
+  "q": "Raising the anode voltage of a TEM can improve the detail in the image in two ways. Which row describes them?",
   "options": [
-   "\\(12\\text{ V}\\)",
-   "\\(1.5 \\times 10^{2}\\text{ V}\\)",
-   "\\(3.0 \\times 10^{2}\\text{ V}\\)",
-   "\\(1.2 \\times 10^{4}\\text{ V}\\)"
+   "wavelength: shorter; fraction of speed lost in the sample: smaller",
+   "wavelength: longer; fraction of speed lost in the sample: smaller",
+   "wavelength: shorter; fraction of speed lost in the sample: larger",
+   "wavelength: longer; fraction of speed lost in the sample: larger"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "found √V",
    null,
-   "left out the 2",
-   "used the photon energy equation"
+   "faster electrons have a shorter wavelength",
+   "faster electrons lose a smaller fraction of their speed",
+   "both changes would make the image less clear"
   ],
-  "solution": "\\(V = \\dfrac{h^2}{2me\\lambda^2} = \\dfrac{(6.63 \\times 10^{-34})^2}{2 \\times 9.11 \\times 10^{-31} \\times 1.60 \\times 10^{-19} \\times (1.0 \\times 10^{-10})^2} = 150\\text{ V}\\).",
-  "kind": "calc",
+  "solution": "A shorter wavelength means less diffraction. Electrons that lose little speed stay close to one wavelength, so the lenses focus them at nearly the same point.",
+  "kind": "concept",
   "diff": 2,
-  "numeric": true,
+  "ordered": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -27473,21 +28343,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.6"
   ],
-  "q": "Which factor limits the detail seen in a TEM image, even with a very short wavelength?",
+  "q": "The magnetic lenses of a TEM can't focus all of the electrons from one point of the sample at a single point. Which statement helps to explain this?",
   "options": [
-   "electrons in the beam have a range of speeds, so they aren't all focused at the same point",
-   "electrons in the beam repel the fluorescent screen",
-   "the sample emits visible light",
-   "the electrons have no charge once they pass through the sample"
+   "The electrons are all negatively charged.",
+   "The electrons don't all have the same speed.",
+   "The electrons can't be deflected by magnetic fields.",
+   "The electrons cross the sample by tunnelling."
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
+   "this lets the lenses focus them, and it is the same for all of them",
    null,
-   "this isn't what limits the image",
-   "the image is made by electrons passing through the sample",
-   "electrons always have a charge"
+   "magnetic fields deflect all moving charges",
+   "tunnelling is the principle of the STM"
   ],
-  "solution": "Faster and slower electrons are bent by different amounts in the magnetic lenses. Electrons also lose different amounts of energy in the sample, so thin samples are used.",
+  "solution": "Electrons of different speeds are bent by different amounts. They leave the cathode with a range of speeds and lose different amounts of energy in the sample.",
   "kind": "concept",
   "diff": 2,
   "ordered": false,
@@ -27505,16 +28375,16 @@ window.PHYS_QUESTIONS = [
   "q": "Why must the sample in a TEM be extremely thin?",
   "options": [
    "so that electrons can tunnel across it",
+   "so that electrons pass through with little loss of speed",
    "so that the sample emits electrons of its own",
-   "so that the magnetic lenses can touch it",
-   "so that electrons pass through with little loss of speed"
+   "so that the magnetic lenses can touch it"
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "tunnelling is the principle of the STM",
+   null,
    "the electrons come from the cathode",
-   "the lenses act through their magnetic field",
-   null
+   "the lenses act through their magnetic field"
   ],
   "solution": "Electrons that lose energy in the sample have a longer wavelength and are focused differently, which blurs the image.",
   "kind": "concept",
@@ -27562,17 +28432,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The diagram shows the Michelson–Morley interferometer.<br><svg class=\"fig dg\" viewBox=\"0 0 330 220\" style=\"max-width:330px\" role=\"img\" aria-label=\"A Michelson-Morley interferometer. Light from a source on the left meets a half-silvered glass block P at 45 degrees. Part of the light goes up to mirror M1 and part goes straight on to mirror M2 on the right. Both beams return to P and travel down to an observer.\"><desc>A Michelson-Morley interferometer. Light from a source on the left meets a half-silvered glass block P at 45 degrees. Part of the light goes up to mirror M1 and part goes straight on to mirror M2 on the right. Both beams return to P and travel down to an observer.</desc><defs><marker id=\"ah50\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><text x=\"30.0\" y=\"104.0\" class=\"lbs\" text-anchor=\"middle\">source</text><line x1=\"12.0\" y1=\"115.0\" x2=\"148.0\" y2=\"115.0\" class=\"ar\" marker-end=\"url(#ah50)\"/><line x1=\"135.0\" y1=\"130.0\" x2=\"165.0\" y2=\"100.0\" class=\"sd\"/><text x=\"182.0\" y=\"134.0\" class=\"lb\" text-anchor=\"start\">P</text><line x1=\"150.0\" y1=\"115.0\" x2=\"150.0\" y2=\"32.0\" class=\"ar\"/><line x1=\"130.0\" y1=\"26.0\" x2=\"170.0\" y2=\"26.0\" class=\"sd\"/><text x=\"178.0\" y=\"30.0\" class=\"lb\" text-anchor=\"start\">M₁</text><line x1=\"150.0\" y1=\"115.0\" x2=\"288.0\" y2=\"115.0\" class=\"ar\"/><line x1=\"294.0\" y1=\"95.0\" x2=\"294.0\" y2=\"135.0\" class=\"sd\"/><text x=\"302.0\" y=\"119.0\" class=\"lb\" text-anchor=\"start\">M₂</text><line x1=\"150.0\" y1=\"118.0\" x2=\"150.0\" y2=\"190.0\" class=\"ar\" marker-end=\"url(#ah50)\"/><text x=\"150.0\" y=\"206.0\" class=\"lbs\" text-anchor=\"middle\">observer</text></svg><br>What is the function of the semi-silvered block P?",
   "options": [
+   "to split the light into two beams and recombine them",
    "to polarise the light before it reaches the mirrors",
    "to slow down one beam so that fringes are formed",
-   "to absorb light that would reach the observer directly",
-   "to split the light into two beams at right angles, and then recombine them"
+   "to absorb light that would reach the observer directly"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "the experiment doesn't depend on polarisation",
    "the fringes come from the path difference between the beams",
-   "it transmits and reflects light",
-   null
+   "it transmits and reflects light"
   ],
   "solution": "Half of the light is reflected and half is transmitted. The two beams return and interfere.",
   "kind": "graph",
@@ -27593,15 +28463,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "the rotation of the Earth about its axis",
    "the particle nature of light",
-   "the motion of the Earth through the ether",
-   "the change of mass with speed"
+   "the change of mass with speed",
+   "the motion of the Earth through the ether"
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "the aim was to detect motion through the ether",
    "the experiment used the interference of light waves",
-   null,
-   "this was tested in other experiments"
+   "this was tested in other experiments",
+   null
   ],
   "solution": "Light was thought to need a medium, the ether, fixed in space. The Earth should move through it, which would affect the speed of light measured on Earth.",
   "kind": "recall",
@@ -27647,18 +28517,18 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.3.1"
   ],
-  "q": "Which conclusion follows from the null result of the Michelson–Morley experiment?",
+  "q": "Which conclusion does the null result of the Michelson–Morley experiment support?",
   "options": [
    "The speed of light is greater in the direction of the Earth's motion.",
-   "The speed of light doesn't depend on the motion of the source or the observer.",
    "The Earth doesn't move round the Sun.",
+   "The speed of light is the same in all directions, whatever the motion of the observer.",
    "The ether moves faster than the Earth."
   ],
-  "answer": 1,
+  "answer": 2,
   "why": [
    "no difference was found between directions",
-   null,
    "the Earth's motion was already well established",
+   null,
    "absolute motion could not be detected at all"
   ],
   "solution": "Absolute motion couldn't be detected, and the ether idea was given up. The speed of light in free space is invariant.",
@@ -27678,16 +28548,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "In the ether theory, why should the two beams in the interferometer take different times?",
   "options": [
-   "One beam travels along the direction of the Earth's motion and the other across it.",
    "One beam is reflected by a mirror and the other isn't.",
    "One beam has a longer wavelength than the other.",
+   "One beam travels along the direction of the Earth's motion and the other across it.",
    "One beam travels in air and the other in a vacuum."
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
    "both beams are reflected by mirrors",
    "both beams come from the same source",
+   null,
    "both travel through the same air"
   ],
   "solution": "The speed of light relative to the Earth would be different along and across the ether 'wind', so the round trips would take different times.",
@@ -27707,15 +28577,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why was the Michelson–Morley experiment repeated at different times of the year?",
   "options": [
-   "The Earth's velocity changes direction as it moves round the Sun.",
    "The wavelength of light changes with the seasons.",
+   "The Earth's velocity changes direction as it moves round the Sun.",
    "The length of the arms changes with temperature.",
    "The distance of the Earth from the Sun affects the speed of light."
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "the wavelength depends on the source",
+   null,
    "the experiment was designed to avoid this effect",
    "the speed of light in free space is constant"
   ],
@@ -27736,51 +28606,22 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What formed the fringes in the Michelson–Morley interferometer?",
   "options": [
+   "interference of two coherent beams from one source",
    "diffraction of light at the edges of the mirrors",
    "refraction of different colours in the glass block",
-   "interference of light from two separate sources",
-   "interference of two coherent beams with a path difference that varies across the view"
+   "interference of light from two separate sources"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "the fringes come from two overlapping beams",
    "a dispersion spectrum isn't a fringe pattern",
-   "two separate sources wouldn't be coherent; the beams come from one source",
-   null
+   "two separate sources wouldn't be coherent; the beams come from one source"
   ],
   "solution": "Both beams come from the same source, so they are coherent. Bright fringes appear where they arrive in phase.",
   "kind": "concept",
   "diff": 1,
   "ordered": false,
-  "module": "aphys",
-  "level": "alevel",
-  "year": 13,
-  "fixed": true,
-  "topic": "The Michelson-Morley experiment"
- },
- {
-  "id": "P312-1108",
-  "spec": [
-   "3.12.3.1"
-  ],
-  "q": "In the ether theory, the predicted fringe shift when the apparatus is turned through 90° is \\(\\dfrac{2Lv^2}{\\lambda c^2}\\). The light travels \\(11\\text{ m}\\) along each arm (\\(L\\)), the wavelength is \\(5.5 \\times 10^{-7}\\text{ m}\\) and the Earth moves at \\(3.0 \\times 10^{4}\\text{ m}\\text{ s}^{-1}\\). What shift is predicted, in fringes?",
-  "options": [
-   "\\(0.2\\)",
-   "\\(0.4\\)",
-   "\\(2\\)",
-   "\\(4000\\)"
-  ],
-  "answer": 1,
-  "why": [
-   "left out the 2",
-   null,
-   "doubled the speed",
-   "used v/c instead of v²/c²"
-  ],
-  "solution": "\\(\\dfrac{2 \\times 11 \\times (3.0 \\times 10^4)^2}{5.5 \\times 10^{-7} \\times (3.00 \\times 10^8)^2} = 0.4\\) of a fringe. The apparatus could detect a shift of about 0.05, but none was seen.",
-  "kind": "calc",
-  "diff": 2,
-  "numeric": true,
   "module": "aphys",
   "level": "alevel",
   "year": 13,
@@ -27796,15 +28637,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "The speed of light can't be measured accurately.",
    "The laws of physics are different for moving observers.",
-   "There is no evidence for a special frame of reference at rest in space.",
-   "Light doesn't behave as a wave."
+   "Light doesn't behave as a wave.",
+   "There is no evidence for a special frame of reference at rest in space."
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "the speed of light had been measured well",
    "the result suggests that they are the same",
-   null,
-   "the interference fringes show wave behaviour"
+   "the interference fringes show wave behaviour",
+   null
   ],
   "solution": "Only relative motion can be detected. This idea is built into Einstein's first postulate.",
   "kind": "concept",
@@ -27824,16 +28665,16 @@ window.PHYS_QUESTIONS = [
   "q": "What is an inertial frame of reference?",
   "options": [
    "one that is accelerating uniformly",
-   "one that moves at constant velocity",
    "one that is at rest relative to the ether",
-   "one that moves in a circle at constant speed"
+   "one that moves in a circle at constant speed",
+   "one that moves at constant velocity"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "an accelerating frame isn't inertial",
-   null,
    "there is no evidence for the ether",
-   "circular motion involves acceleration"
+   "circular motion involves acceleration",
+   null
   ],
   "solution": "In an inertial frame Newton's first law holds: an object with no resultant force on it stays at rest or moves at constant velocity.",
   "kind": "recall",
@@ -27853,15 +28694,15 @@ window.PHYS_QUESTIONS = [
   "q": "Which pair of statements gives Einstein's two postulates of special relativity?",
   "options": [
    "Physical laws have the same form in all frames; the speed of light depends on the observer.",
-   "Physical laws have the same form in all inertial frames; the speed of light in free space is invariant.",
    "Physical laws have the same form in all inertial frames; moving clocks run fast.",
+   "Physical laws have the same form in all inertial frames; the speed of light in free space is invariant.",
    "Mass and energy are equivalent; the speed of light in free space is invariant."
   ],
-  "answer": 1,
+  "answer": 2,
   "why": [
    "the first applies to inertial frames, and the speed of light is the same for all observers",
-   null,
    "time dilation is a result, not a postulate, and moving clocks run slow",
+   null,
    "E = mc² is a result of the theory, not a postulate"
   ],
   "solution": "Everything else in the theory, such as time dilation and length contraction, follows from these two statements.",
@@ -27910,15 +28751,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which of these is the best example of an inertial frame of reference?",
   "options": [
-   "a train moving along a straight track at a constant 40 m s⁻¹",
    "a car going round a bend at a constant 15 m s⁻¹",
+   "a train moving along a straight track at a constant 40 m s⁻¹",
    "a lift speeding up from rest",
    "a rocket as its engines slow it down"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "the direction changes, so it accelerates",
+   null,
    "it is accelerating",
    "it is accelerating (negatively)"
   ],
@@ -27937,23 +28778,23 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.3.2"
   ],
-  "q": "Two spacecraft approach each other. Each moves at 0.80c relative to a space station. One sends a radio signal to the other. What speed does the receiving spacecraft measure for the signal?",
+  "q": "A passenger on a train moving at 30 m s⁻¹ throws a ball forwards at 20 m s⁻¹ and switches on a torch pointing forwards, both measured on the train. What speeds does an observer beside the track measure?",
   "options": [
-   "0.20c",
-   "c",
-   "1.6c",
-   "1.8c"
+   "ball: 50 m s⁻¹; light: c",
+   "ball: 50 m s⁻¹; light: c + 30 m s⁻¹",
+   "ball: 20 m s⁻¹; light: c",
+   "ball: 20 m s⁻¹; light: c + 30 m s⁻¹"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "subtracted the speeds",
    null,
-   "this is found by adding the speeds of the spacecraft",
-   "added the spacecraft's speed to c"
+   "the speed of light doesn't depend on the motion of the source",
+   "the invariance applies to light, not to a slow-moving ball",
+   "both are wrong: the ball's speed adds to the train's, and the speed of light is invariant"
   ],
-  "solution": "Radio waves travel at c in free space for every inertial observer.",
+  "solution": "At low speeds, velocities add almost exactly. The speed of light in free space is the same for every inertial observer.",
   "kind": "concept",
-  "diff": 2,
+  "diff": 1,
   "ordered": true,
   "module": "aphys",
   "level": "alevel",
@@ -27968,17 +28809,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A physicist in a windowless spacecraft moving at constant velocity carries out experiments on motion, light and electricity. What can the results show about the velocity of the spacecraft?",
   "options": [
+   "Nothing: the results are the same at any constant velocity.",
    "Its direction, because light travels faster in the direction of motion.",
    "Its speed, because objects inside get heavier as it moves faster.",
-   "Its speed, because clocks inside run slow compared with each other.",
-   "Nothing: the results are the same at any constant velocity."
+   "Its speed, because clocks inside run slow compared with each other."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "the speed of light is the same in all directions",
    "for a physicist in the same frame, nothing has changed",
-   "all the clocks inside are at rest relative to each other",
-   null
+   "all the clocks inside are at rest relative to each other"
   ],
   "solution": "The first postulate says that physical laws have the same form in all inertial frames, so no experiment inside can detect uniform motion.",
   "kind": "concept",
@@ -27995,18 +28836,18 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.3.2"
   ],
-  "q": "Light flashes at the centre of a train carriage moving at high speed. A passenger sees the flash reach both ends at the same time. What does an observer standing beside the track see?",
+  "q": "Light flashes at the centre of a train carriage moving at high speed. In the passenger's frame of reference it reaches both ends at the same time. What happens in the frame of reference of an observer standing beside the track?",
   "options": [
+   "The flash reaches the back of the carriage first.",
    "The flash reaches both ends at the same time.",
    "The flash reaches the front of the carriage first.",
-   "The flash reaches the back of the carriage first.",
    "The flash never reaches the front of the carriage."
   ],
-  "answer": 2,
+  "answer": 0,
   "why": [
+   null,
    "the ends move while the light travels, and light has the same speed in both directions for this observer",
    "the front moves away from the light",
-   null,
    "light travels faster than the carriage"
   ],
   "solution": "For the observer, light travels at c both ways, but the back moves towards the flash and the front moves away. Events that are simultaneous in one frame may not be in another.",
@@ -28028,17 +28869,17 @@ window.PHYS_QUESTIONS = [
   "options": [
    "Gamma photons emitted by fast-moving particles travel faster than c.",
    "Light travels at the same speed in glass as in a vacuum.",
-   "Gamma photons emitted by fast-moving particles travel at c.",
-   "Electrons can be accelerated to speeds above c with a large enough pd."
+   "Electrons can be accelerated to speeds above c with a large enough pd.",
+   "Gamma photons emitted by fast-moving particles travel at c."
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "the motion of the source doesn't change the speed of light",
    "the postulate is about light in free space; light is slower in glass",
-   null,
-   "no particle with mass can reach c"
+   "no particle with mass can reach c",
+   null
   ],
-  "solution": "Experiments with photons from particles moving close to the speed of light give exactly c.",
+  "solution": "Experiments with photons from particles moving close to the speed of light give c, within the experimental uncertainty.",
   "kind": "concept",
   "diff": 1,
   "ordered": false,
@@ -28053,18 +28894,18 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.3.2"
   ],
-  "q": "Two observers in different inertial frames measure the same pair of events. On which quantity must they agree?",
+  "q": "Two observers in different inertial frames of reference compare their measurements. Which quantity must be the same for both?",
   "options": [
-   "the time between the events",
+   "the time between two events",
+   "the length of an object",
    "the speed of light in free space",
-   "the distance between the events",
    "the kinetic energy of an object"
   ],
-  "answer": 1,
+  "answer": 2,
   "why": [
    "time intervals depend on the frame of reference",
-   null,
    "lengths depend on the frame of reference",
+   null,
    "speed, and so kinetic energy, depends on the frame of reference"
   ],
   "solution": "Times and lengths are relative, but the speed of light in free space is invariant.",
@@ -28084,15 +28925,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is meant by the proper time between two events?",
   "options": [
-   "the time measured by an observer for whom the events happen at the same place",
    "the time measured by an observer who sees the clock moving",
+   "the time measured by an observer for whom the events happen at the same place",
    "the time measured by a clock on the Earth in every case",
    "the longest time that any observer can measure"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "this observer measures a longer, dilated time",
+   null,
    "it depends on the frame in which the events are at the same place",
    "proper time is the shortest"
   ],
@@ -28172,16 +29013,16 @@ window.PHYS_QUESTIONS = [
   "q": "Muons are created high in the atmosphere and move towards the ground at close to the speed of light. Many more reach the ground than expected from their half-life at rest. How is this explained in the Earth's frame of reference?",
   "options": [
    "The muons' half-life is shorter because they are moving.",
+   "The muons' half-life is longer because they are moving.",
    "The distance to the ground is shorter for the muons.",
-   "The muons speed up to more than the speed of light.",
-   "The muons' half-life is longer because they are moving."
+   "The muons speed up to more than the speed of light."
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "a shorter half-life would mean fewer reach the ground",
+   null,
    "this is the explanation in the muons' frame of reference",
-   "nothing with mass can reach the speed of light",
-   null
+   "nothing with mass can reach the speed of light"
   ],
   "solution": "In the Earth's frame, time for the moving muons is dilated, so fewer decay on the way down.",
   "kind": "concept",
@@ -28198,21 +29039,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.3.3"
   ],
-  "q": "At what speed must a clock move for a time of \\(1.0\\text{ s}\\) on it to be measured as \\(2.0\\text{ s}\\) by a stationary observer?",
+  "q": "At what speed must a clock move for a time of \\(1.0\\text{ s}\\) on it to be measured as \\(2.5\\text{ s}\\) by a stationary observer?",
   "options": [
-   "\\(0.50\\text{ c}\\)",
-   "\\(0.71\\text{ c}\\)",
-   "\\(0.75\\text{ c}\\)",
-   "\\(0.87\\text{ c}\\)"
+   "\\(0.40c\\)",
+   "\\(0.77c\\)",
+   "\\(0.84c\\)",
+   "\\(0.92c\\)"
   ],
   "answer": 3,
   "why": [
-   "assumed the speed is half the speed of light",
-   "used 1 − v²/c² = ½ instead of ¼",
+   "gave the ratio of the times",
+   "used 1 − v²/c² = 0.40 instead of 0.40²",
    "forgot to take the square root",
    null
   ],
-  "solution": "\\(\\sqrt{1 - v^2/c^2} = \\tfrac12\\), so \\(\\dfrac{v^2}{c^2} = \\dfrac34\\) and \\(v = 0.87c\\).",
+  "solution": "\\(\\sqrt{1 - v^2/c^2} = \\dfrac{1.0}{2.5} = 0.40\\), so \\(\\dfrac{v^2}{c^2} = 1 - 0.16 = 0.84\\) and \\(v = 0.92c\\).",
   "kind": "calc",
   "diff": 2,
   "numeric": true,
@@ -28229,17 +29070,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Muons travel \\(2.0\\text{ km}\\) at \\(0.98c\\) between two detectors. Their half-life at rest is \\(1.5\\ \\mu\\text{s}\\). What percentage of the muons that pass the first detector reach the second?",
   "options": [
-   "\\(1.4 \\times 10^{-5}\\%\\)",
    "\\(4.3\\%\\)",
    "\\(41\\%\\)",
-   "\\(53\\%\\)"
+   "\\(53\\%\\)",
+   "\\(88\\%\\)"
   ],
-  "answer": 3,
+  "answer": 2,
   "why": [
-   "used a shorter half-life instead of a longer one",
    "ignored time dilation",
    "used the half-life as if it were the mean lifetime",
-   null
+   null,
+   "forgot the square root in √(1 − v²/c²)"
   ],
   "solution": "Time in the laboratory: \\(\\dfrac{2000}{0.98 \\times 3.00 \\times 10^8} = 6.8\\ \\mu\\text{s}\\). In the muons' frame: \\(6.8 \\times \\sqrt{1 - 0.98^2} = 1.35\\ \\mu\\text{s}\\), or 0.90 half-lives. \\(0.5^{0.90} = 0.53\\).",
   "kind": "calc",
@@ -28258,17 +29099,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "An astronaut travels to a star at a constant 0.90c. According to the astronaut, how do clocks on the Earth run during the journey?",
   "options": [
+   "They run slow compared with the astronaut's clock.",
    "They run fast compared with the astronaut's clock.",
    "They run at the same rate as the astronaut's clock.",
-   "They stop.",
-   "They run slow compared with the astronaut's clock."
+   "They stop."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "in the astronaut's frame it is the Earth that is moving",
    "there is relative motion, so time dilation applies",
-   "this would need a speed equal to c",
-   null
+   "this would need a speed equal to c"
   ],
   "solution": "Each observer is in an inertial frame and sees the other's clock moving, so each measures the other's clock to run slow.",
   "kind": "concept",
@@ -28289,15 +29130,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "Time dilation is greatest at low speeds.",
    "The ratio is proportional to the speed.",
-   "Time dilation is hard to notice at speeds below about 0.1c.",
-   "The ratio reaches a maximum of 5 at the speed of light."
+   "The ratio reaches a maximum of 5 at the speed of light.",
+   "Time dilation is hard to notice at speeds below about 0.1c."
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "the ratio is close to 1 at low speeds, so there is almost no dilation",
    "the graph is a curve that doesn't pass through the origin",
-   null,
-   "the curve keeps rising without limit as v approaches c"
+   "the curve keeps rising without limit as v approaches c",
+   null
   ],
   "solution": "The ratio stays very close to 1 at low speeds, which is why time dilation isn't noticed in daily life.",
   "kind": "graph",
@@ -28317,15 +29158,15 @@ window.PHYS_QUESTIONS = [
   "q": "In a laboratory, unstable particles moving at 0.60c travel an average distance d before they decay. What is their average lifetime in their own rest frame?",
   "options": [
    "\\(\\dfrac{d}{0.60c}\\)",
-   "\\(\\dfrac{0.80d}{0.60c}\\)",
    "\\(\\dfrac{d}{0.80 \\times 0.60c}\\)",
+   "\\(\\dfrac{0.80d}{0.60c}\\)",
    "\\(\\dfrac{0.64d}{0.60c}\\)"
   ],
-  "answer": 1,
+  "answer": 2,
   "why": [
    "this is the lifetime in the laboratory frame",
-   null,
    "divided by 0.80; the proper time is the shorter one",
+   null,
    "forgot the square root"
   ],
   "solution": "Laboratory time \\(= \\dfrac{d}{0.60c}\\). Proper time \\(= t\\sqrt{1 - 0.60^2} = 0.80t\\).",
@@ -28345,16 +29186,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which measurement gives evidence for time dilation?",
   "options": [
-   "Fast muons survive for longer, on average, than muons at rest.",
    "The interference fringes in an interferometer don't shift when it is turned.",
    "Electrons are diffracted by a crystal.",
+   "Fast muons survive for longer, on average, than muons at rest.",
    "The specific charge of the electron is larger than that of the hydrogen ion."
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
    "this is about the speed of light and absolute motion",
    "this is evidence for the wave nature of electrons",
+   null,
    "this is about the mass of the electron"
   ],
   "solution": "The measured half-life of fast muons agrees with the time dilation formula.",
@@ -28374,15 +29215,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the proper length of an object?",
   "options": [
-   "its length measured by an observer at rest relative to it",
    "its length measured by an observer who sees it moving",
+   "its length measured by an observer at rest relative to it",
    "the shortest length that any observer can measure for it",
    "its length at right angles to its direction of motion"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "this observer measures a shorter length",
+   null,
    "the proper length is the longest",
    "proper length is about the observer's motion, not direction"
   ],
@@ -28432,17 +29273,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A square metal plate moves at 0.80c in a direction parallel to one pair of its sides. What shape does a stationary observer measure?",
   "options": [
+   "a rectangle, shorter in the direction of motion",
    "a rectangle, longer in the direction of motion",
    "a smaller square",
-   "the same square",
-   "a rectangle, shorter in the direction of motion"
+   "the same square"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "moving lengths are contracted",
    "only the length along the motion changes",
-   "there is relative motion, so one pair of sides is contracted",
-   null
+   "there is relative motion, so one pair of sides is contracted"
   ],
   "solution": "Length contraction happens only along the direction of relative motion.",
   "kind": "concept",
@@ -28490,10 +29331,10 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "At what speed must a rod move past an observer for its measured length to be 70% of its proper length?",
   "options": [
-   "\\(0.30\\text{ c}\\)",
-   "\\(0.51\\text{ c}\\)",
-   "\\(0.55\\text{ c}\\)",
-   "\\(0.71\\text{ c}\\)"
+   "\\(0.30c\\)",
+   "\\(0.51c\\)",
+   "\\(0.55c\\)",
+   "\\(0.71c\\)"
   ],
   "answer": 3,
   "why": [
@@ -28521,15 +29362,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "Their half-life is about 10 times longer.",
    "The distance to the ground is stretched to about 100 km.",
-   "The distance to the ground is contracted to about 1 km.",
-   "They move faster than the speed of light."
+   "They move faster than the speed of light.",
+   "The distance to the ground is contracted to about 1 km."
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "this is the explanation in the Earth's frame; in their own frame the half-life is unchanged",
    "a longer distance would mean fewer reach the ground",
-   null,
-   "the relative speed is 0.995c in both frames"
+   "the relative speed is 0.995c in both frames",
+   null
   ],
   "solution": "In the muons' frame the Earth and its atmosphere are moving, so \\(10\\text{ km} \\times \\sqrt{1 - 0.995^2} = 1.0\\text{ km}\\).",
   "kind": "concept",
@@ -28578,16 +29419,16 @@ window.PHYS_QUESTIONS = [
   "q": "Spacecraft X and Y are identical and pass each other at 0.90c. What does an observer on each spacecraft measure?",
   "options": [
    "Each measures the other spacecraft to be longer.",
-   "Each measures the other spacecraft to be shorter.",
    "X measures Y to be shorter, and Y measures X to be longer.",
-   "Each measures both spacecraft to have the same length."
+   "Each measures both spacecraft to have the same length.",
+   "Each measures the other spacecraft to be shorter."
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "moving lengths are contracted, not stretched",
-   null,
    "the situation is the same for both observers",
-   "each sees only the other spacecraft as moving"
+   "each sees only the other spacecraft as moving",
+   null
   ],
   "solution": "Only relative motion matters. Each observer is at rest in their own frame and sees the other spacecraft moving.",
   "kind": "concept",
@@ -28633,7 +29474,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.3.4"
   ],
-  "q": "A particle beam travels along a straight tube 300 m long in a laboratory. In the particles' frame of reference the tube is 60 m long. What is the ratio of the dilated time to the proper time for a clock moving with the particles, as measured in the laboratory?",
+  "q": "Particles travel along a straight tube that is 300 m long in the laboratory. In the particles' frame of reference it is 60 m long. A clock moving with the particles measures a time t₀ for the journey along the tube, and the time measured in the laboratory is t. What is \\(\\dfrac{t}{t_0}\\)?",
   "options": [
    "0.20",
    "1.0",
@@ -28643,11 +29484,11 @@ window.PHYS_QUESTIONS = [
   "answer": 2,
   "why": [
    "inverted the ratio",
-   "both time dilation and length contraction use the same factor, which isn't 1",
+   "assumed that time is the same in both frames",
    null,
-   "squared the ratio of lengths"
+   "squared the ratio of the lengths"
   ],
-  "solution": "\\(\\sqrt{1 - v^2/c^2} = \\dfrac{60}{300} = 0.20\\). The time ratio is \\(\\dfrac{1}{0.20} = 5.0\\).",
+  "solution": "\\(\\sqrt{1 - v^2/c^2} = \\dfrac{60}{300} = 0.20\\), so \\(\\dfrac{t}{t_0} = \\dfrac{1}{0.20} = 5.0\\).",
   "kind": "calc",
   "diff": 2,
   "ordered": true,
@@ -28665,15 +29506,15 @@ window.PHYS_QUESTIONS = [
   "q": "What happens to the mass of a particle as its speed approaches the speed of light?",
   "options": [
    "It increases to twice its rest mass.",
-   "It increases without limit.",
    "It stays the same.",
+   "It increases without limit.",
    "It decreases towards zero."
   ],
-  "answer": 1,
+  "answer": 2,
   "why": [
    "the mass keeps increasing as v approaches c",
-   null,
    "m = m₀/√(1 − v²/c²) increases with speed",
+   null,
    "the denominator gets smaller, so the mass gets larger"
   ],
   "solution": "\\(m = \\dfrac{m_0}{\\sqrt{1 - v^2/c^2}}\\), and the denominator tends to zero as \\(v\\) tends to \\(c\\).",
@@ -28807,17 +29648,17 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.3.5"
   ],
-  "q": "In Bertozzi's experiment the accelerating pd was raised so that the kinetic energy of the electrons became much larger than their rest energy. What happened to their speed?",
+  "q": "In Bertozzi's experiment electrons were given kinetic energies from about the size of their rest energy up to about 30 times it. What happened to their speed as the energy increased?",
   "options": [
-   "It increased only slightly and never reached c.",
    "It increased in proportion to the kinetic energy.",
+   "It increased only slightly and never reached c.",
    "It increased in proportion to the square root of the kinetic energy, passing c.",
    "It decreased, because the mass increased."
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "this isn't true even for slow particles",
+   null,
    "this is the Newtonian prediction, which failed",
    "the speed still increased a little"
   ],
@@ -28838,10 +29679,10 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "At what speed is the mass of a particle three times its rest mass?",
   "options": [
-   "\\(0.33\\text{ c}\\)",
-   "\\(0.82\\text{ c}\\)",
-   "\\(0.89\\text{ c}\\)",
-   "\\(0.94\\text{ c}\\)"
+   "\\(0.33c\\)",
+   "\\(0.82c\\)",
+   "\\(0.89c\\)",
+   "\\(0.94c\\)"
   ],
   "answer": 3,
   "why": [
@@ -28865,21 +29706,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.3.5"
   ],
-  "q": "An electron is accelerated from rest through a pd of \\(1.5\\text{ MV}\\). The rest energy of an electron is \\(0.511\\text{ MeV}\\). What is its speed?",
+  "q": "An electron is accelerated from rest through a pd of \\(1.0\\text{ MV}\\). The rest energy of an electron is \\(0.511\\text{ MeV}\\). What is its speed?",
   "options": [
-   "\\(0.25\\text{ c}\\)",
-   "\\(0.86\\text{ c}\\)",
-   "\\(0.97\\text{ c}\\)",
-   "\\(2.4\\text{ c}\\)"
+   "\\(0.34c\\)",
+   "\\(0.81c\\)",
+   "\\(0.86c\\)",
+   "\\(0.94c\\)"
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "gave √(1 − v²/c²)",
    "forgot to square the energy ratio",
-   null,
-   "used ½m₀v² = eV, which gives a speed greater than c"
+   "used 1.0 MeV as the total energy, leaving out the rest energy",
+   null
   ],
-  "solution": "Total energy \\(= 0.511 + 1.5 = 2.01\\text{ MeV}\\). \\(\\sqrt{1 - v^2/c^2} = \\dfrac{0.511}{2.01} = 0.254\\), so \\(v = 0.97c\\).",
+  "solution": "Total energy \\(= 0.511 + 1.0 = 1.51\\text{ MeV}\\). \\(\\sqrt{1 - v^2/c^2} = \\dfrac{0.511}{1.51} = 0.338\\), so \\(v = 0.94c\\).",
   "kind": "calc",
   "diff": 3,
   "numeric": true,
@@ -28925,17 +29766,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why can't a particle with a rest mass be accelerated to the speed of light?",
   "options": [
+   "It would need an infinite amount of energy.",
    "Its mass would become zero.",
    "No electric field can act on a fast-moving charge.",
-   "Its length would become infinite.",
-   "It would need an infinite amount of energy."
+   "Its length would become infinite."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "its mass would increase without limit",
    "an electric field exerts a force on a charge at any speed",
-   "its length would shrink towards zero",
-   null
+   "its length would shrink towards zero"
   ],
   "solution": "\\(E = \\dfrac{m_0c^2}{\\sqrt{1 - v^2/c^2}}\\) increases without limit as \\(v\\) approaches \\(c\\).",
   "kind": "concept",
@@ -28981,19 +29822,19 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.1.1"
   ],
-  "q": "In a discharge tube, an electron travels an average of \\(2.0\\text{ mm}\\) between collisions along a field of strength \\(1.2 \\times 10^{4}\\text{ V}\\text{ m}^{-1}\\). What is the greatest ionisation energy of a gas atom that it could ionise, if it starts from rest?",
+  "q": "In a discharge tube, an electron starts from rest and travels \\(2.0\\text{ mm}\\) along a field of strength \\(1.2 \\times 10^{4}\\text{ V}\\text{ m}^{-1}\\) before it hits a gas atom. What is the greatest ionisation energy the atom could have, if the electron is to ionise it?",
   "options": [
-   "\\(6.0\\text{ eV}\\)",
+   "\\(2.4\\text{ eV}\\)",
    "\\(12\\text{ eV}\\)",
    "\\(24\\text{ eV}\\)",
    "\\(48\\text{ eV}\\)"
   ],
   "answer": 2,
   "why": [
-   "divided the field strength by the distance in mm, in kV",
+   "made a power-of-ten error in converting mm to m",
    "included a factor of ½",
    null,
-   "doubled the energy, as if the ion's energy were included"
+   "doubled the energy, as if the ion gained the same amount"
   ],
   "solution": "Energy gained \\(= eEd\\), which in eV is \\(1.2 \\times 10^4 \\times 2.0 \\times 10^{-3} = 24\\text{ eV}\\).",
   "kind": "calc",
@@ -29044,7 +29885,7 @@ window.PHYS_QUESTIONS = [
    "\\(300\\text{ V}\\)",
    "\\(600\\text{ V}\\)",
    "\\(900\\text{ V}\\)",
-   "\\(1400\\text{ V}\\)"
+   "\\(1350\\text{ V}\\)"
   ],
   "answer": 1,
   "why": [
@@ -29070,16 +29911,16 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Light in air meets water at an angle of incidence θ₁ and is refracted at θ₂. In Newton's theory the component of velocity along the surface is unchanged. Which expression does this give for the ratio of the speed in water to the speed in air?",
   "options": [
+   "\\(\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}\\)",
    "\\(\\dfrac{\\sin\\theta_2}{\\sin\\theta_1}\\)",
    "\\(\\dfrac{\\cos\\theta_1}{\\cos\\theta_2}\\)",
-   "\\(\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}\\)",
    "\\(\\dfrac{\\cos\\theta_2}{\\cos\\theta_1}\\)"
   ],
-  "answer": 2,
+  "answer": 0,
   "why": [
+   null,
    "this is the ratio given by the wave theory",
    "the component along the surface is v sin θ",
-   null,
    "the component along the surface is v sin θ"
   ],
   "solution": "\\(v_1\\sin\\theta_1 = v_2\\sin\\theta_2\\), so \\(\\dfrac{v_2}{v_1} = \\dfrac{\\sin\\theta_1}{\\sin\\theta_2}\\), which is greater than 1.",
@@ -29101,15 +29942,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "the interference fringes from two slits",
    "the slower speed of light in water than in air",
-   "the bending of light towards the normal as it enters glass",
-   "the spreading of light after a very narrow slit"
+   "the spreading of light after a very narrow slit",
+   "the bending of light towards the normal as it enters glass"
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "particles couldn't cancel each other",
    "Newton's theory predicted a faster speed in water",
-   null,
-   "corpuscles were expected to travel straight on"
+   "corpuscles were expected to travel straight on",
+   null
   ],
   "solution": "Newton explained refraction with an attractive force at the surface, and Huygens with a change in the speed of wavelets. Refraction alone couldn't decide between them.",
   "kind": "concept",
@@ -29122,51 +29963,22 @@ window.PHYS_QUESTIONS = [
   "topic": "Newton's corpuscular theory of light"
  },
  {
-  "id": "P312-610",
-  "spec": [
-   "3.12.2.2"
-  ],
-  "q": "Young's fringes are bright and dark even when the light is so dim that only one photon passes through the apparatus at a time. Which statement is consistent with this and with Young's original observation?",
-  "options": [
-   "Light is a stream of Newton's corpuscles, which collide between the slits.",
-   "Light arrives in separate packets, but where they are likely to arrive depends on wave behaviour.",
-   "Light is only a wave, so the energy arrives evenly over the whole screen.",
-   "Light passes through only one slit, so the second slit has no effect."
-  ],
-  "answer": 1,
-  "why": [
-   "with one photon at a time there is nothing to collide with, and Newton's theory predicts two bands",
-   null,
-   "the energy arrives in photons, and it isn't spread evenly",
-   "covering one slit removes the fringes"
-  ],
-  "solution": "The pattern builds up from single photons, but its shape is an interference pattern.",
-  "kind": "concept",
-  "diff": 3,
-  "ordered": false,
-  "module": "aphys",
-  "level": "alevel",
-  "year": 13,
-  "fixed": true,
-  "topic": "Significance of Young's double slits experiment"
- },
- {
   "id": "P312-711",
   "spec": [
    "3.12.2.3"
   ],
-  "q": "A material has the same μ₀ as free space, but its permittivity is 2.25 times ε₀. What is the speed of electromagnetic waves in it, according to Maxwell's formula?",
+  "q": "In a transparent material, ε₀ in Maxwell's formula is replaced by the permittivity of the material. For one material this is 2.25ε₀, and μ₀ is unchanged. What is the speed of electromagnetic waves in it?",
   "options": [
-   "\\(\\dfrac{c}{1.5}\\)",
    "\\(\\dfrac{c}{2.25}\\)",
    "\\(1.5c\\)",
+   "\\(\\dfrac{c}{1.5}\\)",
    "\\(2.25c\\)"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": [
-   null,
    "forgot the square root",
    "inverted: a larger permittivity gives a lower speed",
+   null,
    "inverted, and forgot the square root"
   ],
   "solution": "\\(v = \\dfrac{1}{\\sqrt{\\mu_0 \\times 2.25\\varepsilon_0}} = \\dfrac{c}{\\sqrt{2.25}} = \\dfrac{c}{1.5}\\).",
@@ -29213,21 +30025,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.4"
   ],
-  "q": "The intensity of ultraviolet light on a metal is doubled, with its frequency unchanged. Which row gives the effect on the photoelectrons, and whose theory it supports?",
+  "q": "The intensity of light on a metal is increased, with its frequency unchanged and above the threshold. What did classical wave theory predict for the photoelectrons, and what is observed?",
   "options": [
-   "same maximum kinetic energy; Einstein's photon theory",
-   "greater maximum kinetic energy; Einstein's photon theory",
-   "same maximum kinetic energy; classical wave theory",
-   "greater maximum kinetic energy; classical wave theory"
+   "predicted: greater maximum kinetic energy; observed: no change in it",
+   "predicted: no change in maximum kinetic energy; observed: greater",
+   "predicted: greater maximum kinetic energy; observed: greater",
+   "predicted: fewer electrons per second; observed: more"
   ],
   "answer": 0,
   "why": [
    null,
-   "each photon still has energy hf",
-   "wave theory predicts a greater kinetic energy with a brighter wave",
-   "wave theory predicts this, but it isn't what happens"
+   "swapped the prediction and the observation",
+   "each electron absorbs one photon of energy hf, so its energy doesn't depend on intensity",
+   "both theories give more electrons per second"
   ],
-  "solution": "More photons arrive each second, so more electrons are released, but each still absorbs one photon of energy hf.",
+  "solution": "A more intense wave should give each electron more energy. In fact, more photons arrive each second, each with the same energy hf.",
   "kind": "concept",
   "diff": 2,
   "ordered": true,
@@ -29242,21 +30054,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.2.6"
   ],
-  "q": "The electrons in a TEM have a wavelength of \\(6.0\\text{ pm}\\) at a certain anode voltage. What is their wavelength when the anode voltage is reduced to one quarter? Ignore relativistic effects.",
+  "q": "The electrons in a TEM have a wavelength of \\(7.8\\text{ pm}\\) when the anode voltage is \\(25\\text{ kV}\\). What is their wavelength at \\(36\\text{ kV}\\)? Ignore relativistic effects.",
   "options": [
-   "\\(1.5\\text{ pm}\\)",
-   "\\(3.0\\text{ pm}\\)",
-   "\\(12\\text{ pm}\\)",
-   "\\(24\\text{ pm}\\)"
+   "\\(5.4\\text{ pm}\\)",
+   "\\(6.5\\text{ pm}\\)",
+   "\\(9.4\\text{ pm}\\)",
+   "\\(11\\text{ pm}\\)"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": [
-   "used λ ∝ V",
-   "a lower voltage gives a longer wavelength, not a shorter one",
+   "used λ ∝ 1/V instead of 1/√V",
    null,
-   "used λ ∝ 1/V instead of 1/√V"
+   "inverted the ratio: a higher voltage gives a shorter wavelength",
+   "used λ ∝ V"
   ],
-  "solution": "\\(\\lambda \\propto \\dfrac{1}{\\sqrt V}\\), so the wavelength doubles to \\(12\\text{ pm}\\).",
+  "solution": "\\(\\lambda \\propto \\dfrac{1}{\\sqrt V}\\), so \\(\\lambda = 7.8 \\times \\sqrt{\\dfrac{25}{36}} = 6.5\\text{ pm}\\).",
   "kind": "calc",
   "diff": 2,
   "numeric": true,
@@ -29274,16 +30086,16 @@ window.PHYS_QUESTIONS = [
   "q": "Why must a pd be applied between the tip and the surface in an STM?",
   "options": [
    "so that electrons gain enough energy to jump over the gap",
+   "so that more electrons tunnel one way than the other, giving a net current",
    "so that the wavelength of the electrons matches the size of an atom",
-   "so that the tip is held at a fixed height by the electric force",
-   "so that more electrons tunnel one way than the other, giving a net current"
+   "so that the tip is held at a fixed height by the electric force"
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "the pd is small; electrons cross by tunnelling",
+   null,
    "this describes electron diffraction, not tunnelling",
-   "the height is controlled by the instrument's positioning system",
-   null
+   "the height is controlled by the instrument's positioning system"
   ],
   "solution": "With no pd, electrons would tunnel equally in both directions and there would be no net current.",
   "kind": "concept",
@@ -29358,21 +30170,21 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.12.3.2"
   ],
-  "q": "Michelson and Morley's null result can be explained by one of Einstein's postulates alone. Which one, and how?",
+  "q": "Which statement uses one of Einstein's postulates correctly to explain Michelson and Morley's null result?",
   "options": [
-   "The speed of light is invariant, so the two beams are always in antiphase.",
+   "The speed of light is invariant, so the two beams always arrive in antiphase.",
+   "The speed of light is invariant, so turning the apparatus doesn't change the travel times.",
    "Physical laws are the same in all inertial frames, so the ether moves with the Earth.",
-   "Physical laws are the same in all inertial frames, so light has no wave properties.",
-   "The speed of light is invariant, so the two beams take equal times over equal arms in any orientation."
+   "Physical laws are the same in all inertial frames, so light can't show interference."
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
-   "the postulate doesn't fix a phase difference; it means that turning the apparatus changes nothing",
+   "the postulate doesn't fix the phase difference between the beams",
+   null,
    "the postulates make the ether unnecessary",
-   "the fringes show that light has wave properties",
-   null
+   "interference fringes were seen; they just didn't move"
   ],
-  "solution": "If light travels at c in every direction for the observer, turning the apparatus can't change the travel times, so the fringes don't move.",
+  "solution": "If light travels at c in every direction for the observer, the travel times along the arms can't depend on the direction in which the apparatus points.",
   "kind": "concept",
   "diff": 2,
   "ordered": false,
@@ -29381,6 +30193,325 @@ window.PHYS_QUESTIONS = [
   "year": 13,
   "fixed": true,
   "topic": "Einstein's theory of special relativity"
+ },
+ {
+  "id": "P312-911",
+  "spec": [
+   "3.12.2.5"
+  ],
+  "q": "Electrons pass one at a time through a pair of narrow slits. Each makes a single spot on a screen. After many electrons, the spots form a pattern of fringes. Which conclusion is correct?",
+  "options": [
+   "Each electron arrives as a particle, but its wave behaviour decides where it is likely to arrive.",
+   "The electrons repel each other, which pushes them into bands on the screen.",
+   "Each electron splits in two, and each half makes its own spot on the screen.",
+   "The electrons behave as particles throughout, so the fringes match the shape of the slits."
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "only one electron is in the apparatus at a time",
+   "each electron makes a single, whole spot",
+   "particles alone would give two bands"
+  ],
+  "solution": "Single spots show particle behaviour. The fringes that build up show interference, a wave property.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Wave-particle duality"
+ },
+ {
+  "id": "P312-1212",
+  "spec": [
+   "3.12.3.2"
+  ],
+  "q": "Two events happen at different places. In one inertial frame they are simultaneous. In another inertial frame, moving along the line that joins the two places, they are not. What follows from this?",
+  "options": [
+   "One of the two frames must be accelerating.",
+   "The speed of light must be different in the two frames.",
+   "The clocks in one of the frames must be faulty.",
+   "Whether separated events are simultaneous depends on the frame of reference."
+  ],
+  "answer": 3,
+  "why": [
+   "both are inertial; the difference comes from the invariance of c",
+   "the speed of light is the same in both, which is why they disagree about the times",
+   "both sets of measurements are correct in their own frames",
+   null
+  ],
+  "solution": "Time isn't absolute. Because light has the same speed in both frames, observers disagree about whether separated events happen at the same time.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Einstein's theory of special relativity"
+ },
+ {
+  "id": "P312-112",
+  "spec": [
+   "3.12.1.1"
+  ],
+  "q": "At one point in a discharge tube, \\(5.0 \\times 10^{15}\\) electrons pass to the right each second and \\(1.0 \\times 10^{15}\\) singly charged positive ions pass to the left. What is the current at this point?",
+  "options": [
+   "\\(0.16\\text{ mA}\\)",
+   "\\(0.64\\text{ mA}\\)",
+   "\\(0.80\\text{ mA}\\)",
+   "\\(0.96\\text{ mA}\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "counted only the ions",
+   "subtracted the two flows: opposite charges moving in opposite directions add to the current",
+   "counted only the electrons",
+   null
+  ],
+  "solution": "Both flows carry conventional current to the left: \\(I = (5.0 + 1.0) \\times 10^{15} \\times 1.60 \\times 10^{-19} = 9.6 \\times 10^{-4}\\text{ A}\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Cathode rays"
+ },
+ {
+  "id": "P312-113",
+  "spec": [
+   "3.12.1.1"
+  ],
+  "q": "As the gas pressure in a discharge tube is made very low, the gas stops glowing but the glass opposite the cathode begins to glow. Why?",
+  "options": [
+   "Positive ions now reach the glass without hitting many gas atoms.",
+   "The gas atoms now have more energy levels to excite.",
+   "Electrons now reach the glass without hitting many gas atoms.",
+   "The cathode now emits light instead of electrons."
+  ],
+  "answer": 2,
+  "why": [
+   "positive ions move towards the cathode, not away from it",
+   "the energy levels don't depend on the pressure",
+   null,
+   "the rays from the cathode are electrons"
+  ],
+  "solution": "With few gas atoms in the way, the electrons keep their energy until they hit the glass, where they excite its atoms.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Cathode rays"
+ },
+ {
+  "id": "P312-114",
+  "spec": [
+   "3.12.1.1"
+  ],
+  "q": "Positive ions that pass through a hole in the cathode of a discharge tube can be deflected by a magnetic field. The deflection depends on the gas used, but that of cathode rays doesn't. Why?",
+  "options": [
+   "Ions of different gases have opposite charges, but electrons are all negative.",
+   "Electrons come from the gas, but ions come from the cathode.",
+   "Ions of different gases have different masses, but electrons are all the same.",
+   "Electrons move too fast to be affected by the magnetic field."
+  ],
+  "answer": 2,
+  "why": [
+   "the ions are all positive",
+   "swapped: the ions are formed from the gas",
+   null,
+   "cathode rays are deflected by a magnetic field"
+  ],
+  "solution": "The ions are gas atoms that have lost electrons. The electrons are the same particle whatever their source.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Cathode rays"
+ },
+ {
+  "id": "P312-611",
+  "spec": [
+   "3.12.2.2"
+  ],
+  "q": "Two separate lamps are used to light two slits, one lamp for each slit. No fringes are seen. Does this support Newton's theory of light?",
+  "options": [
+   "No: the light from two lamps has too short a wavelength to be diffracted.",
+   "No: the light from two lamps isn't coherent, so no steady pattern can form.",
+   "Yes: it shows that light from two slits can't interfere.",
+   "Yes: it shows that light always travels in straight lines."
+  ],
+  "answer": 1,
+  "why": [
+   "the wavelength is the same as with a single lamp, which does give fringes",
+   null,
+   "light from the two slits does interfere if it is coherent",
+   "light is still diffracted at each slit"
+  ],
+  "solution": "The phase difference between two lamps changes randomly and very quickly, so the bright and dark places average out.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Significance of Young's double slits experiment"
+ },
+ {
+  "id": "P312-612",
+  "spec": [
+   "3.12.2.2"
+  ],
+  "q": "Fringes from two slits are lit by white light. The central fringe is white, but the others have coloured edges. What does this show, according to the wave theory?",
+  "options": [
+   "Different colours have different wavelengths.",
+   "Different colours travel at different speeds in air.",
+   "Different colours are produced as light passes through the slits.",
+   "Different colours have different amplitudes."
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "all colours travel at almost the same speed in air",
+   "the slits don't change the wavelengths present in white light",
+   "amplitude affects brightness, not the position of a fringe"
+  ],
+  "solution": "The path difference is zero at the centre, so all colours reinforce there. Elsewhere each colour has its bright fringes in slightly different places.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Significance of Young's double slits experiment"
+ },
+ {
+  "id": "P312-811",
+  "spec": [
+   "3.12.2.4"
+  ],
+  "q": "How does Planck's idea of quanta explain why a hot body emits so little radiation at very short wavelengths?",
+  "options": [
+   "A quantum of high-frequency radiation has a small energy, so it can't be detected.",
+   "Quanta of short wavelength are absorbed by the air before they are measured.",
+   "Quanta of short wavelength travel more slowly than the others.",
+   "A quantum of high-frequency radiation has a large energy, so few can be emitted."
+  ],
+  "answer": 3,
+  "why": [
+   "E = hf, so a high frequency means a large quantum",
+   "the fall in intensity is a property of the radiation itself",
+   "all electromagnetic radiation has the same speed in free space",
+   null
+  ],
+  "solution": "The chance that an oscillator has enough energy to emit a very large quantum is small. Classical theory allowed any amount of energy, however small, at every frequency.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "The discovery of photoelectricity"
+ },
+ {
+  "id": "P312-1111",
+  "spec": [
+   "3.12.3.1"
+  ],
+  "q": "The ether theory predicted that turning the Michelson–Morley apparatus would change the difference between the travel times of the two beams by \\(7.3 \\times 10^{-16}\\text{ s}\\). The wavelength of the light was \\(5.5 \\times 10^{-7}\\text{ m}\\). What shift of the pattern was expected, in fringes?",
+  "options": [
+   "\\(0.20\\)",
+   "\\(0.40\\)",
+   "\\(0.80\\)",
+   "\\(2.5\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "halved the path difference",
+   null,
+   "doubled the path difference, as if only one-way times were given",
+   "inverted the ratio"
+  ],
+  "solution": "Change in path difference \\(= c\\Delta t = 3.00 \\times 10^8 \\times 7.3 \\times 10^{-16} = 2.2 \\times 10^{-7}\\text{ m}\\). \\(\\dfrac{2.2 \\times 10^{-7}}{5.5 \\times 10^{-7}} = 0.40\\) of a fringe.",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "The Michelson-Morley experiment"
+ },
+ {
+  "id": "P312-1512",
+  "spec": [
+   "3.12.3.5"
+  ],
+  "q": "The graph shows how the ratio of the mass m of a particle to its rest mass m₀ varies with its speed v.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"m / m₀ against v / c\"><desc>Graph of m / m₀ (y) against v / c (x), straight lines joining: (0, 1) → (0.01396, 1) → (0.02791, 1) → (0.04187, 1.001) → (0.05583, 1.002) → (0.06979, 1.002) → (0.08374, 1.004) → (0.0977, 1.005) → (0.1117, 1.006) → (0.1256, 1.008) → (0.1396, 1.01) → (0.1535, 1.012) → (0.1675, 1.014) → (0.1814, 1.017) → (0.1954, 1.02) → (0.2094, 1.023) → (0.2233, 1.026) → (0.2373, 1.029) → (0.2512, 1.033) → (0.2652, 1.037) → (0.2791, 1.041) → (0.2931, 1.046) → (0.3071, 1.051) → (0.321, 1.056) → (0.335, 1.061) → (0.3489, 1.067) → (0.3629, 1.073) → (0.3768, 1.08) → (0.3908, 1.086) → (0.4048, 1.094) → (0.4187, 1.101) → (0.4327, 1.109) → (0.4466, 1.118) → (0.4606, 1.127) → (0.4745, 1.136) → (0.4885, 1.146) → (0.5025, 1.157) → (0.5164, 1.168) → (0.5304, 1.18) → (0.5443, 1.192) → (0.5583, 1.205) → (0.5722, 1.219) → (0.5862, 1.234) → (0.6002, 1.25) → (0.6141, 1.267) → (0.6281, 1.285) → (0.642, 1.304) → (0.656, 1.325) → (0.6699, 1.347) → (0.6839, 1.371) → (0.6979, 1.396) → (0.7118, 1.424) → (0.7258, 1.454) → (0.7397, 1.486) → (0.7537, 1.522) → (0.7676, 1.56) → (0.7816, 1.603) → (0.7956, 1.65) → (0.8095, 1.703) → (0.8235, 1.763) → (0.8374, 1.83) → (0.8514, 1.906) → (0.8653, 1.995) → (0.8793, 2.1) → (0.8933, 2.224) → (0.9072, 2.377) → (0.9212, 2.57) → (0.9351, 2.822) → (0.9491, 3.174) → (0.963, 3.713) → (0.977, 4.69)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.8</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,154.8 55.9,154.8 59.8,154.8 63.6,154.8 67.5,154.7 71.4,154.7 75.3,154.7 79.2,154.6 83.1,154.6 86.9,154.5 90.8,154.4 94.7,154.4 98.6,154.3 102.4,154.2 106.3,154.1 110.2,154.0 114.1,153.9 118.0,153.8 121.9,153.6 125.8,153.5 129.6,153.4 133.5,153.2 137.4,153.0 141.3,152.8 145.2,152.7 149.0,152.4 152.9,152.2 156.8,152.0 160.7,151.8 164.6,151.5 168.4,151.2 172.3,151.0 176.2,150.6 180.1,150.3 184.0,150.0 187.8,149.7 191.7,149.3 195.6,148.9 199.5,148.5 203.4,148.0 207.3,147.6 211.1,147.1 215.0,146.6 218.9,146.0 222.8,145.4 226.7,144.8 230.5,144.1 234.4,143.4 238.3,142.6 242.2,141.7 246.1,140.9 249.9,139.9 253.8,138.8 257.7,137.7 261.6,136.4 265.5,135.1 269.4,133.6 273.3,131.9 277.1,130.1 281.0,127.9 284.9,125.6 288.8,122.9 292.6,119.8 296.5,116.1 300.4,111.7 304.3,106.3 308.2,99.5 312.0,90.7 315.9,78.3 319.8,59.3 323.7,24.9\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">v / c</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">m / m₀</text></svg><br>An electron (rest energy \\(0.511\\text{ MeV}\\)) moves at the speed for which its mass is \\(3.0\\) times its rest mass. What is its kinetic energy?",
+  "options": [
+   "\\(0.23\\text{ MeV}\\)",
+   "\\(0.68\\text{ MeV}\\)",
+   "\\(1.0\\text{ MeV}\\)",
+   "\\(1.5\\text{ MeV}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "used ½m₀v² with v = 0.94c",
+   "used ½mv² with the increased mass",
+   null,
+   "gave the total energy"
+  ],
+  "solution": "Total energy \\(= mc^2 = 3.0 \\times 0.511 = 1.53\\text{ MeV}\\). \\(E_k = 1.53 - 0.511 = 1.0\\text{ MeV}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Mass and energy"
+ },
+ {
+  "id": "P312-1513",
+  "spec": [
+   "3.12.3.5"
+  ],
+  "q": "The graph shows how the ratio of the mass m of a particle to its rest mass m₀ varies with its speed v.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"m / m₀ against v / c\"><desc>Graph of m / m₀ (y) against v / c (x), straight lines joining: (0, 1) → (0.01396, 1) → (0.02791, 1) → (0.04187, 1.001) → (0.05583, 1.002) → (0.06979, 1.002) → (0.08374, 1.004) → (0.0977, 1.005) → (0.1117, 1.006) → (0.1256, 1.008) → (0.1396, 1.01) → (0.1535, 1.012) → (0.1675, 1.014) → (0.1814, 1.017) → (0.1954, 1.02) → (0.2094, 1.023) → (0.2233, 1.026) → (0.2373, 1.029) → (0.2512, 1.033) → (0.2652, 1.037) → (0.2791, 1.041) → (0.2931, 1.046) → (0.3071, 1.051) → (0.321, 1.056) → (0.335, 1.061) → (0.3489, 1.067) → (0.3629, 1.073) → (0.3768, 1.08) → (0.3908, 1.086) → (0.4048, 1.094) → (0.4187, 1.101) → (0.4327, 1.109) → (0.4466, 1.118) → (0.4606, 1.127) → (0.4745, 1.136) → (0.4885, 1.146) → (0.5025, 1.157) → (0.5164, 1.168) → (0.5304, 1.18) → (0.5443, 1.192) → (0.5583, 1.205) → (0.5722, 1.219) → (0.5862, 1.234) → (0.6002, 1.25) → (0.6141, 1.267) → (0.6281, 1.285) → (0.642, 1.304) → (0.656, 1.325) → (0.6699, 1.347) → (0.6839, 1.371) → (0.6979, 1.396) → (0.7118, 1.424) → (0.7258, 1.454) → (0.7397, 1.486) → (0.7537, 1.522) → (0.7676, 1.56) → (0.7816, 1.603) → (0.7956, 1.65) → (0.8095, 1.703) → (0.8235, 1.763) → (0.8374, 1.83) → (0.8514, 1.906) → (0.8653, 1.995) → (0.8793, 2.1) → (0.8933, 2.224) → (0.9072, 2.377) → (0.9212, 2.57) → (0.9351, 2.822) → (0.9491, 3.174) → (0.963, 3.713) → (0.977, 4.69)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.8</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,154.8 55.9,154.8 59.8,154.8 63.6,154.8 67.5,154.7 71.4,154.7 75.3,154.7 79.2,154.6 83.1,154.6 86.9,154.5 90.8,154.4 94.7,154.4 98.6,154.3 102.4,154.2 106.3,154.1 110.2,154.0 114.1,153.9 118.0,153.8 121.9,153.6 125.8,153.5 129.6,153.4 133.5,153.2 137.4,153.0 141.3,152.8 145.2,152.7 149.0,152.4 152.9,152.2 156.8,152.0 160.7,151.8 164.6,151.5 168.4,151.2 172.3,151.0 176.2,150.6 180.1,150.3 184.0,150.0 187.8,149.7 191.7,149.3 195.6,148.9 199.5,148.5 203.4,148.0 207.3,147.6 211.1,147.1 215.0,146.6 218.9,146.0 222.8,145.4 226.7,144.8 230.5,144.1 234.4,143.4 238.3,142.6 242.2,141.7 246.1,140.9 249.9,139.9 253.8,138.8 257.7,137.7 261.6,136.4 265.5,135.1 269.4,133.6 273.3,131.9 277.1,130.1 281.0,127.9 284.9,125.6 288.8,122.9 292.6,119.8 296.5,116.1 300.4,111.7 304.3,106.3 308.2,99.5 312.0,90.7 315.9,78.3 319.8,59.3 323.7,24.9\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">v / c</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">m / m₀</text></svg><br>A particle speeds up from 0.80c to 0.90c. Which statement about the work done on it is correct?",
+  "options": [
+   "It is equal to the work done in speeding up from 0.70c to 0.80c.",
+   "It is less than the work done in speeding up from 0.70c to 0.80c.",
+   "It is zero, because the rest mass doesn't change.",
+   "It is greater than the work done in speeding up from 0.70c to 0.80c."
+  ],
+  "answer": 3,
+  "why": [
+   "the curve gets steeper, so equal steps of speed need more and more energy",
+   "the increase in mass, and so in energy, is larger at higher speeds",
+   "the total energy mc² increases with the mass",
+   null
+  ],
+  "solution": "Work done = increase in mc². The ratio rises from about 1.4 to 1.7 between 0.70c and 0.80c, but from 1.7 to 2.3 between 0.80c and 0.90c.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Mass and energy"
  },
  {
   "id": "P31-113",
