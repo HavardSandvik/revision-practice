@@ -74,6 +74,61 @@ def txt(id, sub, q, options, answer, why, solution, kind="concept", diff=2, orde
     PQ.append(dict(id=id, spec=[sub], q=q, options=options, answer=a, why=why,
                    solution=solution, kind=kind, diff=diff, ordered=ordered))
 
+# ------------------------------------------------------------------ shorter forms used from section 3.6 on
+import re as _re
+def units(u):
+    """'m s-1' -> LaTeX for the unit, with a leading space: '\\text{ m}\\text{ s}^{-1}'."""
+    out = ""
+    for t in u.split():
+        if t in ("%", "°"): out += r"\%" if t == "%" else r"^\circ"; continue
+        m = _re.fullmatch(r"([^\d\-−]+)(-?\d+)?", t); assert m, u
+        s, p = m[1], m[2]
+        s = r"\ \mu\text{" + s[1:] + "}" if s[0] == "μ" else r"\ \Omega" if s == "Ω" else r"\text{ " + s[0] + r"}\Omega" if s.endswith("Ω") else r"\text{ " + s + "}"
+        out += s + (f"^{{{p}}}" if p else "")
+    return out
+
+def tq(s):
+    """Turn ~4.0e-7 m s-1~ into LaTeX for the quantity. Everything else is left alone."""
+    def f(m):
+        n = m[1].replace("−", "-") + (rf" \times 10^{{{m[2]}}}" if m[2] else "")
+        return r"\(" + n + (units(m[3]) if m[3] else "") + r"\)"
+    s = _re.sub(r"~([-−]?[\d.]+)(?:e(-?\d+))?(?: ([^~]+))?~", f, s)
+    assert "~" not in s, s
+    return s
+
+def _std(v, sig, unit):
+    e = math.floor(math.log10(abs(_rounded(v, sig))))
+    return rf"\({_rounded(v, sig) / 10 ** e:.{sig-1}f} \times 10^{{{e}}}{unit}\)"
+
+def calc(id, q, correct, sig, unit, wrong, solution, diff=2, kind="calc"):
+    """Numeric MCQ in the current sub-topic S. `wrong` = three (value, mistake) pairs, each value computed from its
+    mistake; options are sorted. If any option needs standard form, all are shown that way."""
+    ov = sorted([(correct, None)] + list(wrong), key=lambda t: t[0])
+    vals = [v for v, _ in ov]
+    num(id, S, tq(q), vals, correct, sig, units(unit), [w for _, w in ov], tq(solution), kind=kind, diff=diff)
+    assert len({_rounded(v, sig) for v in vals}) == 4, f"{id}: two options round to the same value: {vals}"
+    small = [not (1e-2 <= abs(_rounded(v, sig)) < 1e4) for v in vals if v]
+    if any(small) and 0 not in vals:
+        std = [_std(v, sig, units(unit)) for v in vals]
+        PQ[-1]["options"] = [o if r"10^{0}" in s or r"10^{1}" in s else s for o, s in zip(PQ[-1]["options"], std)]
+
+_slot = [0]
+def word(id, q, key, wrong, solution, diff=2, kind="concept", pos=None):
+    """Worded MCQ in the current sub-topic S. `wrong` = three (option, mistake) pairs. Without `pos` the key's letter
+    is free to move; pos="B" fixes the key there and keeps the wrong options in the order given."""
+    if pos is None:
+        _slot[0] += 1; k = (_slot[0] * 3 + _slot[0] // 4) % 4
+    else:
+        k = "ABCD".index(pos)
+    o = [tq(x) for x, _ in wrong]; w = [n for _, n in wrong]
+    o.insert(k, tq(key)); w.insert(k, None)
+    txt(id, S, tq(q), o, "ABCD"[k], w, tq(solution), kind=kind, diff=diff, ordered=pos is not None)
+
+def curve(f, a, b, n=40):
+    """Points of y = f(x) for graph()."""
+    r = lambda v: float(f"{v:.4g}")
+    return [(r(a + (b - a) * i / n), r(f(a + (b - a) * i / n))) for i in range(n + 1)]
+
 # ------------------------------------------------------------------ simple SVG graphs
 def graph(segments, xlabel, ylabel, xmax, ymax, xticks, yticks, w=360, h=230, dashed=(), labels=(), points=(), ymin=0, ebars=(), xmin=0):
     """segments: list of polylines [(x,y),...] in data units. Returns inline SVG."""
@@ -958,7 +1013,7 @@ def _autobalance(qs):
     from collections import Counter
     by_sec = {}
     for q in qs:
-        by_sec.setdefault(q["id"][:3], []).append(q)
+        by_sec.setdefault(q["id"].split("-")[0], []).append(q)
     for sec, items in by_sec.items():
         cnt = Counter(q["answer"] for q in items)
         movable = [q for q in items if not q.get("numeric") and not q.get("ordered") and not q.get("graph_options")]
@@ -975,6 +1030,7 @@ def _autobalance(qs):
 # ------------------------------------------------------------------ output
 def main():
     leaves = physics_spec.leaf_ids()
+    YEAR = {s["id"]: sec["year"] for sec in physics_spec.as_data() for s in sec["subs"]}
     _autobalance([q for q in PQ if not q["id"].startswith("P34-")])
     # Difficulty 1–3 relative to AQA Paper 1/2 MCQs (2 = typical AQA), from the independent review.
     rated = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "physics_difficulty.json")))
@@ -989,7 +1045,7 @@ def main():
     if _thin: print("WARNING: fewer than 4 exam-level (diff >= 2) questions in", ", ".join(f"{s} ({_ex[s]})" for s in _thin))
     for q in PQ:
         assert all(s in leaves for s in q["spec"]), q["id"]
-        q.update(module="aphys", level="alevel", year=12, fixed=True)
+        q.update(module="aphys", level="alevel", year=YEAR[q["spec"][0]], fixed=True)
         q["topic"] = next(t for sec in physics_spec.as_data() for s in sec["subs"] for t in [s["title"]] if s["id"] == q["spec"][0])
         # quick text hygiene: no leftover authoring notes
         for w in q["why"]:
@@ -1004,8 +1060,8 @@ def main():
         f.write("window.PHYS_QUESTIONS = " + json.dumps(PQ, ensure_ascii=False, indent=1) + ";\n")
     print(len(PQ), "physics questions")
     print("by sub-topic:", dict(Counter(q["spec"][0] for q in PQ)))
-    for sec in sorted({q["id"][:3] for q in PQ}):
-        print(sec, "answer letters:", dict(sorted(Counter("ABCD"[q["answer"]] for q in PQ if q["id"].startswith(sec)).items())), "difficulty:", dict(sorted(Counter(q["diff"] for q in PQ if q["id"].startswith(sec)).items())))
+    for sec in sorted({q["id"].split("-")[0] for q in PQ}):
+        print(sec, "answer letters:", dict(sorted(Counter("ABCD"[q["answer"]] for q in PQ if q["id"].startswith(sec + "-")).items())), "difficulty:", dict(sorted(Counter(q["diff"] for q in PQ if q["id"].startswith(sec + "-")).items())))
     print("kinds:", dict(Counter(q["kind"] for q in PQ)), "difficulty:", dict(Counter(q["diff"] for q in PQ)))
 
 if __name__ == "__main__":

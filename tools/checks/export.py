@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import REPO, OUT, load_questions
 
 HEADER = ("# A-level Physics multiple-choice questions (AQA 7408 style)\n"
-          "Students have the AQA data and formulae booklet (g = 9.81 N kg⁻¹, e = 1.60 × 10⁻¹⁹ C, c = 3.00 × 10⁸ m s⁻¹, h = 6.63 × 10⁻³⁴ J s) "
+          "Students have the AQA data and formulae booklet (g = 9.81 N kg⁻¹, e = 1.60 × 10⁻¹⁹ C, c = 3.00 × 10⁸ m s⁻¹, h = 6.63 × 10⁻³⁴ J s, G = 6.67 × 10⁻¹¹ N m² kg⁻², ε₀ = 8.85 × 10⁻¹² F m⁻¹, μ₀ = 4π × 10⁻⁷ H m⁻¹, N_A = 6.02 × 10²³ mol⁻¹, R = 8.31 J K⁻¹ mol⁻¹, k = 1.38 × 10⁻²³ J K⁻¹, 1 u = 1.661 × 10⁻²⁷ kg = 931.5 MeV) "
           "and a calculator. The booklet also gives m_e = 9.11 × 10⁻³¹ kg, m_p = 1.673 × 10⁻²⁷ kg, m_n = 1.675 × 10⁻²⁷ kg, and the particle tables "
           "(rest energies in MeV: e± 0.510999, μ± 105.659, π± 139.576, π⁰ 134.972, K± 493.821, K⁰ 497.762, p 938.257, n 939.551; "
           "quark charge, baryon number and strangeness; lepton numbers). Maths is in LaTeX. Figures are given as text descriptions; graphs as the coordinates of the plotted lines "
@@ -50,7 +50,7 @@ def main():
         want = set(a.ids.split(","))
     elif a.file:
         src = open(os.path.join(REPO, "tools", a.file)).read()
-        want = set(re.findall(r'(?:num|txt|est|q|n|nv|choose)\(\s*"((?:P|ST)\d+-\d+)"', src))
+        want = set(re.findall(r'(?:num|txt|est|calc|word|q|n|nv|choose)\(\s*"((?:P|ST)\d+-\d+)"', src))
     elif a.sub:
         want = {q["id"] for q in Q if a.sub in q["spec"]}
     elif a.section:
@@ -65,7 +65,7 @@ def main():
     blind = header + "".join(body(q) for q in sel)
     keyed = header + "".join(body(q) + f"KEY: {'ABCD'[q['answer']]}\nSOLUTION: {clean(q['solution'])}\nWRONG-OPTION NOTES: "
                              + " | ".join(f"{'ABCD'[i]}: {w}" for i, w in enumerate(q["why"]) if w) + f"\nCURRENT DIFFICULTY: {q.get('diff')}\n" for q in sel)
-    sec = (lambda s: s.split(".")[0]) if stats else (lambda s: s.rsplit(".", 2)[0])
+    sec = (lambda s: s.split(".")[0]) if stats else (lambda s: ".".join(s.split(".")[:2]))
     secs = {sec(q["spec"][0]) for q in sel}
     stems = "# Stems of every question in the same sections, for the repeat check\n" + "".join(
         f"\n{q['id']} ({q['spec'][0]}): " + clean(q["q"])[:300].replace("\n", " ") for q in Q if sec(q["spec"][0]) in secs and q["id"] not in want)
