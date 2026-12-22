@@ -116,7 +116,89 @@
     <tr><td>power</td><td>\\(P = VI = I^2R = \\dfrac{V^2}{R}\\)</td></tr>
     <tr><td>emf</td><td>\\(\\varepsilon = \\dfrac{E}{Q} \\qquad \\varepsilon = I(R + r)\\)</td></tr>
   </table>
-  <p class="bk-note">These are the parts of the AQA data and formulae booklet for the sections practised here. The exam booklet also covers the Year 13 topics: <a href="https://media.aqa.org.uk/resources/physics/AQA-7408-SDB.PDF" target="_blank" rel="noopener">AQA booklet (PDF)</a>. SI prefixes are not in the booklet, so they need to be known.</p>`;
+  <h3>Circular motion</h3>
+  <table class="bk">
+    <tr><td>magnitude of angular speed</td><td>\\(\\omega = \\dfrac{v}{r}\\)<br>\\(\\omega = 2\\pi f\\)</td></tr>
+    <tr><td>centripetal acceleration</td><td>\\(a = \\dfrac{v^2}{r} = \\omega^2 r\\)</td></tr>
+    <tr><td>centripetal force</td><td>\\(F = \\dfrac{mv^2}{r} = m\\omega^2 r\\)</td></tr>
+  </table>
+
+  <h3>Simple harmonic motion</h3>
+  <table class="bk">
+    <tr><td>acceleration</td><td>\\(a = -\\omega^2 x\\)</td></tr>
+    <tr><td>displacement</td><td>\\(x = A\\cos(\\omega t)\\)</td></tr>
+    <tr><td>speed</td><td>\\(v = \\pm\\omega\\sqrt{A^2 - x^2}\\)</td></tr>
+    <tr><td>maximum speed</td><td>\\(v_{max} = \\omega A\\)</td></tr>
+    <tr><td>maximum acceleration</td><td>\\(a_{max} = \\omega^2 A\\)</td></tr>
+    <tr><td>for a mass–spring system</td><td>\\(T = 2\\pi\\sqrt{\\dfrac{m}{k}}\\)</td></tr>
+    <tr><td>for a simple pendulum</td><td>\\(T = 2\\pi\\sqrt{\\dfrac{l}{g}}\\)</td></tr>
+  </table>
+
+  <h3>Thermal physics</h3>
+  <table class="bk">
+    <tr><td>energy to change temperature</td><td>\\(Q = mc\\Delta\\theta\\)</td></tr>
+    <tr><td>energy to change state</td><td>\\(Q = ml\\)</td></tr>
+    <tr><td>gas law</td><td>\\(pV = nRT\\)<br>\\(pV = NkT\\)</td></tr>
+    <tr><td>kinetic theory model</td><td>\\(pV = \\tfrac13 Nm(c_{rms})^2\\)</td></tr>
+    <tr><td>kinetic energy of gas molecule</td><td>\\(\\tfrac12 m(c_{rms})^2 = \\tfrac32 kT = \\dfrac{3RT}{2N_A}\\)</td></tr>
+  </table>
+
+  <h3>Gravitational fields</h3>
+  <table class="bk">
+    <tr><td>force between two masses</td><td>\\(F = \\dfrac{Gm_1m_2}{r^2}\\)</td></tr>
+    <tr><td>gravitational field strength</td><td>\\(g = \\dfrac{F}{m}\\)</td></tr>
+    <tr><td>magnitude of gravitational field strength in a radial field</td><td>\\(g = \\dfrac{GM}{r^2}\\)</td></tr>
+    <tr><td>work done</td><td>\\(\\Delta W = m\\Delta V\\)</td></tr>
+    <tr><td>gravitational potential</td><td>\\(V = -\\dfrac{GM}{r}\\)<br>\\(g = -\\dfrac{\\Delta V}{\\Delta r}\\)</td></tr>
+  </table>
+
+  <h3>Electric fields and capacitors</h3>
+  <table class="bk">
+    <tr><td>force between two point charges</td><td>\\(F = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{Q_1Q_2}{r^2}\\)</td></tr>
+    <tr><td>force on a charge</td><td>\\(F = EQ\\)</td></tr>
+    <tr><td>field strength for a uniform field</td><td>\\(E = \\dfrac{V}{d}\\)</td></tr>
+    <tr><td>work done</td><td>\\(\\Delta W = Q\\Delta V\\)</td></tr>
+    <tr><td>field strength for a radial field</td><td>\\(E = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{Q}{r^2}\\)</td></tr>
+    <tr><td>electric potential</td><td>\\(V = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{Q}{r}\\)<br>\\(E = \\dfrac{\\Delta V}{\\Delta r}\\)</td></tr>
+    <tr><td>capacitance</td><td>\\(C = \\dfrac{Q}{V}\\)<br>\\(C = \\dfrac{A\\varepsilon_0\\varepsilon_r}{d}\\)</td></tr>
+    <tr><td>capacitor energy stored</td><td>\\(E = \\tfrac12 QV = \\tfrac12 CV^2 = \\tfrac12\\dfrac{Q^2}{C}\\)</td></tr>
+    <tr><td>capacitor charging</td><td>\\(Q = Q_0(1 - e^{-t/RC})\\)</td></tr>
+    <tr><td>decay of charge</td><td>\\(Q = Q_0e^{-t/RC}\\)</td></tr>
+    <tr><td>time constant</td><td>\\(RC\\)</td></tr>
+  </table>
+
+  <h3>Magnetic fields</h3>
+  <table class="bk">
+    <tr><td>force on a current</td><td>\\(F = BIl\\)</td></tr>
+    <tr><td>force on a moving charge</td><td>\\(F = BQv\\)</td></tr>
+    <tr><td>magnetic flux</td><td>\\(\\Phi = BA\\)</td></tr>
+    <tr><td>magnetic flux linkage</td><td>\\(N\\Phi = BAN\\cos\\theta\\)</td></tr>
+    <tr><td>magnitude of induced emf</td><td>\\(\\varepsilon = N\\dfrac{\\Delta\\Phi}{\\Delta t}\\)</td></tr>
+    <tr><td>emf induced in a rotating coil</td><td>\\(N\\Phi = BAN\\cos\\theta\\)<br>\\(\\varepsilon = BAN\\omega\\sin\\omega t\\)</td></tr>
+    <tr><td>alternating current</td><td>\\(I_{rms} = \\dfrac{I_0}{\\sqrt2} \\qquad V_{rms} = \\dfrac{V_0}{\\sqrt2}\\)</td></tr>
+    <tr><td>transformer equations</td><td>\\(\\dfrac{N_s}{N_p} = \\dfrac{V_s}{V_p}\\)<br>\\(\\text{efficiency} = \\dfrac{I_sV_s}{I_pV_p}\\)</td></tr>
+  </table>
+
+  <h3>Nuclear physics</h3>
+  <table class="bk">
+    <tr><td>inverse square law for γ radiation</td><td>\\(I = \\dfrac{k}{x^2}\\)</td></tr>
+    <tr><td>radioactive decay</td><td>\\(\\dfrac{\\Delta N}{\\Delta t} = -\\lambda N, \\quad N = N_0e^{-\\lambda t}\\)</td></tr>
+    <tr><td>activity</td><td>\\(A = \\lambda N\\)</td></tr>
+    <tr><td>half-life</td><td>\\(T_{1/2} = \\dfrac{\\ln 2}{\\lambda}\\)</td></tr>
+    <tr><td>nuclear radius</td><td>\\(R = R_0A^{1/3}\\)</td></tr>
+    <tr><td>energy–mass equation</td><td>\\(E = mc^2\\)</td></tr>
+    <tr><td>1 u is equivalent to</td><td>\\(931.5\\text{ MeV}\\)</td></tr>
+  </table>
+
+  <h3>Turning points in physics (option)</h3>
+  <table class="bk">
+    <tr><td>electrons in fields</td><td>\\(F = \\dfrac{eV}{d}\\)<br>\\(F = Bev\\)<br>\\(r = \\dfrac{mv}{Be}\\)<br>\\(\\tfrac12 mv^2 = eV\\)</td></tr>
+    <tr><td>Millikan's experiment</td><td>\\(\\dfrac{QV}{d} = mg\\)<br>\\(F = 6\\pi\\eta rv\\)</td></tr>
+    <tr><td>Maxwell's formula</td><td>\\(c = \\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}\\)</td></tr>
+    <tr><td>special relativity</td><td>\\(E = mc^2 = \\dfrac{m_0c^2}{\\left(1 - \\frac{v^2}{c^2}\\right)^{1/2}}\\)<br>\\(l = l_0\\left(1 - \\dfrac{v^2}{c^2}\\right)^{1/2}\\)<br>\\(t = \\dfrac{t_0}{\\left(1 - \\frac{v^2}{c^2}\\right)^{1/2}}\\)</td></tr>
+    <tr><td>de Broglie wavelength</td><td>\\(\\lambda = \\dfrac hp = \\dfrac{h}{\\sqrt{2meV}}\\)</td></tr>
+  </table>
+  <p class="bk-note">These are the parts of the AQA data and formulae booklet for the sections practised here. The full exam booklet, with the other option topics: <a href="https://media.aqa.org.uk/resources/physics/AQA-7408-SDB.PDF" target="_blank" rel="noopener">AQA booklet (PDF)</a>. SI prefixes are not in the booklet, so they need to be known.</p>`;
 
   // ------------------------------------------------------------------ calculator
   const KEYS = [
@@ -124,11 +206,11 @@
     ["√", "sqrt("], ["x²", "^2"], ["xʸ", "^"], ["π", "pi"], ["(", "("], [")", ")"],
     ["7", "7"], ["8", "8"], ["9", "9"], ["÷", "/"], ["DEL", "del"], ["AC", "ac"],
     ["4", "4"], ["5", "5"], ["6", "6"], ["×", "*"], ["×10ˣ", "E"], ["Ans", "ans"],
-    ["1", "1"], ["2", "2"], ["3", "3"], ["−", "-"], ["=", "eq"],
-    ["0", "0"], [".", "."], ["+", "+"],
+    ["1", "1"], ["2", "2"], ["3", "3"], ["−", "-"], ["ln", "ln("], ["eˣ", "exp("],
+    ["0", "0"], [".", "."], ["+", "+"], ["=", "eq"],
   ];
   const SHOW = { "sin(": "sin(", "cos(": "cos(", "tan(": "tan(", "asin(": "sin⁻¹(", "acos(": "cos⁻¹(", "atan(": "tan⁻¹(",
-    "sqrt(": "√(", "^2": "²", "^": "^", "pi": "π", "*": "×", "/": "÷", "-": "−", "E": "×10^", "ans": "Ans" };
+    "sqrt(": "√(", "ln(": "ln(", "exp(": "e^(", "^2": "²", "^": "^", "pi": "π", "*": "×", "/": "÷", "-": "−", "E": "×10^", "ans": "Ans" };
   let toks = [], ans = 0, shown = "", fresh = false;
 
   // Recursive-descent evaluator: no eval(). Angles in degrees.
@@ -137,7 +219,8 @@
     const peek = () => list[i], take = () => list[i++];
     const rad = d => d * Math.PI / 180, deg = r => r * 180 / Math.PI;
     const F = { "sin(": x => Math.sin(rad(x)), "cos(": x => Math.cos(rad(x)), "tan(": x => Math.tan(rad(x)),
-      "asin(": x => deg(Math.asin(x)), "acos(": x => deg(Math.acos(x)), "atan(": x => deg(Math.atan(x)), "sqrt(": x => Math.sqrt(x) };
+      "asin(": x => deg(Math.asin(x)), "acos(": x => deg(Math.acos(x)), "atan(": x => deg(Math.atan(x)), "sqrt(": x => Math.sqrt(x),
+      "ln(": x => { if (x <= 0) throw 0; return Math.log(x); }, "exp(": x => Math.exp(x) };
     function number() {
       let s = "";
       while (peek() != null && /^[0-9.]$/.test(peek())) s += take();

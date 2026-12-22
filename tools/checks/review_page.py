@@ -6,8 +6,8 @@
   python3 tools/checks/review_page.py ROUND --course stats --section S2 ...   (statistics questions)
 
 Inputs live in tools/checks/out/ROUND/. Examiner JSON: {id: {verdict, difficulty, issues, suggested_fix}}; only
-fix/reject verdicts become notes, shown as the issue and the fix that was applied (so apply the fixes first, and edit
-the JSON if a fix differs from the suggestion). Solver flags and figure problems are shown as flags.
+fix/reject verdicts become notes, shown as the issue and the reviewer's suggestion (so apply the fixes first). Pass the
+checkers' own records: never edit their answers, verdicts or flags. Solver flags and figure problems are shown as flags.
 --summary is an HTML fragment (headings, a table of the checks run and their results, an honest note on level).
 Output: tools/checks/out/ROUND/review.html, self-contained; publish it as an artifact or send the file.
 """
@@ -47,10 +47,10 @@ for q in Q:
         for lab, r in reviews:
             v = r.get(i)
             if v and v.get("verdict") != "ok":
-                notes.append({"round": lab, "issues": v.get("issues", [])[:3], "fix": "Fix applied: " + (v.get("suggested_fix") or "corrected as described")})
+                notes.append({"round": lab, "issues": v.get("issues", [])[:3], "fix": "Reviewer's suggestion: " + (v.get("suggested_fix") or "none given") + " (The question shown is the version after this review.)"})
         f = figs.get(i)
         if f and not f.get("figure_ok", True):
-            notes.append({"round": "Diagram review", "issues": f.get("issues", [])[:2], "fix": "Diagram redrawn and checked again"})
+            notes.append({"round": "Diagram review", "issues": f.get("issues", [])[:2], "fix": "The figure shown is the version after this review."})
         for name, s in solvers:
             v = s.get(i)
             if v and v.get("answer") != key[i]: flags.append(f"{name} answered {v['answer']} (key {key[i]})")

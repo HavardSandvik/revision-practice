@@ -287,14 +287,15 @@ def hinged_beam(Llabel, W, load, ang, w=380, h=None, desc=""):
     b += dim(X0, X1, Y + 70, Llabel)
     return svg(w, int(Y + 90), b, desc)
 
-def mini_graph(segments, xlabel="t", ylabel="v", w=220, h=130, zero_mid=True, xmid=False):
-    """xmid=True puts the vertical axis in the middle, for graphs with negative x (e.g. I-V characteristics)."""
+def mini_graph(segments, xlabel="t", ylabel="v", w=220, h=130, zero_mid=True, xmid=False, xlab_up=False):
+    """xlab_up=True writes the x label above the axis, for a curve that ends just below it.
+    xmid=True puts the vertical axis in the middle, for graphs with negative x (e.g. I-V characteristics)."""
     L, T, R, B = 26, 10, 10, 20
     pw, ph = w - L - R, h - T - B
     ymid = T + ph / 2 if zero_mid else T + ph
     x0 = L + pw / 2 if xmid else L
     sx = pw / 2 if xmid else pw
-    b = ln(x0, T, x0, T + ph, "ax") + ln(L, ymid, L + pw, ymid, "ax") + tx(x0 - 8, T + 10, ylabel, "end", "tk") + tx(L + pw, ymid + 14, xlabel, "end", "tk") + (tx(x0 + 5, ymid + 13, "0", "start", "tk") if xmid else tx(x0 - 6, ymid + 4, "0", "end", "tk"))
+    b = ln(x0, T, x0, T + ph, "ax") + ln(L, ymid, L + pw, ymid, "ax") + tx(x0 - 8, T + 10, ylabel, "end", "tk") + tx(L + pw, ymid - 7 if xlab_up else ymid + 14, xlabel, "end", "tk") + (tx(x0 + 5, ymid + 13, "0", "start", "tk") if xmid else tx(x0 - 6, ymid + 4, "0", "end", "tk"))
     for seg in segments:
         pts = " ".join(f"{x0 + sx * x:.1f},{ymid - (ph / 2 if zero_mid else ph) * y:.1f}" for x, y in seg)
         b += f'<polyline points="{pts}" class="ln" fill="none"/>'
