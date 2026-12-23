@@ -932,7 +932,11 @@ _here = os.path.dirname(os.path.abspath(__file__))
 # and anything defined by an earlier pq_ file). Add a new section as tools/pq_<section>.py, e.g. pq_32.py.
 import glob as _glob
 for _f in sorted(_glob.glob(os.path.join(_here, "pq_*.py"))):
+    _before = {_k: _v for _k, _v in globals().items() if _k.startswith("_") and _k != "_before"}
     exec(open(_f).read())
+    # working names (_x) stay inside their own file, so one file can't change another file's figures or numbers
+    for _k in [_k for _k in globals() if _k.startswith("_") and _k not in _before and _k != "_before"]: del globals()[_k]
+    globals().update(_before)
 
 # ------------------------------------------------------------------ answer-letter balance
 # Non-numeric options have no natural order, so move the key to spread A–D evenly.

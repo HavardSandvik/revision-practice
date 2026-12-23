@@ -54,6 +54,22 @@
 - Faults that recurred: a key that was the longest option or carried its own reason; options repeating a question from
   another section (photoelectric effect, de Broglie wavelength and decay series also occur in 3.2); and stems that gave a constant the student should derive.
 
+## Round 5: blind comparison of the whole bank with real papers, Dec 2026
+- Method: all 1,111 bank questions mixed, unlabelled, with 140 real AQA MCQs (Papers 1 and 2, 2018, 2022, 2023; each seen by
+  three raters). Twelve raters solved each question and estimated the percentage of students who would get it right. Ten more
+  real questions with their true percentages were given as a scale.
+- Raters against AQA's published results (2018 examiner reports give the percentage for every MCQ): correlation 0.60 on 40
+  questions. They were 8 points too optimistic (67 against 59), with a typical error of 13 points. Named "easiest" questions
+  averaged 79, named "hardest" 55. So use the estimates to compare groups, not to judge single questions.
+- Estimated percentage correct: real AQA 68; bank 72. Bank by our rating: warm-up 80, exam level 67, challenging 54.
+- All raters' answers matched the key on all bank questions.
+- Where the bank differs from AQA: fewer questions with figures (14% against 27%), and its graph questions are easier (73
+  against 59); less ratio and symbolic work (11% against 19%); more pure recall (18% against 12%); shorter stems (median 26
+  words against 36); 3.12 reads least like AQA (half of its questions rated less than a full match).
+- Giveaway to avoid: in worded questions the key is more than 1.3 times as long as any other option in 33 bank questions (9%),
+  12 of them in 3.5, and in none of the 27 comparable real ones.
+- Real MCQs carry 50 of the 250 marks at A-level; the rest is written work, which this bank doesn't practise.
+
 ## Notes for future calibration
 - Calibrate checkers on real AQA questions with known keys before trusting them on a new topic: ask both blind solvers
   to answer 30–40 real questions on that topic and record their scores here. Keep the real questions out of the repo
