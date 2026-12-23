@@ -111,6 +111,7 @@
   function chrome(inSession) {
     document.getElementById("session-bar").hidden = !inSession;
     if (!inSession && window.PhysTools) PhysTools.show(false);
+    if (!inSession && window.Scratch) Scratch.hide();
     document.getElementById("tabs").hidden = inSession;
     document.getElementById("foot").hidden = inSession;
     const inAdmin = view.name === "admin" || view.name === "admin-user";
@@ -546,6 +547,7 @@
     flushTime(c); c.shownId = q.id; c.shownAt = Date.now();
     const order = c.order[q.id];
     if (window.PhysTools) PhysTools.show(isSpec(q.id), { book: courseOf(q.id).book });
+    if (window.Scratch) Scratch.page(c.start, q.id, c.i + 1);
     const title = sessionTitle(c.kind, c.setId, c.blitz, c.course);
     document.getElementById("qcount").textContent = `${c.i + 1} / ${c.qs.length}`;
 
@@ -587,6 +589,7 @@
   function finish(timeUp) {
     const c = S.current; if (!c) return;
     stopTimer();
+    if (window.Scratch) Scratch.end();
     const items = c.qs.map(id => {
       const chosen = c.answers[id] != null ? c.answers[id] : null;
       return { id, chosen, correct: chosen === byId[id].answer };

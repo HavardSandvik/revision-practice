@@ -342,13 +342,24 @@
     draw();
   }
   let rendered = false;
+  // The scratchpad sits beside the other panels only where the screen is wide enough; otherwise the newest one wins.
+  function makeRoom(id) {
+    const w = window.innerWidth, open = x => { const p = document.getElementById(x); return x === id || (p && !p.hidden); };
+    if (!open("pad")) return;
+    const drop = (...ids) => { const x = ids.find(i => i !== id && open(i)); if (x) toggle(x, false); };
+    if (w <= 640 && open("calc")) drop("pad", "calc");
+    if (w < 1000 && open("pad") && open("book")) drop("pad", "book");
+    if (w < 1300 && open("pad") && open("book") && open("calc")) drop("calc", "book");
+  }
   function toggle(id, on) {
     const el = document.getElementById(id); if (!el) return;
     const show = on == null ? el.hidden : on;
+    if (show && el.hidden) makeRoom(id);
     el.hidden = !show;
     document.body.classList.toggle(id + "-open", show);
     const btn = document.querySelector(`[data-tool-open="${id}"]`);
     if (btn) btn.setAttribute("aria-pressed", String(show));
+    if (show && id === "pad" && window.Scratch) Scratch.opened();
     if (show && id === "book" && !rendered && window.renderMathInElement) {
       renderMathInElement(el, { delimiters: [{ left: "\\(", right: "\\)", display: false }], throwOnError: false });
       rendered = true;
@@ -378,6 +389,7 @@
       if (!on) toggle("calc", false);
       if (!book) toggle("book", false);
     },
+    toggle,
     _eval: list => evaluate(list), _format: format,
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", build); else build();
