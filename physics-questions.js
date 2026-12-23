@@ -63,7 +63,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.1"
   ],
-  "q": "A box of weight \\(50\\text{ N}\\) is held at rest on a smooth slope inclined at \\(30^\\circ\\) to the horizontal by a rope parallel to the slope.<br><svg class=\"fig dg\" viewBox=\"0 0 380 210\" style=\"max-width:380px\" role=\"img\" aria-label=\"Box of weight 50 N held at rest on a smooth slope at 30° to the horizontal by a rope parallel to the slope, tied to a post at the top\"><desc>Box of weight 50 N held at rest on a smooth slope at 30° to the horizontal by a rope parallel to the slope, tied to a post at the top</desc><defs><marker id=\"ah52\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"180.0\" x2=\"319.8\" y2=\"180.0\" class=\"sd\"/><line x1=\"24.0\" y1=\"180.0\" x2=\"17.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"180.0\" x2=\"27.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"180.0\" x2=\"37.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"180.0\" x2=\"47.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"180.0\" x2=\"57.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"180.0\" x2=\"67.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"180.0\" x2=\"77.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"180.0\" x2=\"87.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"180.0\" x2=\"97.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"180.0\" x2=\"107.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"180.0\" x2=\"117.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"180.0\" x2=\"127.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"180.0\" x2=\"137.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"180.0\" x2=\"147.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"180.0\" x2=\"157.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"180.0\" x2=\"167.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"180.0\" x2=\"177.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"180.0\" x2=\"187.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"180.0\" x2=\"197.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"207.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"180.0\" x2=\"217.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"180.0\" x2=\"227.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"180.0\" x2=\"237.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"180.0\" x2=\"247.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"180.0\" x2=\"257.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"180.0\" x2=\"267.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"180.0\" x2=\"277.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"180.0\" x2=\"287.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"180.0\" x2=\"297.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"180.0\" x2=\"307.0\" y2=\"187.0\" class=\"ht\"/><polygon points=\"30.0,180.0 289.8,180.0 289.8,30.0\" class=\"sl\"/><path d=\"M64.0,180.0 A34,34 0 0 0 59.4,163.0\" class=\"dm\"/><text x=\"76.4\" y=\"171.6\" class=\"lb\" text-anchor=\"middle\">30°</text><g transform=\"translate(159.9,105.0) rotate(-30)\"><rect x=\"-23.0\" y=\"-30.0\" width=\"46.0\" height=\"30.0\" class=\"bx\" /></g><line x1=\"172.3\" y1=\"80.5\" x2=\"295.0\" y2=\"9.7\" class=\"rp\"/><rect x=\"292.0\" y=\"3.7\" width=\"8.0\" height=\"26.3\" class=\"pv\" /><text x=\"225.7\" y=\"35.1\" class=\"lbs\" text-anchor=\"middle\">rope</text><line x1=\"152.4\" y1=\"92.0\" x2=\"152.4\" y2=\"148.0\" class=\"ar\" marker-end=\"url(#ah52)\"/><text x=\"160.4\" y=\"144.0\" class=\"lb\" text-anchor=\"start\">weight = 50 N</text></svg><br>What is the component of its weight acting down the slope?",
+  "q": "A box of weight \\(50\\text{ N}\\) is held at rest on a smooth slope inclined at \\(30^\\circ\\) to the horizontal by a rope parallel to the slope.<br><svg class=\"fig dg\" viewBox=\"0 0 380 210\" style=\"max-width:380px\" role=\"img\" aria-label=\"Box of weight 50 N held at rest on a smooth slope at 30° to the horizontal by a rope parallel to the slope, tied to a post at the top\"><desc>Box of weight 50 N held at rest on a smooth slope at 30° to the horizontal by a rope parallel to the slope, tied to a post at the top</desc><defs><marker id=\"ah53\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"180.0\" x2=\"319.8\" y2=\"180.0\" class=\"sd\"/><line x1=\"24.0\" y1=\"180.0\" x2=\"17.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"180.0\" x2=\"27.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"180.0\" x2=\"37.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"180.0\" x2=\"47.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"180.0\" x2=\"57.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"180.0\" x2=\"67.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"180.0\" x2=\"77.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"180.0\" x2=\"87.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"180.0\" x2=\"97.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"180.0\" x2=\"107.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"180.0\" x2=\"117.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"180.0\" x2=\"127.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"180.0\" x2=\"137.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"180.0\" x2=\"147.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"180.0\" x2=\"157.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"180.0\" x2=\"167.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"180.0\" x2=\"177.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"180.0\" x2=\"187.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"180.0\" x2=\"197.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"207.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"180.0\" x2=\"217.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"180.0\" x2=\"227.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"180.0\" x2=\"237.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"180.0\" x2=\"247.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"180.0\" x2=\"257.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"180.0\" x2=\"267.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"180.0\" x2=\"277.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"180.0\" x2=\"287.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"180.0\" x2=\"297.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"180.0\" x2=\"307.0\" y2=\"187.0\" class=\"ht\"/><polygon points=\"30.0,180.0 289.8,180.0 289.8,30.0\" class=\"sl\"/><path d=\"M64.0,180.0 A34,34 0 0 0 59.4,163.0\" class=\"dm\"/><text x=\"76.4\" y=\"171.6\" class=\"lb\" text-anchor=\"middle\">30°</text><g transform=\"translate(159.9,105.0) rotate(-30)\"><rect x=\"-23.0\" y=\"-30.0\" width=\"46.0\" height=\"30.0\" class=\"bx\" /></g><line x1=\"172.3\" y1=\"80.5\" x2=\"295.0\" y2=\"9.7\" class=\"rp\"/><rect x=\"292.0\" y=\"3.7\" width=\"8.0\" height=\"26.3\" class=\"pv\" /><text x=\"225.7\" y=\"35.1\" class=\"lbs\" text-anchor=\"middle\">rope</text><line x1=\"152.4\" y1=\"92.0\" x2=\"152.4\" y2=\"148.0\" class=\"ar\" marker-end=\"url(#ah53)\"/><text x=\"160.4\" y=\"144.0\" class=\"lb\" text-anchor=\"start\">weight = 50 N</text></svg><br>What is the component of its weight acting down the slope?",
   "options": [
    "\\(25\\text{ N}\\)",
    "\\(43\\text{ N}\\)",
@@ -150,7 +150,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.1"
   ],
-  "q": "A lamp of mass \\(2.0\\text{ kg}\\) hangs from the midpoint of a wire. Each half of the wire makes an angle of \\(10^\\circ\\) with the horizontal.<br><svg class=\"fig dg\" viewBox=\"0 0 380 150\" style=\"max-width:380px\" role=\"img\" aria-label=\"Lamp of mass 2.0 kg hanging from the midpoint of a wire; each half of the wire is at 10° to the horizontal\"><desc>Lamp of mass 2.0 kg hanging from the midpoint of a wire; each half of the wire is at 10° to the horizontal</desc><defs><marker id=\"ah53\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"40.0\" y1=\"15.0\" x2=\"40.0\" y2=\"100.0\" class=\"sd\"/><line x1=\"340.0\" y1=\"15.0\" x2=\"340.0\" y2=\"100.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"190.0\" y2=\"66.4\" class=\"rp\"/><line x1=\"340.0\" y1=\"40.0\" x2=\"190.0\" y2=\"66.4\" class=\"rp\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"340.0\" y2=\"40.0\" class=\"dm dash\"/><path d=\"M108.9,52.2 A70,70 0 0 0 110.0,40.0\" class=\"dm\"/><text x=\"123.7\" y=\"51.3\" class=\"lb\" text-anchor=\"middle\">10°</text><path d=\"M270.0,40.0 A70,70 0 0 0 271.1,52.2\" class=\"dm\"/><text x=\"256.3\" y=\"51.3\" class=\"lb\" text-anchor=\"middle\">10°</text><circle cx=\"190.0\" cy=\"82.4\" r=\"12\" class=\"bx\"/><line x1=\"190.0\" y1=\"66.4\" x2=\"190.0\" y2=\"70.4\" class=\"sd\"/><text x=\"190.0\" y=\"112.4\" class=\"lb\" text-anchor=\"middle\">2.0 kg</text></svg><br>What is the tension in the wire?",
+  "q": "A lamp of mass \\(2.0\\text{ kg}\\) hangs from the midpoint of a wire. Each half of the wire makes an angle of \\(10^\\circ\\) with the horizontal.<br><svg class=\"fig dg\" viewBox=\"0 0 380 150\" style=\"max-width:380px\" role=\"img\" aria-label=\"Lamp of mass 2.0 kg hanging from the midpoint of a wire; each half of the wire is at 10° to the horizontal\"><desc>Lamp of mass 2.0 kg hanging from the midpoint of a wire; each half of the wire is at 10° to the horizontal</desc><defs><marker id=\"ah54\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"40.0\" y1=\"15.0\" x2=\"40.0\" y2=\"100.0\" class=\"sd\"/><line x1=\"340.0\" y1=\"15.0\" x2=\"340.0\" y2=\"100.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"190.0\" y2=\"66.4\" class=\"rp\"/><line x1=\"340.0\" y1=\"40.0\" x2=\"190.0\" y2=\"66.4\" class=\"rp\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"340.0\" y2=\"40.0\" class=\"dm dash\"/><path d=\"M108.9,52.2 A70,70 0 0 0 110.0,40.0\" class=\"dm\"/><text x=\"123.7\" y=\"51.3\" class=\"lb\" text-anchor=\"middle\">10°</text><path d=\"M270.0,40.0 A70,70 0 0 0 271.1,52.2\" class=\"dm\"/><text x=\"256.3\" y=\"51.3\" class=\"lb\" text-anchor=\"middle\">10°</text><circle cx=\"190.0\" cy=\"82.4\" r=\"12\" class=\"bx\"/><line x1=\"190.0\" y1=\"66.4\" x2=\"190.0\" y2=\"70.4\" class=\"sd\"/><text x=\"190.0\" y=\"112.4\" class=\"lb\" text-anchor=\"middle\">2.0 kg</text></svg><br>What is the tension in the wire?",
   "options": [
    "\\(3.41\\text{ N}\\)",
    "\\(10.0\\text{ N}\\)",
@@ -266,7 +266,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.2"
   ],
-  "q": "A uniform beam \\(4.0\\text{ m}\\) long and of weight \\(200\\text{ N}\\) rests on a pivot \\(0.80\\text{ m}\\) from its left-hand end.<br><svg class=\"fig dg\" viewBox=\"0 0 380 200\" style=\"max-width:380px\" role=\"img\" aria-label=\"Uniform 4.0 m beam of weight 200 N on a pivot 0.80 m from the left end; force F at the left end\"><desc>Uniform 4.0 m beam of weight 200 N on a pivot 0.80 m from the left end; force F at the left end</desc><defs><marker id=\"ah55\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><rect x=\"30.0\" y=\"70.0\" width=\"320.0\" height=\"10.0\" class=\"bm\" /><polygon points=\"94.0,80.0 85.0,95.0 103.0,95.0\" class=\"pv\"/><line x1=\"30.0\" y1=\"32.0\" x2=\"30.0\" y2=\"68.0\" class=\"ar\" marker-end=\"url(#ah55)\"/><text x=\"30.0\" y=\"26.0\" class=\"lb\" text-anchor=\"middle\">F</text><line x1=\"190.0\" y1=\"80.0\" x2=\"190.0\" y2=\"118.0\" class=\"ar dash\" marker-end=\"url(#ah55)\"/><text x=\"196.0\" y=\"128.0\" class=\"lb\" text-anchor=\"start\">200 N</text><line x1=\"30.0\" y1=\"166.0\" x2=\"94.0\" y2=\"166.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"161.0\" x2=\"30.0\" y2=\"171.0\" class=\"dm\"/><line x1=\"94.0\" y1=\"161.0\" x2=\"94.0\" y2=\"171.0\" class=\"dm\"/><rect x=\"36.4\" y=\"158.0\" width=\"51.2\" height=\"15\" class=\"lbg\"/><text x=\"62.0\" y=\"170.0\" class=\"lb\" text-anchor=\"middle\">0.80 m</text><line x1=\"30.0\" y1=\"188.0\" x2=\"350.0\" y2=\"188.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"183.0\" x2=\"30.0\" y2=\"193.0\" class=\"dm\"/><line x1=\"350.0\" y1=\"183.0\" x2=\"350.0\" y2=\"193.0\" class=\"dm\"/><rect x=\"168.0\" y=\"180.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"190.0\" y=\"192.0\" class=\"lb\" text-anchor=\"middle\">4.0 m</text></svg><br>What vertical force at the left-hand end holds it horizontal?",
+  "q": "A uniform beam \\(4.0\\text{ m}\\) long and of weight \\(200\\text{ N}\\) rests on a pivot \\(0.80\\text{ m}\\) from its left-hand end.<br><svg class=\"fig dg\" viewBox=\"0 0 380 200\" style=\"max-width:380px\" role=\"img\" aria-label=\"Uniform 4.0 m beam of weight 200 N on a pivot 0.80 m from the left end; force F at the left end\"><desc>Uniform 4.0 m beam of weight 200 N on a pivot 0.80 m from the left end; force F at the left end</desc><defs><marker id=\"ah56\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><rect x=\"30.0\" y=\"70.0\" width=\"320.0\" height=\"10.0\" class=\"bm\" /><polygon points=\"94.0,80.0 85.0,95.0 103.0,95.0\" class=\"pv\"/><line x1=\"30.0\" y1=\"32.0\" x2=\"30.0\" y2=\"68.0\" class=\"ar\" marker-end=\"url(#ah56)\"/><text x=\"30.0\" y=\"26.0\" class=\"lb\" text-anchor=\"middle\">F</text><line x1=\"190.0\" y1=\"80.0\" x2=\"190.0\" y2=\"118.0\" class=\"ar dash\" marker-end=\"url(#ah56)\"/><text x=\"196.0\" y=\"128.0\" class=\"lb\" text-anchor=\"start\">200 N</text><line x1=\"30.0\" y1=\"166.0\" x2=\"94.0\" y2=\"166.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"161.0\" x2=\"30.0\" y2=\"171.0\" class=\"dm\"/><line x1=\"94.0\" y1=\"161.0\" x2=\"94.0\" y2=\"171.0\" class=\"dm\"/><rect x=\"36.4\" y=\"158.0\" width=\"51.2\" height=\"15\" class=\"lbg\"/><text x=\"62.0\" y=\"170.0\" class=\"lb\" text-anchor=\"middle\">0.80 m</text><line x1=\"30.0\" y1=\"188.0\" x2=\"350.0\" y2=\"188.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"183.0\" x2=\"30.0\" y2=\"193.0\" class=\"dm\"/><line x1=\"350.0\" y1=\"183.0\" x2=\"350.0\" y2=\"193.0\" class=\"dm\"/><rect x=\"168.0\" y=\"180.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"190.0\" y=\"192.0\" class=\"lb\" text-anchor=\"middle\">4.0 m</text></svg><br>What vertical force at the left-hand end holds it horizontal?",
   "options": [
    "\\(133\\text{ N}\\)",
    "\\(200\\text{ N}\\)",
@@ -295,7 +295,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.2"
   ],
-  "q": "A nut needs a moment of \\(45\\text{ N m}\\) to loosen it. A force is applied at the end of a spanner, \\(0.25\\text{ m}\\) from the nut, at \\(30^\\circ\\) to the spanner.<br><svg class=\"fig dg\" viewBox=\"0 0 380 170\" style=\"max-width:380px\" role=\"img\" aria-label=\"Spanner on a nut; force F applied 0.25 m from the nut at 30° to the spanner\"><desc>Spanner on a nut; force F applied 0.25 m from the nut at 30° to the spanner</desc><defs><marker id=\"ah56\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><polygon points=\"66.0,110.0 58.0,123.9 42.0,123.9 34.0,110.0 42.0,96.1 58.0,96.1\" class=\"pv\"/><rect x=\"50\" y=\"103\" width=\"240\" height=\"14\" rx=\"6\" class=\"bm\"/><line x1=\"290.0\" y1=\"110.0\" x2=\"359.3\" y2=\"70.0\" class=\"ar\" marker-end=\"url(#ah56)\"/><text x=\"365.3\" y=\"70.0\" class=\"lb\" text-anchor=\"start\">F</text><line x1=\"290.0\" y1=\"110.0\" x2=\"370.0\" y2=\"110.0\" class=\"dm dash\"/><path d=\"M320.0,110.0 A30,30 0 0 0 316.0,95.0\" class=\"dm\"/><text x=\"332.5\" y=\"102.6\" class=\"lb\" text-anchor=\"middle\">30°</text><line x1=\"50.0\" y1=\"146.0\" x2=\"290.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"50.0\" y1=\"141.0\" x2=\"50.0\" y2=\"151.0\" class=\"dm\"/><line x1=\"290.0\" y1=\"141.0\" x2=\"290.0\" y2=\"151.0\" class=\"dm\"/><rect x=\"144.4\" y=\"138.0\" width=\"51.2\" height=\"15\" class=\"lbg\"/><text x=\"170.0\" y=\"150.0\" class=\"lb\" text-anchor=\"middle\">0.25 m</text></svg><br>What force is needed?",
+  "q": "A nut needs a moment of \\(45\\text{ N m}\\) to loosen it. A force is applied at the end of a spanner, \\(0.25\\text{ m}\\) from the nut, at \\(30^\\circ\\) to the spanner.<br><svg class=\"fig dg\" viewBox=\"0 0 380 170\" style=\"max-width:380px\" role=\"img\" aria-label=\"Spanner on a nut; force F applied 0.25 m from the nut at 30° to the spanner\"><desc>Spanner on a nut; force F applied 0.25 m from the nut at 30° to the spanner</desc><defs><marker id=\"ah57\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><polygon points=\"66.0,110.0 58.0,123.9 42.0,123.9 34.0,110.0 42.0,96.1 58.0,96.1\" class=\"pv\"/><rect x=\"50\" y=\"103\" width=\"240\" height=\"14\" rx=\"6\" class=\"bm\"/><line x1=\"290.0\" y1=\"110.0\" x2=\"359.3\" y2=\"70.0\" class=\"ar\" marker-end=\"url(#ah57)\"/><text x=\"365.3\" y=\"70.0\" class=\"lb\" text-anchor=\"start\">F</text><line x1=\"290.0\" y1=\"110.0\" x2=\"370.0\" y2=\"110.0\" class=\"dm dash\"/><path d=\"M320.0,110.0 A30,30 0 0 0 316.0,95.0\" class=\"dm\"/><text x=\"332.5\" y=\"102.6\" class=\"lb\" text-anchor=\"middle\">30°</text><line x1=\"50.0\" y1=\"146.0\" x2=\"290.0\" y2=\"146.0\" class=\"dm\"/><line x1=\"50.0\" y1=\"141.0\" x2=\"50.0\" y2=\"151.0\" class=\"dm\"/><line x1=\"290.0\" y1=\"141.0\" x2=\"290.0\" y2=\"151.0\" class=\"dm\"/><rect x=\"144.4\" y=\"138.0\" width=\"51.2\" height=\"15\" class=\"lbg\"/><text x=\"170.0\" y=\"150.0\" class=\"lb\" text-anchor=\"middle\">0.25 m</text></svg><br>What force is needed?",
   "options": [
    "\\(90\\text{ N}\\)",
    "\\(180\\text{ N}\\)",
@@ -382,7 +382,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.2"
   ],
-  "q": "A uniform bridge \\(20\\text{ m}\\) long and of weight \\(1.0 \\times 10^5\\text{ N}\\) rests on supports at each end. A lorry of weight \\(4.0 \\times 10^4\\text{ N}\\) stands \\(5.0\\text{ m}\\) from the left-hand support.<br><svg class=\"fig dg\" viewBox=\"0 0 380 200\" style=\"max-width:380px\" role=\"img\" aria-label=\"Uniform bridge 20 m long, weight 1.0 × 10⁵ N, on supports at each end; lorry of weight 4.0 × 10⁴ N at 5.0 m from the left support\"><desc>Uniform bridge 20 m long, weight 1.0 × 10⁵ N, on supports at each end; lorry of weight 4.0 × 10⁴ N at 5.0 m from the left support</desc><defs><marker id=\"ah57\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><rect x=\"30.0\" y=\"70.0\" width=\"320.0\" height=\"10.0\" class=\"bm\" /><polygon points=\"30.0,80.0 21.0,95.0 39.0,95.0\" class=\"pv\"/><polygon points=\"350.0,80.0 341.0,95.0 359.0,95.0\" class=\"pv\"/><line x1=\"110.0\" y1=\"32.0\" x2=\"110.0\" y2=\"68.0\" class=\"ar\" marker-end=\"url(#ah57)\"/><text x=\"110.0\" y=\"26.0\" class=\"lb\" text-anchor=\"middle\">4.0 × 10⁴ N</text><line x1=\"190.0\" y1=\"80.0\" x2=\"190.0\" y2=\"118.0\" class=\"ar dash\" marker-end=\"url(#ah57)\"/><text x=\"196.0\" y=\"128.0\" class=\"lb\" text-anchor=\"start\">1.0 × 10⁵ N</text><line x1=\"30.0\" y1=\"166.0\" x2=\"110.0\" y2=\"166.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"161.0\" x2=\"30.0\" y2=\"171.0\" class=\"dm\"/><line x1=\"110.0\" y1=\"161.0\" x2=\"110.0\" y2=\"171.0\" class=\"dm\"/><rect x=\"48.0\" y=\"158.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"70.0\" y=\"170.0\" class=\"lb\" text-anchor=\"middle\">5.0 m</text><line x1=\"30.0\" y1=\"188.0\" x2=\"350.0\" y2=\"188.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"183.0\" x2=\"30.0\" y2=\"193.0\" class=\"dm\"/><line x1=\"350.0\" y1=\"183.0\" x2=\"350.0\" y2=\"193.0\" class=\"dm\"/><rect x=\"171.6\" y=\"180.0\" width=\"36.8\" height=\"15\" class=\"lbg\"/><text x=\"190.0\" y=\"192.0\" class=\"lb\" text-anchor=\"middle\">20 m</text></svg><br>What is the force on the right-hand support?",
+  "q": "A uniform bridge \\(20\\text{ m}\\) long and of weight \\(1.0 \\times 10^5\\text{ N}\\) rests on supports at each end. A lorry of weight \\(4.0 \\times 10^4\\text{ N}\\) stands \\(5.0\\text{ m}\\) from the left-hand support.<br><svg class=\"fig dg\" viewBox=\"0 0 380 200\" style=\"max-width:380px\" role=\"img\" aria-label=\"Uniform bridge 20 m long, weight 1.0 × 10⁵ N, on supports at each end; lorry of weight 4.0 × 10⁴ N at 5.0 m from the left support\"><desc>Uniform bridge 20 m long, weight 1.0 × 10⁵ N, on supports at each end; lorry of weight 4.0 × 10⁴ N at 5.0 m from the left support</desc><defs><marker id=\"ah58\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><rect x=\"30.0\" y=\"70.0\" width=\"320.0\" height=\"10.0\" class=\"bm\" /><polygon points=\"30.0,80.0 21.0,95.0 39.0,95.0\" class=\"pv\"/><polygon points=\"350.0,80.0 341.0,95.0 359.0,95.0\" class=\"pv\"/><line x1=\"110.0\" y1=\"32.0\" x2=\"110.0\" y2=\"68.0\" class=\"ar\" marker-end=\"url(#ah58)\"/><text x=\"110.0\" y=\"26.0\" class=\"lb\" text-anchor=\"middle\">4.0 × 10⁴ N</text><line x1=\"190.0\" y1=\"80.0\" x2=\"190.0\" y2=\"118.0\" class=\"ar dash\" marker-end=\"url(#ah58)\"/><text x=\"196.0\" y=\"128.0\" class=\"lb\" text-anchor=\"start\">1.0 × 10⁵ N</text><line x1=\"30.0\" y1=\"166.0\" x2=\"110.0\" y2=\"166.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"161.0\" x2=\"30.0\" y2=\"171.0\" class=\"dm\"/><line x1=\"110.0\" y1=\"161.0\" x2=\"110.0\" y2=\"171.0\" class=\"dm\"/><rect x=\"48.0\" y=\"158.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"70.0\" y=\"170.0\" class=\"lb\" text-anchor=\"middle\">5.0 m</text><line x1=\"30.0\" y1=\"188.0\" x2=\"350.0\" y2=\"188.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"183.0\" x2=\"30.0\" y2=\"193.0\" class=\"dm\"/><line x1=\"350.0\" y1=\"183.0\" x2=\"350.0\" y2=\"193.0\" class=\"dm\"/><rect x=\"171.6\" y=\"180.0\" width=\"36.8\" height=\"15\" class=\"lbg\"/><text x=\"190.0\" y=\"192.0\" class=\"lb\" text-anchor=\"middle\">20 m</text></svg><br>What is the force on the right-hand support?",
   "options": [
    "\\(4.0 \\times 10^{4}\\text{ N}\\)",
    "\\(6.0 \\times 10^{4}\\text{ N}\\)",
@@ -411,7 +411,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.2"
   ],
-  "q": "A tall uniform block stands on a board, and one end of the board is slowly raised. Friction stops the block sliding.<br><svg class=\"fig dg\" viewBox=\"0 0 300 180\" style=\"max-width:300px\" role=\"img\" aria-label=\"Tall uniform block standing on a board that is tilted at angle θ\"><desc>Tall uniform block standing on a board that is tilted at angle θ</desc><defs><marker id=\"ah62\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"150.0\" x2=\"280.0\" y2=\"150.0\" class=\"sd\"/><line x1=\"24.0\" y1=\"150.0\" x2=\"17.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"150.0\" x2=\"27.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"150.0\" x2=\"37.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"150.0\" x2=\"47.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"150.0\" x2=\"57.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"150.0\" x2=\"67.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"150.0\" x2=\"77.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"150.0\" x2=\"87.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"150.0\" x2=\"97.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"150.0\" x2=\"107.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"150.0\" x2=\"117.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"150.0\" x2=\"127.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"150.0\" x2=\"137.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"150.0\" x2=\"147.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"150.0\" x2=\"157.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"150.0\" x2=\"167.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"150.0\" x2=\"177.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"150.0\" x2=\"187.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"150.0\" x2=\"197.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"150.0\" x2=\"207.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"150.0\" x2=\"217.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"150.0\" x2=\"227.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"150.0\" x2=\"237.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"150.0\" x2=\"247.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"150.0\" x2=\"257.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"150.0\" x2=\"267.0\" y2=\"157.0\" class=\"ht\"/><g transform=\"translate(30,150) rotate(-20)\"><rect x=\"0.0\" y=\"-8.0\" width=\"240.0\" height=\"8.0\" class=\"bm\" /><rect x=\"130.0\" y=\"-78.0\" width=\"34.0\" height=\"70.0\" class=\"bx\" /></g><path d=\"M70.0,150.0 A40,40 0 0 0 67.6,136.3\" class=\"dm\"/><text x=\"83.2\" y=\"144.6\" class=\"lb\" text-anchor=\"middle\">θ</text></svg><br>The block topples when",
+  "q": "A tall uniform block stands on a board, and one end of the board is slowly raised. Friction stops the block sliding.<br><svg class=\"fig dg\" viewBox=\"0 0 300 180\" style=\"max-width:300px\" role=\"img\" aria-label=\"Tall uniform block standing on a board that is tilted at angle θ\"><desc>Tall uniform block standing on a board that is tilted at angle θ</desc><defs><marker id=\"ah63\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"150.0\" x2=\"280.0\" y2=\"150.0\" class=\"sd\"/><line x1=\"24.0\" y1=\"150.0\" x2=\"17.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"150.0\" x2=\"27.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"150.0\" x2=\"37.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"150.0\" x2=\"47.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"150.0\" x2=\"57.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"150.0\" x2=\"67.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"150.0\" x2=\"77.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"150.0\" x2=\"87.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"150.0\" x2=\"97.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"150.0\" x2=\"107.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"150.0\" x2=\"117.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"150.0\" x2=\"127.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"150.0\" x2=\"137.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"150.0\" x2=\"147.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"150.0\" x2=\"157.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"150.0\" x2=\"167.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"150.0\" x2=\"177.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"150.0\" x2=\"187.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"150.0\" x2=\"197.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"150.0\" x2=\"207.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"150.0\" x2=\"217.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"150.0\" x2=\"227.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"150.0\" x2=\"237.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"150.0\" x2=\"247.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"150.0\" x2=\"257.0\" y2=\"157.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"150.0\" x2=\"267.0\" y2=\"157.0\" class=\"ht\"/><g transform=\"translate(30,150) rotate(-20)\"><rect x=\"0.0\" y=\"-8.0\" width=\"240.0\" height=\"8.0\" class=\"bm\" /><rect x=\"130.0\" y=\"-78.0\" width=\"34.0\" height=\"70.0\" class=\"bx\" /></g><path d=\"M70.0,150.0 A40,40 0 0 0 67.6,136.3\" class=\"dm\"/><text x=\"83.2\" y=\"144.6\" class=\"lb\" text-anchor=\"middle\">θ</text></svg><br>The block topples when",
   "options": [
    "its weight becomes greater than the friction force.",
    "the normal contact force becomes greater than its weight.",
@@ -440,7 +440,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.2"
   ],
-  "q": "A wheelbarrow carries a load of \\(600\\text{ N}\\) whose weight acts \\(0.40\\text{ m}\\) horizontally from the wheel axle. The handles are \\(1.2\\text{ m}\\) horizontally from the axle.<br><svg class=\"fig dg\" viewBox=\"0 0 380 200\" style=\"max-width:380px\" role=\"img\" aria-label=\"Wheelbarrow: load 600 N acting 0.40 m horizontally from the wheel axle; upward force F at the handles 1.2 m from the axle\"><desc>Wheelbarrow: load 600 N acting 0.40 m horizontally from the wheel axle; upward force F at the handles 1.2 m from the axle</desc><defs><marker id=\"ah58\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"104.0\" x2=\"370.0\" y2=\"104.0\" class=\"sd\"/><line x1=\"24.0\" y1=\"104.0\" x2=\"17.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"104.0\" x2=\"27.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"104.0\" x2=\"37.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"104.0\" x2=\"47.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"104.0\" x2=\"57.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"104.0\" x2=\"67.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"104.0\" x2=\"77.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"104.0\" x2=\"87.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"104.0\" x2=\"97.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"104.0\" x2=\"107.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"104.0\" x2=\"117.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"104.0\" x2=\"127.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"104.0\" x2=\"137.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"104.0\" x2=\"147.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"104.0\" x2=\"157.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"104.0\" x2=\"167.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"104.0\" x2=\"177.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"104.0\" x2=\"187.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"104.0\" x2=\"197.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"104.0\" x2=\"207.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"104.0\" x2=\"217.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"104.0\" x2=\"227.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"104.0\" x2=\"237.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"104.0\" x2=\"247.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"104.0\" x2=\"257.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"104.0\" x2=\"267.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"104.0\" x2=\"277.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"104.0\" x2=\"287.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"104.0\" x2=\"297.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"104.0\" x2=\"307.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"104.0\" x2=\"317.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"104.0\" x2=\"327.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"104.0\" x2=\"337.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"354.0\" y1=\"104.0\" x2=\"347.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"364.0\" y1=\"104.0\" x2=\"357.0\" y2=\"111.0\" class=\"ht\"/><circle cx=\"50\" cy=\"80\" r=\"24\" class=\"bx\"/><circle cx=\"50\" cy=\"80\" r=\"3\" class=\"pvd\"/><line x1=\"50.0\" y1=\"80.0\" x2=\"340.0\" y2=\"80.0\" class=\"bmL\"/><polygon points=\"96.7,78.0 206.7,78.0 192.7,50.0 106.7,50.0\" class=\"bx\"/><line x1=\"306.0\" y1=\"80.0\" x2=\"306.0\" y2=\"104.0\" class=\"sd\"/><line x1=\"146.7\" y1=\"22.0\" x2=\"146.7\" y2=\"48.0\" class=\"ar\" marker-end=\"url(#ah58)\"/><text x=\"146.7\" y=\"18.0\" class=\"lb\" text-anchor=\"middle\">600 N</text><line x1=\"340.0\" y1=\"82.0\" x2=\"340.0\" y2=\"40.0\" class=\"ar\" marker-end=\"url(#ah58)\"/><text x=\"346.0\" y=\"50.0\" class=\"lb\" text-anchor=\"start\">F</text><line x1=\"50.0\" y1=\"106.0\" x2=\"50.0\" y2=\"174.0\" class=\"dm dash\"/><line x1=\"340.0\" y1=\"84.0\" x2=\"340.0\" y2=\"174.0\" class=\"dm dash\"/><line x1=\"50.0\" y1=\"144.0\" x2=\"146.7\" y2=\"144.0\" class=\"dm\"/><line x1=\"50.0\" y1=\"139.0\" x2=\"50.0\" y2=\"149.0\" class=\"dm\"/><line x1=\"146.7\" y1=\"139.0\" x2=\"146.7\" y2=\"149.0\" class=\"dm\"/><rect x=\"72.7\" y=\"136.0\" width=\"51.2\" height=\"15\" class=\"lbg\"/><text x=\"98.3\" y=\"148.0\" class=\"lb\" text-anchor=\"middle\">0.40 m</text><line x1=\"50.0\" y1=\"168.0\" x2=\"340.0\" y2=\"168.0\" class=\"dm\"/><line x1=\"50.0\" y1=\"163.0\" x2=\"50.0\" y2=\"173.0\" class=\"dm\"/><line x1=\"340.0\" y1=\"163.0\" x2=\"340.0\" y2=\"173.0\" class=\"dm\"/><rect x=\"173.0\" y=\"160.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"195.0\" y=\"172.0\" class=\"lb\" text-anchor=\"middle\">1.2 m</text></svg><br>What upward force at the handles just lifts the legs off the ground? (Ignore the weight of the wheelbarrow.)",
+  "q": "A wheelbarrow carries a load of \\(600\\text{ N}\\) whose weight acts \\(0.40\\text{ m}\\) horizontally from the wheel axle. The handles are \\(1.2\\text{ m}\\) horizontally from the axle.<br><svg class=\"fig dg\" viewBox=\"0 0 380 200\" style=\"max-width:380px\" role=\"img\" aria-label=\"Wheelbarrow: load 600 N acting 0.40 m horizontally from the wheel axle; upward force F at the handles 1.2 m from the axle\"><desc>Wheelbarrow: load 600 N acting 0.40 m horizontally from the wheel axle; upward force F at the handles 1.2 m from the axle</desc><defs><marker id=\"ah59\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"104.0\" x2=\"370.0\" y2=\"104.0\" class=\"sd\"/><line x1=\"24.0\" y1=\"104.0\" x2=\"17.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"104.0\" x2=\"27.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"104.0\" x2=\"37.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"104.0\" x2=\"47.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"104.0\" x2=\"57.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"104.0\" x2=\"67.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"104.0\" x2=\"77.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"104.0\" x2=\"87.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"104.0\" x2=\"97.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"104.0\" x2=\"107.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"104.0\" x2=\"117.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"104.0\" x2=\"127.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"104.0\" x2=\"137.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"104.0\" x2=\"147.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"104.0\" x2=\"157.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"104.0\" x2=\"167.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"104.0\" x2=\"177.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"104.0\" x2=\"187.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"104.0\" x2=\"197.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"104.0\" x2=\"207.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"104.0\" x2=\"217.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"104.0\" x2=\"227.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"104.0\" x2=\"237.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"104.0\" x2=\"247.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"104.0\" x2=\"257.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"104.0\" x2=\"267.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"104.0\" x2=\"277.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"104.0\" x2=\"287.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"104.0\" x2=\"297.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"104.0\" x2=\"307.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"104.0\" x2=\"317.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"104.0\" x2=\"327.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"104.0\" x2=\"337.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"354.0\" y1=\"104.0\" x2=\"347.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"364.0\" y1=\"104.0\" x2=\"357.0\" y2=\"111.0\" class=\"ht\"/><circle cx=\"50\" cy=\"80\" r=\"24\" class=\"bx\"/><circle cx=\"50\" cy=\"80\" r=\"3\" class=\"pvd\"/><line x1=\"50.0\" y1=\"80.0\" x2=\"340.0\" y2=\"80.0\" class=\"bmL\"/><polygon points=\"96.7,78.0 206.7,78.0 192.7,50.0 106.7,50.0\" class=\"bx\"/><line x1=\"306.0\" y1=\"80.0\" x2=\"306.0\" y2=\"104.0\" class=\"sd\"/><line x1=\"146.7\" y1=\"22.0\" x2=\"146.7\" y2=\"48.0\" class=\"ar\" marker-end=\"url(#ah59)\"/><text x=\"146.7\" y=\"18.0\" class=\"lb\" text-anchor=\"middle\">600 N</text><line x1=\"340.0\" y1=\"82.0\" x2=\"340.0\" y2=\"40.0\" class=\"ar\" marker-end=\"url(#ah59)\"/><text x=\"346.0\" y=\"50.0\" class=\"lb\" text-anchor=\"start\">F</text><line x1=\"50.0\" y1=\"106.0\" x2=\"50.0\" y2=\"174.0\" class=\"dm dash\"/><line x1=\"340.0\" y1=\"84.0\" x2=\"340.0\" y2=\"174.0\" class=\"dm dash\"/><line x1=\"50.0\" y1=\"144.0\" x2=\"146.7\" y2=\"144.0\" class=\"dm\"/><line x1=\"50.0\" y1=\"139.0\" x2=\"50.0\" y2=\"149.0\" class=\"dm\"/><line x1=\"146.7\" y1=\"139.0\" x2=\"146.7\" y2=\"149.0\" class=\"dm\"/><rect x=\"72.7\" y=\"136.0\" width=\"51.2\" height=\"15\" class=\"lbg\"/><text x=\"98.3\" y=\"148.0\" class=\"lb\" text-anchor=\"middle\">0.40 m</text><line x1=\"50.0\" y1=\"168.0\" x2=\"340.0\" y2=\"168.0\" class=\"dm\"/><line x1=\"50.0\" y1=\"163.0\" x2=\"50.0\" y2=\"173.0\" class=\"dm\"/><line x1=\"340.0\" y1=\"163.0\" x2=\"340.0\" y2=\"173.0\" class=\"dm\"/><rect x=\"173.0\" y=\"160.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"195.0\" y=\"172.0\" class=\"lb\" text-anchor=\"middle\">1.2 m</text></svg><br>What upward force at the handles just lifts the legs off the ground? (Ignore the weight of the wheelbarrow.)",
   "options": [
    "\\(200\\text{ N}\\)",
    "\\(400\\text{ N}\\)",
@@ -701,7 +701,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.4"
   ],
-  "q": "A ball rolls off a horizontal table \\(1.25\\text{ m}\\) high at \\(3.0\\text{ m s}^{-1}\\).<br><svg class=\"fig dg\" viewBox=\"0 0 360 190\" style=\"max-width:360px\" role=\"img\" aria-label=\"Ball leaving a horizontal table 1.25 m high at 3.0 m/s\"><desc>Ball leaving a horizontal table 1.25 m high at 3.0 m/s</desc><defs><marker id=\"ah67\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"10.0\" y1=\"156.0\" x2=\"350.0\" y2=\"156.0\" class=\"sd\"/><line x1=\"14.0\" y1=\"156.0\" x2=\"7.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"24.0\" y1=\"156.0\" x2=\"17.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"156.0\" x2=\"27.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"156.0\" x2=\"37.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"156.0\" x2=\"47.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"156.0\" x2=\"57.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"156.0\" x2=\"67.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"156.0\" x2=\"77.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"156.0\" x2=\"87.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"156.0\" x2=\"97.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"156.0\" x2=\"107.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"156.0\" x2=\"117.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"156.0\" x2=\"127.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"156.0\" x2=\"137.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"156.0\" x2=\"147.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"156.0\" x2=\"157.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"156.0\" x2=\"167.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"156.0\" x2=\"177.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"156.0\" x2=\"187.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"156.0\" x2=\"197.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"156.0\" x2=\"207.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"156.0\" x2=\"217.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"156.0\" x2=\"227.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"156.0\" x2=\"237.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"156.0\" x2=\"247.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"156.0\" x2=\"257.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"156.0\" x2=\"267.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"156.0\" x2=\"277.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"156.0\" x2=\"287.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"156.0\" x2=\"297.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"156.0\" x2=\"307.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"156.0\" x2=\"317.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"156.0\" x2=\"327.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"156.0\" x2=\"337.0\" y2=\"163.0\" class=\"ht\"/><rect x=\"20.0\" y=\"60.0\" width=\"110.0\" height=\"10.0\" class=\"bm\" /><line x1=\"30.0\" y1=\"70.0\" x2=\"30.0\" y2=\"156.0\" class=\"sd\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"120.0\" y2=\"156.0\" class=\"sd\"/><circle cx=\"124\" cy=\"54\" r=\"6\" class=\"bx\"/><line x1=\"130.0\" y1=\"54.0\" x2=\"186.0\" y2=\"54.0\" class=\"ar\" marker-end=\"url(#ah67)\"/><text x=\"160.0\" y=\"46.0\" class=\"lb\" text-anchor=\"middle\">3.0 m s⁻¹</text><polyline points=\"124.0,54.0 133.8,54.3 143.6,55.0 153.4,56.3 163.2,58.1 173.0,60.4 182.8,63.2 192.6,66.5 202.4,70.3 212.2,74.7 222.0,79.5 231.8,84.9 241.6,90.7 251.4,97.1 261.2,104.0 271.0,111.4 280.8,119.3 290.6,127.7 300.4,136.6 310.2,146.1 320.0,156.0\" class=\"dm dash\" fill=\"none\"/><line x1=\"150.0\" y1=\"70.0\" x2=\"150.0\" y2=\"156.0\" class=\"dm\"/><line x1=\"145.0\" y1=\"70.0\" x2=\"155.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"145.0\" y1=\"156.0\" x2=\"155.0\" y2=\"156.0\" class=\"dm\"/><text x=\"158.0\" y=\"117.0\" class=\"lb\" text-anchor=\"start\">1.25 m</text><text x=\"354\" y=\"184\" class=\"nts\" text-anchor=\"end\">not to scale</text></svg><br>Ignoring air resistance, how far from the foot of the table does it land?",
+  "q": "A ball rolls off a horizontal table \\(1.25\\text{ m}\\) high at \\(3.0\\text{ m s}^{-1}\\).<br><svg class=\"fig dg\" viewBox=\"0 0 360 190\" style=\"max-width:360px\" role=\"img\" aria-label=\"Ball leaving a horizontal table 1.25 m high at 3.0 m/s\"><desc>Ball leaving a horizontal table 1.25 m high at 3.0 m/s</desc><defs><marker id=\"ah68\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"10.0\" y1=\"156.0\" x2=\"350.0\" y2=\"156.0\" class=\"sd\"/><line x1=\"14.0\" y1=\"156.0\" x2=\"7.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"24.0\" y1=\"156.0\" x2=\"17.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"156.0\" x2=\"27.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"156.0\" x2=\"37.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"156.0\" x2=\"47.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"156.0\" x2=\"57.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"156.0\" x2=\"67.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"156.0\" x2=\"77.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"156.0\" x2=\"87.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"156.0\" x2=\"97.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"156.0\" x2=\"107.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"156.0\" x2=\"117.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"156.0\" x2=\"127.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"156.0\" x2=\"137.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"156.0\" x2=\"147.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"156.0\" x2=\"157.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"156.0\" x2=\"167.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"156.0\" x2=\"177.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"156.0\" x2=\"187.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"156.0\" x2=\"197.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"156.0\" x2=\"207.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"156.0\" x2=\"217.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"156.0\" x2=\"227.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"156.0\" x2=\"237.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"156.0\" x2=\"247.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"156.0\" x2=\"257.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"156.0\" x2=\"267.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"156.0\" x2=\"277.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"156.0\" x2=\"287.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"156.0\" x2=\"297.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"156.0\" x2=\"307.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"156.0\" x2=\"317.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"156.0\" x2=\"327.0\" y2=\"163.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"156.0\" x2=\"337.0\" y2=\"163.0\" class=\"ht\"/><rect x=\"20.0\" y=\"60.0\" width=\"110.0\" height=\"10.0\" class=\"bm\" /><line x1=\"30.0\" y1=\"70.0\" x2=\"30.0\" y2=\"156.0\" class=\"sd\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"120.0\" y2=\"156.0\" class=\"sd\"/><circle cx=\"124\" cy=\"54\" r=\"6\" class=\"bx\"/><line x1=\"130.0\" y1=\"54.0\" x2=\"186.0\" y2=\"54.0\" class=\"ar\" marker-end=\"url(#ah68)\"/><text x=\"160.0\" y=\"46.0\" class=\"lb\" text-anchor=\"middle\">3.0 m s⁻¹</text><polyline points=\"124.0,54.0 133.8,54.3 143.6,55.0 153.4,56.3 163.2,58.1 173.0,60.4 182.8,63.2 192.6,66.5 202.4,70.3 212.2,74.7 222.0,79.5 231.8,84.9 241.6,90.7 251.4,97.1 261.2,104.0 271.0,111.4 280.8,119.3 290.6,127.7 300.4,136.6 310.2,146.1 320.0,156.0\" class=\"dm dash\" fill=\"none\"/><line x1=\"150.0\" y1=\"70.0\" x2=\"150.0\" y2=\"156.0\" class=\"dm\"/><line x1=\"145.0\" y1=\"70.0\" x2=\"155.0\" y2=\"70.0\" class=\"dm\"/><line x1=\"145.0\" y1=\"156.0\" x2=\"155.0\" y2=\"156.0\" class=\"dm\"/><text x=\"158.0\" y=\"117.0\" class=\"lb\" text-anchor=\"start\">1.25 m</text><text x=\"354\" y=\"184\" class=\"nts\" text-anchor=\"end\">not to scale</text></svg><br>Ignoring air resistance, how far from the foot of the table does it land?",
   "options": [
    "\\(0.760\\text{ m}\\)",
    "\\(1.51\\text{ m}\\)",
@@ -904,7 +904,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.4"
   ],
-  "q": "A stone is thrown horizontally from a cliff \\(45\\text{ m}\\) high and lands \\(60\\text{ m}\\) from the foot of the cliff.<br><svg class=\"fig dg\" viewBox=\"0 0 380 220\" style=\"max-width:380px\" role=\"img\" aria-label=\"Stone thrown horizontally at speed u from a cliff 45 m high, landing 60 m from the foot of the cliff\"><desc>Stone thrown horizontally at speed u from a cliff 45 m high, landing 60 m from the foot of the cliff</desc><defs><marker id=\"ah68\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><polygon points=\"10.0,40.0 90.0,40.0 90.0,180.0 10.0,180.0\" class=\"sl\"/><line x1=\"90.0\" y1=\"180.0\" x2=\"370.0\" y2=\"180.0\" class=\"sd\"/><line x1=\"94.0\" y1=\"180.0\" x2=\"87.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"180.0\" x2=\"97.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"180.0\" x2=\"107.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"180.0\" x2=\"117.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"180.0\" x2=\"127.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"180.0\" x2=\"137.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"180.0\" x2=\"147.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"180.0\" x2=\"157.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"180.0\" x2=\"167.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"180.0\" x2=\"177.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"180.0\" x2=\"187.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"180.0\" x2=\"197.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"207.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"180.0\" x2=\"217.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"180.0\" x2=\"227.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"180.0\" x2=\"237.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"180.0\" x2=\"247.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"180.0\" x2=\"257.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"180.0\" x2=\"267.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"180.0\" x2=\"277.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"180.0\" x2=\"287.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"180.0\" x2=\"297.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"180.0\" x2=\"307.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"180.0\" x2=\"317.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"180.0\" x2=\"327.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"180.0\" x2=\"337.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"354.0\" y1=\"180.0\" x2=\"347.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"364.0\" y1=\"180.0\" x2=\"357.0\" y2=\"187.0\" class=\"ht\"/><circle cx=\"84\" cy=\"34\" r=\"6\" class=\"bx\"/><line x1=\"90.0\" y1=\"34.0\" x2=\"146.0\" y2=\"34.0\" class=\"ar\" marker-end=\"url(#ah68)\"/><text x=\"120.0\" y=\"26.0\" class=\"lb\" text-anchor=\"middle\">u</text><polyline points=\"90.0,34.0 101.5,34.4 113.0,35.5 124.5,37.3 136.0,39.8 147.5,43.1 159.0,47.1 170.5,51.9 182.0,57.4 193.5,63.6 205.0,70.5 216.5,78.2 228.0,86.6 239.5,95.7 251.0,105.5 262.5,116.1 274.0,127.4 285.5,139.5 297.0,152.3 308.5,165.8 320.0,180.0\" class=\"dm dash\" fill=\"none\"/><line x1=\"106.0\" y1=\"40.0\" x2=\"106.0\" y2=\"180.0\" class=\"dm\"/><line x1=\"101.0\" y1=\"40.0\" x2=\"111.0\" y2=\"40.0\" class=\"dm\"/><line x1=\"101.0\" y1=\"180.0\" x2=\"111.0\" y2=\"180.0\" class=\"dm\"/><text x=\"114.0\" y=\"114.0\" class=\"lb\" text-anchor=\"start\">45 m</text><line x1=\"90.0\" y1=\"198.0\" x2=\"320.0\" y2=\"198.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"193.0\" x2=\"90.0\" y2=\"203.0\" class=\"dm\"/><line x1=\"320.0\" y1=\"193.0\" x2=\"320.0\" y2=\"203.0\" class=\"dm\"/><rect x=\"186.6\" y=\"190.0\" width=\"36.8\" height=\"15\" class=\"lbg\"/><text x=\"205.0\" y=\"202.0\" class=\"lb\" text-anchor=\"middle\">60 m</text><text x=\"374\" y=\"214\" class=\"nts\" text-anchor=\"end\">not to scale</text></svg><br>Ignoring air resistance, what was its launch speed?",
+  "q": "A stone is thrown horizontally from a cliff \\(45\\text{ m}\\) high and lands \\(60\\text{ m}\\) from the foot of the cliff.<br><svg class=\"fig dg\" viewBox=\"0 0 380 220\" style=\"max-width:380px\" role=\"img\" aria-label=\"Stone thrown horizontally at speed u from a cliff 45 m high, landing 60 m from the foot of the cliff\"><desc>Stone thrown horizontally at speed u from a cliff 45 m high, landing 60 m from the foot of the cliff</desc><defs><marker id=\"ah69\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><polygon points=\"10.0,40.0 90.0,40.0 90.0,180.0 10.0,180.0\" class=\"sl\"/><line x1=\"90.0\" y1=\"180.0\" x2=\"370.0\" y2=\"180.0\" class=\"sd\"/><line x1=\"94.0\" y1=\"180.0\" x2=\"87.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"180.0\" x2=\"97.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"180.0\" x2=\"107.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"180.0\" x2=\"117.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"180.0\" x2=\"127.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"180.0\" x2=\"137.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"180.0\" x2=\"147.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"180.0\" x2=\"157.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"180.0\" x2=\"167.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"180.0\" x2=\"177.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"180.0\" x2=\"187.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"180.0\" x2=\"197.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"207.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"180.0\" x2=\"217.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"180.0\" x2=\"227.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"180.0\" x2=\"237.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"180.0\" x2=\"247.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"180.0\" x2=\"257.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"180.0\" x2=\"267.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"180.0\" x2=\"277.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"180.0\" x2=\"287.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"180.0\" x2=\"297.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"180.0\" x2=\"307.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"180.0\" x2=\"317.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"180.0\" x2=\"327.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"180.0\" x2=\"337.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"354.0\" y1=\"180.0\" x2=\"347.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"364.0\" y1=\"180.0\" x2=\"357.0\" y2=\"187.0\" class=\"ht\"/><circle cx=\"84\" cy=\"34\" r=\"6\" class=\"bx\"/><line x1=\"90.0\" y1=\"34.0\" x2=\"146.0\" y2=\"34.0\" class=\"ar\" marker-end=\"url(#ah69)\"/><text x=\"120.0\" y=\"26.0\" class=\"lb\" text-anchor=\"middle\">u</text><polyline points=\"90.0,34.0 101.5,34.4 113.0,35.5 124.5,37.3 136.0,39.8 147.5,43.1 159.0,47.1 170.5,51.9 182.0,57.4 193.5,63.6 205.0,70.5 216.5,78.2 228.0,86.6 239.5,95.7 251.0,105.5 262.5,116.1 274.0,127.4 285.5,139.5 297.0,152.3 308.5,165.8 320.0,180.0\" class=\"dm dash\" fill=\"none\"/><line x1=\"106.0\" y1=\"40.0\" x2=\"106.0\" y2=\"180.0\" class=\"dm\"/><line x1=\"101.0\" y1=\"40.0\" x2=\"111.0\" y2=\"40.0\" class=\"dm\"/><line x1=\"101.0\" y1=\"180.0\" x2=\"111.0\" y2=\"180.0\" class=\"dm\"/><text x=\"114.0\" y=\"114.0\" class=\"lb\" text-anchor=\"start\">45 m</text><line x1=\"90.0\" y1=\"198.0\" x2=\"320.0\" y2=\"198.0\" class=\"dm\"/><line x1=\"90.0\" y1=\"193.0\" x2=\"90.0\" y2=\"203.0\" class=\"dm\"/><line x1=\"320.0\" y1=\"193.0\" x2=\"320.0\" y2=\"203.0\" class=\"dm\"/><rect x=\"186.6\" y=\"190.0\" width=\"36.8\" height=\"15\" class=\"lbg\"/><text x=\"205.0\" y=\"202.0\" class=\"lb\" text-anchor=\"middle\">60 m</text><text x=\"374\" y=\"214\" class=\"nts\" text-anchor=\"end\">not to scale</text></svg><br>Ignoring air resistance, what was its launch speed?",
   "options": [
    "\\(9.90\\text{ m s}^{-1}\\)",
    "\\(19.8\\text{ m s}^{-1}\\)",
@@ -991,7 +991,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.5"
   ],
-  "q": "Blocks of mass \\(3.0\\text{ kg}\\) and \\(2.0\\text{ kg}\\) sit side by side on a smooth horizontal surface. A horizontal force of \\(15\\text{ N}\\) pushes the \\(3.0\\text{ kg}\\) block, which pushes the \\(2.0\\text{ kg}\\) block.<br><svg class=\"fig dg\" viewBox=\"0 0 380 120\" style=\"max-width:380px\" role=\"img\" aria-label=\"Blocks of 3.0 kg and 2.0 kg side by side on a smooth surface; 15 N pushes the 3.0 kg block\"><desc>Blocks of 3.0 kg and 2.0 kg side by side on a smooth surface; 15 N pushes the 3.0 kg block</desc><defs><marker id=\"ah63\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"90.0\" x2=\"360.0\" y2=\"90.0\" class=\"sd\"/><line x1=\"24.0\" y1=\"90.0\" x2=\"17.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"90.0\" x2=\"27.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"90.0\" x2=\"37.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"90.0\" x2=\"47.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"90.0\" x2=\"57.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"90.0\" x2=\"67.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"90.0\" x2=\"77.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"90.0\" x2=\"87.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"90.0\" x2=\"97.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"90.0\" x2=\"107.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"90.0\" x2=\"117.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"90.0\" x2=\"127.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"90.0\" x2=\"137.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"90.0\" x2=\"147.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"90.0\" x2=\"157.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"90.0\" x2=\"167.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"90.0\" x2=\"177.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"90.0\" x2=\"187.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"90.0\" x2=\"197.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"90.0\" x2=\"207.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"90.0\" x2=\"217.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"90.0\" x2=\"227.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"90.0\" x2=\"237.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"90.0\" x2=\"247.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"90.0\" x2=\"257.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"90.0\" x2=\"267.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"90.0\" x2=\"277.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"90.0\" x2=\"287.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"90.0\" x2=\"297.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"90.0\" x2=\"307.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"90.0\" x2=\"317.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"90.0\" x2=\"327.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"90.0\" x2=\"337.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"354.0\" y1=\"90.0\" x2=\"347.0\" y2=\"97.0\" class=\"ht\"/><rect x=\"140.0\" y=\"40.0\" width=\"80.0\" height=\"50.0\" class=\"bx\" /><text x=\"180.0\" y=\"69.0\" class=\"lb\" text-anchor=\"middle\">3.0 kg</text><rect x=\"220.0\" y=\"54.0\" width=\"62.0\" height=\"36.0\" class=\"bx\" /><text x=\"251.0\" y=\"76.0\" class=\"lb\" text-anchor=\"middle\">2.0 kg</text><line x1=\"60.0\" y1=\"65.0\" x2=\"138.0\" y2=\"65.0\" class=\"ar\" marker-end=\"url(#ah63)\"/><text x=\"90.0\" y=\"57.0\" class=\"lb\" text-anchor=\"middle\">15 N</text></svg><br>What is the force between the blocks?",
+  "q": "Blocks of mass \\(3.0\\text{ kg}\\) and \\(2.0\\text{ kg}\\) sit side by side on a smooth horizontal surface. A horizontal force of \\(15\\text{ N}\\) pushes the \\(3.0\\text{ kg}\\) block, which pushes the \\(2.0\\text{ kg}\\) block.<br><svg class=\"fig dg\" viewBox=\"0 0 380 120\" style=\"max-width:380px\" role=\"img\" aria-label=\"Blocks of 3.0 kg and 2.0 kg side by side on a smooth surface; 15 N pushes the 3.0 kg block\"><desc>Blocks of 3.0 kg and 2.0 kg side by side on a smooth surface; 15 N pushes the 3.0 kg block</desc><defs><marker id=\"ah64\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"90.0\" x2=\"360.0\" y2=\"90.0\" class=\"sd\"/><line x1=\"24.0\" y1=\"90.0\" x2=\"17.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"90.0\" x2=\"27.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"90.0\" x2=\"37.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"90.0\" x2=\"47.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"90.0\" x2=\"57.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"90.0\" x2=\"67.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"90.0\" x2=\"77.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"90.0\" x2=\"87.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"90.0\" x2=\"97.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"90.0\" x2=\"107.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"90.0\" x2=\"117.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"90.0\" x2=\"127.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"90.0\" x2=\"137.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"90.0\" x2=\"147.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"90.0\" x2=\"157.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"90.0\" x2=\"167.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"90.0\" x2=\"177.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"90.0\" x2=\"187.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"90.0\" x2=\"197.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"90.0\" x2=\"207.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"90.0\" x2=\"217.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"90.0\" x2=\"227.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"90.0\" x2=\"237.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"90.0\" x2=\"247.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"90.0\" x2=\"257.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"90.0\" x2=\"267.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"90.0\" x2=\"277.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"90.0\" x2=\"287.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"90.0\" x2=\"297.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"90.0\" x2=\"307.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"90.0\" x2=\"317.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"90.0\" x2=\"327.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"90.0\" x2=\"337.0\" y2=\"97.0\" class=\"ht\"/><line x1=\"354.0\" y1=\"90.0\" x2=\"347.0\" y2=\"97.0\" class=\"ht\"/><rect x=\"140.0\" y=\"40.0\" width=\"80.0\" height=\"50.0\" class=\"bx\" /><text x=\"180.0\" y=\"69.0\" class=\"lb\" text-anchor=\"middle\">3.0 kg</text><rect x=\"220.0\" y=\"54.0\" width=\"62.0\" height=\"36.0\" class=\"bx\" /><text x=\"251.0\" y=\"76.0\" class=\"lb\" text-anchor=\"middle\">2.0 kg</text><line x1=\"60.0\" y1=\"65.0\" x2=\"138.0\" y2=\"65.0\" class=\"ar\" marker-end=\"url(#ah64)\"/><text x=\"90.0\" y=\"57.0\" class=\"lb\" text-anchor=\"middle\">15 N</text></svg><br>What is the force between the blocks?",
   "options": [
    "\\(6.0\\text{ N}\\)",
    "\\(9.0\\text{ N}\\)",
@@ -1020,7 +1020,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.5"
   ],
-  "q": "Masses of \\(3.0\\text{ kg}\\) and \\(1.0\\text{ kg}\\) hang on either side of a light string over a frictionless pulley and are released.<br><svg class=\"fig dg\" viewBox=\"0 0 300 230\" style=\"max-width:300px\" role=\"img\" aria-label=\"3.0 kg and 1.0 kg masses on either side of a string over a frictionless pulley\"><desc>3.0 kg and 1.0 kg masses on either side of a string over a frictionless pulley</desc><defs><marker id=\"ah64\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"110.0\" y1=\"12.0\" x2=\"190.0\" y2=\"12.0\" class=\"sd\"/><line x1=\"114.0\" y1=\"12.0\" x2=\"107.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"12.0\" x2=\"117.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"12.0\" x2=\"127.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"12.0\" x2=\"137.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"12.0\" x2=\"147.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"12.0\" x2=\"157.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"12.0\" x2=\"167.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"12.0\" x2=\"177.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"16.0\" class=\"sd\"/><circle cx=\"150.0\" cy=\"46\" r=\"30\" class=\"bx\"/><circle cx=\"150.0\" cy=\"46\" r=\"3\" class=\"pvd\"/><line x1=\"120.0\" y1=\"46.0\" x2=\"120.0\" y2=\"150.0\" class=\"rp\"/><line x1=\"180.0\" y1=\"46.0\" x2=\"180.0\" y2=\"120.0\" class=\"rp\"/><rect x=\"96.0\" y=\"150.0\" width=\"48.0\" height=\"40.0\" class=\"bx\" /><text x=\"120.0\" y=\"175.0\" class=\"lb\" text-anchor=\"middle\">3.0 kg</text><rect x=\"160.0\" y=\"120.0\" width=\"40.0\" height=\"34.0\" class=\"bx\" /><text x=\"180.0\" y=\"142.0\" class=\"lb\" text-anchor=\"middle\">1.0 kg</text></svg><br>What is the magnitude of their acceleration?",
+  "q": "Masses of \\(3.0\\text{ kg}\\) and \\(1.0\\text{ kg}\\) hang on either side of a light string over a frictionless pulley and are released.<br><svg class=\"fig dg\" viewBox=\"0 0 300 230\" style=\"max-width:300px\" role=\"img\" aria-label=\"3.0 kg and 1.0 kg masses on either side of a string over a frictionless pulley\"><desc>3.0 kg and 1.0 kg masses on either side of a string over a frictionless pulley</desc><defs><marker id=\"ah65\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"110.0\" y1=\"12.0\" x2=\"190.0\" y2=\"12.0\" class=\"sd\"/><line x1=\"114.0\" y1=\"12.0\" x2=\"107.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"12.0\" x2=\"117.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"12.0\" x2=\"127.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"12.0\" x2=\"137.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"12.0\" x2=\"147.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"12.0\" x2=\"157.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"12.0\" x2=\"167.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"12.0\" x2=\"177.0\" y2=\"5.0\" class=\"ht\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"16.0\" class=\"sd\"/><circle cx=\"150.0\" cy=\"46\" r=\"30\" class=\"bx\"/><circle cx=\"150.0\" cy=\"46\" r=\"3\" class=\"pvd\"/><line x1=\"120.0\" y1=\"46.0\" x2=\"120.0\" y2=\"150.0\" class=\"rp\"/><line x1=\"180.0\" y1=\"46.0\" x2=\"180.0\" y2=\"120.0\" class=\"rp\"/><rect x=\"96.0\" y=\"150.0\" width=\"48.0\" height=\"40.0\" class=\"bx\" /><text x=\"120.0\" y=\"175.0\" class=\"lb\" text-anchor=\"middle\">3.0 kg</text><rect x=\"160.0\" y=\"120.0\" width=\"40.0\" height=\"34.0\" class=\"bx\" /><text x=\"180.0\" y=\"142.0\" class=\"lb\" text-anchor=\"middle\">1.0 kg</text></svg><br>What is the magnitude of their acceleration?",
   "options": [
    "\\(2.45\\text{ m s}^{-2}\\)",
    "\\(4.91\\text{ m s}^{-2}\\)",
@@ -1397,7 +1397,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.7"
   ],
-  "q": "A sledge is pulled \\(40\\text{ m}\\) along level ground by a rope at \\(30^\\circ\\) above the horizontal. The tension in the rope is \\(50\\text{ N}\\).<br><svg class=\"fig dg\" viewBox=\"0 0 360 130\" style=\"max-width:360px\" role=\"img\" aria-label=\"Sledge pulled by a rope at 30° above the horizontal with tension 50 N\"><desc>Sledge pulled by a rope at 30° above the horizontal with tension 50 N</desc><defs><marker id=\"ah70\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"10.0\" y1=\"100.0\" x2=\"350.0\" y2=\"100.0\" class=\"sd\"/><line x1=\"14.0\" y1=\"100.0\" x2=\"7.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"24.0\" y1=\"100.0\" x2=\"17.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"100.0\" x2=\"27.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"100.0\" x2=\"37.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"100.0\" x2=\"47.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"100.0\" x2=\"57.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"100.0\" x2=\"67.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"100.0\" x2=\"77.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"100.0\" x2=\"87.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"100.0\" x2=\"97.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"100.0\" x2=\"107.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"100.0\" x2=\"117.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"100.0\" x2=\"127.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"100.0\" x2=\"137.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"100.0\" x2=\"147.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"100.0\" x2=\"157.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"100.0\" x2=\"167.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"100.0\" x2=\"177.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"100.0\" x2=\"187.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"100.0\" x2=\"197.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"100.0\" x2=\"207.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"100.0\" x2=\"217.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"100.0\" x2=\"227.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"100.0\" x2=\"237.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"100.0\" x2=\"247.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"100.0\" x2=\"257.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"100.0\" x2=\"267.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"100.0\" x2=\"277.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"100.0\" x2=\"287.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"100.0\" x2=\"297.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"100.0\" x2=\"307.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"100.0\" x2=\"317.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"100.0\" x2=\"327.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"100.0\" x2=\"337.0\" y2=\"107.0\" class=\"ht\"/><polygon points=\"110.0,74.0 190.0,74.0 200.0,92.0 100.0,92.0\" class=\"bx\"/><line x1=\"96.0\" y1=\"98.0\" x2=\"204.0\" y2=\"98.0\" class=\"sd\"/><line x1=\"190.0\" y1=\"74.0\" x2=\"293.9\" y2=\"14.0\" class=\"ar\" marker-end=\"url(#ah70)\"/><text x=\"297.9\" y=\"18.0\" class=\"lb\" text-anchor=\"start\">50 N</text><line x1=\"190.0\" y1=\"74.0\" x2=\"300.0\" y2=\"74.0\" class=\"dm dash\"/><path d=\"M230.0,74.0 A40,40 0 0 0 224.6,54.0\" class=\"dm\"/><text x=\"242.2\" y=\"64.0\" class=\"lb\" text-anchor=\"middle\">30°</text></svg><br>How much work does the tension do?",
+  "q": "A sledge is pulled \\(40\\text{ m}\\) along level ground by a rope at \\(30^\\circ\\) above the horizontal. The tension in the rope is \\(50\\text{ N}\\).<br><svg class=\"fig dg\" viewBox=\"0 0 360 130\" style=\"max-width:360px\" role=\"img\" aria-label=\"Sledge pulled by a rope at 30° above the horizontal with tension 50 N\"><desc>Sledge pulled by a rope at 30° above the horizontal with tension 50 N</desc><defs><marker id=\"ah71\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"10.0\" y1=\"100.0\" x2=\"350.0\" y2=\"100.0\" class=\"sd\"/><line x1=\"14.0\" y1=\"100.0\" x2=\"7.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"24.0\" y1=\"100.0\" x2=\"17.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"100.0\" x2=\"27.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"100.0\" x2=\"37.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"100.0\" x2=\"47.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"100.0\" x2=\"57.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"100.0\" x2=\"67.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"100.0\" x2=\"77.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"100.0\" x2=\"87.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"100.0\" x2=\"97.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"100.0\" x2=\"107.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"100.0\" x2=\"117.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"100.0\" x2=\"127.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"100.0\" x2=\"137.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"100.0\" x2=\"147.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"100.0\" x2=\"157.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"100.0\" x2=\"167.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"100.0\" x2=\"177.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"100.0\" x2=\"187.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"100.0\" x2=\"197.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"100.0\" x2=\"207.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"100.0\" x2=\"217.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"100.0\" x2=\"227.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"100.0\" x2=\"237.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"100.0\" x2=\"247.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"100.0\" x2=\"257.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"100.0\" x2=\"267.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"100.0\" x2=\"277.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"100.0\" x2=\"287.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"100.0\" x2=\"297.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"100.0\" x2=\"307.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"100.0\" x2=\"317.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"100.0\" x2=\"327.0\" y2=\"107.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"100.0\" x2=\"337.0\" y2=\"107.0\" class=\"ht\"/><polygon points=\"110.0,74.0 190.0,74.0 200.0,92.0 100.0,92.0\" class=\"bx\"/><line x1=\"96.0\" y1=\"98.0\" x2=\"204.0\" y2=\"98.0\" class=\"sd\"/><line x1=\"190.0\" y1=\"74.0\" x2=\"293.9\" y2=\"14.0\" class=\"ar\" marker-end=\"url(#ah71)\"/><text x=\"297.9\" y=\"18.0\" class=\"lb\" text-anchor=\"start\">50 N</text><line x1=\"190.0\" y1=\"74.0\" x2=\"300.0\" y2=\"74.0\" class=\"dm dash\"/><path d=\"M230.0,74.0 A40,40 0 0 0 224.6,54.0\" class=\"dm\"/><text x=\"242.2\" y=\"64.0\" class=\"lb\" text-anchor=\"middle\">30°</text></svg><br>How much work does the tension do?",
   "options": [
    "\\(1000\\text{ J}\\)",
    "\\(1730\\text{ J}\\)",
@@ -1890,7 +1890,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.2.1"
   ],
-  "q": "A spring extends by \\(4.0\\text{ cm}\\) when a \\(6.0\\text{ N}\\) load hangs from it. Two of these springs are joined end to end (in series) and the same \\(6.0\\text{ N}\\) load is hung from them.<br><svg class=\"fig dg\" viewBox=\"0 0 380 220\" style=\"max-width:380px\" role=\"img\" aria-label=\"One spring with a 6.0 N load, and two identical springs joined end to end with the same 6.0 N load\"><desc>One spring with a 6.0 N load, and two identical springs joined end to end with the same 6.0 N load</desc><defs><marker id=\"ah71\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"30.0\" y1=\"20.0\" x2=\"350.0\" y2=\"20.0\" class=\"sd\"/><line x1=\"34.0\" y1=\"20.0\" x2=\"27.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"20.0\" x2=\"37.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"20.0\" x2=\"47.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"20.0\" x2=\"57.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"20.0\" x2=\"67.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"20.0\" x2=\"77.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"20.0\" x2=\"87.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"20.0\" x2=\"97.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"20.0\" x2=\"107.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"20.0\" x2=\"117.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"20.0\" x2=\"127.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"20.0\" x2=\"137.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"20.0\" x2=\"147.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"20.0\" x2=\"157.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"20.0\" x2=\"167.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"20.0\" x2=\"177.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"20.0\" x2=\"187.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"20.0\" x2=\"197.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"20.0\" x2=\"207.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"20.0\" x2=\"217.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"20.0\" x2=\"227.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"237.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"20.0\" x2=\"247.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"20.0\" x2=\"257.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"20.0\" x2=\"267.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"20.0\" x2=\"277.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"20.0\" x2=\"287.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"20.0\" x2=\"297.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"20.0\" x2=\"307.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"20.0\" x2=\"317.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"20.0\" x2=\"327.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"20.0\" x2=\"337.0\" y2=\"13.0\" class=\"ht\"/><polyline points=\"100.0,20.0 100.0,26.0 108.0,30.1 92.0,34.3 108.0,38.4 92.0,42.6 108.0,46.7 92.0,50.9 108.0,55.0 92.0,59.1 108.0,63.3 92.0,67.4 108.0,71.6 92.0,75.7 108.0,79.9 100.0,84.0 100.0,90.0\" class=\"sd\" fill=\"none\"/><rect x=\"80.0\" y=\"90.0\" width=\"40.0\" height=\"24.0\" class=\"bx\" /><text x=\"100.0\" y=\"106.0\" class=\"lb\" text-anchor=\"middle\">6.0 N</text><text x=\"100.0\" y=\"140.0\" class=\"lbs\" text-anchor=\"middle\">one spring</text><polyline points=\"260.0,20.0 260.0,26.0 268.0,29.7 252.0,33.4 268.0,37.1 252.0,40.9 268.0,44.6 252.0,48.3 268.0,52.0 252.0,55.7 268.0,59.4 252.0,63.1 268.0,66.9 252.0,70.6 268.0,74.3 260.0,78.0 260.0,84.0\" class=\"sd\" fill=\"none\"/><circle cx=\"260\" cy=\"88\" r=\"4\" class=\"bx\"/><polyline points=\"260.0,92.0 260.0,98.0 268.0,101.7 252.0,105.4 268.0,109.1 252.0,112.9 268.0,116.6 252.0,120.3 268.0,124.0 252.0,127.7 268.0,131.4 252.0,135.1 268.0,138.9 252.0,142.6 268.0,146.3 260.0,150.0 260.0,156.0\" class=\"sd\" fill=\"none\"/><rect x=\"240.0\" y=\"156.0\" width=\"40.0\" height=\"24.0\" class=\"bx\" /><text x=\"260.0\" y=\"172.0\" class=\"lb\" text-anchor=\"middle\">6.0 N</text><text x=\"260.0\" y=\"204.0\" class=\"lbs\" text-anchor=\"middle\">two springs in series</text></svg><br>What is the total extension?",
+  "q": "A spring extends by \\(4.0\\text{ cm}\\) when a \\(6.0\\text{ N}\\) load hangs from it. Two of these springs are joined end to end (in series) and the same \\(6.0\\text{ N}\\) load is hung from them.<br><svg class=\"fig dg\" viewBox=\"0 0 380 220\" style=\"max-width:380px\" role=\"img\" aria-label=\"One spring with a 6.0 N load, and two identical springs joined end to end with the same 6.0 N load\"><desc>One spring with a 6.0 N load, and two identical springs joined end to end with the same 6.0 N load</desc><defs><marker id=\"ah72\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"30.0\" y1=\"20.0\" x2=\"350.0\" y2=\"20.0\" class=\"sd\"/><line x1=\"34.0\" y1=\"20.0\" x2=\"27.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"20.0\" x2=\"37.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"20.0\" x2=\"47.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"20.0\" x2=\"57.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"20.0\" x2=\"67.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"20.0\" x2=\"77.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"20.0\" x2=\"87.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"20.0\" x2=\"97.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"20.0\" x2=\"107.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"20.0\" x2=\"117.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"20.0\" x2=\"127.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"20.0\" x2=\"137.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"20.0\" x2=\"147.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"20.0\" x2=\"157.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"20.0\" x2=\"167.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"20.0\" x2=\"177.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"20.0\" x2=\"187.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"20.0\" x2=\"197.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"20.0\" x2=\"207.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"20.0\" x2=\"217.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"20.0\" x2=\"227.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"237.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"20.0\" x2=\"247.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"20.0\" x2=\"257.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"20.0\" x2=\"267.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"20.0\" x2=\"277.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"20.0\" x2=\"287.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"20.0\" x2=\"297.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"20.0\" x2=\"307.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"20.0\" x2=\"317.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"20.0\" x2=\"327.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"20.0\" x2=\"337.0\" y2=\"13.0\" class=\"ht\"/><polyline points=\"100.0,20.0 100.0,26.0 108.0,30.1 92.0,34.3 108.0,38.4 92.0,42.6 108.0,46.7 92.0,50.9 108.0,55.0 92.0,59.1 108.0,63.3 92.0,67.4 108.0,71.6 92.0,75.7 108.0,79.9 100.0,84.0 100.0,90.0\" class=\"sd\" fill=\"none\"/><rect x=\"80.0\" y=\"90.0\" width=\"40.0\" height=\"24.0\" class=\"bx\" /><text x=\"100.0\" y=\"106.0\" class=\"lb\" text-anchor=\"middle\">6.0 N</text><text x=\"100.0\" y=\"140.0\" class=\"lbs\" text-anchor=\"middle\">one spring</text><polyline points=\"260.0,20.0 260.0,26.0 268.0,29.7 252.0,33.4 268.0,37.1 252.0,40.9 268.0,44.6 252.0,48.3 268.0,52.0 252.0,55.7 268.0,59.4 252.0,63.1 268.0,66.9 252.0,70.6 268.0,74.3 260.0,78.0 260.0,84.0\" class=\"sd\" fill=\"none\"/><circle cx=\"260\" cy=\"88\" r=\"4\" class=\"bx\"/><polyline points=\"260.0,92.0 260.0,98.0 268.0,101.7 252.0,105.4 268.0,109.1 252.0,112.9 268.0,116.6 252.0,120.3 268.0,124.0 252.0,127.7 268.0,131.4 252.0,135.1 268.0,138.9 252.0,142.6 268.0,146.3 260.0,150.0 260.0,156.0\" class=\"sd\" fill=\"none\"/><rect x=\"240.0\" y=\"156.0\" width=\"40.0\" height=\"24.0\" class=\"bx\" /><text x=\"260.0\" y=\"172.0\" class=\"lb\" text-anchor=\"middle\">6.0 N</text><text x=\"260.0\" y=\"204.0\" class=\"lbs\" text-anchor=\"middle\">two springs in series</text></svg><br>What is the total extension?",
   "options": [
    "\\(2.0\\text{ cm}\\)",
    "\\(4.0\\text{ cm}\\)",
@@ -2354,7 +2354,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.1"
   ],
-  "q": "A \\(20\\text{ N}\\) weight hangs from two strings. One string makes \\(30^\\circ\\) with the horizontal and the other makes \\(60^\\circ\\) with the horizontal.<br><svg class=\"fig dg\" viewBox=\"0 0 380 190\" style=\"max-width:380px\" role=\"img\" aria-label=\"20 N weight hanging from two strings, at 30° and 60° to the horizontal\"><desc>20 N weight hanging from two strings, at 30° and 60° to the horizontal</desc><defs><marker id=\"ah54\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"36.1\" y1=\"24.0\" x2=\"343.9\" y2=\"24.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"33.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"50.0\" y1=\"24.0\" x2=\"43.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"60.0\" y1=\"24.0\" x2=\"53.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"70.0\" y1=\"24.0\" x2=\"63.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"80.0\" y1=\"24.0\" x2=\"73.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"90.0\" y1=\"24.0\" x2=\"83.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"100.0\" y1=\"24.0\" x2=\"93.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"110.0\" y1=\"24.0\" x2=\"103.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"120.0\" y1=\"24.0\" x2=\"113.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"130.0\" y1=\"24.0\" x2=\"123.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"140.0\" y1=\"24.0\" x2=\"133.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"150.0\" y1=\"24.0\" x2=\"143.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"160.0\" y1=\"24.0\" x2=\"153.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"170.0\" y1=\"24.0\" x2=\"163.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"180.0\" y1=\"24.0\" x2=\"173.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"190.0\" y1=\"24.0\" x2=\"183.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"200.0\" y1=\"24.0\" x2=\"193.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"210.0\" y1=\"24.0\" x2=\"203.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"220.0\" y1=\"24.0\" x2=\"213.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"230.0\" y1=\"24.0\" x2=\"223.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"240.0\" y1=\"24.0\" x2=\"233.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"250.0\" y1=\"24.0\" x2=\"243.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"260.0\" y1=\"24.0\" x2=\"253.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"270.0\" y1=\"24.0\" x2=\"263.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"280.0\" y1=\"24.0\" x2=\"273.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"290.0\" y1=\"24.0\" x2=\"283.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"300.0\" y1=\"24.0\" x2=\"293.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"310.0\" y1=\"24.0\" x2=\"303.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"320.0\" y1=\"24.0\" x2=\"313.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"330.0\" y1=\"24.0\" x2=\"323.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"340.0\" y1=\"24.0\" x2=\"333.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"56.1\" y1=\"24.0\" x2=\"257.0\" y2=\"140.0\" class=\"rp\"/><line x1=\"323.9\" y1=\"24.0\" x2=\"257.0\" y2=\"140.0\" class=\"rp\"/><line x1=\"187.0\" y1=\"140.0\" x2=\"327.0\" y2=\"140.0\" class=\"dm dash\"/><path d=\"M231.0,125.0 A30,30 0 0 0 227.0,140.0\" class=\"dm\"/><text x=\"212.5\" y=\"132.1\" class=\"lb\" text-anchor=\"middle\">30°</text><path d=\"M287.0,140.0 A30,30 0 0 0 272.0,114.0\" class=\"dm\"/><text x=\"296.8\" y=\"121.0\" class=\"lb\" text-anchor=\"middle\">60°</text><rect x=\"235.0\" y=\"140.0\" width=\"44.0\" height=\"28.0\" class=\"bx\" /><text x=\"257.0\" y=\"159.0\" class=\"lb\" text-anchor=\"middle\">20 N</text></svg><br>What is the tension in the string at \\(60^\\circ\\) to the horizontal?",
+  "q": "A \\(20\\text{ N}\\) weight hangs from two strings. One string makes \\(30^\\circ\\) with the horizontal and the other makes \\(60^\\circ\\) with the horizontal.<br><svg class=\"fig dg\" viewBox=\"0 0 380 190\" style=\"max-width:380px\" role=\"img\" aria-label=\"20 N weight hanging from two strings, at 30° and 60° to the horizontal\"><desc>20 N weight hanging from two strings, at 30° and 60° to the horizontal</desc><defs><marker id=\"ah55\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"36.1\" y1=\"24.0\" x2=\"343.9\" y2=\"24.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"33.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"50.0\" y1=\"24.0\" x2=\"43.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"60.0\" y1=\"24.0\" x2=\"53.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"70.0\" y1=\"24.0\" x2=\"63.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"80.0\" y1=\"24.0\" x2=\"73.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"90.0\" y1=\"24.0\" x2=\"83.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"100.0\" y1=\"24.0\" x2=\"93.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"110.0\" y1=\"24.0\" x2=\"103.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"120.0\" y1=\"24.0\" x2=\"113.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"130.0\" y1=\"24.0\" x2=\"123.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"140.0\" y1=\"24.0\" x2=\"133.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"150.0\" y1=\"24.0\" x2=\"143.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"160.0\" y1=\"24.0\" x2=\"153.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"170.0\" y1=\"24.0\" x2=\"163.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"180.0\" y1=\"24.0\" x2=\"173.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"190.0\" y1=\"24.0\" x2=\"183.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"200.0\" y1=\"24.0\" x2=\"193.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"210.0\" y1=\"24.0\" x2=\"203.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"220.0\" y1=\"24.0\" x2=\"213.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"230.0\" y1=\"24.0\" x2=\"223.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"240.0\" y1=\"24.0\" x2=\"233.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"250.0\" y1=\"24.0\" x2=\"243.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"260.0\" y1=\"24.0\" x2=\"253.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"270.0\" y1=\"24.0\" x2=\"263.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"280.0\" y1=\"24.0\" x2=\"273.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"290.0\" y1=\"24.0\" x2=\"283.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"300.0\" y1=\"24.0\" x2=\"293.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"310.0\" y1=\"24.0\" x2=\"303.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"320.0\" y1=\"24.0\" x2=\"313.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"330.0\" y1=\"24.0\" x2=\"323.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"340.0\" y1=\"24.0\" x2=\"333.0\" y2=\"17.0\" class=\"ht\"/><line x1=\"56.1\" y1=\"24.0\" x2=\"257.0\" y2=\"140.0\" class=\"rp\"/><line x1=\"323.9\" y1=\"24.0\" x2=\"257.0\" y2=\"140.0\" class=\"rp\"/><line x1=\"187.0\" y1=\"140.0\" x2=\"327.0\" y2=\"140.0\" class=\"dm dash\"/><path d=\"M231.0,125.0 A30,30 0 0 0 227.0,140.0\" class=\"dm\"/><text x=\"212.5\" y=\"132.1\" class=\"lb\" text-anchor=\"middle\">30°</text><path d=\"M287.0,140.0 A30,30 0 0 0 272.0,114.0\" class=\"dm\"/><text x=\"296.8\" y=\"121.0\" class=\"lb\" text-anchor=\"middle\">60°</text><rect x=\"235.0\" y=\"140.0\" width=\"44.0\" height=\"28.0\" class=\"bx\" /><text x=\"257.0\" y=\"159.0\" class=\"lb\" text-anchor=\"middle\">20 N</text></svg><br>What is the tension in the string at \\(60^\\circ\\) to the horizontal?",
   "options": [
    "\\(10.0\\text{ N}\\)",
    "\\(17.3\\text{ N}\\)",
@@ -2441,7 +2441,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.2"
   ],
-  "q": "A uniform beam \\(2.0\\text{ m}\\) long and of weight \\(120\\text{ N}\\) is hinged at a wall and held horizontal by a cable attached to its far end. The cable makes \\(30^\\circ\\) with the beam. A load of \\(80\\text{ N}\\) hangs from the far end.<br><svg class=\"fig dg\" viewBox=\"0 0 380 277\" style=\"max-width:380px\" role=\"img\" aria-label=\"Uniform beam 2.0 m long, weight 120 N, hinged to a wall, held horizontal by a cable from its far end at 30° to the beam; 80 N load at the far end\"><desc>Uniform beam 2.0 m long, weight 120 N, hinged to a wall, held horizontal by a cable from its far end at 30° to the beam; 80 N load at the far end</desc><defs><marker id=\"ah59\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"40.0\" y1=\"10.0\" x2=\"40.0\" y2=\"217.4\" class=\"sd\"/><line x1=\"40.0\" y1=\"14.0\" x2=\"33.0\" y2=\"21.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"33.0\" y2=\"31.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"34.0\" x2=\"33.0\" y2=\"41.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"44.0\" x2=\"33.0\" y2=\"51.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"54.0\" x2=\"33.0\" y2=\"61.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"64.0\" x2=\"33.0\" y2=\"71.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"74.0\" x2=\"33.0\" y2=\"81.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"84.0\" x2=\"33.0\" y2=\"91.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"94.0\" x2=\"33.0\" y2=\"101.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"104.0\" x2=\"33.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"114.0\" x2=\"33.0\" y2=\"121.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"124.0\" x2=\"33.0\" y2=\"131.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"134.0\" x2=\"33.0\" y2=\"141.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"144.0\" x2=\"33.0\" y2=\"151.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"154.0\" x2=\"33.0\" y2=\"161.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"164.0\" x2=\"33.0\" y2=\"171.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"174.0\" x2=\"33.0\" y2=\"181.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"184.0\" x2=\"33.0\" y2=\"191.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"194.0\" x2=\"33.0\" y2=\"201.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"204.0\" x2=\"33.0\" y2=\"211.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"214.0\" x2=\"33.0\" y2=\"221.0\" class=\"ht\"/><rect x=\"40.0\" y=\"187.4\" width=\"290.0\" height=\"10.0\" class=\"bm\" /><circle cx=\"44\" cy=\"192.43157806499147\" r=\"4\" class=\"pvd\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"330.0\" y2=\"187.4\" class=\"rp\"/><path d=\"M295.4,167.4 A40,40 0 0 0 290.0,187.4\" class=\"dm\"/><text x=\"277.8\" y=\"177.5\" class=\"lb\" text-anchor=\"middle\">30°</text><text x=\"196.0\" y=\"102.1\" class=\"lbs\" text-anchor=\"start\">cable</text><line x1=\"185.0\" y1=\"197.4\" x2=\"185.0\" y2=\"231.4\" class=\"ar dash\" marker-end=\"url(#ah59)\"/><text x=\"191.0\" y=\"227.4\" class=\"lb\" text-anchor=\"start\">120 N</text><line x1=\"330.0\" y1=\"199.4\" x2=\"330.0\" y2=\"233.4\" class=\"ar\" marker-end=\"url(#ah59)\"/><text x=\"338.0\" y=\"229.4\" class=\"lb\" text-anchor=\"start\">80 N</text><text x=\"48.0\" y=\"215.4\" class=\"lbs\" text-anchor=\"start\">hinge</text><line x1=\"40.0\" y1=\"257.4\" x2=\"330.0\" y2=\"257.4\" class=\"dm\"/><line x1=\"40.0\" y1=\"252.4\" x2=\"40.0\" y2=\"262.4\" class=\"dm\"/><line x1=\"330.0\" y1=\"252.4\" x2=\"330.0\" y2=\"262.4\" class=\"dm\"/><rect x=\"163.0\" y=\"249.4\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"185.0\" y=\"261.4\" class=\"lb\" text-anchor=\"middle\">2.0 m</text></svg><br>What is the tension in the cable?",
+  "q": "A uniform beam \\(2.0\\text{ m}\\) long and of weight \\(120\\text{ N}\\) is hinged at a wall and held horizontal by a cable attached to its far end. The cable makes \\(30^\\circ\\) with the beam. A load of \\(80\\text{ N}\\) hangs from the far end.<br><svg class=\"fig dg\" viewBox=\"0 0 380 277\" style=\"max-width:380px\" role=\"img\" aria-label=\"Uniform beam 2.0 m long, weight 120 N, hinged to a wall, held horizontal by a cable from its far end at 30° to the beam; 80 N load at the far end\"><desc>Uniform beam 2.0 m long, weight 120 N, hinged to a wall, held horizontal by a cable from its far end at 30° to the beam; 80 N load at the far end</desc><defs><marker id=\"ah60\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"40.0\" y1=\"10.0\" x2=\"40.0\" y2=\"217.4\" class=\"sd\"/><line x1=\"40.0\" y1=\"14.0\" x2=\"33.0\" y2=\"21.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"33.0\" y2=\"31.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"34.0\" x2=\"33.0\" y2=\"41.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"44.0\" x2=\"33.0\" y2=\"51.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"54.0\" x2=\"33.0\" y2=\"61.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"64.0\" x2=\"33.0\" y2=\"71.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"74.0\" x2=\"33.0\" y2=\"81.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"84.0\" x2=\"33.0\" y2=\"91.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"94.0\" x2=\"33.0\" y2=\"101.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"104.0\" x2=\"33.0\" y2=\"111.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"114.0\" x2=\"33.0\" y2=\"121.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"124.0\" x2=\"33.0\" y2=\"131.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"134.0\" x2=\"33.0\" y2=\"141.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"144.0\" x2=\"33.0\" y2=\"151.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"154.0\" x2=\"33.0\" y2=\"161.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"164.0\" x2=\"33.0\" y2=\"171.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"174.0\" x2=\"33.0\" y2=\"181.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"184.0\" x2=\"33.0\" y2=\"191.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"194.0\" x2=\"33.0\" y2=\"201.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"204.0\" x2=\"33.0\" y2=\"211.0\" class=\"ht\"/><line x1=\"40.0\" y1=\"214.0\" x2=\"33.0\" y2=\"221.0\" class=\"ht\"/><rect x=\"40.0\" y=\"187.4\" width=\"290.0\" height=\"10.0\" class=\"bm\" /><circle cx=\"44\" cy=\"192.43157806499147\" r=\"4\" class=\"pvd\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"330.0\" y2=\"187.4\" class=\"rp\"/><path d=\"M295.4,167.4 A40,40 0 0 0 290.0,187.4\" class=\"dm\"/><text x=\"277.8\" y=\"177.5\" class=\"lb\" text-anchor=\"middle\">30°</text><text x=\"196.0\" y=\"102.1\" class=\"lbs\" text-anchor=\"start\">cable</text><line x1=\"185.0\" y1=\"197.4\" x2=\"185.0\" y2=\"231.4\" class=\"ar dash\" marker-end=\"url(#ah60)\"/><text x=\"191.0\" y=\"227.4\" class=\"lb\" text-anchor=\"start\">120 N</text><line x1=\"330.0\" y1=\"199.4\" x2=\"330.0\" y2=\"233.4\" class=\"ar\" marker-end=\"url(#ah60)\"/><text x=\"338.0\" y=\"229.4\" class=\"lb\" text-anchor=\"start\">80 N</text><text x=\"48.0\" y=\"215.4\" class=\"lbs\" text-anchor=\"start\">hinge</text><line x1=\"40.0\" y1=\"257.4\" x2=\"330.0\" y2=\"257.4\" class=\"dm\"/><line x1=\"40.0\" y1=\"252.4\" x2=\"40.0\" y2=\"262.4\" class=\"dm\"/><line x1=\"330.0\" y1=\"252.4\" x2=\"330.0\" y2=\"262.4\" class=\"dm\"/><rect x=\"163.0\" y=\"249.4\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"185.0\" y=\"261.4\" class=\"lb\" text-anchor=\"middle\">2.0 m</text></svg><br>What is the tension in the cable?",
   "options": [
    "\\(70\\text{ N}\\)",
    "\\(140\\text{ N}\\)",
@@ -2470,7 +2470,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.2"
   ],
-  "q": "A non-uniform rod \\(1.2\\text{ m}\\) long rests horizontally on two supports, one at each end. The supports push up with \\(30\\text{ N}\\) at the left-hand end and \\(50\\text{ N}\\) at the right-hand end.<br><svg class=\"fig dg\" viewBox=\"0 0 380 200\" style=\"max-width:380px\" role=\"img\" aria-label=\"Non-uniform rod 1.2 m long; upward support forces 30 N at the left end and 50 N at the right end\"><desc>Non-uniform rod 1.2 m long; upward support forces 30 N at the left end and 50 N at the right end</desc><defs><marker id=\"ah60\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><rect x=\"30.0\" y=\"70.0\" width=\"320.0\" height=\"10.0\" class=\"bm\" /><line x1=\"30.0\" y1=\"132.0\" x2=\"30.0\" y2=\"82.0\" class=\"ar\" marker-end=\"url(#ah60)\"/><text x=\"30.0\" y=\"146.0\" class=\"lb\" text-anchor=\"middle\">30 N</text><line x1=\"350.0\" y1=\"132.0\" x2=\"350.0\" y2=\"82.0\" class=\"ar\" marker-end=\"url(#ah60)\"/><text x=\"350.0\" y=\"146.0\" class=\"lb\" text-anchor=\"middle\">50 N</text><line x1=\"30.0\" y1=\"166.0\" x2=\"350.0\" y2=\"166.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"161.0\" x2=\"30.0\" y2=\"171.0\" class=\"dm\"/><line x1=\"350.0\" y1=\"161.0\" x2=\"350.0\" y2=\"171.0\" class=\"dm\"/><rect x=\"168.0\" y=\"158.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"190.0\" y=\"170.0\" class=\"lb\" text-anchor=\"middle\">1.2 m</text></svg><br>How far from the left-hand end is the rod's centre of mass?",
+  "q": "A non-uniform rod \\(1.2\\text{ m}\\) long rests horizontally on two supports, one at each end. The supports push up with \\(30\\text{ N}\\) at the left-hand end and \\(50\\text{ N}\\) at the right-hand end.<br><svg class=\"fig dg\" viewBox=\"0 0 380 200\" style=\"max-width:380px\" role=\"img\" aria-label=\"Non-uniform rod 1.2 m long; upward support forces 30 N at the left end and 50 N at the right end\"><desc>Non-uniform rod 1.2 m long; upward support forces 30 N at the left end and 50 N at the right end</desc><defs><marker id=\"ah61\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><rect x=\"30.0\" y=\"70.0\" width=\"320.0\" height=\"10.0\" class=\"bm\" /><line x1=\"30.0\" y1=\"132.0\" x2=\"30.0\" y2=\"82.0\" class=\"ar\" marker-end=\"url(#ah61)\"/><text x=\"30.0\" y=\"146.0\" class=\"lb\" text-anchor=\"middle\">30 N</text><line x1=\"350.0\" y1=\"132.0\" x2=\"350.0\" y2=\"82.0\" class=\"ar\" marker-end=\"url(#ah61)\"/><text x=\"350.0\" y=\"146.0\" class=\"lb\" text-anchor=\"middle\">50 N</text><line x1=\"30.0\" y1=\"166.0\" x2=\"350.0\" y2=\"166.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"161.0\" x2=\"30.0\" y2=\"171.0\" class=\"dm\"/><line x1=\"350.0\" y1=\"161.0\" x2=\"350.0\" y2=\"171.0\" class=\"dm\"/><rect x=\"168.0\" y=\"158.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"190.0\" y=\"170.0\" class=\"lb\" text-anchor=\"middle\">1.2 m</text></svg><br>How far from the left-hand end is the rod's centre of mass?",
   "options": [
    "\\(0.45\\text{ m}\\)",
    "\\(0.60\\text{ m}\\)",
@@ -2499,7 +2499,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.2"
   ],
-  "q": "A uniform plank \\(4.0\\text{ m}\\) long and of weight \\(200\\text{ N}\\) rests on two supports, each \\(1.0\\text{ m}\\) from an end. A person of weight \\(500\\text{ N}\\) walks out along the overhanging part.<br><svg class=\"fig dg\" viewBox=\"0 0 380 200\" style=\"max-width:380px\" role=\"img\" aria-label=\"Uniform plank 4.0 m long, weight 200 N, on supports 1.0 m from each end; person of weight 500 N at distance x beyond the right support (not to scale)\"><desc>Uniform plank 4.0 m long, weight 200 N, on supports 1.0 m from each end; person of weight 500 N at distance x beyond the right support (not to scale)</desc><defs><marker id=\"ah61\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><rect x=\"30.0\" y=\"70.0\" width=\"320.0\" height=\"10.0\" class=\"bm\" /><polygon points=\"110.0,80.0 101.0,95.0 119.0,95.0\" class=\"pv\"/><polygon points=\"270.0,80.0 261.0,95.0 279.0,95.0\" class=\"pv\"/><line x1=\"330.0\" y1=\"32.0\" x2=\"330.0\" y2=\"68.0\" class=\"ar\" marker-end=\"url(#ah61)\"/><text x=\"330.0\" y=\"26.0\" class=\"lb\" text-anchor=\"middle\">500 N</text><line x1=\"190.0\" y1=\"80.0\" x2=\"190.0\" y2=\"118.0\" class=\"ar dash\" marker-end=\"url(#ah61)\"/><text x=\"196.0\" y=\"128.0\" class=\"lb\" text-anchor=\"start\">200 N</text><line x1=\"30.0\" y1=\"166.0\" x2=\"110.0\" y2=\"166.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"161.0\" x2=\"30.0\" y2=\"171.0\" class=\"dm\"/><line x1=\"110.0\" y1=\"161.0\" x2=\"110.0\" y2=\"171.0\" class=\"dm\"/><rect x=\"48.0\" y=\"158.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"70.0\" y=\"170.0\" class=\"lb\" text-anchor=\"middle\">1.0 m</text><line x1=\"270.0\" y1=\"166.0\" x2=\"350.0\" y2=\"166.0\" class=\"dm\"/><line x1=\"270.0\" y1=\"161.0\" x2=\"270.0\" y2=\"171.0\" class=\"dm\"/><line x1=\"350.0\" y1=\"161.0\" x2=\"350.0\" y2=\"171.0\" class=\"dm\"/><rect x=\"288.0\" y=\"158.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"310.0\" y=\"170.0\" class=\"lb\" text-anchor=\"middle\">1.0 m</text><line x1=\"270.0\" y1=\"188.0\" x2=\"330.0\" y2=\"188.0\" class=\"dm\"/><line x1=\"270.0\" y1=\"183.0\" x2=\"270.0\" y2=\"193.0\" class=\"dm\"/><line x1=\"330.0\" y1=\"183.0\" x2=\"330.0\" y2=\"193.0\" class=\"dm\"/><rect x=\"292.4\" y=\"180.0\" width=\"15.2\" height=\"15\" class=\"lbg\"/><text x=\"300.0\" y=\"192.0\" class=\"lb\" text-anchor=\"middle\">x</text></svg><br>What is the largest distance \\(x\\) beyond the support that the person can reach before the plank starts to tip?",
+  "q": "A uniform plank \\(4.0\\text{ m}\\) long and of weight \\(200\\text{ N}\\) rests on two supports, each \\(1.0\\text{ m}\\) from an end. A person of weight \\(500\\text{ N}\\) walks out along the overhanging part.<br><svg class=\"fig dg\" viewBox=\"0 0 380 200\" style=\"max-width:380px\" role=\"img\" aria-label=\"Uniform plank 4.0 m long, weight 200 N, on supports 1.0 m from each end; person of weight 500 N at distance x beyond the right support (not to scale)\"><desc>Uniform plank 4.0 m long, weight 200 N, on supports 1.0 m from each end; person of weight 500 N at distance x beyond the right support (not to scale)</desc><defs><marker id=\"ah62\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><rect x=\"30.0\" y=\"70.0\" width=\"320.0\" height=\"10.0\" class=\"bm\" /><polygon points=\"110.0,80.0 101.0,95.0 119.0,95.0\" class=\"pv\"/><polygon points=\"270.0,80.0 261.0,95.0 279.0,95.0\" class=\"pv\"/><line x1=\"330.0\" y1=\"32.0\" x2=\"330.0\" y2=\"68.0\" class=\"ar\" marker-end=\"url(#ah62)\"/><text x=\"330.0\" y=\"26.0\" class=\"lb\" text-anchor=\"middle\">500 N</text><line x1=\"190.0\" y1=\"80.0\" x2=\"190.0\" y2=\"118.0\" class=\"ar dash\" marker-end=\"url(#ah62)\"/><text x=\"196.0\" y=\"128.0\" class=\"lb\" text-anchor=\"start\">200 N</text><line x1=\"30.0\" y1=\"166.0\" x2=\"110.0\" y2=\"166.0\" class=\"dm\"/><line x1=\"30.0\" y1=\"161.0\" x2=\"30.0\" y2=\"171.0\" class=\"dm\"/><line x1=\"110.0\" y1=\"161.0\" x2=\"110.0\" y2=\"171.0\" class=\"dm\"/><rect x=\"48.0\" y=\"158.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"70.0\" y=\"170.0\" class=\"lb\" text-anchor=\"middle\">1.0 m</text><line x1=\"270.0\" y1=\"166.0\" x2=\"350.0\" y2=\"166.0\" class=\"dm\"/><line x1=\"270.0\" y1=\"161.0\" x2=\"270.0\" y2=\"171.0\" class=\"dm\"/><line x1=\"350.0\" y1=\"161.0\" x2=\"350.0\" y2=\"171.0\" class=\"dm\"/><rect x=\"288.0\" y=\"158.0\" width=\"44.0\" height=\"15\" class=\"lbg\"/><text x=\"310.0\" y=\"170.0\" class=\"lb\" text-anchor=\"middle\">1.0 m</text><line x1=\"270.0\" y1=\"188.0\" x2=\"330.0\" y2=\"188.0\" class=\"dm\"/><line x1=\"270.0\" y1=\"183.0\" x2=\"270.0\" y2=\"193.0\" class=\"dm\"/><line x1=\"330.0\" y1=\"183.0\" x2=\"330.0\" y2=\"193.0\" class=\"dm\"/><rect x=\"292.4\" y=\"180.0\" width=\"15.2\" height=\"15\" class=\"lbg\"/><text x=\"300.0\" y=\"192.0\" class=\"lb\" text-anchor=\"middle\">x</text></svg><br>What is the largest distance \\(x\\) beyond the support that the person can reach before the plank starts to tip?",
   "options": [
    "\\(0.40\\text{ m}\\)",
    "\\(0.80\\text{ m}\\)",
@@ -2732,7 +2732,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.4"
   ],
-  "q": "A stone is thrown horizontally at \\(8.0\\text{ m s}^{-1}\\) from a height of \\(5.0\\text{ m}\\). Air resistance is negligible.<br><svg class=\"fig dg\" viewBox=\"0 0 380 220\" style=\"max-width:380px\" role=\"img\" aria-label=\"Stone thrown horizontally at 8.0 m/s from 5.0 m; θ is the angle below the horizontal at impact\"><desc>Stone thrown horizontally at 8.0 m/s from 5.0 m; θ is the angle below the horizontal at impact</desc><defs><marker id=\"ah69\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><polygon points=\"10.0,40.0 90.0,40.0 90.0,180.0 10.0,180.0\" class=\"sl\"/><line x1=\"90.0\" y1=\"180.0\" x2=\"370.0\" y2=\"180.0\" class=\"sd\"/><line x1=\"94.0\" y1=\"180.0\" x2=\"87.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"180.0\" x2=\"97.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"180.0\" x2=\"107.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"180.0\" x2=\"117.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"180.0\" x2=\"127.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"180.0\" x2=\"137.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"180.0\" x2=\"147.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"180.0\" x2=\"157.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"180.0\" x2=\"167.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"180.0\" x2=\"177.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"180.0\" x2=\"187.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"180.0\" x2=\"197.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"207.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"180.0\" x2=\"217.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"180.0\" x2=\"227.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"180.0\" x2=\"237.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"180.0\" x2=\"247.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"180.0\" x2=\"257.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"180.0\" x2=\"267.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"180.0\" x2=\"277.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"180.0\" x2=\"287.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"180.0\" x2=\"297.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"180.0\" x2=\"307.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"180.0\" x2=\"317.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"180.0\" x2=\"327.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"180.0\" x2=\"337.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"354.0\" y1=\"180.0\" x2=\"347.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"364.0\" y1=\"180.0\" x2=\"357.0\" y2=\"187.0\" class=\"ht\"/><circle cx=\"84\" cy=\"34\" r=\"6\" class=\"bx\"/><line x1=\"90.0\" y1=\"34.0\" x2=\"146.0\" y2=\"34.0\" class=\"ar\" marker-end=\"url(#ah69)\"/><text x=\"120.0\" y=\"26.0\" class=\"lb\" text-anchor=\"middle\">8.0 m s⁻¹</text><polyline points=\"90.0,34.0 101.5,34.4 113.0,35.5 124.5,37.3 136.0,39.8 147.5,43.1 159.0,47.1 170.5,51.9 182.0,57.4 193.5,63.6 205.0,70.5 216.5,78.2 228.0,86.6 239.5,95.7 251.0,105.5 262.5,116.1 274.0,127.4 285.5,139.5 297.0,152.3 308.5,165.8 320.0,180.0\" class=\"dm dash\" fill=\"none\"/><line x1=\"106.0\" y1=\"40.0\" x2=\"106.0\" y2=\"180.0\" class=\"dm\"/><line x1=\"101.0\" y1=\"40.0\" x2=\"111.0\" y2=\"40.0\" class=\"dm\"/><line x1=\"101.0\" y1=\"180.0\" x2=\"111.0\" y2=\"180.0\" class=\"dm\"/><text x=\"114.0\" y=\"114.0\" class=\"lb\" text-anchor=\"start\">5.0 m</text><line x1=\"274.0\" y1=\"127.4\" x2=\"302.1\" y2=\"155.9\" class=\"ar\" marker-end=\"url(#ah69)\"/><line x1=\"274.0\" y1=\"127.4\" x2=\"320.0\" y2=\"127.4\" class=\"dm dash\"/><path d=\"M289.4,143.1 A22,22 0 0 0 296.0,127.4\" class=\"dm\"/><text x=\"305.4\" y=\"144.6\" class=\"lb\" text-anchor=\"middle\">θ</text><text x=\"374\" y=\"214\" class=\"nts\" text-anchor=\"end\">not to scale</text></svg><br>At what angle below the horizontal is it moving when it hits the ground?",
+  "q": "A stone is thrown horizontally at \\(8.0\\text{ m s}^{-1}\\) from a height of \\(5.0\\text{ m}\\). Air resistance is negligible.<br><svg class=\"fig dg\" viewBox=\"0 0 380 220\" style=\"max-width:380px\" role=\"img\" aria-label=\"Stone thrown horizontally at 8.0 m/s from 5.0 m; θ is the angle below the horizontal at impact\"><desc>Stone thrown horizontally at 8.0 m/s from 5.0 m; θ is the angle below the horizontal at impact</desc><defs><marker id=\"ah70\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><polygon points=\"10.0,40.0 90.0,40.0 90.0,180.0 10.0,180.0\" class=\"sl\"/><line x1=\"90.0\" y1=\"180.0\" x2=\"370.0\" y2=\"180.0\" class=\"sd\"/><line x1=\"94.0\" y1=\"180.0\" x2=\"87.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"180.0\" x2=\"97.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"180.0\" x2=\"107.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"180.0\" x2=\"117.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"180.0\" x2=\"127.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"180.0\" x2=\"137.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"180.0\" x2=\"147.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"180.0\" x2=\"157.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"180.0\" x2=\"167.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"180.0\" x2=\"177.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"180.0\" x2=\"187.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"180.0\" x2=\"197.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"207.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"180.0\" x2=\"217.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"180.0\" x2=\"227.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"180.0\" x2=\"237.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"180.0\" x2=\"247.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"180.0\" x2=\"257.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"180.0\" x2=\"267.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"180.0\" x2=\"277.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"180.0\" x2=\"287.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"180.0\" x2=\"297.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"180.0\" x2=\"307.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"180.0\" x2=\"317.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"180.0\" x2=\"327.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"180.0\" x2=\"337.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"354.0\" y1=\"180.0\" x2=\"347.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"364.0\" y1=\"180.0\" x2=\"357.0\" y2=\"187.0\" class=\"ht\"/><circle cx=\"84\" cy=\"34\" r=\"6\" class=\"bx\"/><line x1=\"90.0\" y1=\"34.0\" x2=\"146.0\" y2=\"34.0\" class=\"ar\" marker-end=\"url(#ah70)\"/><text x=\"120.0\" y=\"26.0\" class=\"lb\" text-anchor=\"middle\">8.0 m s⁻¹</text><polyline points=\"90.0,34.0 101.5,34.4 113.0,35.5 124.5,37.3 136.0,39.8 147.5,43.1 159.0,47.1 170.5,51.9 182.0,57.4 193.5,63.6 205.0,70.5 216.5,78.2 228.0,86.6 239.5,95.7 251.0,105.5 262.5,116.1 274.0,127.4 285.5,139.5 297.0,152.3 308.5,165.8 320.0,180.0\" class=\"dm dash\" fill=\"none\"/><line x1=\"106.0\" y1=\"40.0\" x2=\"106.0\" y2=\"180.0\" class=\"dm\"/><line x1=\"101.0\" y1=\"40.0\" x2=\"111.0\" y2=\"40.0\" class=\"dm\"/><line x1=\"101.0\" y1=\"180.0\" x2=\"111.0\" y2=\"180.0\" class=\"dm\"/><text x=\"114.0\" y=\"114.0\" class=\"lb\" text-anchor=\"start\">5.0 m</text><line x1=\"274.0\" y1=\"127.4\" x2=\"302.1\" y2=\"155.9\" class=\"ar\" marker-end=\"url(#ah70)\"/><line x1=\"274.0\" y1=\"127.4\" x2=\"320.0\" y2=\"127.4\" class=\"dm dash\"/><path d=\"M289.4,143.1 A22,22 0 0 0 296.0,127.4\" class=\"dm\"/><text x=\"305.4\" y=\"144.6\" class=\"lb\" text-anchor=\"middle\">θ</text><text x=\"374\" y=\"214\" class=\"nts\" text-anchor=\"end\">not to scale</text></svg><br>At what angle below the horizontal is it moving when it hits the ground?",
   "options": [
    "\\(39^\\circ\\)",
    "\\(45^\\circ\\)",
@@ -2790,7 +2790,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.5"
   ],
-  "q": "A \\(5.0\\text{ kg}\\) box is pulled up a slope inclined at \\(20^\\circ\\) to the horizontal by a force of \\(40\\text{ N}\\) parallel to the slope. The friction force on it is \\(6.0\\text{ N}\\).<br><svg class=\"fig dg\" viewBox=\"0 0 380 210\" style=\"max-width:380px\" role=\"img\" aria-label=\"5.0 kg box on a slope at 20°; 40 N pulls it up the slope; friction 6.0 N acts down the slope\"><desc>5.0 kg box on a slope at 20°; 40 N pulls it up the slope; friction 6.0 N acts down the slope</desc><defs><marker id=\"ah65\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"180.0\" x2=\"350.0\" y2=\"180.0\" class=\"sd\"/><line x1=\"24.0\" y1=\"180.0\" x2=\"17.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"180.0\" x2=\"27.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"180.0\" x2=\"37.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"180.0\" x2=\"47.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"180.0\" x2=\"57.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"180.0\" x2=\"67.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"180.0\" x2=\"77.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"180.0\" x2=\"87.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"180.0\" x2=\"97.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"180.0\" x2=\"107.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"180.0\" x2=\"117.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"180.0\" x2=\"127.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"180.0\" x2=\"137.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"180.0\" x2=\"147.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"180.0\" x2=\"157.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"180.0\" x2=\"167.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"180.0\" x2=\"177.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"180.0\" x2=\"187.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"180.0\" x2=\"197.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"207.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"180.0\" x2=\"217.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"180.0\" x2=\"227.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"180.0\" x2=\"237.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"180.0\" x2=\"247.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"180.0\" x2=\"257.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"180.0\" x2=\"267.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"180.0\" x2=\"277.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"180.0\" x2=\"287.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"180.0\" x2=\"297.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"180.0\" x2=\"307.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"180.0\" x2=\"317.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"180.0\" x2=\"327.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"180.0\" x2=\"337.0\" y2=\"187.0\" class=\"ht\"/><polygon points=\"30.0,180.0 320.0,180.0 320.0,74.4\" class=\"sl\"/><path d=\"M64.0,180.0 A34,34 0 0 0 61.9,168.4\" class=\"dm\"/><text x=\"77.3\" y=\"175.7\" class=\"lb\" text-anchor=\"middle\">20°</text><g transform=\"translate(175.0,127.2) rotate(-20)\"><rect x=\"-23.0\" y=\"-30.0\" width=\"46.0\" height=\"30.0\" class=\"bx\" /><text x=\"0.0\" y=\"-11.0\" class=\"lb\" text-anchor=\"middle\">5.0 kg</text><line x1=\"23.0\" y1=\"-15.0\" x2=\"83.0\" y2=\"-15.0\" class=\"ar\" marker-end=\"url(#ah65)\"/><text x=\"63.0\" y=\"-23.0\" class=\"lb\" text-anchor=\"middle\">40 N</text><line x1=\"-23.0\" y1=\"-9.0\" x2=\"-75.0\" y2=\"-9.0\" class=\"ar\" marker-end=\"url(#ah65)\"/><text x=\"-59.0\" y=\"-17.0\" class=\"lb\" text-anchor=\"middle\">6.0 N</text></g></svg><br>What is its acceleration?",
+  "q": "A \\(5.0\\text{ kg}\\) box is pulled up a slope inclined at \\(20^\\circ\\) to the horizontal by a force of \\(40\\text{ N}\\) parallel to the slope. The friction force on it is \\(6.0\\text{ N}\\).<br><svg class=\"fig dg\" viewBox=\"0 0 380 210\" style=\"max-width:380px\" role=\"img\" aria-label=\"5.0 kg box on a slope at 20°; 40 N pulls it up the slope; friction 6.0 N acts down the slope\"><desc>5.0 kg box on a slope at 20°; 40 N pulls it up the slope; friction 6.0 N acts down the slope</desc><defs><marker id=\"ah66\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"20.0\" y1=\"180.0\" x2=\"350.0\" y2=\"180.0\" class=\"sd\"/><line x1=\"24.0\" y1=\"180.0\" x2=\"17.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"180.0\" x2=\"27.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"180.0\" x2=\"37.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"180.0\" x2=\"47.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"180.0\" x2=\"57.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"180.0\" x2=\"67.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"180.0\" x2=\"77.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"180.0\" x2=\"87.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"180.0\" x2=\"97.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"180.0\" x2=\"107.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"180.0\" x2=\"117.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"180.0\" x2=\"127.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"180.0\" x2=\"137.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"180.0\" x2=\"147.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"180.0\" x2=\"157.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"180.0\" x2=\"167.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"180.0\" x2=\"177.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"180.0\" x2=\"187.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"180.0\" x2=\"197.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"207.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"180.0\" x2=\"217.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"180.0\" x2=\"227.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"180.0\" x2=\"237.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"180.0\" x2=\"247.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"180.0\" x2=\"257.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"180.0\" x2=\"267.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"180.0\" x2=\"277.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"180.0\" x2=\"287.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"180.0\" x2=\"297.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"180.0\" x2=\"307.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"180.0\" x2=\"317.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"180.0\" x2=\"327.0\" y2=\"187.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"180.0\" x2=\"337.0\" y2=\"187.0\" class=\"ht\"/><polygon points=\"30.0,180.0 320.0,180.0 320.0,74.4\" class=\"sl\"/><path d=\"M64.0,180.0 A34,34 0 0 0 61.9,168.4\" class=\"dm\"/><text x=\"77.3\" y=\"175.7\" class=\"lb\" text-anchor=\"middle\">20°</text><g transform=\"translate(175.0,127.2) rotate(-20)\"><rect x=\"-23.0\" y=\"-30.0\" width=\"46.0\" height=\"30.0\" class=\"bx\" /><text x=\"0.0\" y=\"-11.0\" class=\"lb\" text-anchor=\"middle\">5.0 kg</text><line x1=\"23.0\" y1=\"-15.0\" x2=\"83.0\" y2=\"-15.0\" class=\"ar\" marker-end=\"url(#ah66)\"/><text x=\"63.0\" y=\"-23.0\" class=\"lb\" text-anchor=\"middle\">40 N</text><line x1=\"-23.0\" y1=\"-9.0\" x2=\"-75.0\" y2=\"-9.0\" class=\"ar\" marker-end=\"url(#ah66)\"/><text x=\"-59.0\" y=\"-17.0\" class=\"lb\" text-anchor=\"middle\">6.0 N</text></g></svg><br>What is its acceleration?",
   "options": [
    "\\(3.44\\text{ m s}^{-2}\\)",
    "\\(4.64\\text{ m s}^{-2}\\)",
@@ -2819,7 +2819,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.1.5"
   ],
-  "q": "A \\(2000\\text{ kg}\\) truck tows a \\(500\\text{ kg}\\) trailer on a level road. The driving force is \\(3000\\text{ N}\\). Resistive forces are \\(400\\text{ N}\\) on the truck and \\(100\\text{ N}\\) on the trailer.<br><svg class=\"fig dg\" viewBox=\"0 0 420 130\" style=\"max-width:420px\" role=\"img\" aria-label=\"2000 kg truck towing a 500 kg trailer by a tow bar; driving force 3000 N forwards\"><desc>2000 kg truck towing a 500 kg trailer by a tow bar; driving force 3000 N forwards</desc><defs><marker id=\"ah66\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"10.0\" y1=\"110.0\" x2=\"410.0\" y2=\"110.0\" class=\"sd\"/><line x1=\"14.0\" y1=\"110.0\" x2=\"7.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"24.0\" y1=\"110.0\" x2=\"17.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"110.0\" x2=\"27.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"110.0\" x2=\"37.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"110.0\" x2=\"47.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"110.0\" x2=\"57.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"110.0\" x2=\"67.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"110.0\" x2=\"77.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"110.0\" x2=\"87.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"110.0\" x2=\"97.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"110.0\" x2=\"107.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"110.0\" x2=\"117.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"110.0\" x2=\"127.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"110.0\" x2=\"137.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"110.0\" x2=\"147.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"110.0\" x2=\"157.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"110.0\" x2=\"167.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"110.0\" x2=\"177.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"110.0\" x2=\"187.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"110.0\" x2=\"197.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"110.0\" x2=\"207.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"110.0\" x2=\"217.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"110.0\" x2=\"227.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"110.0\" x2=\"237.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"110.0\" x2=\"247.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"110.0\" x2=\"257.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"110.0\" x2=\"267.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"110.0\" x2=\"277.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"110.0\" x2=\"287.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"110.0\" x2=\"297.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"110.0\" x2=\"307.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"110.0\" x2=\"317.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"110.0\" x2=\"327.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"110.0\" x2=\"337.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"354.0\" y1=\"110.0\" x2=\"347.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"364.0\" y1=\"110.0\" x2=\"357.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"374.0\" y1=\"110.0\" x2=\"367.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"384.0\" y1=\"110.0\" x2=\"377.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"394.0\" y1=\"110.0\" x2=\"387.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"404.0\" y1=\"110.0\" x2=\"397.0\" y2=\"117.0\" class=\"ht\"/><rect x=\"220.0\" y=\"58.0\" width=\"110.0\" height=\"40.0\" class=\"bx\" /><rect x=\"330.0\" y=\"70.0\" width=\"34.0\" height=\"28.0\" class=\"bx\" /><circle cx=\"245\" cy=\"102\" r=\"8\" class=\"bx\"/><circle cx=\"345\" cy=\"102\" r=\"8\" class=\"bx\"/><text x=\"275.0\" y=\"82.0\" class=\"lb\" text-anchor=\"middle\">2000 kg</text><line x1=\"150.0\" y1=\"84.0\" x2=\"220.0\" y2=\"84.0\" class=\"sd\"/><text x=\"185.0\" y=\"78.0\" class=\"lbs\" text-anchor=\"middle\">tow bar</text><rect x=\"70.0\" y=\"68.0\" width=\"80.0\" height=\"30.0\" class=\"bx\" /><circle cx=\"110\" cy=\"102\" r=\"8\" class=\"bx\"/><text x=\"110.0\" y=\"88.0\" class=\"lb\" text-anchor=\"middle\">500 kg</text><line x1=\"366.0\" y1=\"84.0\" x2=\"404.0\" y2=\"84.0\" class=\"ar\" marker-end=\"url(#ah66)\"/><text x=\"390.0\" y=\"64.0\" class=\"lb\" text-anchor=\"middle\">3000 N</text></svg><br>What is the tension in the tow bar?",
+  "q": "A \\(2000\\text{ kg}\\) truck tows a \\(500\\text{ kg}\\) trailer on a level road. The driving force is \\(3000\\text{ N}\\). Resistive forces are \\(400\\text{ N}\\) on the truck and \\(100\\text{ N}\\) on the trailer.<br><svg class=\"fig dg\" viewBox=\"0 0 420 130\" style=\"max-width:420px\" role=\"img\" aria-label=\"2000 kg truck towing a 500 kg trailer by a tow bar; driving force 3000 N forwards\"><desc>2000 kg truck towing a 500 kg trailer by a tow bar; driving force 3000 N forwards</desc><defs><marker id=\"ah67\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"10.0\" y1=\"110.0\" x2=\"410.0\" y2=\"110.0\" class=\"sd\"/><line x1=\"14.0\" y1=\"110.0\" x2=\"7.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"24.0\" y1=\"110.0\" x2=\"17.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"34.0\" y1=\"110.0\" x2=\"27.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"110.0\" x2=\"37.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"110.0\" x2=\"47.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"110.0\" x2=\"57.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"110.0\" x2=\"67.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"110.0\" x2=\"77.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"110.0\" x2=\"87.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"110.0\" x2=\"97.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"110.0\" x2=\"107.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"110.0\" x2=\"117.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"110.0\" x2=\"127.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"110.0\" x2=\"137.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"110.0\" x2=\"147.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"110.0\" x2=\"157.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"110.0\" x2=\"167.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"110.0\" x2=\"177.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"110.0\" x2=\"187.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"110.0\" x2=\"197.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"110.0\" x2=\"207.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"110.0\" x2=\"217.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"110.0\" x2=\"227.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"110.0\" x2=\"237.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"110.0\" x2=\"247.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"110.0\" x2=\"257.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"110.0\" x2=\"267.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"110.0\" x2=\"277.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"110.0\" x2=\"287.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"110.0\" x2=\"297.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"110.0\" x2=\"307.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"110.0\" x2=\"317.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"110.0\" x2=\"327.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"110.0\" x2=\"337.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"354.0\" y1=\"110.0\" x2=\"347.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"364.0\" y1=\"110.0\" x2=\"357.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"374.0\" y1=\"110.0\" x2=\"367.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"384.0\" y1=\"110.0\" x2=\"377.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"394.0\" y1=\"110.0\" x2=\"387.0\" y2=\"117.0\" class=\"ht\"/><line x1=\"404.0\" y1=\"110.0\" x2=\"397.0\" y2=\"117.0\" class=\"ht\"/><rect x=\"220.0\" y=\"58.0\" width=\"110.0\" height=\"40.0\" class=\"bx\" /><rect x=\"330.0\" y=\"70.0\" width=\"34.0\" height=\"28.0\" class=\"bx\" /><circle cx=\"245\" cy=\"102\" r=\"8\" class=\"bx\"/><circle cx=\"345\" cy=\"102\" r=\"8\" class=\"bx\"/><text x=\"275.0\" y=\"82.0\" class=\"lb\" text-anchor=\"middle\">2000 kg</text><line x1=\"150.0\" y1=\"84.0\" x2=\"220.0\" y2=\"84.0\" class=\"sd\"/><text x=\"185.0\" y=\"78.0\" class=\"lbs\" text-anchor=\"middle\">tow bar</text><rect x=\"70.0\" y=\"68.0\" width=\"80.0\" height=\"30.0\" class=\"bx\" /><circle cx=\"110\" cy=\"102\" r=\"8\" class=\"bx\"/><text x=\"110.0\" y=\"88.0\" class=\"lb\" text-anchor=\"middle\">500 kg</text><line x1=\"366.0\" y1=\"84.0\" x2=\"404.0\" y2=\"84.0\" class=\"ar\" marker-end=\"url(#ah67)\"/><text x=\"390.0\" y=\"64.0\" class=\"lb\" text-anchor=\"middle\">3000 N</text></svg><br>What is the tension in the tow bar?",
   "options": [
    "\\(100\\text{ N}\\)",
    "\\(500\\text{ N}\\)",
@@ -3312,7 +3312,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.2.1"
   ],
-  "q": "Two identical springs are hung side by side (in parallel) and support a load together.<br><svg class=\"fig dg\" viewBox=\"0 0 380 190\" style=\"max-width:380px\" role=\"img\" aria-label=\"One spring holding load W, and two identical springs side by side holding the same load W\"><desc>One spring holding load W, and two identical springs side by side holding the same load W</desc><defs><marker id=\"ah72\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"30.0\" y1=\"20.0\" x2=\"350.0\" y2=\"20.0\" class=\"sd\"/><line x1=\"34.0\" y1=\"20.0\" x2=\"27.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"20.0\" x2=\"37.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"20.0\" x2=\"47.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"20.0\" x2=\"57.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"20.0\" x2=\"67.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"20.0\" x2=\"77.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"20.0\" x2=\"87.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"20.0\" x2=\"97.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"20.0\" x2=\"107.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"20.0\" x2=\"117.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"20.0\" x2=\"127.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"20.0\" x2=\"137.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"20.0\" x2=\"147.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"20.0\" x2=\"157.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"20.0\" x2=\"167.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"20.0\" x2=\"177.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"20.0\" x2=\"187.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"20.0\" x2=\"197.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"20.0\" x2=\"207.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"20.0\" x2=\"217.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"20.0\" x2=\"227.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"237.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"20.0\" x2=\"247.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"20.0\" x2=\"257.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"20.0\" x2=\"267.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"20.0\" x2=\"277.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"20.0\" x2=\"287.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"20.0\" x2=\"297.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"20.0\" x2=\"307.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"20.0\" x2=\"317.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"20.0\" x2=\"327.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"20.0\" x2=\"337.0\" y2=\"13.0\" class=\"ht\"/><polyline points=\"100.0,20.0 100.0,26.0 108.0,32.3 92.0,38.6 108.0,44.9 92.0,51.1 108.0,57.4 92.0,63.7 108.0,70.0 92.0,76.3 108.0,82.6 92.0,88.9 108.0,95.1 92.0,101.4 108.0,107.7 100.0,114.0 100.0,120.0\" class=\"sd\" fill=\"none\"/><rect x=\"80.0\" y=\"120.0\" width=\"40.0\" height=\"24.0\" class=\"bx\" /><text x=\"100.0\" y=\"136.0\" class=\"lb\" text-anchor=\"middle\">W</text><text x=\"100.0\" y=\"170.0\" class=\"lbs\" text-anchor=\"middle\">one spring</text><polyline points=\"230.0,20.0 230.0,26.0 238.0,28.7 222.0,31.4 238.0,34.1 222.0,36.9 238.0,39.6 222.0,42.3 238.0,45.0 222.0,47.7 238.0,50.4 222.0,53.1 238.0,55.9 222.0,58.6 238.0,61.3 230.0,64.0 230.0,70.0\" class=\"sd\" fill=\"none\"/><polyline points=\"290.0,20.0 290.0,26.0 298.0,28.7 282.0,31.4 298.0,34.1 282.0,36.9 298.0,39.6 282.0,42.3 298.0,45.0 282.0,47.7 298.0,50.4 282.0,53.1 298.0,55.9 282.0,58.6 298.0,61.3 290.0,64.0 290.0,70.0\" class=\"sd\" fill=\"none\"/><rect x=\"220.0\" y=\"70.0\" width=\"80.0\" height=\"8.0\" class=\"bm\" /><line x1=\"260.0\" y1=\"78.0\" x2=\"260.0\" y2=\"84.0\" class=\"sd\"/><rect x=\"240.0\" y=\"84.0\" width=\"40.0\" height=\"24.0\" class=\"bx\" /><text x=\"260.0\" y=\"100.0\" class=\"lb\" text-anchor=\"middle\">W</text><text x=\"260.0\" y=\"134.0\" class=\"lbs\" text-anchor=\"middle\">two springs in parallel</text></svg><br>Compared with one of these springs alone supporting the same load, the total elastic strain energy stored is",
+  "q": "Two identical springs are hung side by side (in parallel) and support a load together.<br><svg class=\"fig dg\" viewBox=\"0 0 380 190\" style=\"max-width:380px\" role=\"img\" aria-label=\"One spring holding load W, and two identical springs side by side holding the same load W\"><desc>One spring holding load W, and two identical springs side by side holding the same load W</desc><defs><marker id=\"ah73\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"30.0\" y1=\"20.0\" x2=\"350.0\" y2=\"20.0\" class=\"sd\"/><line x1=\"34.0\" y1=\"20.0\" x2=\"27.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"44.0\" y1=\"20.0\" x2=\"37.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"54.0\" y1=\"20.0\" x2=\"47.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"64.0\" y1=\"20.0\" x2=\"57.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"74.0\" y1=\"20.0\" x2=\"67.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"84.0\" y1=\"20.0\" x2=\"77.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"20.0\" x2=\"87.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"20.0\" x2=\"97.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"20.0\" x2=\"107.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"20.0\" x2=\"117.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"20.0\" x2=\"127.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"20.0\" x2=\"137.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"20.0\" x2=\"147.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"20.0\" x2=\"157.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"20.0\" x2=\"167.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"20.0\" x2=\"177.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"194.0\" y1=\"20.0\" x2=\"187.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"204.0\" y1=\"20.0\" x2=\"197.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"214.0\" y1=\"20.0\" x2=\"207.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"224.0\" y1=\"20.0\" x2=\"217.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"234.0\" y1=\"20.0\" x2=\"227.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"237.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"254.0\" y1=\"20.0\" x2=\"247.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"264.0\" y1=\"20.0\" x2=\"257.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"274.0\" y1=\"20.0\" x2=\"267.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"284.0\" y1=\"20.0\" x2=\"277.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"294.0\" y1=\"20.0\" x2=\"287.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"304.0\" y1=\"20.0\" x2=\"297.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"314.0\" y1=\"20.0\" x2=\"307.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"324.0\" y1=\"20.0\" x2=\"317.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"334.0\" y1=\"20.0\" x2=\"327.0\" y2=\"13.0\" class=\"ht\"/><line x1=\"344.0\" y1=\"20.0\" x2=\"337.0\" y2=\"13.0\" class=\"ht\"/><polyline points=\"100.0,20.0 100.0,26.0 108.0,32.3 92.0,38.6 108.0,44.9 92.0,51.1 108.0,57.4 92.0,63.7 108.0,70.0 92.0,76.3 108.0,82.6 92.0,88.9 108.0,95.1 92.0,101.4 108.0,107.7 100.0,114.0 100.0,120.0\" class=\"sd\" fill=\"none\"/><rect x=\"80.0\" y=\"120.0\" width=\"40.0\" height=\"24.0\" class=\"bx\" /><text x=\"100.0\" y=\"136.0\" class=\"lb\" text-anchor=\"middle\">W</text><text x=\"100.0\" y=\"170.0\" class=\"lbs\" text-anchor=\"middle\">one spring</text><polyline points=\"230.0,20.0 230.0,26.0 238.0,28.7 222.0,31.4 238.0,34.1 222.0,36.9 238.0,39.6 222.0,42.3 238.0,45.0 222.0,47.7 238.0,50.4 222.0,53.1 238.0,55.9 222.0,58.6 238.0,61.3 230.0,64.0 230.0,70.0\" class=\"sd\" fill=\"none\"/><polyline points=\"290.0,20.0 290.0,26.0 298.0,28.7 282.0,31.4 298.0,34.1 282.0,36.9 298.0,39.6 282.0,42.3 298.0,45.0 282.0,47.7 298.0,50.4 282.0,53.1 298.0,55.9 282.0,58.6 298.0,61.3 290.0,64.0 290.0,70.0\" class=\"sd\" fill=\"none\"/><rect x=\"220.0\" y=\"70.0\" width=\"80.0\" height=\"8.0\" class=\"bm\" /><line x1=\"260.0\" y1=\"78.0\" x2=\"260.0\" y2=\"84.0\" class=\"sd\"/><rect x=\"240.0\" y=\"84.0\" width=\"40.0\" height=\"24.0\" class=\"bx\" /><text x=\"260.0\" y=\"100.0\" class=\"lb\" text-anchor=\"middle\">W</text><text x=\"260.0\" y=\"134.0\" class=\"lbs\" text-anchor=\"middle\">two springs in parallel</text></svg><br>Compared with one of these springs alone supporting the same load, the total elastic strain energy stored is",
   "options": [
    "\\(\\tfrac14\\) as much",
    "\\(\\tfrac12\\) as much",
@@ -3428,7 +3428,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.4.2.2"
   ],
-  "q": "A steel wire and a brass wire with the same length and cross-sectional area are joined end to end and hung with a load at the bottom.<br><svg class=\"fig dg\" viewBox=\"0 0 260 230\" style=\"max-width:260px\" role=\"img\" aria-label=\"Steel wire above a brass wire, joined end to end, with a load hanging at the bottom\"><desc>Steel wire above a brass wire, joined end to end, with a load hanging at the bottom</desc><defs><marker id=\"ah73\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"80.0\" y1=\"16.0\" x2=\"180.0\" y2=\"16.0\" class=\"sd\"/><line x1=\"84.0\" y1=\"16.0\" x2=\"77.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"16.0\" x2=\"87.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"16.0\" x2=\"97.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"16.0\" x2=\"107.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"16.0\" x2=\"117.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"16.0\" x2=\"127.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"16.0\" x2=\"137.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"16.0\" x2=\"147.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"16.0\" x2=\"157.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"16.0\" x2=\"167.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"130.0\" y1=\"16.0\" x2=\"130.0\" y2=\"100.0\" class=\"wire\"/><circle cx=\"130\" cy=\"100\" r=\"4\" class=\"pvd\"/><line x1=\"130.0\" y1=\"100.0\" x2=\"130.0\" y2=\"184.0\" class=\"wire2\"/><text x=\"142.0\" y=\"62.0\" class=\"lb\" text-anchor=\"start\">steel</text><text x=\"142.0\" y=\"146.0\" class=\"lb\" text-anchor=\"start\">brass</text><rect x=\"110.0\" y=\"184.0\" width=\"40.0\" height=\"26.0\" class=\"bx\" /><text x=\"130.0\" y=\"201.0\" class=\"lb\" text-anchor=\"middle\">load</text></svg><br>The Young modulus of steel is twice that of brass. The total extension is \\(3.0\\text{ mm}\\). What is the extension of the brass wire?",
+  "q": "A steel wire and a brass wire with the same length and cross-sectional area are joined end to end and hung with a load at the bottom.<br><svg class=\"fig dg\" viewBox=\"0 0 260 230\" style=\"max-width:260px\" role=\"img\" aria-label=\"Steel wire above a brass wire, joined end to end, with a load hanging at the bottom\"><desc>Steel wire above a brass wire, joined end to end, with a load hanging at the bottom</desc><defs><marker id=\"ah74\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"80.0\" y1=\"16.0\" x2=\"180.0\" y2=\"16.0\" class=\"sd\"/><line x1=\"84.0\" y1=\"16.0\" x2=\"77.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"94.0\" y1=\"16.0\" x2=\"87.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"104.0\" y1=\"16.0\" x2=\"97.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"114.0\" y1=\"16.0\" x2=\"107.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"16.0\" x2=\"117.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"16.0\" x2=\"127.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"16.0\" x2=\"137.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"16.0\" x2=\"147.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"16.0\" x2=\"157.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"16.0\" x2=\"167.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"130.0\" y1=\"16.0\" x2=\"130.0\" y2=\"100.0\" class=\"wire\"/><circle cx=\"130\" cy=\"100\" r=\"4\" class=\"pvd\"/><line x1=\"130.0\" y1=\"100.0\" x2=\"130.0\" y2=\"184.0\" class=\"wire2\"/><text x=\"142.0\" y=\"62.0\" class=\"lb\" text-anchor=\"start\">steel</text><text x=\"142.0\" y=\"146.0\" class=\"lb\" text-anchor=\"start\">brass</text><rect x=\"110.0\" y=\"184.0\" width=\"40.0\" height=\"26.0\" class=\"bx\" /><text x=\"130.0\" y=\"201.0\" class=\"lb\" text-anchor=\"middle\">load</text></svg><br>The Young modulus of steel is twice that of brass. The total extension is \\(3.0\\text{ mm}\\). What is the extension of the brass wire?",
   "options": [
    "\\(1.0\\text{ mm}\\)",
    "\\(1.5\\text{ mm}\\)",
@@ -3865,15 +3865,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "When the jaws of a micrometer are closed, it reads 0.02 mm. What type of error is this, and how should it be dealt with?",
   "options": [
-   "a systematic error; subtract 0.02 mm from every reading",
    "a random error; repeat readings and average",
+   "a systematic error; subtract 0.02 mm from every reading",
    "a systematic error; take more readings and average",
    "a random error; recalibrate the micrometer"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": [
-   null,
    "a zero error shifts every reading the same way",
+   null,
    "averaging doesn't remove a systematic error",
    "it is systematic, and simply correcting readings removes it"
   ],
@@ -4184,17 +4184,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A second group uses the same method but different equipment and gets the same result as the first group. Which term describes this?",
   "options": [
-   "accurate",
+   "reproducible",
    "repeatable",
-   "precise",
-   "reproducible"
+   "accurate",
+   "precise"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "accuracy is about closeness to the true value",
+   null,
    "repeatable means the same person, method and equipment",
-   "precision is about the spread of repeated readings",
-   null
+   "accuracy is about closeness to the true value",
+   "precision is about the spread of repeated readings"
   ],
   "solution": "Reproducible: the same result is obtained by a different person, or with different equipment or technique. Repeatable: the same experimenter with the same method and equipment.",
   "kind": "recall",
@@ -12453,17 +12453,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why does the resistance of a metal wire increase as its temperature rises?",
   "options": [
-   "The metal ions vibrate more, so electrons collide with them more often.",
    "The number of free electrons falls.",
+   "Electrons are released from the ions.",
    "The wire contracts.",
-   "Electrons are released from the ions."
+   "The metal ions vibrate more, so electrons collide with them more often."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "the number of free electrons is essentially constant",
+   "that happens in a thermistor, lowering resistance",
    "it expands slightly, which isn't the main effect",
-   "that happens in a thermistor, lowering resistance"
+   null
   ],
   "solution": "Greater lattice vibrations increase the rate of collisions between the conduction electrons and the ions.",
   "kind": "concept",
@@ -12511,17 +12511,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "In the resistivity practical, why is the diameter of the wire measured at several points along it, and in different orientations?",
   "options": [
+   "because the wire may not be perfectly uniform or circular, so averaging reduces the uncertainty",
    "to find the length of the wire",
-   "because the diameter changes when current flows",
    "to correct for the zero error of the micrometer",
-   "because the wire may not be perfectly uniform or circular, so averaging reduces the uncertainty"
+   "because the diameter changes when current flows"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "the length is measured with a rule",
-   "this effect is negligible",
    "a zero error is corrected by subtraction, not repeats",
-   null
+   "this effect is negligible"
   ],
   "solution": "The diameter is squared in the area, so its uncertainty matters a lot. Averaging readings at different places and orientations reduces random error from a non-uniform wire.",
   "kind": "practical",
@@ -12743,17 +12743,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A lamp rated \\(12\\text{ V}, 24\\text{ W}\\) and a lamp rated \\(12\\text{ V}, 6\\text{ W}\\) are connected in series across a \\(12\\text{ V}\\) supply. Which statement is correct?",
   "options": [
-   "The 6 W lamp is brighter, because it has the larger resistance and the current is the same.",
    "The 24 W lamp is brighter, because it has the larger power rating.",
+   "Both lamps are equally bright, because the current is the same.",
    "Both lamps work at their rated power.",
-   "Both lamps are equally bright, because the current is the same."
+   "The 6 W lamp is brighter, because it has the larger resistance and the current is the same."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "the rating applies only at 12 V across that lamp alone",
+   "same current, but different resistances",
    "each has less than 12 V across it",
-   "same current, but different resistances"
+   null
   ],
   "solution": "Resistances: \\(R = V^2/P\\): \\(6\\ \\Omega\\) and \\(24\\ \\Omega\\). In series the current is the same, so \\(P = I^2R\\) is larger for the \\(24\\ \\Omega\\) (6 W) lamp.",
   "kind": "concept",
@@ -12859,17 +12859,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Around any closed loop in a circuit, the sum of the emfs equals the sum of the potential differences. This is a consequence of conservation of",
   "options": [
+   "energy",
    "charge",
-   "resistance",
    "current",
-   "energy"
+   "resistance"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "that gives the junction rule",
-   "resistance isn't conserved",
    "current isn't a conserved quantity in this sense",
-   null
+   "resistance isn't conserved"
   ],
   "solution": "Emf and pd are energy per unit charge; the energy gained by charge going round a loop equals the energy it transfers.",
   "kind": "recall",
@@ -12917,17 +12917,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Four \\(10\\ \\Omega\\) resistors are available. Which arrangement gives a total resistance of \\(25\\ \\Omega\\)?",
   "options": [
-   "two in series, connected in series with two in parallel",
    "all four in series",
+   "all four in parallel",
    "two in parallel, connected in parallel with two in series",
-   "all four in parallel"
+   "two in series, connected in series with two in parallel"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "gives 40 Ω",
+   "gives 2.5 Ω",
    "gives \\(5 \\parallel 20 = 4\\ \\Omega\\)",
-   "gives 2.5 Ω"
+   null
   ],
   "solution": "\\(10 + 10 + (10 \\parallel 10) = 20 + 5 = 25\\ \\Omega\\).",
   "kind": "concept",
@@ -12975,17 +12975,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A potential divider is made from an LDR in series with a fixed resistor, across a battery. The output is taken across the fixed resistor. The light falling on the LDR gets brighter. What happens to the output pd?",
   "options": [
+   "It increases, because the LDR's resistance decreases.",
    "It decreases, because the LDR's resistance increases.",
-   "It doesn't change, because the supply pd is fixed.",
    "It decreases, because the LDR's resistance decreases.",
-   "It increases, because the LDR's resistance decreases."
+   "It doesn't change, because the supply pd is fixed."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "an LDR's resistance falls in brighter light",
-   "the share of the pd changes even though the total is fixed",
    "with less resistance in the LDR, the fixed resistor takes a larger share",
-   null
+   "the share of the pd changes even though the total is fixed"
   ],
   "solution": "Brighter light lowers the LDR's resistance, so the fixed resistor gets a larger share of the supply pd.",
   "kind": "concept",
@@ -13151,15 +13151,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "It doubles.",
    "It halves.",
-   "It stays the same.",
-   "It quadruples."
+   "It quadruples.",
+   "It stays the same."
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "the share depends only on the ratio",
    "the ratio is unchanged",
-   null,
-   "the ratio is unchanged"
+   "the ratio is unchanged",
+   null
   ],
   "solution": "\\(V_{\\text{out}} = V_{\\text{in}} \\times R_2/(R_1 + R_2)\\) depends only on the ratio, which is unchanged. (The current halves.)",
   "kind": "concept",
@@ -13874,17 +13874,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The bob of a conical pendulum moves at constant speed in a horizontal circle. The string makes a constant angle θ with the vertical.<br><svg class=\"fig dg\" viewBox=\"0 0 300 190\" style=\"max-width:300px\" role=\"img\" aria-label=\"A conical pendulum. A bob of mass m hangs from a string fixed at the top. The bob moves in a horizontal circle so the string makes a constant angle θ with the vertical.\"><desc>A conical pendulum. A bob of mass m hangs from a string fixed at the top. The bob moves in a horizontal circle so the string makes a constant angle θ with the vertical.</desc><defs><marker id=\"ah27\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"110.0\" y1=\"16.0\" x2=\"190.0\" y2=\"16.0\" class=\"sd\"/><line x1=\"114.0\" y1=\"16.0\" x2=\"107.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"124.0\" y1=\"16.0\" x2=\"117.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"134.0\" y1=\"16.0\" x2=\"127.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"144.0\" y1=\"16.0\" x2=\"137.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"154.0\" y1=\"16.0\" x2=\"147.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"164.0\" y1=\"16.0\" x2=\"157.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"174.0\" y1=\"16.0\" x2=\"167.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"184.0\" y1=\"16.0\" x2=\"177.0\" y2=\"9.0\" class=\"ht\"/><line x1=\"150.0\" y1=\"16.0\" x2=\"150.0\" y2=\"160.0\" class=\"dm dash\"/><line x1=\"150.0\" y1=\"16.0\" x2=\"216.0\" y2=\"133.0\" class=\"sd\"/><path d=\"M219.3 132 A70 14 0 1 0 219.3 148\" class=\"sd dash\" fill=\"none\"/><circle cx=\"220\" cy=\"140\" r=\"8\" class=\"bx\"/><text x=\"161.0\" y=\"62.0\" class=\"lb\" text-anchor=\"middle\">θ</text><text x=\"232.0\" y=\"144.0\" class=\"lb\" text-anchor=\"start\">m</text></svg><br>What is the centripetal acceleration of the bob?",
   "options": [
-   "\\(g\\sin\\theta\\)",
+   "\\(g\\tan\\theta\\)",
    "\\(g\\cos\\theta\\)",
-   "\\(\\dfrac{g}{\\tan\\theta}\\)",
-   "\\(g\\tan\\theta\\)"
+   "\\(g\\sin\\theta\\)",
+   "\\(\\dfrac{g}{\\tan\\theta}\\)"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "resolved the weight along the arc, as for a pendulum swinging in a plane",
+   null,
    "used the component of g along the string",
-   "divided the two equations the wrong way up",
-   null
+   "resolved the weight along the arc, as for a pendulum swinging in a plane",
+   "divided the two equations the wrong way up"
   ],
   "solution": "Vertically \\(T\\cos\\theta = mg\\); horizontally \\(T\\sin\\theta = ma\\). Dividing gives \\(a = g\\tan\\theta\\).",
   "kind": "concept",
@@ -17847,17 +17847,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The period of a satellite in a circular orbit of radius r is T. Which graph is a straight line through the origin?",
   "options": [
-   "\\(T^2\\) against \\(r^3\\)",
    "\\(T\\) against \\(r\\)",
+   "\\(T^2\\) against \\(r^{-3}\\)",
    "\\(T^3\\) against \\(r^2\\)",
-   "\\(T^2\\) against \\(r^{-3}\\)"
+   "\\(T^2\\) against \\(r^3\\)"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "T isn't proportional to r",
+   "the period increases with radius",
    "swapped the powers",
-   "the period increases with radius"
+   null
   ],
   "solution": "\\(\\dfrac{GMm}{r^2} = m\\left(\\dfrac{2\\pi}{T}\\right)^2r\\) gives \\(T^2 = \\dfrac{4\\pi^2}{GM}r^3\\).",
   "kind": "recall",
@@ -18253,17 +18253,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A conducting sphere of radius a carries a charge Q spread evenly over its surface. A point charge q is a distance x from the surface of the sphere. What is the force on q?",
   "options": [
-   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0x^2}\\)",
+   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0(a + x)^2}\\)",
    "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0a^2}\\)",
-   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0(a + x)}\\)",
-   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0(a + x)^2}\\)"
+   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0x^2}\\)",
+   "\\(\\dfrac{Qq}{4\\pi\\varepsilon_0(a + x)}\\)"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "measured the distance from the surface, not the centre",
+   null,
    "used the radius as the distance",
-   "forgot to square the distance",
-   null
+   "measured the distance from the surface, not the centre",
+   "forgot to square the distance"
   ],
   "solution": "Outside a charged sphere, the charge can be taken to be at its centre. The distance is a + x.",
   "kind": "calc",
@@ -18282,17 +18282,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which is a unit of the permittivity of free space, ε₀?",
   "options": [
-   "\\(\\text{C}^2\\text{ N}^{-1}\\text{ m}^{-2}\\)",
    "\\(\\text{N m}^2\\text{ C}^{-2}\\)",
+   "\\(\\text{C N}^{-1}\\text{ m}^{-2}\\)",
    "\\(\\text{C}^2\\text{ N}^{-1}\\text{ m}^{-1}\\)",
-   "\\(\\text{C N}^{-1}\\text{ m}^{-2}\\)"
+   "\\(\\text{C}^2\\text{ N}^{-1}\\text{ m}^{-2}\\)"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "inverted: this is the unit of 1/4πε₀",
+   "included only one of the two charges",
    "didn't square the distance",
-   "included only one of the two charges"
+   null
   ],
   "solution": "\\(\\varepsilon_0 = \\dfrac{Q_1Q_2}{4\\pi Fr^2}\\), so the unit is \\(\\dfrac{\\text{C}^2}{\\text{N m}^2}\\).",
   "kind": "concept",
@@ -18717,17 +18717,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "In the space between two charges +Q and −Q, which statement about the electric field is correct?",
   "options": [
-   "The field at the midpoint is zero because the charges cancel.",
+   "The field at every point on the line joining them is towards the negative charge.",
    "The field at every point on the line joining them is towards the positive charge.",
-   "The field at the midpoint is the weakest anywhere around the charges.",
-   "The field at every point on the line joining them is towards the negative charge."
+   "The field at the midpoint is zero because the charges cancel.",
+   "The field at the midpoint is the weakest anywhere around the charges."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "both charges give a field in the same direction there, so the fields add",
+   null,
    "field lines run from positive to negative",
-   "it is the weakest on the line between them, but further away the field is weaker still",
-   null
+   "both charges give a field in the same direction there, so the fields add",
+   "it is the weakest on the line between them, but further away the field is weaker still"
   ],
   "solution": "The field of +Q points away from it and the field of −Q points towards it. Between them these are the same direction, so they add.",
   "kind": "concept",
@@ -18746,17 +18746,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A charge +Q is moved a distance d from one parallel plate to the other by the field between them. Which relationship leads directly to E = V/d?",
   "options": [
-   "\\(Fd = Q\\Delta V\\)",
    "\\(F = \\dfrac{Q_1Q_2}{4\\pi\\varepsilon_0r^2}\\)",
+   "\\(Q = C\\Delta V\\)",
    "\\(\\tfrac12mv^2 = Q\\Delta V\\)",
-   "\\(Q = C\\Delta V\\)"
+   "\\(Fd = Q\\Delta V\\)"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "Coulomb's law gives the field of a point charge",
+   "this relates the charge on the plates to the pd",
    "this gives the speed, not the field strength",
-   "this relates the charge on the plates to the pd"
+   null
   ],
   "solution": "The work done is \\(Fd = Q\\Delta V\\). Since \\(F = QE\\), this gives \\(QEd = Q\\Delta V\\) and \\(E = \\Delta V/d\\).",
   "kind": "concept",
@@ -18804,17 +18804,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the definition of absolute electric potential at a point?",
   "options": [
+   "the work done per unit positive charge in bringing a small charge from infinity to the point",
    "the force per unit positive charge on a small charge at the point",
-   "the energy stored by a charge at the point",
    "the work done in moving an electron from the negative plate to the point",
-   "the work done per unit positive charge in bringing a small charge from infinity to the point"
+   "the energy stored by a charge at the point"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
+   null,
    "this defines electric field strength",
-   "potential is energy per unit charge",
    "the zero of absolute potential is at infinity",
-   null
+   "potential is energy per unit charge"
   ],
   "solution": "Absolute potential is zero at infinity, and its unit is J C⁻¹ (V).",
   "kind": "recall",
@@ -19123,17 +19123,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the definition of capacitance?",
   "options": [
-   "charge stored per unit potential difference",
-   "charge stored per unit time",
    "energy stored per unit charge",
-   "potential difference per unit charge"
+   "charge stored per unit time",
+   "potential difference per unit charge",
+   "charge stored per unit potential difference"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "that is a current",
    "energy per unit charge is a potential difference",
-   "inverted: C = Q/V"
+   "that is a current",
+   "inverted: C = Q/V",
+   null
   ],
   "solution": "\\(C = \\dfrac QV\\).",
   "kind": "recall",
@@ -19239,17 +19239,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which combination of units is equivalent to the farad?",
   "options": [
-   "\\(\\text{J C}^{-1}\\)",
+   "\\(\\text{C}^2\\text{ J}^{-1}\\)",
    "\\(\\text{V C}^{-1}\\)",
-   "\\(\\text{C s}^{-1}\\)",
-   "\\(\\text{C}^2\\text{ J}^{-1}\\)"
+   "\\(\\text{J C}^{-1}\\)",
+   "\\(\\text{C s}^{-1}\\)"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "this is the volt",
+   null,
    "inverted: the farad is C V⁻¹",
-   "this is the ampere",
-   null
+   "this is the volt",
+   "this is the ampere"
   ],
   "solution": "1 F = 1 C V⁻¹. Since 1 V = 1 J C⁻¹, 1 F = 1 C² J⁻¹.",
   "kind": "calc",
@@ -19413,17 +19413,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which change to a parallel plate capacitor increases its capacitance?",
   "options": [
-   "putting a dielectric between the plates in place of air",
    "moving the plates further apart",
+   "increasing the pd across the plates",
    "sliding the plates so that they overlap less",
-   "increasing the pd across the plates"
+   "putting a dielectric between the plates in place of air"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "C ∝ 1/d, so this reduces the capacitance",
+   "this increases the charge, not the capacitance",
    "C ∝ A, so this reduces the capacitance",
-   "this increases the charge, not the capacitance"
+   null
   ],
   "solution": "\\(C = \\dfrac{A\\varepsilon_0\\varepsilon_r}{d}\\). A dielectric has \\(\\varepsilon_r > 1\\).",
   "kind": "concept",
@@ -19674,17 +19674,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Air breaks down when the field strength exceeds 3 × 10⁶ V m⁻¹. An air-filled parallel plate capacitor has plates of area A and separation d. Which single change increases the greatest charge it can hold without breakdown?",
   "options": [
-   "increasing d",
+   "increasing A",
    "decreasing d",
-   "increasing the pd of the supply",
-   "increasing A"
+   "increasing d",
+   "increasing the pd of the supply"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "the greatest pd rises with d, but C falls in the same proportion, so the greatest charge is unchanged",
+   null,
    "C rises, but the greatest pd falls in the same proportion",
-   "this makes breakdown more likely; it doesn't raise the limit",
-   null
+   "the greatest pd rises with d, but C falls in the same proportion, so the greatest charge is unchanged",
+   "this makes breakdown more likely; it doesn't raise the limit"
   ],
   "solution": "\\(Q_{max} = CV_{max} = \\dfrac{A\\varepsilon_0}{d} \\times E_{max}d = A\\varepsilon_0E_{max}\\). It depends on \\(A\\) but not on \\(d\\).",
   "kind": "concept",
@@ -19877,17 +19877,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "An isolated parallel plate capacitor carries a fixed charge. The plates are pulled apart until their separation is doubled. What happens to the energy stored?",
   "options": [
-   "It doubles, because work is done separating the plates.",
    "It halves, because the capacitance is halved.",
+   "It quadruples, because it depends on the pd squared.",
    "It is unchanged, because the charge is unchanged.",
-   "It quadruples, because it depends on the pd squared."
+   "It doubles, because work is done separating the plates."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
    "with Q fixed, E = Q²/2C increases when C falls",
+   "using ½CV² you must also include the change in C",
    "the pd changes, so ½QV changes",
-   "using ½CV² you must also include the change in C"
+   null
   ],
   "solution": "\\(E = \\dfrac{Q^2}{2C}\\). C halves and Q is fixed, so E doubles. The extra energy is the work done pulling the oppositely charged plates apart.",
   "kind": "concept",
@@ -20486,17 +20486,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A current-carrying wire is fixed between the poles of a magnet that rests on a top-pan balance. The balance reading goes up when the current is switched on. What happens to the reading if the current is reversed?",
   "options": [
-   "It goes up by the same amount.",
+   "It falls below the reading with no current.",
    "It returns to the reading with no current.",
-   "It goes up by twice as much.",
-   "It falls below the reading with no current."
+   "It goes up by the same amount.",
+   "It goes up by twice as much."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "reversing the current reverses the force",
+   null,
    "there is still a force, now in the opposite direction",
-   "the force has the same size but the opposite direction",
-   null
+   "reversing the current reverses the force",
+   "the force has the same size but the opposite direction"
   ],
   "solution": "The force on the wire reverses, so by Newton's third law the force on the magnet reverses too. The magnet is now pulled up and the reading falls.",
   "kind": "practical",
@@ -20545,16 +20545,16 @@ window.PHYS_QUESTIONS = [
   "q": "A wire is parallel to a uniform magnetic field and carries a current. What is the magnetic force on it?",
   "options": [
    "BIl, along the wire",
-   "zero",
+   "2BIl, at right angles to the wire",
    "BIl, at right angles to the wire",
-   "2BIl, at right angles to the wire"
+   "zero"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": [
    "a magnetic force is never along the current",
-   null,
+   "there is no force when current and field are parallel",
    "this is the force when the wire is at right angles to the field",
-   "there is no force when current and field are parallel"
+   null
   ],
   "solution": "Only the component of the field at right angles to the current gives a force. Here it is zero.",
   "kind": "concept",
@@ -20573,15 +20573,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A rectangular coil PQRS carries a current I in a uniform magnetic field B that is parallel to PQ.<br><svg class=\"fig dg\" viewBox=\"0 0 330 190\" style=\"max-width:330px\" role=\"img\" aria-label=\"A rectangular coil PQRS lies in the plane of the page, with PQ at the top and SR at the bottom, both horizontal. PS and QR are vertical. The current flows from P to Q, to R, to S. The uniform magnetic field B is horizontal, to the right, parallel to PQ.\"><desc>A rectangular coil PQRS lies in the plane of the page, with PQ at the top and SR at the bottom, both horizontal. PS and QR are vertical. The current flows from P to Q, to R, to S. The uniform magnetic field B is horizontal, to the right, parallel to PQ.</desc><defs><marker id=\"ah38\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"15.0\" y1=\"30.0\" x2=\"315.0\" y2=\"30.0\" class=\"dm\" marker-end=\"url(#ah38)\"/><line x1=\"15.0\" y1=\"160.0\" x2=\"315.0\" y2=\"160.0\" class=\"dm\" marker-end=\"url(#ah38)\"/><rect x=\"95.0\" y=\"50.0\" width=\"140.0\" height=\"90.0\" class=\"sd\" fill=\"none\"/><text x=\"88.0\" y=\"48.0\" class=\"lb\" text-anchor=\"end\">P</text><text x=\"242.0\" y=\"48.0\" class=\"lb\" text-anchor=\"start\">Q</text><text x=\"242.0\" y=\"150.0\" class=\"lb\" text-anchor=\"start\">R</text><text x=\"88.0\" y=\"150.0\" class=\"lb\" text-anchor=\"end\">S</text><line x1=\"140.0\" y1=\"50.0\" x2=\"190.0\" y2=\"50.0\" class=\"ar\" marker-end=\"url(#ah38)\"/><text x=\"165.0\" y=\"44.0\" class=\"lb\" text-anchor=\"middle\">I</text><text x=\"300.0\" y=\"22.0\" class=\"lb\" text-anchor=\"middle\">B</text></svg><br>Which row describes the magnetic forces on the sides?",
   "options": [
-   "PQ and SR: equal and opposite forces; PS and QR: no force",
    "PQ and SR: no force; PS and QR: equal and opposite forces",
+   "PQ and SR: equal and opposite forces; PS and QR: no force",
    "PQ and SR: no force; PS and QR: forces in the same direction",
    "all four sides: equal forces"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "PQ and SR are parallel to the field, so they feel no force",
    null,
+   "PQ and SR are parallel to the field, so they feel no force",
    "the current is up in one and down in the other, so the forces are opposite",
    "the sides parallel to the field feel no force"
   ],
@@ -20805,17 +20805,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "The speed of a charged particle moving in a circle in a uniform magnetic field is doubled. What happens to the time it takes to complete one circle?",
   "options": [
-   "It is unchanged.",
-   "It is doubled.",
    "It is halved.",
-   "It becomes four times longer."
+   "It is doubled.",
+   "It becomes four times longer.",
+   "It is unchanged."
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "the particle travels twice the distance but at twice the speed",
    "the radius doubles too, so the distance doubles",
-   "the period doesn't depend on the speed"
+   "the particle travels twice the distance but at twice the speed",
+   "the period doesn't depend on the speed",
+   null
   ],
   "solution": "\\(T = \\dfrac{2\\pi r}{v} = \\dfrac{2\\pi m}{BQ}\\), which doesn't contain the speed. The cyclotron depends on this.",
   "kind": "concept",
@@ -20950,17 +20950,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "In a velocity selector, ions of speed v pass undeflected through an electric field E and a magnetic field B that are at right angles to each other and to the ions' motion. An ion with a speed greater than v enters. What happens to it?",
   "options": [
-   "It is deflected in the direction of the electric force.",
+   "It is deflected in the direction of the magnetic force.",
    "It passes through undeflected.",
-   "It moves in a circle at constant speed.",
-   "It is deflected in the direction of the magnetic force."
+   "It is deflected in the direction of the electric force.",
+   "It moves in a circle at constant speed."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "the magnetic force BQv is larger for a faster ion; the electric force doesn't change",
+   null,
    "the forces balance at only one speed, E/B",
-   "the electric force also acts, so the resultant isn't a pure centripetal force",
-   null
+   "the magnetic force BQv is larger for a faster ion; the electric force doesn't change",
+   "the electric force also acts, so the resultant isn't a pure centripetal force"
   ],
   "solution": "The forces balance when \\(QE = BQv\\). For a larger \\(v\\) the magnetic force \\(BQv\\) is greater than \\(QE\\).",
   "kind": "concept",
@@ -21182,17 +21182,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "In an experiment, a search coil is turned in an alternating magnetic field, and the peak-to-peak pd V across it is measured with an oscilloscope. The angle θ is between the normal to the coil and the field. Which graph should be a straight line through the origin?",
   "options": [
-   "\\(V\\) against \\(\\cos\\theta\\)",
-   "\\(V\\) against \\(\\sin\\theta\\)",
    "\\(V\\) against \\(\\theta\\)",
-   "\\(V\\) against \\(\\dfrac{1}{\\cos\\theta}\\)"
+   "\\(V\\) against \\(\\sin\\theta\\)",
+   "\\(V\\) against \\(\\dfrac{1}{\\cos\\theta}\\)",
+   "\\(V\\) against \\(\\cos\\theta\\)"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "V is zero when θ = 90°, so it follows cos θ",
    "V follows a cosine curve",
-   "V falls as cos θ falls"
+   "V is zero when θ = 90°, so it follows cos θ",
+   "V falls as cos θ falls",
+   null
   ],
   "solution": "The induced emf is proportional to the flux linkage amplitude, \\(BAN\\cos\\theta\\).",
   "kind": "practical",
@@ -21733,17 +21733,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the rms value of an alternating current?",
   "options": [
-   "the mean value of the current over one complete cycle",
+   "the direct current that gives the same average power in the same resistor",
    "half of the peak-to-peak current",
-   "the peak current divided by 2",
-   "the direct current that gives the same average power in the same resistor"
+   "the mean value of the current over one complete cycle",
+   "the peak current divided by 2"
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "the mean over a whole cycle is zero",
+   null,
    "this is the peak current",
-   "for a sine wave, divide by √2",
-   null
+   "the mean over a whole cycle is zero",
+   "for a sine wave, divide by √2"
   ],
   "solution": "The rms current heats a resistor at the same average rate as a direct current of the same value.",
   "kind": "recall",
@@ -22750,15 +22750,15 @@ window.PHYS_QUESTIONS = [
   "options": [
    "The nucleus is positively charged.",
    "The nucleus contains neutrons.",
-   "Most of the atom is empty space.",
-   "Alpha particles are uncharged."
+   "Alpha particles are uncharged.",
+   "Most of the atom is empty space."
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
    "this follows from the repulsion of the few that come close",
    "the experiment gives no evidence about neutrons",
-   null,
-   "alpha particles have a charge of +2e"
+   "alpha particles have a charge of +2e",
+   null
   ],
   "solution": "Most alpha particles don't pass close enough to a nucleus to be deflected much, so the nucleus must be very small compared with the atom.",
   "kind": "recall",
@@ -23213,16 +23213,16 @@ window.PHYS_QUESTIONS = [
   "q": "A source of alpha radiation is far more dangerous inside the body than outside it. Why?",
   "options": [
    "Alpha particles have a long range in tissue, so they reach every organ.",
-   "Alpha sources have a longer half-life inside the body.",
+   "Alpha particles are strongly ionising, and living tissue inside the body absorbs all their energy.",
    "Alpha particles change into gamma photons inside the body.",
-   "Alpha particles are strongly ionising, and living tissue inside the body absorbs all their energy."
+   "Alpha sources have a longer half-life inside the body."
   ],
-  "answer": 3,
+  "answer": 1,
   "why": [
    "their range in tissue is much less than 1 mm",
-   "the half-life isn't affected by the surroundings",
+   null,
    "alpha particles don't change into photons",
-   null
+   "the half-life isn't affected by the surroundings"
   ],
   "solution": "Outside, the dead outer layer of skin stops alpha particles. Inside, all of their energy is deposited in a small volume of living cells.",
   "kind": "concept",
@@ -24053,17 +24053,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A nucleus above the line of stability on a graph of N against Z emits a β⁻ particle. In which direction does its position on the graph move?",
   "options": [
-   "two down in N and two to the left in Z",
+   "one down in N with no change in Z",
    "one up in N and one to the left in Z",
-   "one down in N and one to the right in Z",
-   "one down in N with no change in Z"
+   "two down in N and two to the left in Z",
+   "one down in N and one to the right in Z"
   ],
-  "answer": 2,
+  "answer": 3,
   "why": [
-   "this is the change in α decay",
+   "a neutron becomes a proton, so Z increases",
    "this is the change in β⁺ decay or electron capture",
-   null,
-   "a neutron becomes a proton, so Z increases"
+   "this is the change in α decay",
+   null
   ],
   "solution": "A neutron changes into a proton, so N falls by 1 and Z rises by 1. This moves the nucleus towards the line of stability.",
   "kind": "concept",
@@ -25909,17 +25909,17 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Before 1897 some physicists thought that cathode rays were waves, and others thought that they were particles. Which observation is hardest to explain if they are electromagnetic waves?",
   "options": [
-   "They can pass through a vacuum.",
+   "They are deflected by a magnetic field.",
    "They travel in straight lines.",
    "They carry energy to a screen.",
-   "They are deflected by a magnetic field."
+   "They can pass through a vacuum."
   ],
-  "answer": 3,
+  "answer": 0,
   "why": [
-   "electromagnetic waves can also pass through a vacuum",
+   null,
    "light also travels in straight lines",
    "electromagnetic waves carry energy too",
-   null
+   "electromagnetic waves can also pass through a vacuum"
   ],
   "solution": "Electromagnetic waves aren't deflected by magnetic or electric fields. Charged particles are.",
   "kind": "concept",
@@ -30514,23 +30514,2604 @@ window.PHYS_QUESTIONS = [
   "topic": "Einstein's theory of special relativity"
  },
  {
+  "id": "P31-117",
+  "spec": [
+   "3.1.1"
+  ],
+  "q": "The drag force \\(F\\) on a car is measured at several speeds \\(v\\). A graph of \\(F\\) against \\(v^2\\) is a straight line through the origin. What are the SI base units of the gradient?",
+  "options": [
+   "\\(\\text{kg m}^{-1}\\)",
+   "\\(\\text{kg s}^{-1}\\)",
+   "\\(\\text{kg m}^{-3}\\)",
+   "\\(\\text{kg m}^{3}\\text{ s}^{-4}\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "this is the unit of F/v, not F/v²",
+   "this is the unit of density; the gradient also includes an area",
+   "multiplied F by v² instead of dividing"
+  ],
+  "solution": "Gradient \\(= \\dfrac{F}{v^2}\\), with units \\(\\dfrac{\\text{kg m s}^{-2}}{\\text{m}^2\\text{ s}^{-2}} = \\text{kg m}^{-1}\\).",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Use of SI units and their prefixes"
+ },
+ {
+  "id": "P31-217",
+  "spec": [
+   "3.1.2"
+  ],
+  "q": "A student measures the pd across different lengths of a uniform wire carrying a constant current. The graph shows the results.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"pd / V against length / m\"><desc>Graph of pd / V (y) against length / m (x), straight lines joining: (0, 0.2) → (1, 1.2). Marked points: (0.2, 0.4), (0.4, 0.6), (0.6, 0.8), (0.8, 1), (1, 1.2)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.8</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">0.2</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">0.4</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">0.6</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">0.8</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">1.2</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">1.4</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,164.9 330.1,39.1\" class=\"ln\"/><path d=\"M103.6,135.7 L111.6,143.7 M103.6,143.7 L111.6,135.7\" class=\"pt\"/><path d=\"M159.2,110.6 L167.2,118.6 M159.2,118.6 L167.2,110.6\" class=\"pt\"/><path d=\"M214.9,85.4 L222.9,93.4 M214.9,93.4 L222.9,85.4\" class=\"pt\"/><path d=\"M270.5,60.3 L278.5,68.3 M270.5,68.3 L278.5,60.3\" class=\"pt\"/><path d=\"M326.1,35.1 L334.1,43.1 M326.1,43.1 L334.1,35.1\" class=\"pt\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">length / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">pd / V</text></svg><br>The pd should be directly proportional to the length. Which row describes the error in the pd readings and its effect on the gradient?",
+  "options": [
+   "random error; gradient unaffected",
+   "random error; gradient too large",
+   "systematic error; gradient too large",
+   "systematic error; gradient unaffected"
+  ],
+  "answer": 3,
+  "why": [
+   "a random error would scatter the points about the line, not shift them all by the same amount",
+   "the points aren't scattered, and a constant shift doesn't change the gradient",
+   "every reading is 0.2 V too high, so the line shifts up without getting steeper",
+   null
+  ],
+  "solution": "Every pd is \\(0.2\\text{ V}\\) too high, for example because the voltmeter has a zero error. This is a systematic error. It moves the whole line up and leaves the gradient the same.",
+  "kind": "practical",
+  "diff": 1,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Limitation of physical measurements"
+ },
+ {
+  "id": "P31-218",
+  "spec": [
+   "3.1.2"
+  ],
+  "q": "The density of a cylindrical wire is found from its mass, length and diameter. The percentage uncertainty in the mass is \\(u\\), in the length \\(u\\), and in the diameter \\(2u\\). What is the percentage uncertainty in the density?",
+  "options": [
+   "\\(2u\\)",
+   "\\(4u\\)",
+   "\\(6u\\)",
+   "\\(8u\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "left out the uncertainty in the diameter",
+   "added the uncertainty in the diameter only once, but the volume depends on d²",
+   null,
+   "doubled all three uncertainties; only the diameter is squared"
+  ],
+  "solution": "\\(\\rho = \\dfrac{4m}{\\pi d^2 l}\\), so the percentage uncertainty is \\(u + u + 2 \\times 2u = 6u\\).",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Limitation of physical measurements"
+ },
+ {
+  "id": "P32-117",
+  "spec": [
+   "3.2.1.1"
+  ],
+  "q": "The graph shows the proton number and neutron number of four nuclei, P, Q, R and S.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"neutron number N against proton number Z\"><desc>Graph of neutron number N (y) against proton number Z (x). Labels: 'P' at (4.35, 5.35), 'Q' at (6.35, 8.35), 'R' at (8.35, 8.35), 'S' at (10.35, 12.35). Marked points: (4, 5), (6, 8), (8, 8), (10, 12)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"100.7\" y1=\"190\" x2=\"100.7\" y2=\"194\" class=\"ax\"/><text x=\"100.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"100.7\" y1=\"14\" x2=\"100.7\" y2=\"190\" class=\"gr\"/><line x1=\"149.3\" y1=\"190\" x2=\"149.3\" y2=\"194\" class=\"ax\"/><text x=\"149.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"149.3\" y1=\"14\" x2=\"149.3\" y2=\"190\" class=\"gr\"/><line x1=\"198.0\" y1=\"190\" x2=\"198.0\" y2=\"194\" class=\"ax\"/><text x=\"198.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"198.0\" y1=\"14\" x2=\"198.0\" y2=\"190\" class=\"gr\"/><line x1=\"246.7\" y1=\"190\" x2=\"246.7\" y2=\"194\" class=\"ax\"/><text x=\"246.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">8</text><line x1=\"246.7\" y1=\"14\" x2=\"246.7\" y2=\"190\" class=\"gr\"/><line x1=\"295.3\" y1=\"190\" x2=\"295.3\" y2=\"194\" class=\"ax\"/><text x=\"295.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"295.3\" y1=\"14\" x2=\"295.3\" y2=\"190\" class=\"gr\"/><line x1=\"344.0\" y1=\"190\" x2=\"344.0\" y2=\"194\" class=\"ax\"/><text x=\"344.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">12</text><line x1=\"344.0\" y1=\"14\" x2=\"344.0\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">14</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><text x=\"157.8\" y=\"122.7\" class=\"lb\" text-anchor=\"middle\">P</text><text x=\"206.5\" y=\"85.0\" class=\"lb\" text-anchor=\"middle\">Q</text><text x=\"255.2\" y=\"85.0\" class=\"lb\" text-anchor=\"middle\">R</text><text x=\"303.9\" y=\"34.7\" class=\"lb\" text-anchor=\"middle\">S</text><path d=\"M145.3,123.1 L153.3,131.1 M145.3,131.1 L153.3,123.1\" class=\"pt\"/><path d=\"M194.0,85.4 L202.0,93.4 M194.0,93.4 L202.0,85.4\" class=\"pt\"/><path d=\"M242.7,85.4 L250.7,93.4 M242.7,93.4 L250.7,85.4\" class=\"pt\"/><path d=\"M291.3,35.1 L299.3,43.1 M291.3,43.1 L299.3,35.1\" class=\"pt\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">proton number Z</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">neutron number N</text></svg><br>Which nucleus has the greatest specific charge?",
+  "options": [
+   "P",
+   "Q",
+   "R",
+   "S"
+  ],
+  "answer": 2,
+  "why": [
+   "it has the smallest mass, but the specific charge depends on charge divided by mass",
+   "it has the largest ratio of neutrons to protons, so the smallest specific charge",
+   null,
+   "it has the greatest charge, but also the greatest mass"
+  ],
+  "solution": "Specific charge is proportional to \\(\\dfrac{Z}{Z+N}\\). For P this is \\(\\frac49 = 0.44\\), for Q \\(\\frac{6}{14} = 0.43\\), for R \\(\\frac{8}{16} = 0.50\\) and for S \\(\\frac{10}{22} = 0.45\\).",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Constituents of the atom"
+ },
+ {
+  "id": "P32-118",
+  "spec": [
+   "3.2.1.1"
+  ],
+  "q": "An atom loses two electrons to form ion X. An atom of another isotope of the same element, with 10% more nucleons, loses three electrons to form ion Y. What is \\(\\dfrac{\\text{specific charge of Y}}{\\text{specific charge of X}}\\)?",
+  "options": [
+   "\\(0.733\\)",
+   "\\(1.36\\)",
+   "\\(1.50\\)",
+   "\\(1.65\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "found X ÷ Y instead of Y ÷ X",
+   null,
+   "ignored the difference in mass",
+   "multiplied by the mass ratio instead of dividing"
+  ],
+  "solution": "The charge ratio is \\(\\frac32\\) and the mass ratio is \\(1.1\\), so the specific charge ratio is \\(\\dfrac{1.5}{1.1} = 1.36\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Constituents of the atom"
+ },
+ {
+  "id": "P32-216",
+  "spec": [
+   "3.2.1.2"
+  ],
+  "q": "The graph shows a series of three decays: P to Q, Q to R, and R to S.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"neutron number N against proton number Z\"><desc>Graph of neutron number N (y) against proton number Z (x), straight lines joining: (92, 146) → (90, 144) → (91, 143) → (92, 142). Labels: 'P' at (92.2, 146.3), 'Q' at (89.5, 144.3), 'R' at (90.6, 142.3), 'S' at (92.2, 141.5). Marked points: (92, 146), (90, 144), (91, 143), (92, 142)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">88</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"100.7\" y1=\"190\" x2=\"100.7\" y2=\"194\" class=\"ax\"/><text x=\"100.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">89</text><line x1=\"100.7\" y1=\"14\" x2=\"100.7\" y2=\"190\" class=\"gr\"/><line x1=\"149.3\" y1=\"190\" x2=\"149.3\" y2=\"194\" class=\"ax\"/><text x=\"149.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">90</text><line x1=\"149.3\" y1=\"14\" x2=\"149.3\" y2=\"190\" class=\"gr\"/><line x1=\"198.0\" y1=\"190\" x2=\"198.0\" y2=\"194\" class=\"ax\"/><text x=\"198.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">91</text><line x1=\"198.0\" y1=\"14\" x2=\"198.0\" y2=\"190\" class=\"gr\"/><line x1=\"246.7\" y1=\"190\" x2=\"246.7\" y2=\"194\" class=\"ax\"/><text x=\"246.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">92</text><line x1=\"246.7\" y1=\"14\" x2=\"246.7\" y2=\"190\" class=\"gr\"/><line x1=\"295.3\" y1=\"190\" x2=\"295.3\" y2=\"194\" class=\"ax\"/><text x=\"295.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">93</text><line x1=\"295.3\" y1=\"14\" x2=\"295.3\" y2=\"190\" class=\"gr\"/><line x1=\"344.0\" y1=\"190\" x2=\"344.0\" y2=\"194\" class=\"ax\"/><text x=\"344.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">94</text><line x1=\"344.0\" y1=\"14\" x2=\"344.0\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">140</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"146.0\" x2=\"52\" y2=\"146.0\" class=\"ax\"/><text x=\"45\" y=\"150.0\" class=\"tk\" text-anchor=\"end\">142</text><line x1=\"52\" y1=\"146.0\" x2=\"344\" y2=\"146.0\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">144</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"58.0\" x2=\"52\" y2=\"58.0\" class=\"ax\"/><text x=\"45\" y=\"62.0\" class=\"tk\" text-anchor=\"end\">146</text><line x1=\"52\" y1=\"58.0\" x2=\"344\" y2=\"58.0\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">148</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"246.7,58.0 149.3,102.0 198.0,124.0 246.7,146.0\" class=\"ln\"/><text x=\"256.4\" y=\"51.4\" class=\"lb\" text-anchor=\"middle\">P</text><text x=\"125.0\" y=\"95.4\" class=\"lb\" text-anchor=\"middle\">Q</text><text x=\"178.5\" y=\"139.4\" class=\"lb\" text-anchor=\"middle\">R</text><text x=\"256.4\" y=\"157.0\" class=\"lb\" text-anchor=\"middle\">S</text><path d=\"M242.7,54.0 L250.7,62.0 M242.7,62.0 L250.7,54.0\" class=\"pt\"/><path d=\"M145.3,98.0 L153.3,106.0 M145.3,106.0 L153.3,98.0\" class=\"pt\"/><path d=\"M194.0,120.0 L202.0,128.0 M194.0,128.0 L202.0,120.0\" class=\"pt\"/><path d=\"M242.7,142.0 L250.7,150.0 M242.7,150.0 L250.7,142.0\" class=\"pt\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">proton number Z</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">neutron number N</text></svg><br>Which row is correct?",
+  "options": [
+   "Q to R: α decay; P and S are isotopes of the same element",
+   "Q to R: β⁻ decay; P and S have the same nucleon number",
+   "Q to R: α decay; P and S have the same nucleon number",
+   "Q to R: β⁻ decay; P and S are isotopes of the same element"
+  ],
+  "answer": 3,
+  "why": [
+   "in α decay the proton and neutron numbers both fall by 2; here the proton number rises by 1 and the neutron number falls by 1",
+   "P has 238 nucleons and S has 234",
+   "the proton number rises by 1 and the neutron number falls by 1 from Q to R, which is β⁻ decay; P has 238 nucleons and S has 234",
+   null
+  ],
+  "solution": "From Q to R the proton number rises by 1 and the neutron number falls by 1: a neutron changes into a proton in β⁻ decay. P and S both have 92 protons, so they are isotopes of the same element. Their nucleon numbers are 238 and 234.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Stable and unstable nuclei"
+ },
+ {
+  "id": "P32-316",
+  "spec": [
+   "3.2.1.3"
+  ],
+  "q": "Laser X emits light of wavelength \\(450\\text{ nm}\\) with power \\(P\\). Laser Y emits light of wavelength \\(675\\text{ nm}\\) with power \\(3P\\). What is \\(\\dfrac{\\text{number of photons emitted per second by Y}}{\\text{number emitted per second by X}}\\)?",
+  "options": [
+   "\\(1.5\\)",
+   "\\(2.0\\)",
+   "\\(3.0\\)",
+   "\\(4.5\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "ignored the difference in power",
+   "divided by the wavelength ratio instead of multiplying",
+   "ignored the difference in wavelength",
+   null
+  ],
+  "solution": "Number per second \\(= \\dfrac{P\\lambda}{hc}\\). The ratio is \\(3 \\times \\dfrac{675}{450} = 4.5\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Particles, antiparticles and photons"
+ },
+ {
+  "id": "P32-317",
+  "spec": [
+   "3.2.1.3"
+  ],
+  "q": "An electron and a positron, both almost at rest, annihilate and produce two photons, each of wavelength \\(\\lambda\\). In another annihilation the electron and the positron each have a kinetic energy equal to twice the rest energy of an electron. They meet head-on and produce two photons of equal energy. What is the wavelength of each of these photons?",
+  "options": [
+   "\\(\\dfrac{\\lambda}{6}\\)",
+   "\\(\\dfrac{\\lambda}{3}\\)",
+   "\\(\\dfrac{\\lambda}{2}\\)",
+   "\\(3\\lambda\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "gave all of the energy to one photon; it's shared between two",
+   null,
+   "used only the kinetic energy and left out the rest energy",
+   "a photon with more energy has a shorter wavelength"
+  ],
+  "solution": "Each particle now has a total energy of \\(E_0 + 2E_0 = 3E_0\\), so each photon has energy \\(3E_0\\) instead of \\(E_0\\). \\(E = \\dfrac{hc}{\\lambda}\\), so the wavelength is \\(\\dfrac{\\lambda}{3}\\).",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Particles, antiparticles and photons"
+ },
+ {
+  "id": "P32-416",
+  "spec": [
+   "3.2.1.4"
+  ],
+  "q": "A nucleus decays by β⁺ emission. Which row describes the changes to the total charge of the quarks in the nucleus and to the number of down quarks in the nucleus?",
+  "options": [
+   "total charge falls by \\(e\\); number of down quarks falls by 1",
+   "total charge rises by \\(e\\); number of down quarks falls by 1",
+   "total charge falls by \\(e\\); number of down quarks rises by 1",
+   "total charge rises by \\(e\\); number of down quarks rises by 1"
+  ],
+  "answer": 2,
+  "why": [
+   "an up quark changes into a down quark, so there is one more down quark",
+   "this describes β⁻ decay",
+   null,
+   "changing \\(u\\) to \\(d\\) lowers the charge from +⅔e to −⅓e"
+  ],
+  "solution": "In β⁺ decay an up quark changes into a down quark. The quark charge changes from \\(+\\frac23e\\) to \\(-\\frac13e\\), a fall of \\(e\\), which the \\(W^+\\) carries away.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Particle interactions"
+ },
+ {
+  "id": "P32-518",
+  "spec": [
+   "3.2.1.5"
+  ],
+  "q": "The diagram represents the decay of an antimuon.<br><svg class=\"fig dg\" viewBox=\"0 0 300 210\" style=\"max-width:300px\" role=\"img\" aria-label=\"Feynman diagram, time upwards. antimuon comes in and X goes out at the left vertex; an exchange particle (W+ boson) goes from this vertex to a second vertex, where it produces positron and Y.\"><desc>Feynman diagram, time upwards. antimuon comes in and X goes out at the left vertex; an exchange particle (W+ boson) goes from this vertex to a second vertex, where it produces positron and Y.</desc><defs><marker id=\"ah51\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"40.0\" y1=\"190.0\" x2=\"80.0\" y2=\"121.0\" class=\"ar\" marker-end=\"url(#ah51)\"/><line x1=\"80.0\" y1=\"117.0\" x2=\"80.0\" y2=\"117.0\" class=\"sd\"/><line x1=\"80.0\" y1=\"117.0\" x2=\"40.0\" y2=\"24.0\" class=\"ar\" marker-end=\"url(#ah51)\"/><text x=\"20.0\" y=\"196.0\" class=\"lb\">μ<tspan dy=\"-6\" font-size=\"10\">+</tspan></text><text x=\"34.0\" y=\"30.0\" class=\"lb\" text-anchor=\"end\">X</text><line x1=\"220.0\" y1=\"83.0\" x2=\"250.0\" y2=\"22.0\" class=\"ar\" marker-end=\"url(#ah51)\"/><line x1=\"220.0\" y1=\"83.0\" x2=\"282.0\" y2=\"89.0\" class=\"ar\" marker-end=\"url(#ah51)\"/><text x=\"254.0\" y=\"22.0\" class=\"lb\">e<tspan dy=\"-6\" font-size=\"10\">+</tspan></text><text x=\"288.0\" y=\"93.0\" class=\"lb\" text-anchor=\"start\">Y</text><line x1=\"80.0\" y1=\"117.0\" x2=\"220.0\" y2=\"83.0\" class=\"sd\"/><text x=\"143.0\" y=\"90.0\" class=\"lb\">W<tspan dy=\"-6\" font-size=\"10\">+</tspan></text><circle cx=\"80\" cy=\"117.0\" r=\"2.5\" class=\"pvd\"/><circle cx=\"220\" cy=\"83.0\" r=\"2.5\" class=\"pvd\"/><line x1=\"14.0\" y1=\"180.0\" x2=\"14.0\" y2=\"120.0\" class=\"ar\" marker-end=\"url(#ah51)\"/><text x=\"20.0\" y=\"150.0\" class=\"lbs\" text-anchor=\"start\">time</text></svg><br>Which row identifies particles X and Y?",
+  "options": [
+   "X: muon antineutrino; Y: electron neutrino",
+   "X: muon neutrino; Y: electron antineutrino",
+   "X: muon neutrino; Y: electron neutrino",
+   "X: muon antineutrino; Y: electron antineutrino"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "these are the neutrinos produced when a muon, μ⁻, decays",
+   "the antimuon has muon lepton number −1, so X must also have −1",
+   "the positron has electron lepton number −1, so Y must have +1"
+  ],
+  "solution": "Muon lepton number is conserved: the antimuon has \\(-1\\), so X is a muon antineutrino. Electron lepton number starts at 0 and the positron has \\(-1\\), so Y has \\(+1\\) and is an electron neutrino.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Classification of particles"
+ },
+ {
+  "id": "P32-617",
+  "spec": [
+   "3.2.1.6"
+  ],
+  "q": "In the nucleus of an isotope, the ratio of the number of up quarks to the number of down quarks is \\(0.80\\). What is the ratio of the number of protons to the number of neutrons in the nucleus?",
+  "options": [
+   "\\(0.50\\)",
+   "\\(0.80\\)",
+   "\\(1.3\\)",
+   "\\(2.0\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "took the ratio of protons to neutrons to be the same as the ratio of quarks",
+   "gave the ratio of down quarks to up quarks",
+   "gave the ratio of neutrons to protons"
+  ],
+  "solution": "A proton is \\(uud\\) and a neutron is \\(udd\\), so \\(\\dfrac{2p + n}{p + 2n} = 0.80\\). Then \\(2p + n = 0.8p + 1.6n\\), so \\(1.2p = 0.6n\\) and \\(\\dfrac pn = 0.50\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Quarks and antiquarks"
+ },
+ {
+  "id": "P32-818",
+  "spec": [
+   "3.2.2.1"
+  ],
+  "q": "Two beams of light, P and Q, fall in turn on the same metal surface. The graph shows how the photocurrent varies with the pd between the metal and a collector. A negative pd opposes the motion of the photoelectrons.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"photocurrent / μA against pd / V\"><desc>Graph of photocurrent / μA (y) against pd / V (x), straight lines joining: (-1, 0) → (-0.9333, 0.5508) → (-0.8667, 1.026) → (-0.8, 1.435) → (-0.7333, 1.788) → (-0.6667, 2.093) → (-0.6, 2.356) → (-0.5333, 2.582) → (-0.4667, 2.777) → (-0.4, 2.946) → (-0.3333, 3.091) → (-0.2667, 3.216) → (-0.2, 3.324) → (-0.1333, 3.417) → (-0.06667, 3.497) → (0, 3.567) → (0.06667, 3.626) → (0.1333, 3.678) → (0.2, 3.722) → (0.2667, 3.76) → (0.3333, 3.793) → (0.4, 3.822) → (0.4667, 3.846) → (0.5333, 3.867) → (0.6, 3.886) → (0.6667, 3.901) → (0.7333, 3.915) → (0.8, 3.927) → (0.8667, 3.937) → (0.9333, 3.946) → (1, 3.953) → (1.067, 3.959) → (1.133, 3.965) → (1.2, 3.97) → (1.267, 3.974) → (1.333, 3.978) → (1.4, 3.981) → (1.467, 3.983) → (1.533, 3.986) → (1.6, 3.988) → (1.667, 3.989) → (1.733, 3.991) → (1.8, 3.992) → (1.867, 3.993) → (1.933, 3.994) → (2, 3.995) → (2.067, 3.996) → (2.133, 3.996) → (2.2, 3.997) → (2.267, 3.997) → (2.333, 3.998) → (2.4, 3.998) → (2.467, 3.998) → (2.533, 3.998) → (2.6, 3.999) → (2.667, 3.999) → (2.733, 3.999) → (2.8, 3.999) → (2.867, 3.999) → (2.933, 3.999) → (3, 3.999); (-2, 0) → (-1.917, 0.2594) → (-1.833, 0.4851) → (-1.75, 0.6815) → (-1.667, 0.8525) → (-1.583, 1.001) → (-1.5, 1.131) → (-1.417, 1.244) → (-1.333, 1.342) → (-1.25, 1.427) → (-1.167, 1.501) → (-1.083, 1.566) → (-1, 1.622) → (-0.9167, 1.671) → (-0.8333, 1.714) → (-0.75, 1.751) → (-0.6667, 1.783) → (-0.5833, 1.811) → (-0.5, 1.836) → (-0.4167, 1.857) → (-0.3333, 1.876) → (-0.25, 1.892) → (-0.1667, 1.906) → (-0.08333, 1.918) → (0, 1.929) → (0.08333, 1.938) → (0.1667, 1.946) → (0.25, 1.953) → (0.3333, 1.959) → (0.4167, 1.964) → (0.5, 1.969) → (0.5833, 1.973) → (0.6667, 1.977) → (0.75, 1.98) → (0.8333, 1.982) → (0.9167, 1.985) → (1, 1.987) → (1.083, 1.988) → (1.167, 1.99) → (1.25, 1.991) → (1.333, 1.992) → (1.417, 1.993) → (1.5, 1.994) → (1.583, 1.995) → (1.667, 1.996) → (1.75, 1.996) → (1.833, 1.997) → (1.917, 1.997) → (2, 1.997) → (2.083, 1.998) → (2.167, 1.998) → (2.25, 1.998) → (2.333, 1.999) → (2.417, 1.999) → (2.5, 1.999) → (2.583, 1.999) → (2.667, 1.999) → (2.75, 1.999) → (2.833, 1.999) → (2.917, 1.999) → (3, 2). Labels: 'P' at (2.5, 4.2), 'Q' at (2.5, 2.2)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"63.2\" y1=\"190\" x2=\"63.2\" y2=\"194\" class=\"ax\"/><text x=\"63.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">-2</text><line x1=\"63.2\" y1=\"14\" x2=\"63.2\" y2=\"190\" class=\"gr\"/><line x1=\"119.4\" y1=\"190\" x2=\"119.4\" y2=\"194\" class=\"ax\"/><text x=\"119.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">-1</text><line x1=\"119.4\" y1=\"14\" x2=\"119.4\" y2=\"190\" class=\"gr\"/><line x1=\"175.5\" y1=\"190\" x2=\"175.5\" y2=\"194\" class=\"ax\"/><text x=\"175.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"175.5\" y1=\"14\" x2=\"175.5\" y2=\"190\" class=\"gr\"/><line x1=\"231.7\" y1=\"190\" x2=\"231.7\" y2=\"194\" class=\"ax\"/><text x=\"231.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"231.7\" y1=\"14\" x2=\"231.7\" y2=\"190\" class=\"gr\"/><line x1=\"287.8\" y1=\"190\" x2=\"287.8\" y2=\"194\" class=\"ax\"/><text x=\"287.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"287.8\" y1=\"14\" x2=\"287.8\" y2=\"190\" class=\"gr\"/><line x1=\"344.0\" y1=\"190\" x2=\"344.0\" y2=\"194\" class=\"ax\"/><text x=\"344.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"344.0\" y1=\"14\" x2=\"344.0\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"119.4,190.0 123.1,170.6 126.9,153.9 130.6,139.5 134.4,127.1 138.1,116.3 141.8,107.1 145.6,99.1 149.3,92.2 153.1,86.3 156.8,81.2 160.6,76.8 164.3,73.0 168.1,69.7 171.8,66.9 175.5,64.4 179.3,62.4 183.0,60.5 186.8,59.0 190.5,57.6 194.3,56.5 198.0,55.5 201.7,54.6 205.5,53.9 209.2,53.2 213.0,52.7 216.7,52.2 220.5,51.8 224.2,51.4 227.9,51.1 231.7,50.9 235.5,50.6 239.2,50.4 242.9,50.3 246.7,50.1 250.4,50.0 254.2,49.9 257.9,49.8 261.6,49.7 265.4,49.6 269.1,49.6 272.9,49.5 276.6,49.5 280.4,49.4 284.1,49.4 287.8,49.4 291.6,49.3 295.3,49.3 299.1,49.3 302.8,49.3 306.5,49.3 310.3,49.3 314.1,49.3 317.8,49.3 321.5,49.2 325.3,49.2 329.0,49.2 332.8,49.2 336.5,49.2 340.2,49.2 344.0,49.2\" class=\"ln\"/><polyline points=\"63.2,190.0 67.9,180.9 72.6,172.9 77.3,166.0 81.9,160.0 86.6,154.8 91.3,150.2 96.0,146.2 100.7,142.8 105.3,139.8 110.0,137.2 114.7,134.9 119.4,132.9 124.1,131.2 128.7,129.7 133.4,128.4 138.1,127.2 142.8,126.3 147.5,125.4 152.1,124.6 156.8,124.0 161.5,123.4 166.2,122.9 170.9,122.5 175.5,122.1 180.2,121.8 184.9,121.5 189.6,121.3 194.3,121.0 198.9,120.9 203.6,120.7 208.3,120.6 213.0,120.4 217.7,120.3 222.3,120.2 227.0,120.1 231.7,120.1 236.4,120.0 241.1,120.0 245.7,119.9 250.4,119.9 255.1,119.8 259.8,119.8 264.4,119.8 269.1,119.7 273.8,119.7 278.5,119.7 283.2,119.7 287.8,119.7 292.5,119.7 297.2,119.7 301.9,119.7 306.5,119.6 311.3,119.6 315.9,119.6 320.6,119.6 325.3,119.6 330.0,119.6 334.6,119.6 339.3,119.6 344.0,119.6\" class=\"ln\"/><text x=\"315.9\" y=\"42.2\" class=\"lb\" text-anchor=\"middle\">P</text><text x=\"315.9\" y=\"112.6\" class=\"lb\" text-anchor=\"middle\">Q</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">pd / V</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">photocurrent / μA</text></svg><br>Which row compares beam Q with beam P?",
+  "options": [
+   "Q has a higher frequency; Q releases fewer electrons per second",
+   "Q has a higher frequency; Q releases more electrons per second",
+   "Q has a lower frequency; Q releases fewer electrons per second",
+   "Q has a lower frequency; Q releases more electrons per second"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "the greatest current with Q is smaller, so fewer electrons are released per second",
+   "Q needs a larger stopping potential, so its photoelectrons have more kinetic energy",
+   "Q has a larger stopping potential and a smaller greatest current"
+  ],
+  "solution": "The stopping potential is \\(2.0\\text{ V}\\) for Q and \\(1.0\\text{ V}\\) for P, so Q gives electrons with a greater maximum kinetic energy and has the higher frequency. The greatest current is \\(2\\ \\mu\\text{A}\\) for Q and \\(4\\ \\mu\\text{A}\\) for P, so Q releases fewer electrons per second.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "The photoelectric effect"
+ },
+ {
+  "id": "P32-819",
+  "spec": [
+   "3.2.2.1"
+  ],
+  "q": "The threshold frequency of a metal is \\(f_0\\). With light of frequency \\(2f_0\\) the maximum kinetic energy of the photoelectrons is \\(E\\). What is the maximum kinetic energy with light of frequency \\(5f_0\\)?",
+  "options": [
+   "\\(2.5E\\)",
+   "\\(3E\\)",
+   "\\(4E\\)",
+   "\\(5E\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "took the kinetic energy to be proportional to the frequency",
+   "used the increase in frequency, 3f₀, instead of the amount above the threshold, 4f₀",
+   null,
+   "left out the work function"
+  ],
+  "solution": "\\(E_{k(max)} = hf - hf_0\\). At \\(2f_0\\), \\(E = hf_0\\). At \\(5f_0\\), the energy is \\(5hf_0 - hf_0 = 4hf_0 = 4E\\).",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "The photoelectric effect"
+ },
+ {
+  "id": "P32-1017",
+  "spec": [
+   "3.2.2.3"
+  ],
+  "q": "An atom has a ground state and two excited states, which are \\(3E\\) and \\(4E\\) above the ground state. An atom in the higher excited state returns directly to the ground state and emits a photon of wavelength \\(\\lambda\\). What is the longest wavelength that can be emitted in transitions between these three levels?",
+  "options": [
+   "\\(\\dfrac{\\lambda}{4}\\)",
+   "\\(\\dfrac{4\\lambda}{3}\\)",
+   "\\(3\\lambda\\)",
+   "\\(4\\lambda\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "a smaller energy gap gives a longer wavelength, not a shorter one",
+   "used the 3E transition, but the gap between the excited states is smaller",
+   "compared E with 3E; the photon of wavelength λ has energy 4E",
+   null
+  ],
+  "solution": "The longest wavelength comes from the smallest gap, \\(4E - 3E = E\\). \\(\\lambda = \\dfrac{hc}{4E}\\), so the photon of energy \\(E\\) has wavelength \\(4\\lambda\\).",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Energy levels and photon emission"
+ },
+ {
+  "id": "P32-1117",
+  "spec": [
+   "3.2.2.4"
+  ],
+  "q": "The graph shows how the de Broglie wavelength \\(\\lambda\\) of two types of particle, X and Y, varies with \\(\\dfrac{1}{\\text{speed}}\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"λ / 10⁻¹² m against (1 / speed) / 10⁻⁶ s m⁻¹\"><desc>Graph of λ / 10⁻¹² m (y) against (1 / speed) / 10⁻⁶ s m⁻¹ (x), straight lines joining: (0, 0) → (10, 4); (0, 0) → (10, 1). Labels: 'X' at (8.6, 3.95), 'Y' at (8.6, 1.2)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">8</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,49.2\" class=\"ln\"/><polyline points=\"52.0,190.0 330.1,154.8\" class=\"ln\"/><text x=\"291.2\" y=\"51.0\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"291.2\" y=\"147.8\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">(1 / speed) / 10⁻⁶ s m⁻¹</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">λ / 10⁻¹² m</text></svg><br>A particle X and a particle Y have the same kinetic energy. What is \\(\\dfrac{\\text{de Broglie wavelength of X}}{\\text{de Broglie wavelength of Y}}\\)?",
+  "options": [
+   "\\(0.50\\)",
+   "\\(2.0\\)",
+   "\\(4.0\\)",
+   "\\(16\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "found Y ÷ X",
+   null,
+   "compared them at the same speed, as on the graph, not at the same kinetic energy",
+   "squared the mass ratio instead of taking its square root"
+  ],
+  "solution": "\\(\\lambda = \\dfrac{h}{m} \\times \\dfrac1v\\), so the gradient is \\(\\dfrac hm\\). X's gradient is 4 times Y's, so \\(m_Y = 4m_X\\). At the same kinetic energy \\(\\lambda = \\dfrac{h}{\\sqrt{2mE_k}} \\propto \\dfrac{1}{\\sqrt m}\\), so the ratio is \\(\\sqrt4 = 2\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Wave-particle duality"
+ },
+ {
+  "id": "P33-117",
+  "spec": [
+   "3.3.1.1"
+  ],
+  "q": "A wave travels to the left along a string. The solid line shows the string at one instant. The dashed line shows it \\(4.0\\text{ ms}\\) later.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"displacement / mm against distance / m\"><desc>Graph of displacement / mm (y) against distance / m (x), straight lines joining: (0, 0) → (0.025, 0.5853) → (0.05, 1.148) → (0.075, 1.667) → (0.1, 2.121) → (0.125, 2.494) → (0.15, 2.772) → (0.175, 2.942) → (0.2, 3) → (0.225, 2.942) → (0.25, 2.772) → (0.275, 2.494) → (0.3, 2.121) → (0.325, 1.667) → (0.35, 1.148) → (0.375, 0.5853) → (0.4, 3.674e-16) → (0.425, -0.5853) → (0.45, -1.148) → (0.475, -1.667) → (0.5, -2.121) → (0.525, -2.494) → (0.55, -2.772) → (0.575, -2.942) → (0.6, -3) → (0.625, -2.942) → (0.65, -2.772) → (0.675, -2.494) → (0.7, -2.121) → (0.725, -1.667) → (0.75, -1.148) → (0.775, -0.5853) → (0.8, -7.348e-16) → (0.825, 0.5853) → (0.85, 1.148) → (0.875, 1.667) → (0.9, 2.121) → (0.925, 2.494) → (0.95, 2.772) → (0.975, 2.942) → (1, 3) → (1.025, 2.942) → (1.05, 2.772) → (1.075, 2.494) → (1.1, 2.121) → (1.125, 1.667) → (1.15, 1.148) → (1.175, 0.5853) → (1.2, 1.102e-15) → (1.225, -0.5853) → (1.25, -1.148) → (1.275, -1.667) → (1.3, -2.121) → (1.325, -2.494) → (1.35, -2.772) → (1.375, -2.942) → (1.4, -3) → (1.425, -2.942) → (1.45, -2.772) → (1.475, -2.494) → (1.5, -2.121) → (1.525, -1.667) → (1.55, -1.148) → (1.575, -0.5853) → (1.6, -1.47e-15); (0, -3) → (0.025, -2.942) → (0.05, -2.772) → (0.075, -2.494) → (0.1, -2.121) → (0.125, -1.667) → (0.15, -1.148) → (0.175, -0.5853) → (0.2, 0) → (0.225, 0.5853) → (0.25, 1.148) → (0.275, 1.667) → (0.3, 2.121) → (0.325, 2.494) → (0.35, 2.772) → (0.375, 2.942) → (0.4, 3) → (0.425, 2.942) → (0.45, 2.772) → (0.475, 2.494) → (0.5, 2.121) → (0.525, 1.667) → (0.55, 1.148) → (0.575, 0.5853) → (0.6, -9.649e-16) → (0.625, -0.5853) → (0.65, -1.148) → (0.675, -1.667) → (0.7, -2.121) → (0.725, -2.494) → (0.75, -2.772) → (0.775, -2.942) → (0.8, -3) → (0.825, -2.942) → (0.85, -2.772) → (0.875, -2.494) → (0.9, -2.121) → (0.925, -1.667) → (0.95, -1.148) → (0.975, -0.5853) → (1, -7.348e-16) → (1.025, 0.5853) → (1.05, 1.148) → (1.075, 1.667) → (1.1, 2.121) → (1.125, 2.494) → (1.15, 2.772) → (1.175, 2.942) → (1.2, 3) → (1.225, 2.942) → (1.25, 2.772) → (1.275, 2.494) → (1.3, 2.121) → (1.325, 1.667) → (1.35, 1.148) → (1.375, 0.5853) → (1.4, 1.102e-15) → (1.425, -0.5853) → (1.45, -1.148) → (1.475, -1.667) → (1.5, -2.121) → (1.525, -2.494) → (1.55, -2.772) → (1.575, -2.942) → (1.6, -3)</desc><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"87.4\" y1=\"190\" x2=\"87.4\" y2=\"194\" class=\"ax\"/><text x=\"87.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"87.4\" y1=\"14\" x2=\"87.4\" y2=\"190\" class=\"gr\"/><line x1=\"122.8\" y1=\"190\" x2=\"122.8\" y2=\"194\" class=\"ax\"/><text x=\"122.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"122.8\" y1=\"14\" x2=\"122.8\" y2=\"190\" class=\"gr\"/><line x1=\"158.2\" y1=\"190\" x2=\"158.2\" y2=\"194\" class=\"ax\"/><text x=\"158.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"158.2\" y1=\"14\" x2=\"158.2\" y2=\"190\" class=\"gr\"/><line x1=\"193.6\" y1=\"190\" x2=\"193.6\" y2=\"194\" class=\"ax\"/><text x=\"193.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.8</text><line x1=\"193.6\" y1=\"14\" x2=\"193.6\" y2=\"190\" class=\"gr\"/><line x1=\"229.0\" y1=\"190\" x2=\"229.0\" y2=\"194\" class=\"ax\"/><text x=\"229.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"229.0\" y1=\"14\" x2=\"229.0\" y2=\"190\" class=\"gr\"/><line x1=\"264.4\" y1=\"190\" x2=\"264.4\" y2=\"194\" class=\"ax\"/><text x=\"264.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1.2</text><line x1=\"264.4\" y1=\"14\" x2=\"264.4\" y2=\"190\" class=\"gr\"/><line x1=\"299.8\" y1=\"190\" x2=\"299.8\" y2=\"194\" class=\"ax\"/><text x=\"299.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1.4</text><line x1=\"299.8\" y1=\"14\" x2=\"299.8\" y2=\"190\" class=\"gr\"/><line x1=\"335.2\" y1=\"190\" x2=\"335.2\" y2=\"194\" class=\"ax\"/><text x=\"335.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1.6</text><line x1=\"335.2\" y1=\"14\" x2=\"335.2\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">-4</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"146.0\" x2=\"52\" y2=\"146.0\" class=\"ax\"/><text x=\"45\" y=\"150.0\" class=\"tk\" text-anchor=\"end\">-2</text><line x1=\"52\" y1=\"146.0\" x2=\"344\" y2=\"146.0\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"58.0\" x2=\"52\" y2=\"58.0\" class=\"ax\"/><text x=\"45\" y=\"62.0\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"58.0\" x2=\"344\" y2=\"58.0\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,102.0 56.4,89.1 60.8,76.7 65.3,65.3 69.7,55.3 74.1,47.1 78.5,41.0 83.0,37.3 87.4,36.0 91.8,37.3 96.2,41.0 100.7,47.1 105.1,55.3 109.5,65.3 113.9,76.7 118.4,89.1 122.8,102.0 127.2,114.9 131.6,127.3 136.1,138.7 140.5,148.7 144.9,156.9 149.3,163.0 153.8,166.7 158.2,168.0 162.6,166.7 167.0,163.0 171.5,156.9 175.9,148.7 180.3,138.7 184.7,127.3 189.2,114.9 193.6,102.0 198.0,89.1 202.4,76.7 206.8,65.3 211.3,55.3 215.7,47.1 220.1,41.0 224.5,37.3 229.0,36.0 233.4,37.3 237.8,41.0 242.2,47.1 246.7,55.3 251.1,65.3 255.5,76.7 259.9,89.1 264.4,102.0 268.8,114.9 273.2,127.3 277.6,138.7 282.1,148.7 286.5,156.9 290.9,163.0 295.3,166.7 299.8,168.0 304.2,166.7 308.6,163.0 313.0,156.9 317.5,148.7 321.9,138.7 326.3,127.3 330.7,114.9 335.2,102.0\" class=\"ln\"/><polyline points=\"52.0,168.0 56.4,166.7 60.8,163.0 65.3,156.9 69.7,148.7 74.1,138.7 78.5,127.3 83.0,114.9 87.4,102.0 91.8,89.1 96.2,76.7 100.7,65.3 105.1,55.3 109.5,47.1 113.9,41.0 118.4,37.3 122.8,36.0 127.2,37.3 131.6,41.0 136.1,47.1 140.5,55.3 144.9,65.3 149.3,76.7 153.8,89.1 158.2,102.0 162.6,114.9 167.0,127.3 171.5,138.7 175.9,148.7 180.3,156.9 184.7,163.0 189.2,166.7 193.6,168.0 198.0,166.7 202.4,163.0 206.8,156.9 211.3,148.7 215.7,138.7 220.1,127.3 224.5,114.9 229.0,102.0 233.4,89.1 237.8,76.7 242.2,65.3 246.7,55.3 251.1,47.1 255.5,41.0 259.9,37.3 264.4,36.0 268.8,37.3 273.2,41.0 277.6,47.1 282.1,55.3 286.5,65.3 290.9,76.7 295.3,89.1 299.8,102.0 304.2,114.9 308.6,127.3 313.0,138.7 317.5,148.7 321.9,156.9 326.3,163.0 330.7,166.7 335.2,168.0\" class=\"ln dash\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">distance / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">displacement / mm</text></svg><br>What is the lowest possible speed of the wave?",
+  "options": [
+   "\\(50\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(150\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(200\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(350\\text{ m}\\text{ s}^{-1}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "took the wave to be moving to the right, by 0.20 m",
+   null,
+   "took the wave to have moved one whole wavelength",
+   "added a whole wavelength, which gives a possible speed but not the lowest"
+  ],
+  "solution": "The wavelength is \\(0.80\\text{ m}\\). Moving left, the pattern must shift by at least \\(0.80 - 0.20 = 0.60\\text{ m}\\). Speed \\(= \\dfrac{0.60}{4.0 \\times 10^{-3}} = 150\\text{ m s}^{-1}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Progressive waves"
+ },
+ {
+  "id": "P33-216",
+  "spec": [
+   "3.3.1.2"
+  ],
+  "q": "Unpolarised light passes through a polarising filter P and then a second one, Q. Q is turned steadily about the direction of the light. The graph shows how the intensity of the light leaving Q varies with the angle through which Q has been turned.<br><svg class=\"fig\" viewBox=\"0 0 400 230\" style=\"max-width:400px\" role=\"img\" aria-label=\"intensity against angle turned by Q / °\"><desc>Graph of intensity (y) against angle turned by Q / ° (x), straight lines joining: (0, 3) → (5, 2.684) → (10, 2.347) → (15, 2) → (20, 1.653) → (25, 1.316) → (30, 1) → (35, 0.7144) → (40, 0.4679) → (45, 0.2679) → (50, 0.1206) → (55, 0.03038) → (60, 0) → (65, 0.03038) → (70, 0.1206) → (75, 0.2679) → (80, 0.4679) → (85, 0.7144) → (90, 1) → (95, 1.316) → (100, 1.653) → (105, 2) → (110, 2.347) → (115, 2.684) → (120, 3) → (125, 3.286) → (130, 3.532) → (135, 3.732) → (140, 3.879) → (145, 3.97) → (150, 4) → (155, 3.97) → (160, 3.879) → (165, 3.732) → (170, 3.532) → (175, 3.286) → (180, 3) → (185, 2.684) → (190, 2.347) → (195, 2) → (200, 1.653) → (205, 1.316) → (210, 1) → (215, 0.7144) → (220, 0.4679) → (225, 0.2679) → (230, 0.1206) → (235, 0.03038) → (240, 0) → (245, 0.03038) → (250, 0.1206) → (255, 0.2679) → (260, 0.4679) → (265, 0.7144) → (270, 1) → (275, 1.316) → (280, 1.653) → (285, 2) → (290, 2.347) → (295, 2.684) → (300, 3) → (305, 3.286) → (310, 3.532) → (315, 3.732) → (320, 3.879) → (325, 3.97) → (330, 4) → (335, 3.97) → (340, 3.879) → (345, 3.732) → (350, 3.532) → (355, 3.286) → (360, 3)</desc><line x1=\"52\" y1=\"190.0\" x2=\"384\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"79.3\" y1=\"190\" x2=\"79.3\" y2=\"194\" class=\"ax\"/><text x=\"79.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">30</text><line x1=\"79.3\" y1=\"14\" x2=\"79.3\" y2=\"190\" class=\"gr\"/><line x1=\"106.6\" y1=\"190\" x2=\"106.6\" y2=\"194\" class=\"ax\"/><text x=\"106.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"106.6\" y1=\"14\" x2=\"106.6\" y2=\"190\" class=\"gr\"/><line x1=\"133.9\" y1=\"190\" x2=\"133.9\" y2=\"194\" class=\"ax\"/><text x=\"133.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">90</text><line x1=\"133.9\" y1=\"14\" x2=\"133.9\" y2=\"190\" class=\"gr\"/><line x1=\"161.2\" y1=\"190\" x2=\"161.2\" y2=\"194\" class=\"ax\"/><text x=\"161.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">120</text><line x1=\"161.2\" y1=\"14\" x2=\"161.2\" y2=\"190\" class=\"gr\"/><line x1=\"188.4\" y1=\"190\" x2=\"188.4\" y2=\"194\" class=\"ax\"/><text x=\"188.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">150</text><line x1=\"188.4\" y1=\"14\" x2=\"188.4\" y2=\"190\" class=\"gr\"/><line x1=\"215.7\" y1=\"190\" x2=\"215.7\" y2=\"194\" class=\"ax\"/><text x=\"215.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">180</text><line x1=\"215.7\" y1=\"14\" x2=\"215.7\" y2=\"190\" class=\"gr\"/><line x1=\"243.0\" y1=\"190\" x2=\"243.0\" y2=\"194\" class=\"ax\"/><text x=\"243.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">210</text><line x1=\"243.0\" y1=\"14\" x2=\"243.0\" y2=\"190\" class=\"gr\"/><line x1=\"270.3\" y1=\"190\" x2=\"270.3\" y2=\"194\" class=\"ax\"/><text x=\"270.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">240</text><line x1=\"270.3\" y1=\"14\" x2=\"270.3\" y2=\"190\" class=\"gr\"/><line x1=\"297.6\" y1=\"190\" x2=\"297.6\" y2=\"194\" class=\"ax\"/><text x=\"297.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">270</text><line x1=\"297.6\" y1=\"14\" x2=\"297.6\" y2=\"190\" class=\"gr\"/><line x1=\"324.9\" y1=\"190\" x2=\"324.9\" y2=\"194\" class=\"ax\"/><text x=\"324.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">300</text><line x1=\"324.9\" y1=\"14\" x2=\"324.9\" y2=\"190\" class=\"gr\"/><line x1=\"352.2\" y1=\"190\" x2=\"352.2\" y2=\"194\" class=\"ax\"/><text x=\"352.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">330</text><line x1=\"352.2\" y1=\"14\" x2=\"352.2\" y2=\"190\" class=\"gr\"/><line x1=\"379.5\" y1=\"190\" x2=\"379.5\" y2=\"194\" class=\"ax\"/><text x=\"379.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">360</text><line x1=\"379.5\" y1=\"14\" x2=\"379.5\" y2=\"190\" class=\"gr\"/><polyline points=\"52.0,84.4 56.5,95.5 61.1,107.4 65.6,119.6 70.2,131.8 74.7,143.7 79.3,154.8 83.8,164.9 88.4,173.5 92.9,180.6 97.5,185.8 102.0,188.9 106.6,190.0 111.1,188.9 115.7,185.8 120.2,180.6 124.8,173.5 129.3,164.9 133.9,154.8 138.4,143.7 143.0,131.8 147.5,119.6 152.1,107.4 156.6,95.5 161.2,84.4 165.7,74.3 170.2,65.7 174.8,58.6 179.3,53.5 183.9,50.3 188.4,49.2 193.0,50.3 197.5,53.5 202.1,58.6 206.6,65.7 211.2,74.3 215.7,84.4 220.3,95.5 224.8,107.4 229.4,119.6 233.9,131.8 238.5,143.7 243.0,154.8 247.6,164.9 252.1,173.5 256.7,180.6 261.2,185.8 265.8,188.9 270.3,190.0 274.8,188.9 279.4,185.8 283.9,180.6 288.5,173.5 293.0,164.9 297.6,154.8 302.1,143.7 306.7,131.8 311.2,119.6 315.8,107.4 320.3,95.5 324.9,84.4 329.4,74.3 334.0,65.7 338.5,58.6 343.1,53.5 347.6,50.3 352.2,49.2 356.7,50.3 361.3,53.5 365.8,58.6 370.4,65.7 374.9,74.3 379.5,84.4\" class=\"ln\"/><text x=\"218.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">angle turned by Q / °</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">intensity</text></svg><br>What is the smallest angle, in either direction, through which Q must be turned from its starting position to make its transmission axis parallel to that of P?",
+  "options": [
+   "\\(30^\\circ\\)",
+   "\\(60^\\circ\\)",
+   "\\(90^\\circ\\)",
+   "\\(150^\\circ\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "this is where the axes are at right angles and no light gets through",
+   "this is the angle between a maximum and a minimum, not the angle from the starting position",
+   "this is right if Q is turned the same way as on the graph, but turning it the other way takes less"
+  ],
+  "solution": "The intensity is greatest when the axes are parallel, at \\(150^\\circ\\) and \\(330^\\circ\\). A turn of \\(330^\\circ\\) is the same as a turn of \\(30^\\circ\\) in the opposite direction.",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Longitudinal and transverse waves"
+ },
+ {
+  "id": "P33-317",
+  "spec": [
+   "3.3.1.3"
+  ],
+  "q": "A stationary wave is set up on a string fixed at both ends. The graph shows the string at an instant when its displacement is greatest.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"displacement / mm against distance along string / m\"><desc>Graph of displacement / mm (y) against distance along string / m (x), straight lines joining: (0, 0) → (0.02, 0.5226) → (0.04, 1.04) → (0.06, 1.545) → (0.08, 2.034) → (0.1, 2.5) → (0.12, 2.939) → (0.14, 3.346) → (0.16, 3.716) → (0.18, 4.045) → (0.2, 4.33) → (0.22, 4.568) → (0.24, 4.755) → (0.26, 4.891) → (0.28, 4.973) → (0.3, 5) → (0.32, 4.973) → (0.34, 4.891) → (0.36, 4.755) → (0.38, 4.568) → (0.4, 4.33) → (0.42, 4.045) → (0.44, 3.716) → (0.46, 3.346) → (0.48, 2.939) → (0.5, 2.5) → (0.52, 2.034) → (0.54, 1.545) → (0.56, 1.04) → (0.58, 0.5226) → (0.6, 6.123e-16) → (0.62, -0.5226) → (0.64, -1.04) → (0.66, -1.545) → (0.68, -2.034) → (0.7, -2.5) → (0.72, -2.939) → (0.74, -3.346) → (0.76, -3.716) → (0.78, -4.045) → (0.8, -4.33) → (0.82, -4.568) → (0.84, -4.755) → (0.86, -4.891) → (0.88, -4.973) → (0.9, -5) → (0.92, -4.973) → (0.94, -4.891) → (0.96, -4.755) → (0.98, -4.568) → (1, -4.33) → (1.02, -4.045) → (1.04, -3.716) → (1.06, -3.346) → (1.08, -2.939) → (1.1, -2.5) → (1.12, -2.034) → (1.14, -1.545) → (1.16, -1.04) → (1.18, -0.5226) → (1.2, -1.225e-15)</desc><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"98.7\" y1=\"190\" x2=\"98.7\" y2=\"194\" class=\"ax\"/><text x=\"98.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"98.7\" y1=\"14\" x2=\"98.7\" y2=\"190\" class=\"gr\"/><line x1=\"145.4\" y1=\"190\" x2=\"145.4\" y2=\"194\" class=\"ax\"/><text x=\"145.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"145.4\" y1=\"14\" x2=\"145.4\" y2=\"190\" class=\"gr\"/><line x1=\"192.2\" y1=\"190\" x2=\"192.2\" y2=\"194\" class=\"ax\"/><text x=\"192.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"192.2\" y1=\"14\" x2=\"192.2\" y2=\"190\" class=\"gr\"/><line x1=\"238.9\" y1=\"190\" x2=\"238.9\" y2=\"194\" class=\"ax\"/><text x=\"238.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.8</text><line x1=\"238.9\" y1=\"14\" x2=\"238.9\" y2=\"190\" class=\"gr\"/><line x1=\"285.6\" y1=\"190\" x2=\"285.6\" y2=\"194\" class=\"ax\"/><text x=\"285.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"285.6\" y1=\"14\" x2=\"285.6\" y2=\"190\" class=\"gr\"/><line x1=\"332.3\" y1=\"190\" x2=\"332.3\" y2=\"194\" class=\"ax\"/><text x=\"332.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1.2</text><line x1=\"332.3\" y1=\"14\" x2=\"332.3\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">-6</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"146.0\" x2=\"52\" y2=\"146.0\" class=\"ax\"/><text x=\"45\" y=\"150.0\" class=\"tk\" text-anchor=\"end\">-3</text><line x1=\"52\" y1=\"146.0\" x2=\"344\" y2=\"146.0\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"58.0\" x2=\"52\" y2=\"58.0\" class=\"ax\"/><text x=\"45\" y=\"62.0\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"58.0\" x2=\"344\" y2=\"58.0\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,102.0 56.7,94.3 61.3,86.7 66.0,79.3 70.7,72.2 75.4,65.3 80.0,58.9 84.7,52.9 89.4,47.5 94.0,42.7 98.7,38.5 103.4,35.0 108.1,32.3 112.7,30.3 117.4,29.1 122.1,28.7 126.8,29.1 131.4,30.3 136.1,32.3 140.8,35.0 145.4,38.5 150.1,42.7 154.8,47.5 159.5,52.9 164.1,58.9 168.8,65.3 173.5,72.2 178.1,79.3 182.8,86.7 187.5,94.3 192.2,102.0 196.8,109.7 201.5,117.3 206.2,124.7 210.8,131.8 215.5,138.7 220.2,145.1 224.9,151.1 229.5,156.5 234.2,161.3 238.9,165.5 243.6,169.0 248.2,171.7 252.9,173.7 257.6,174.9 262.2,175.3 266.9,174.9 271.6,173.7 276.3,171.7 280.9,169.0 285.6,165.5 290.3,161.3 294.9,156.5 299.6,151.1 304.3,145.1 309.0,138.7 313.6,131.8 318.3,124.7 323.0,117.3 327.6,109.7 332.3,102.0\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">distance along string / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">displacement / mm</text></svg><br>The string is next completely flat \\(2.5\\text{ ms}\\) later. What is the speed of the waves on the string?",
+  "options": [
+   "\\(60\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(120\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(240\\text{ m}\\text{ s}^{-1}\\)",
+   "\\(480\\text{ m}\\text{ s}^{-1}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "used the length of one loop as the wavelength",
+   null,
+   "took 2.5 ms as half a period; it's a quarter",
+   "took 2.5 ms as a whole period"
+  ],
+  "solution": "Going from greatest displacement to flat takes a quarter of a period, so \\(T = 10\\text{ ms}\\). The two loops make one wavelength, \\(1.2\\text{ m}\\). \\(c = \\dfrac{\\lambda}{T} = \\dfrac{1.2}{0.010} = 120\\text{ m s}^{-1}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Superposition and stationary waves"
+ },
+ {
+  "id": "P33-318",
+  "spec": [
+   "3.3.1.3"
+  ],
+  "q": "Strings X and Y are made of the same steel and have the same tension. Y has twice the diameter of X and three quarters of its length. What is \\(\\dfrac{\\text{first-harmonic frequency of Y}}{\\text{first-harmonic frequency of X}}\\)?",
+  "options": [
+   "\\(0.38\\)",
+   "\\(0.67\\)",
+   "\\(0.94\\)",
+   "\\(1.5\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "multiplied by the length ratio instead of dividing",
+   null,
+   "took the mass per unit length to be proportional to the diameter, not its square",
+   "found X ÷ Y"
+  ],
+  "solution": "\\(f = \\dfrac{1}{2l}\\sqrt{\\dfrac T\\mu}\\). Doubling the diameter makes \\(\\mu\\) 4 times greater, which halves \\(f\\). The length \\(0.75l\\) divides \\(f\\) by \\(0.75\\). The ratio is \\(\\dfrac{0.5}{0.75} = 0.67\\).",
+  "kind": "calc",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Superposition and stationary waves"
+ },
+ {
+  "id": "P33-417",
+  "spec": [
+   "3.3.2.1"
+  ],
+  "q": "The graph shows how fringe spacing varies with slit-to-screen distance in two double-slit experiments, X and Y. Experiment X uses light of wavelength \\(600\\text{ nm}\\) and slits \\(0.50\\text{ mm}\\) apart. Experiment Y uses light of wavelength \\(450\\text{ nm}\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"fringe spacing / mm against slit-to-screen distance / m\"><desc>Graph of fringe spacing / mm (y) against slit-to-screen distance / m (x), straight lines joining: (0, 0) → (2, 2.4); (0, 0) → (2, 3.6). Labels: 'X' at (1.7, 1.7), 'Y' at (1.6, 3.2)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.5</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1.5</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"163.6\" x2=\"52\" y2=\"163.6\" class=\"ax\"/><text x=\"45\" y=\"167.6\" class=\"tk\" text-anchor=\"end\">0.6</text><line x1=\"52\" y1=\"163.6\" x2=\"344\" y2=\"163.6\" class=\"gr\"/><line x1=\"48\" y1=\"137.2\" x2=\"52\" y2=\"137.2\" class=\"ax\"/><text x=\"45\" y=\"141.2\" class=\"tk\" text-anchor=\"end\">1.2</text><line x1=\"52\" y1=\"137.2\" x2=\"344\" y2=\"137.2\" class=\"gr\"/><line x1=\"48\" y1=\"110.8\" x2=\"52\" y2=\"110.8\" class=\"ax\"/><text x=\"45\" y=\"114.8\" class=\"tk\" text-anchor=\"end\">1.8</text><line x1=\"52\" y1=\"110.8\" x2=\"344\" y2=\"110.8\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">2.4</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"58.0\" x2=\"52\" y2=\"58.0\" class=\"ax\"/><text x=\"45\" y=\"62.0\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"58.0\" x2=\"344\" y2=\"58.0\" class=\"gr\"/><line x1=\"48\" y1=\"31.6\" x2=\"52\" y2=\"31.6\" class=\"ax\"/><text x=\"45\" y=\"35.6\" class=\"tk\" text-anchor=\"end\">3.6</text><line x1=\"52\" y1=\"31.6\" x2=\"344\" y2=\"31.6\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,84.4\" class=\"ln\"/><polyline points=\"52.0,190.0 330.1,31.6\" class=\"ln\"/><text x=\"288.4\" y=\"115.2\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"274.5\" y=\"49.2\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">slit-to-screen distance / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">fringe spacing / mm</text></svg><br>What is the slit separation in experiment Y?",
+  "options": [
+   "\\(0.25\\text{ mm}\\)",
+   "\\(0.33\\text{ mm}\\)",
+   "\\(0.38\\text{ mm}\\)",
+   "\\(0.56\\text{ mm}\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "ignored the difference in wavelength",
+   "ignored the difference in gradient",
+   "multiplied by the gradient ratio instead of dividing"
+  ],
+  "solution": "\\(w = \\dfrac{\\lambda D}{s}\\), so the gradient is \\(\\dfrac\\lambda s\\). For Y the gradient is \\(\\dfrac{3.6 \\times 10^{-3}}{2.0} = 1.8 \\times 10^{-3}\\), so \\(s = \\dfrac{450 \\times 10^{-9}}{1.8 \\times 10^{-3}} = 2.5 \\times 10^{-4}\\text{ m} = 0.25\\text{ mm}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Interference"
+ },
+ {
+  "id": "P33-418",
+  "spec": [
+   "3.3.2.1"
+  ],
+  "q": "The graph shows how the intensity varies across part of a double-slit interference pattern. The light has a wavelength of \\(600\\text{ nm}\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"intensity against distance from centre of pattern / mm\"><desc>Graph of intensity (y) against distance from centre of pattern / mm (x), straight lines joining: (-9, 4) → (-8.875, 3.932) → (-8.75, 3.732) → (-8.625, 3.414) → (-8.5, 3) → (-8.375, 2.518) → (-8.25, 2) → (-8.125, 1.482) → (-8, 1) → (-7.875, 0.5858) → (-7.75, 0.2679) → (-7.625, 0.06815) → (-7.5, 5.706e-30) → (-7.375, 0.06815) → (-7.25, 0.2679) → (-7.125, 0.5858) → (-7, 1) → (-6.875, 1.482) → (-6.75, 2) → (-6.625, 2.518) → (-6.5, 3) → (-6.375, 3.414) → (-6.25, 3.732) → (-6.125, 3.932) → (-6, 4) → (-5.875, 3.932) → (-5.75, 3.732) → (-5.625, 3.414) → (-5.5, 3) → (-5.375, 2.518) → (-5.25, 2) → (-5.125, 1.482) → (-5, 1) → (-4.875, 0.5858) → (-4.75, 0.2679) → (-4.625, 0.06815) → (-4.5, 1.35e-31) → (-4.375, 0.06815) → (-4.25, 0.2679) → (-4.125, 0.5858) → (-4, 1) → (-3.875, 1.482) → (-3.75, 2) → (-3.625, 2.518) → (-3.5, 3) → (-3.375, 3.414) → (-3.25, 3.732) → (-3.125, 3.932) → (-3, 4) → (-2.875, 3.932) → (-2.75, 3.732) → (-2.625, 3.414) → (-2.5, 3) → (-2.375, 2.518) → (-2.25, 2) → (-2.125, 1.482) → (-2, 1) → (-1.875, 0.5858) → (-1.75, 0.2679) → (-1.625, 0.06815) → (-1.5, 1.5e-32) → (-1.375, 0.06815) → (-1.25, 0.2679) → (-1.125, 0.5858) → (-1, 1) → (-0.875, 1.482) → (-0.75, 2) → (-0.625, 2.518) → (-0.5, 3) → (-0.375, 3.414) → (-0.25, 3.732) → (-0.125, 3.932) → (0, 4) → (0.125, 3.932) → (0.25, 3.732) → (0.375, 3.414) → (0.5, 3) → (0.625, 2.518) → (0.75, 2) → (0.875, 1.482) → (1, 1) → (1.125, 0.5858) → (1.25, 0.2679) → (1.375, 0.06815) → (1.5, 1.5e-32) → (1.625, 0.06815) → (1.75, 0.2679) → (1.875, 0.5858) → (2, 1) → (2.125, 1.482) → (2.25, 2) → (2.375, 2.518) → (2.5, 3) → (2.625, 3.414) → (2.75, 3.732) → (2.875, 3.932) → (3, 4) → (3.125, 3.932) → (3.25, 3.732) → (3.375, 3.414) → (3.5, 3) → (3.625, 2.518) → (3.75, 2) → (3.875, 1.482) → (4, 1) → (4.125, 0.5858) → (4.25, 0.2679) → (4.375, 0.06815) → (4.5, 1.35e-31) → (4.625, 0.06815) → (4.75, 0.2679) → (4.875, 0.5858) → (5, 1) → (5.125, 1.482) → (5.25, 2) → (5.375, 2.518) → (5.5, 3) → (5.625, 3.414) → (5.75, 3.732) → (5.875, 3.932) → (6, 4) → (6.125, 3.932) → (6.25, 3.732) → (6.375, 3.414) → (6.5, 3) → (6.625, 2.518) → (6.75, 2) → (6.875, 1.482) → (7, 1) → (7.125, 0.5858) → (7.25, 0.2679) → (7.375, 0.06815) → (7.5, 5.706e-30) → (7.625, 0.06815) → (7.75, 0.2679) → (7.875, 0.5858) → (8, 1) → (8.125, 1.482) → (8.25, 2) → (8.375, 2.518) → (8.5, 3) → (8.625, 3.414) → (8.75, 3.732) → (8.875, 3.932) → (9, 4); (4.5, 0) → (4.5, 4.3). Labels: 'P' at (4.5, 4.5). Marked points: (4.5, 0)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">-9</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"99.9\" y1=\"190\" x2=\"99.9\" y2=\"194\" class=\"ax\"/><text x=\"99.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">-6</text><line x1=\"99.9\" y1=\"14\" x2=\"99.9\" y2=\"190\" class=\"gr\"/><line x1=\"147.7\" y1=\"190\" x2=\"147.7\" y2=\"194\" class=\"ax\"/><text x=\"147.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">-3</text><line x1=\"147.7\" y1=\"14\" x2=\"147.7\" y2=\"190\" class=\"gr\"/><line x1=\"195.6\" y1=\"190\" x2=\"195.6\" y2=\"194\" class=\"ax\"/><text x=\"195.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"195.6\" y1=\"14\" x2=\"195.6\" y2=\"190\" class=\"gr\"/><line x1=\"243.5\" y1=\"190\" x2=\"243.5\" y2=\"194\" class=\"ax\"/><text x=\"243.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"243.5\" y1=\"14\" x2=\"243.5\" y2=\"190\" class=\"gr\"/><line x1=\"291.3\" y1=\"190\" x2=\"291.3\" y2=\"194\" class=\"ax\"/><text x=\"291.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"291.3\" y1=\"14\" x2=\"291.3\" y2=\"190\" class=\"gr\"/><line x1=\"339.2\" y1=\"190\" x2=\"339.2\" y2=\"194\" class=\"ax\"/><text x=\"339.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">9</text><line x1=\"339.2\" y1=\"14\" x2=\"339.2\" y2=\"190\" class=\"gr\"/><polyline points=\"52.0,49.2 54.0,51.6 56.0,58.6 58.0,69.8 60.0,84.4 62.0,101.4 64.0,119.6 66.0,137.8 68.0,154.8 70.0,169.4 71.9,180.6 73.9,187.6 75.9,190.0 77.9,187.6 79.9,180.6 81.9,169.4 83.9,154.8 85.9,137.8 87.9,119.6 89.9,101.4 91.9,84.4 93.9,69.8 95.9,58.6 97.9,51.6 99.9,49.2 101.9,51.6 103.9,58.6 105.9,69.8 107.8,84.4 109.8,101.4 111.8,119.6 113.8,137.8 115.8,154.8 117.8,169.4 119.8,180.6 121.8,187.6 123.8,190.0 125.8,187.6 127.8,180.6 129.8,169.4 131.8,154.8 133.8,137.8 135.8,119.6 137.8,101.4 139.8,84.4 141.8,69.8 143.7,58.6 145.7,51.6 147.7,49.2 149.7,51.6 151.7,58.6 153.7,69.8 155.7,84.4 157.7,101.4 159.7,119.6 161.7,137.8 163.7,154.8 165.7,169.4 167.7,180.6 169.7,187.6 171.7,190.0 173.7,187.6 175.7,180.6 177.7,169.4 179.7,154.8 181.6,137.8 183.6,119.6 185.6,101.4 187.6,84.4 189.6,69.8 191.6,58.6 193.6,51.6 195.6,49.2 197.6,51.6 199.6,58.6 201.6,69.8 203.6,84.4 205.6,101.4 207.6,119.6 209.6,137.8 211.6,154.8 213.6,169.4 215.6,180.6 217.5,187.6 219.5,190.0 221.5,187.6 223.5,180.6 225.5,169.4 227.5,154.8 229.5,137.8 231.5,119.6 233.5,101.4 235.5,84.4 237.5,69.8 239.5,58.6 241.5,51.6 243.5,49.2 245.5,51.6 247.5,58.6 249.5,69.8 251.5,84.4 253.4,101.4 255.4,119.6 257.4,137.8 259.4,154.8 261.4,169.4 263.4,180.6 265.4,187.6 267.4,190.0 269.4,187.6 271.4,180.6 273.4,169.4 275.4,154.8 277.4,137.8 279.4,119.6 281.4,101.4 283.4,84.4 285.4,69.8 287.4,58.6 289.3,51.6 291.3,49.2 293.3,51.6 295.3,58.6 297.3,69.8 299.3,84.4 301.3,101.4 303.3,119.6 305.3,137.8 307.3,154.8 309.3,169.4 311.3,180.6 313.3,187.6 315.3,190.0 317.3,187.6 319.3,180.6 321.3,169.4 323.3,154.8 325.3,137.8 327.2,119.6 329.2,101.4 331.2,84.4 333.2,69.8 335.2,58.6 337.2,51.6 339.2,49.2\" class=\"ln\"/><polyline points=\"267.4,190.0 267.4,38.6\" class=\"ln dash\"/><text x=\"267.4\" y=\"31.6\" class=\"lb\" text-anchor=\"middle\">P</text><path d=\"M263.4,186.0 L271.4,194.0 M263.4,194.0 L271.4,186.0\" class=\"pt\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">distance from centre of pattern / mm</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">intensity</text></svg><br>The light is replaced by light of a different wavelength, and nothing else is changed. There is now a maximum at P. What could the new wavelength be?",
+  "options": [
+   "\\(360\\text{ nm}\\)",
+   "\\(400\\text{ nm}\\)",
+   "\\(450\\text{ nm}\\)",
+   "\\(750\\text{ nm}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "used the condition for a minimum: 900 nm is 2½ of these wavelengths",
+   "took the path difference at P as 1200 nm; that is at the second bright fringe",
+   null,
+   "took the path difference at P as 2½ wavelengths, 1500 nm, by miscounting the minima"
+  ],
+  "solution": "P is the second minimum from the centre, so the path difference there is \\(1.5 \\times 600 = 900\\text{ nm}\\). For a maximum this must be a whole number of wavelengths: \\(900 = 2 \\times 450\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Interference"
+ },
+ {
+  "id": "P33-517",
+  "spec": [
+   "3.3.2.2"
+  ],
+  "q": "Light of a single wavelength falls at right angles on a diffraction grating. The graph shows \\(\\sin\\theta\\) for the first three orders, where \\(\\theta\\) is the angle of the maximum from the central direction.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"sin θ against order of maximum n\"><desc>Graph of sin θ (y) against order of maximum n (x), straight lines joining: (0, 0) → (3, 0.72). Marked points: (1, 0.24), (2, 0.48), (3, 0.72)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"143.2\" y1=\"190\" x2=\"143.2\" y2=\"194\" class=\"ax\"/><text x=\"143.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"143.2\" y1=\"14\" x2=\"143.2\" y2=\"190\" class=\"gr\"/><line x1=\"234.5\" y1=\"190\" x2=\"234.5\" y2=\"194\" class=\"ax\"/><text x=\"234.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"234.5\" y1=\"14\" x2=\"234.5\" y2=\"190\" class=\"gr\"/><line x1=\"325.8\" y1=\"190\" x2=\"325.8\" y2=\"194\" class=\"ax\"/><text x=\"325.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"325.8\" y1=\"14\" x2=\"325.8\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"163.6\" x2=\"52\" y2=\"163.6\" class=\"ax\"/><text x=\"45\" y=\"167.6\" class=\"tk\" text-anchor=\"end\">0.12</text><line x1=\"52\" y1=\"163.6\" x2=\"344\" y2=\"163.6\" class=\"gr\"/><line x1=\"48\" y1=\"137.2\" x2=\"52\" y2=\"137.2\" class=\"ax\"/><text x=\"45\" y=\"141.2\" class=\"tk\" text-anchor=\"end\">0.24</text><line x1=\"52\" y1=\"137.2\" x2=\"344\" y2=\"137.2\" class=\"gr\"/><line x1=\"48\" y1=\"110.8\" x2=\"52\" y2=\"110.8\" class=\"ax\"/><text x=\"45\" y=\"114.8\" class=\"tk\" text-anchor=\"end\">0.36</text><line x1=\"52\" y1=\"110.8\" x2=\"344\" y2=\"110.8\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">0.48</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"58.0\" x2=\"52\" y2=\"58.0\" class=\"ax\"/><text x=\"45\" y=\"62.0\" class=\"tk\" text-anchor=\"end\">0.6</text><line x1=\"52\" y1=\"58.0\" x2=\"344\" y2=\"58.0\" class=\"gr\"/><line x1=\"48\" y1=\"31.6\" x2=\"52\" y2=\"31.6\" class=\"ax\"/><text x=\"45\" y=\"35.6\" class=\"tk\" text-anchor=\"end\">0.72</text><line x1=\"52\" y1=\"31.6\" x2=\"344\" y2=\"31.6\" class=\"gr\"/><polyline points=\"52.0,190.0 325.8,31.6\" class=\"ln\"/><path d=\"M139.2,133.2 L147.2,141.2 M139.2,141.2 L147.2,133.2\" class=\"pt\"/><path d=\"M230.5,80.4 L238.5,88.4 M230.5,88.4 L238.5,80.4\" class=\"pt\"/><path d=\"M321.8,27.6 L329.8,35.6 M321.8,35.6 L329.8,27.6\" class=\"pt\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">order of maximum n</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">sin θ</text></svg><br>How many maxima does the grating produce altogether?",
+  "options": [
+   "4",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 3,
+  "why": [
+   "found the highest order, but there are maxima on both sides as well as the central one",
+   "counted only the orders plotted; the fourth order also exists because sin θ = 0.96",
+   "left out the central maximum",
+   null
+  ],
+  "solution": "\\(\\sin\\theta = 0.24n\\) and can't be more than 1, so the highest order is 4 (\\(\\sin\\theta = 0.96\\)). There are 4 maxima on each side and one at the centre: 9 altogether.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Diffraction"
+ },
+ {
+  "id": "P33-617",
+  "spec": [
+   "3.3.2.3"
+  ],
+  "q": "Light passes from air into a glass block. The graph shows how \\(\\sin i\\) varies with \\(\\sin r\\), where \\(i\\) is the angle of incidence and \\(r\\) is the angle of refraction.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"sin i against sin r\"><desc>Graph of sin i (y) against sin r (x), straight lines joining: (0, 0) → (0.5, 0.8)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"100.7\" y1=\"190\" x2=\"100.7\" y2=\"194\" class=\"ax\"/><text x=\"100.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.1</text><line x1=\"100.7\" y1=\"14\" x2=\"100.7\" y2=\"190\" class=\"gr\"/><line x1=\"149.3\" y1=\"190\" x2=\"149.3\" y2=\"194\" class=\"ax\"/><text x=\"149.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"149.3\" y1=\"14\" x2=\"149.3\" y2=\"190\" class=\"gr\"/><line x1=\"198.0\" y1=\"190\" x2=\"198.0\" y2=\"194\" class=\"ax\"/><text x=\"198.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.3</text><line x1=\"198.0\" y1=\"14\" x2=\"198.0\" y2=\"190\" class=\"gr\"/><line x1=\"246.7\" y1=\"190\" x2=\"246.7\" y2=\"194\" class=\"ax\"/><text x=\"246.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"246.7\" y1=\"14\" x2=\"246.7\" y2=\"190\" class=\"gr\"/><line x1=\"295.3\" y1=\"190\" x2=\"295.3\" y2=\"194\" class=\"ax\"/><text x=\"295.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.5</text><line x1=\"295.3\" y1=\"14\" x2=\"295.3\" y2=\"190\" class=\"gr\"/><line x1=\"344.0\" y1=\"190\" x2=\"344.0\" y2=\"194\" class=\"ax\"/><text x=\"344.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"344.0\" y1=\"14\" x2=\"344.0\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">0.2</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">0.4</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">0.6</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">0.8</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 295.3,49.2\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">sin r</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">sin i</text></svg><br>What is the critical angle for light in this glass meeting air?",
+  "options": [
+   "\\(30^\\circ\\)",
+   "\\(39^\\circ\\)",
+   "\\(51^\\circ\\)",
+   "\\(53^\\circ\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "took the inverse sine of 0.5, the reading for sin r",
+   null,
+   "gave the angle from the surface instead of the normal",
+   "took the inverse sine of 0.8, the reading for sin i"
+  ],
+  "solution": "The gradient is the refractive index: \\(n = \\dfrac{0.80}{0.50} = 1.6\\). \\(\\sin c = \\dfrac{1}{1.6}\\), so \\(c = 39^\\circ\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Refraction at a plane surface"
+ },
+ {
+  "id": "P33-618",
+  "spec": [
+   "3.3.2.3"
+  ],
+  "q": "Light of one frequency has a wavelength of \\(480\\text{ nm}\\) in transparent material P and \\(360\\text{ nm}\\) in transparent material Q. Which row gives the critical angle for the boundary between P and Q, and the material the light must be in for total internal reflection to happen?",
+  "options": [
+   "\\(41^\\circ\\); in P",
+   "\\(41^\\circ\\); in Q",
+   "\\(49^\\circ\\); in P",
+   "\\(49^\\circ\\); in Q"
+  ],
+  "answer": 3,
+  "why": [
+   "Q slows the light more, so it has the larger refractive index; 41° is the angle from the surface",
+   "41° is the angle from the surface, not from the normal",
+   "the light must start in the material with the larger refractive index, which is Q because the wavelength there is shorter",
+   null
+  ],
+  "solution": "The frequency is fixed, so \\(n \\propto \\dfrac1\\lambda\\) and Q has the larger refractive index. Light must be in Q. \\(\\sin c = \\dfrac{n_P}{n_Q} = \\dfrac{360}{480} = 0.75\\), so \\(c = 49^\\circ\\).",
+  "kind": "concept",
+  "diff": 3,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Refraction at a plane surface"
+ },
+ {
+  "id": "P34-115",
+  "spec": [
+   "3.4.1.1"
+  ],
+  "q": "A small ball hangs on a string. A horizontal force \\(F\\) pulls the ball aside and holds it at rest with the string at an angle \\(\\theta\\) to the vertical. The graph shows how \\(F\\) varies with \\(\\tan\\theta\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"F / N against tan θ\"><desc>Graph of F / N (y) against tan θ (x), straight lines joining: (0, 0) → (2, 5)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.8</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1.2</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1.6</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"160.7\" x2=\"52\" y2=\"160.7\" class=\"ax\"/><text x=\"45\" y=\"164.7\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"160.7\" x2=\"344\" y2=\"160.7\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"43.3\" x2=\"52\" y2=\"43.3\" class=\"ax\"/><text x=\"45\" y=\"47.3\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"43.3\" x2=\"344\" y2=\"43.3\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,43.3\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">tan θ</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">F / N</text></svg><br>What is the tension in the string when \\(\\theta = 40^\\circ\\)?",
+  "options": [
+   "\\(1.92\\text{ N}\\)",
+   "\\(2.10\\text{ N}\\)",
+   "\\(3.26\\text{ N}\\)",
+   "\\(3.89\\text{ N}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "resolved the weight along the string, but the horizontal force also acts",
+   "found the horizontal force F, not the tension",
+   null,
+   "used sin θ where cos θ is needed"
+  ],
+  "solution": "Horizontally \\(F = T\\sin\\theta\\) and vertically \\(W = T\\cos\\theta\\), so \\(F = W\\tan\\theta\\) and the gradient is the weight: \\(W = 2.5\\text{ N}\\). \\(T = \\dfrac{2.5}{\\cos40^\\circ} = 3.26\\text{ N}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Scalars and vectors"
+ },
+ {
+  "id": "P34-215",
+  "spec": [
+   "3.4.1.2"
+  ],
+  "q": "A uniform beam \\(5.0\\text{ m}\\) long rests on a support at each end. A heavy load stands on the beam at a distance \\(x\\) from the left-hand end. The graph shows how the upward force \\(R\\) from the right-hand support varies with \\(x\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"R / N against x / m\"><desc>Graph of R / N (y) against x / m (x), straight lines joining: (0, 40) → (5, 200)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"108.2\" y1=\"190\" x2=\"108.2\" y2=\"194\" class=\"ax\"/><text x=\"108.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"108.2\" y1=\"14\" x2=\"108.2\" y2=\"190\" class=\"gr\"/><line x1=\"164.3\" y1=\"190\" x2=\"164.3\" y2=\"194\" class=\"ax\"/><text x=\"164.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"164.3\" y1=\"14\" x2=\"164.3\" y2=\"190\" class=\"gr\"/><line x1=\"220.5\" y1=\"190\" x2=\"220.5\" y2=\"194\" class=\"ax\"/><text x=\"220.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"220.5\" y1=\"14\" x2=\"220.5\" y2=\"190\" class=\"gr\"/><line x1=\"276.6\" y1=\"190\" x2=\"276.6\" y2=\"194\" class=\"ax\"/><text x=\"276.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"276.6\" y1=\"14\" x2=\"276.6\" y2=\"190\" class=\"gr\"/><line x1=\"332.8\" y1=\"190\" x2=\"332.8\" y2=\"194\" class=\"ax\"/><text x=\"332.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">5</text><line x1=\"332.8\" y1=\"14\" x2=\"332.8\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"160.7\" x2=\"52\" y2=\"160.7\" class=\"ax\"/><text x=\"45\" y=\"164.7\" class=\"tk\" text-anchor=\"end\">40</text><line x1=\"52\" y1=\"160.7\" x2=\"344\" y2=\"160.7\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">80</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">120</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">160</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"43.3\" x2=\"52\" y2=\"43.3\" class=\"ax\"/><text x=\"45\" y=\"47.3\" class=\"tk\" text-anchor=\"end\">200</text><line x1=\"52\" y1=\"43.3\" x2=\"344\" y2=\"43.3\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">240</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,160.7 332.8,43.3\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">x / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">R / N</text></svg><br>What is the weight of the load?",
+  "options": [
+   "\\(32\\text{ N}\\)",
+   "\\(120\\text{ N}\\)",
+   "\\(160\\text{ N}\\)",
+   "\\(200\\text{ N}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "gave the gradient, which is the weight of the load divided by the length of the beam",
+   "subtracted the whole weight of the beam, 80 N, from 200 N; the right-hand support carries only half of it",
+   null,
+   "didn't allow for the weight of the beam"
+  ],
+  "solution": "Moments about the left-hand end: \\(5.0R = 2.5W_{beam} + W_{load}x\\). At \\(x = 0\\), \\(R = 40\\text{ N}\\), which is half the weight of the beam. At \\(x = 5.0\\text{ m}\\), \\(R = 40 + W_{load} = 200\\text{ N}\\), so \\(W_{load} = 160\\text{ N}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Moments"
+ },
+ {
+  "id": "P34-315",
+  "spec": [
+   "3.4.1.3"
+  ],
+  "q": "An object is at rest at time t = 0. The graph shows how its acceleration a then varies with time t.<br><svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of a (vertical) against t (horizontal), origin on the left, zero half-way up; lines: (0, 0.5) → (0.4, 0.5) → (0.4, 0) → (0.7, 0) → (0.7, -0.8) → (0.95, -0.8)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">a</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,35.0 99.6,35.0 99.6,60.0 154.8,60.0 154.8,100.0 200.8,100.0\" class=\"ln\" fill=\"none\"/></svg><br>Which graph shows how its velocity v varies with time?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of v (vertical) against t (horizontal), origin on the left, zero half-way up; lines: (0, 0) → (0.4, 0.7) → (0.7, 0.7) → (0.95, 0)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">v</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,60.0 99.6,25.0 154.8,25.0 200.8,60.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of v (vertical) against t (horizontal), origin on the left, zero half-way up; lines: (0, 0.5) → (0.4, 0.5) → (0.4, 0) → (0.7, 0) → (0.7, -0.8) → (0.95, -0.8)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">v</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,35.0 99.6,35.0 99.6,60.0 154.8,60.0 154.8,100.0 200.8,100.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of v (vertical) against t (horizontal), origin on the left, zero half-way up; lines: (0, 0) → (0.4, 0.7) → (0.7, 0.7) → (0.95, 0.26)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">v</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,60.0 99.6,25.0 154.8,25.0 200.8,46.9\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of v (vertical) against t (horizontal), origin on the left, zero half-way up; lines: (0, 0) → (0.16, 0.11) → (0.32, 0.45) → (0.74, 0.68) → (0.84, 0.49) → (0.94, 0.068) → (0.95, 0)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">v</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,60.0 29.7,59.9 33.4,59.6 37.0,59.2 40.7,58.6 44.4,57.8 48.1,56.9 51.8,55.7 55.4,54.4 59.1,52.9 62.8,51.2 66.5,49.4 70.2,47.4 73.8,45.2 77.5,42.8 81.2,40.3 84.9,37.6 88.6,34.7 92.2,31.7 95.9,28.4 99.6,25.0 154.8,25.0 157.1,25.1 159.4,25.4 161.7,25.8 164.0,26.4 166.3,27.2 168.6,28.1 170.9,29.3 173.2,30.6 175.5,32.1 177.8,33.8 180.1,35.6 182.4,37.6 184.7,39.8 187.0,42.2 189.3,44.7 191.6,47.4 193.9,50.3 196.2,53.4 198.5,56.6 200.8,60.0\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "a constant acceleration makes the velocity change; this has the shape of the acceleration graph",
+   "the acceleration is larger in the last stage, so the last part of the line must be steeper than the first",
+   "a constant acceleration gives a straight velocity–time line, not a curve"
+  ],
+  "solution": "The velocity rises at a steady rate while a is constant and positive, stays constant while a is zero, then falls at a steeper steady rate while a is negative.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Motion along a straight line"
+ },
+ {
+  "id": "P34-316",
+  "spec": [
+   "3.4.1.3"
+  ],
+  "q": "Car X passes car Y at time \\(t = 0\\), as Y starts to move from rest. The graph shows the velocities of the two cars, which travel along the same straight road.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"velocity / m s⁻¹ against time / s\"><desc>Graph of velocity / m s⁻¹ (y) against time / s (x), straight lines joining: (0, 12) → (12, 12); (0, 0) → (6, 18) → (12, 18). Labels: 'X' at (1.2, 12.7), 'Y' at (8, 18.7)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"99.1\" y1=\"190\" x2=\"99.1\" y2=\"194\" class=\"ax\"/><text x=\"99.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"99.1\" y1=\"14\" x2=\"99.1\" y2=\"190\" class=\"gr\"/><line x1=\"146.2\" y1=\"190\" x2=\"146.2\" y2=\"194\" class=\"ax\"/><text x=\"146.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"146.2\" y1=\"14\" x2=\"146.2\" y2=\"190\" class=\"gr\"/><line x1=\"193.3\" y1=\"190\" x2=\"193.3\" y2=\"194\" class=\"ax\"/><text x=\"193.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"193.3\" y1=\"14\" x2=\"193.3\" y2=\"190\" class=\"gr\"/><line x1=\"240.4\" y1=\"190\" x2=\"240.4\" y2=\"194\" class=\"ax\"/><text x=\"240.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">8</text><line x1=\"240.4\" y1=\"14\" x2=\"240.4\" y2=\"190\" class=\"gr\"/><line x1=\"287.5\" y1=\"190\" x2=\"287.5\" y2=\"194\" class=\"ax\"/><text x=\"287.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"287.5\" y1=\"14\" x2=\"287.5\" y2=\"190\" class=\"gr\"/><line x1=\"334.6\" y1=\"190\" x2=\"334.6\" y2=\"194\" class=\"ax\"/><text x=\"334.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">12</text><line x1=\"334.6\" y1=\"14\" x2=\"334.6\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">9</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">15</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">18</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">21</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,89.4 334.6,89.4\" class=\"ln\"/><polyline points=\"52.0,190.0 193.3,39.1 334.6,39.1\" class=\"ln\"/><text x=\"80.3\" y=\"83.6\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"240.4\" y=\"33.3\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">time / s</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">velocity / m s⁻¹</text></svg><br>At what time does Y catch up with X?",
+  "options": [
+   "\\(4.0\\text{ s}\\)",
+   "\\(6.0\\text{ s}\\)",
+   "\\(8.0\\text{ s}\\)",
+   "\\(9.0\\text{ s}\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "this is when the cars have the same speed; X is furthest ahead then",
+   "this is when Y stops accelerating",
+   "Y accelerates at 3.0 m s⁻² for only 6 s; this assumes that it goes on accelerating",
+   null
+  ],
+  "solution": "The cars are level when the areas under the lines are equal. After 6 s, Y has travelled \\(\\frac12 \\times 6 \\times 18 = 54\\text{ m}\\). So \\(12t = 54 + 18(t - 6)\\), which gives \\(t = 9.0\\text{ s}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Motion along a straight line"
+ },
+ {
+  "id": "P34-415",
+  "spec": [
+   "3.4.1.4"
+  ],
+  "q": "A stone is thrown on a planet with no atmosphere. Its horizontal velocity is \\(5.0\\text{ m}\\text{ s}^{-1}\\). The graph shows how its vertical velocity varies with time until it lands at the same level.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"vertical velocity / m s⁻¹ against time / s\"><desc>Graph of vertical velocity / m s⁻¹ (y) against time / s (x), straight lines joining: (0, 12) → (6, -12)</desc><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"98.3\" y1=\"190\" x2=\"98.3\" y2=\"194\" class=\"ax\"/><text x=\"98.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"98.3\" y1=\"14\" x2=\"98.3\" y2=\"190\" class=\"gr\"/><line x1=\"144.7\" y1=\"190\" x2=\"144.7\" y2=\"194\" class=\"ax\"/><text x=\"144.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"144.7\" y1=\"14\" x2=\"144.7\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"237.4\" y1=\"190\" x2=\"237.4\" y2=\"194\" class=\"ax\"/><text x=\"237.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"237.4\" y1=\"14\" x2=\"237.4\" y2=\"190\" class=\"gr\"/><line x1=\"283.7\" y1=\"190\" x2=\"283.7\" y2=\"194\" class=\"ax\"/><text x=\"283.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">5</text><line x1=\"283.7\" y1=\"14\" x2=\"283.7\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">-16</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"168.0\" x2=\"52\" y2=\"168.0\" class=\"ax\"/><text x=\"45\" y=\"172.0\" class=\"tk\" text-anchor=\"end\">-12</text><line x1=\"52\" y1=\"168.0\" x2=\"344\" y2=\"168.0\" class=\"gr\"/><line x1=\"48\" y1=\"146.0\" x2=\"52\" y2=\"146.0\" class=\"ax\"/><text x=\"45\" y=\"150.0\" class=\"tk\" text-anchor=\"end\">-8</text><line x1=\"52\" y1=\"146.0\" x2=\"344\" y2=\"146.0\" class=\"gr\"/><line x1=\"48\" y1=\"124.0\" x2=\"52\" y2=\"124.0\" class=\"ax\"/><text x=\"45\" y=\"128.0\" class=\"tk\" text-anchor=\"end\">-4</text><line x1=\"52\" y1=\"124.0\" x2=\"344\" y2=\"124.0\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"80.0\" x2=\"52\" y2=\"80.0\" class=\"ax\"/><text x=\"45\" y=\"84.0\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"80.0\" x2=\"344\" y2=\"80.0\" class=\"gr\"/><line x1=\"48\" y1=\"58.0\" x2=\"52\" y2=\"58.0\" class=\"ax\"/><text x=\"45\" y=\"62.0\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"58.0\" x2=\"344\" y2=\"58.0\" class=\"gr\"/><line x1=\"48\" y1=\"36.0\" x2=\"52\" y2=\"36.0\" class=\"ax\"/><text x=\"45\" y=\"40.0\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"36.0\" x2=\"344\" y2=\"36.0\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">16</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,36.0 330.1,168.0\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">time / s</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">vertical velocity / m s⁻¹</text></svg><br>What is the greatest height reached by the stone?",
+  "options": [
+   "\\(7.3\\text{ m}\\)",
+   "\\(18\\text{ m}\\)",
+   "\\(30\\text{ m}\\)",
+   "\\(36\\text{ m}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "used the gravitational field strength at the Earth's surface",
+   null,
+   "found the horizontal distance travelled",
+   "multiplied the initial vertical velocity by the time, without the ½"
+  ],
+  "solution": "The stone rises until its vertical velocity is zero, at \\(3.0\\text{ s}\\). The height is the area under the line: \\(\\frac12 \\times 3.0 \\times 12 = 18\\text{ m}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Projectile motion"
+ },
+ {
+  "id": "P34-515",
+  "spec": [
+   "3.4.1.5"
+  ],
+  "q": "A trolley is pulled along a level track. The graph shows how its acceleration varies with the horizontal force applied to it. The frictional force is constant.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"acceleration / m s⁻² against applied force / N\"><desc>Graph of acceleration / m s⁻² (y) against applied force / N (x), straight lines joining: (2, 0) → (10, 4)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">8</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"107.6,190.0 330.1,49.2\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">applied force / N</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">acceleration / m s⁻²</text></svg><br>The frictional force is then doubled. What is the acceleration when the applied force is \\(10\\text{ N}\\)?",
+  "options": [
+   "\\(2.0\\text{ m}\\text{ s}^{-2}\\)",
+   "\\(2.4\\text{ m}\\text{ s}^{-2}\\)",
+   "\\(3.0\\text{ m}\\text{ s}^{-2}\\)",
+   "\\(3.2\\text{ m}\\text{ s}^{-2}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "halved the acceleration; doubling the friction doesn't halve the resultant force",
+   "found the mass as 10 ÷ 4 and so ignored friction there",
+   null,
+   "found the mass as 10 ÷ 4, ignoring friction, and then used the original friction"
+  ],
+  "solution": "The trolley starts to move at \\(2.0\\text{ N}\\), so the friction is \\(2.0\\text{ N}\\). The mass is \\(\\dfrac{10 - 2.0}{4.0} = 2.0\\text{ kg}\\). With friction of \\(4.0\\text{ N}\\), \\(a = \\dfrac{10 - 4.0}{2.0} = 3.0\\text{ m s}^{-2}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Newton's laws of motion"
+ },
+ {
+  "id": "P34-516",
+  "spec": [
+   "3.4.1.5"
+  ],
+  "q": "A person stands on scales in a lift. The lift accelerates upwards at \\(\\frac14g\\), and later accelerates downwards at \\(\\frac14g\\). What is \\(\\dfrac{\\text{reading while accelerating upwards}}{\\text{reading while accelerating downwards}}\\)?",
+  "options": [
+   "\\(0.600\\)",
+   "\\(1.00\\)",
+   "\\(1.25\\)",
+   "\\(1.67\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "found the ratio the other way up",
+   "took the scales to read the weight in both cases",
+   "compared the first reading with the person's weight",
+   null
+  ],
+  "solution": "Upwards: \\(R - mg = \\frac14mg\\), so \\(R = 1.25mg\\). Downwards: \\(mg - R = \\frac14mg\\), so \\(R = 0.75mg\\). The ratio is \\(\\dfrac{1.25}{0.75} = 1.67\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Newton's laws of motion"
+ },
+ {
+  "id": "P34-615",
+  "spec": [
+   "3.4.1.6"
+  ],
+  "q": "The graph shows how the momentum of a ball varies with time as it bounces off a wall.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"momentum / kg m s⁻¹ against time / ms\"><desc>Graph of momentum / kg m s⁻¹ (y) against time / ms (x), straight lines joining: (0, 12) → (20, 12) → (60, -8) → (80, -8)</desc><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"123.2\" y1=\"190\" x2=\"123.2\" y2=\"194\" class=\"ax\"/><text x=\"123.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"123.2\" y1=\"14\" x2=\"123.2\" y2=\"190\" class=\"gr\"/><line x1=\"194.4\" y1=\"190\" x2=\"194.4\" y2=\"194\" class=\"ax\"/><text x=\"194.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"194.4\" y1=\"14\" x2=\"194.4\" y2=\"190\" class=\"gr\"/><line x1=\"265.7\" y1=\"190\" x2=\"265.7\" y2=\"194\" class=\"ax\"/><text x=\"265.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"265.7\" y1=\"14\" x2=\"265.7\" y2=\"190\" class=\"gr\"/><line x1=\"336.9\" y1=\"190\" x2=\"336.9\" y2=\"194\" class=\"ax\"/><text x=\"336.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">80</text><line x1=\"336.9\" y1=\"14\" x2=\"336.9\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">-12</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">-8</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">-4</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">16</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,39.1 123.2,39.1 265.7,164.9 336.9,164.9\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">time / ms</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">momentum / kg m s⁻¹</text></svg><br>What is the magnitude of the force on the ball while it is in contact with the wall?",
+  "options": [
+   "\\(100\\text{ N}\\)",
+   "\\(330\\text{ N}\\)",
+   "\\(500\\text{ N}\\)",
+   "\\(1000\\text{ N}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "subtracted the sizes of the momenta; the direction reverses, so they add",
+   "used 60 ms, but the ball doesn't touch the wall until 20 ms",
+   null,
+   "used 20 ms as the time of contact"
+  ],
+  "solution": "Force is the rate of change of momentum, the gradient of the graph. \\(F = \\dfrac{12 - (-8)}{(60 - 20) \\times 10^{-3}} = 500\\text{ N}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Momentum"
+ },
+ {
+  "id": "P34-715",
+  "spec": [
+   "3.4.1.7"
+  ],
+  "q": "A box is pushed from rest along a level floor. The graph shows how the applied force varies with distance. A constant frictional force of \\(4.0\\text{ N}\\) acts on the box while it moves.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"applied force / N against distance / m\"><desc>Graph of applied force / N (y) against distance / m (x), straight lines joining: (0, 12) → (4, 12) → (8, 0)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">8</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">9</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">15</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,49.2 191.0,49.2 330.1,190.0\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">distance / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">applied force / N</text></svg><br>What is the kinetic energy of the box after it has moved \\(8.0\\text{ m}\\)?",
+  "options": [
+   "\\(16\\text{ J}\\)",
+   "\\(40\\text{ J}\\)",
+   "\\(64\\text{ J}\\)",
+   "\\(72\\text{ J}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "left out the work done as the applied force falls to zero",
+   null,
+   "used a force of 12 N for the whole 8.0 m",
+   "ignored the work done against friction"
+  ],
+  "solution": "Work done by the applied force is the area under the graph: \\(12 \\times 4.0 + \\frac12 \\times 12 \\times 4.0 = 72\\text{ J}\\). Work done against friction is \\(4.0 \\times 8.0 = 32\\text{ J}\\). Kinetic energy \\(= 72 - 32 = 40\\text{ J}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Work, energy and power"
+ },
+ {
+  "id": "P34-716",
+  "spec": [
+   "3.4.1.7"
+  ],
+  "q": "A motor lifts a load at a steady speed. In a second test it lifts twice the load through three times the height in 1.5 times the time, and its input power is 5 times as great. By what factor does its efficiency change?",
+  "options": [
+   "\\(0.800\\)",
+   "\\(1.20\\)",
+   "\\(1.25\\)",
+   "\\(1.80\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "found the ratio of energies and ignored the longer time",
+   "divided the input power ratio by the output power ratio",
+   "multiplied by the time factor instead of dividing"
+  ],
+  "solution": "Useful output power \\(= \\dfrac{mgh}{t}\\), which changes by \\(\\dfrac{2 \\times 3}{1.5} = 4\\). Efficiency changes by \\(\\dfrac45 = 0.80\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Work, energy and power"
+ },
+ {
+  "id": "P34-815",
+  "spec": [
+   "3.4.1.8"
+  ],
+  "q": "An object of weight \\(20\\text{ N}\\) is dropped from rest. The graph shows how its kinetic energy varies with the distance it has fallen through air.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"kinetic energy / J against distance fallen / m\"><desc>Graph of kinetic energy / J (y) against distance fallen / m (x), straight lines joining: (0, 0) → (0.25, 4.963) → (0.5, 9.85) → (0.75, 14.66) → (1, 19.4) → (1.25, 24.06) → (1.5, 28.65) → (1.75, 33.16) → (2, 37.6) → (2.25, 41.96) → (2.5, 46.25) → (2.75, 50.46) → (3, 54.6) → (3.25, 58.66) → (3.5, 62.65) → (3.75, 66.56) → (4, 70.4) → (4.25, 74.16) → (4.5, 77.85) → (4.75, 81.46) → (5, 85) → (5.25, 88.46) → (5.5, 91.85) → (5.75, 95.16) → (6, 98.4) → (6.25, 101.6) → (6.5, 104.7) → (6.75, 107.7) → (7, 110.6) → (7.25, 113.5) → (7.5, 116.2) → (7.75, 119) → (8, 121.6) → (8.25, 124.2) → (8.5, 126.7) → (8.75, 129.1) → (9, 131.4) → (9.25, 133.7) → (9.5, 135.8) → (9.75, 138) → (10, 140) → (10.25, 142) → (10.5, 143.9) → (10.75, 145.7) → (11, 147.4) → (11.25, 149.1) → (11.5, 150.7) → (11.75, 152.2) → (12, 153.6)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"99.1\" y1=\"190\" x2=\"99.1\" y2=\"194\" class=\"ax\"/><text x=\"99.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"99.1\" y1=\"14\" x2=\"99.1\" y2=\"190\" class=\"gr\"/><line x1=\"146.2\" y1=\"190\" x2=\"146.2\" y2=\"194\" class=\"ax\"/><text x=\"146.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"146.2\" y1=\"14\" x2=\"146.2\" y2=\"190\" class=\"gr\"/><line x1=\"193.3\" y1=\"190\" x2=\"193.3\" y2=\"194\" class=\"ax\"/><text x=\"193.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"193.3\" y1=\"14\" x2=\"193.3\" y2=\"190\" class=\"gr\"/><line x1=\"240.4\" y1=\"190\" x2=\"240.4\" y2=\"194\" class=\"ax\"/><text x=\"240.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">8</text><line x1=\"240.4\" y1=\"14\" x2=\"240.4\" y2=\"190\" class=\"gr\"/><line x1=\"287.5\" y1=\"190\" x2=\"287.5\" y2=\"194\" class=\"ax\"/><text x=\"287.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"287.5\" y1=\"14\" x2=\"287.5\" y2=\"190\" class=\"gr\"/><line x1=\"334.6\" y1=\"190\" x2=\"334.6\" y2=\"194\" class=\"ax\"/><text x=\"334.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">12</text><line x1=\"334.6\" y1=\"14\" x2=\"334.6\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"169.9\" x2=\"52\" y2=\"169.9\" class=\"ax\"/><text x=\"45\" y=\"173.9\" class=\"tk\" text-anchor=\"end\">20</text><line x1=\"52\" y1=\"169.9\" x2=\"344\" y2=\"169.9\" class=\"gr\"/><line x1=\"48\" y1=\"149.8\" x2=\"52\" y2=\"149.8\" class=\"ax\"/><text x=\"45\" y=\"153.8\" class=\"tk\" text-anchor=\"end\">40</text><line x1=\"52\" y1=\"149.8\" x2=\"344\" y2=\"149.8\" class=\"gr\"/><line x1=\"48\" y1=\"129.7\" x2=\"52\" y2=\"129.7\" class=\"ax\"/><text x=\"45\" y=\"133.7\" class=\"tk\" text-anchor=\"end\">60</text><line x1=\"52\" y1=\"129.7\" x2=\"344\" y2=\"129.7\" class=\"gr\"/><line x1=\"48\" y1=\"109.5\" x2=\"52\" y2=\"109.5\" class=\"ax\"/><text x=\"45\" y=\"113.5\" class=\"tk\" text-anchor=\"end\">80</text><line x1=\"52\" y1=\"109.5\" x2=\"344\" y2=\"109.5\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"69.3\" x2=\"52\" y2=\"69.3\" class=\"ax\"/><text x=\"45\" y=\"73.3\" class=\"tk\" text-anchor=\"end\">120</text><line x1=\"52\" y1=\"69.3\" x2=\"344\" y2=\"69.3\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">140</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"29.1\" x2=\"52\" y2=\"29.1\" class=\"ax\"/><text x=\"45\" y=\"33.1\" class=\"tk\" text-anchor=\"end\">160</text><line x1=\"52\" y1=\"29.1\" x2=\"344\" y2=\"29.1\" class=\"gr\"/><polyline points=\"52.0,190.0 57.9,185.0 63.8,180.1 69.7,175.3 75.5,170.5 81.4,165.8 87.3,161.2 93.2,156.7 99.1,152.2 105.0,147.8 110.9,143.5 116.8,139.3 122.6,135.1 128.5,131.0 134.4,127.0 140.3,123.1 146.2,119.2 152.1,115.4 158.0,111.7 163.9,108.1 169.7,104.5 175.6,101.0 181.5,97.6 187.4,94.3 193.3,91.0 199.2,87.8 205.1,84.7 211.0,81.7 216.8,78.8 222.7,75.9 228.6,73.1 234.5,70.3 240.4,67.7 246.3,65.1 252.2,62.6 258.0,60.2 263.9,57.8 269.8,55.5 275.7,53.4 281.6,51.2 287.5,49.2 293.4,47.2 299.3,45.3 305.1,43.5 311.0,41.8 316.9,40.0 322.8,38.4 328.7,36.9 334.6,35.5\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">distance fallen / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">kinetic energy / J</text></svg><br>What is the average drag force on the object during the first \\(10\\text{ m}\\)?",
+  "options": [
+   "\\(3.0\\text{ N}\\)",
+   "\\(6.0\\text{ N}\\)",
+   "\\(14\\text{ N}\\)",
+   "\\(34\\text{ N}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "halved the answer, as if the drag had to be averaged again",
+   null,
+   "this is the average resultant force",
+   "added the resultant force to the weight instead of subtracting it"
+  ],
+  "solution": "The object loses \\(20 \\times 10 = 200\\text{ J}\\) of potential energy and gains \\(140\\text{ J}\\) of kinetic energy. The other \\(60\\text{ J}\\) is work done against drag, so the average drag is \\(\\dfrac{60}{10} = 6.0\\text{ N}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Conservation of energy"
+ },
+ {
+  "id": "P34-816",
+  "spec": [
+   "3.4.1.8"
+  ],
+  "q": "A block slides from rest down a rough slope. By the time it reaches the bottom, 36% of the potential energy it has lost has been transferred to internal energy. What is \\(\\dfrac{\\text{speed of the block at the bottom}}{\\text{speed it would have at the bottom without friction}}\\)?",
+  "options": [
+   "\\(0.36\\)",
+   "\\(0.60\\)",
+   "\\(0.64\\)",
+   "\\(0.80\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "used the fraction of energy transferred to internal energy",
+   "took the square root of 0.36 instead of 0.64",
+   "found the ratio of kinetic energies, but kinetic energy depends on speed squared",
+   null
+  ],
+  "solution": "The block keeps \\(100 - 36 = 64\\%\\) of the energy as kinetic energy. \\(E_k \\propto v^2\\), so the speed ratio is \\(\\sqrt{0.64} = 0.80\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Conservation of energy"
+ },
+ {
+  "id": "P34-916",
+  "spec": [
+   "3.4.2.1"
+  ],
+  "q": "The graph shows how the force on two springs, P and Q, varies with their extension.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"force / N against extension / cm\"><desc>Graph of force / N (y) against extension / cm (x), straight lines joining: (0, 0) → (5, 8); (0, 0) → (20, 8). Labels: 'P' at (3, 7), 'Q' at (15, 6.8)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">5</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">15</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 121.5,49.2\" class=\"ln\"/><polyline points=\"52.0,190.0 330.1,49.2\" class=\"ln\"/><text x=\"93.7\" y=\"66.8\" class=\"lb\" text-anchor=\"middle\">P</text><text x=\"260.6\" y=\"70.3\" class=\"lb\" text-anchor=\"middle\">Q</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">extension / cm</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">force / N</text></svg><br>P and Q are joined end to end and stretched. What is \\(\\dfrac{\\text{elastic strain energy stored in P}}{\\text{elastic strain energy stored in Q}}\\)?",
+  "options": [
+   "\\(0.063\\)",
+   "\\(0.25\\)",
+   "\\(1.0\\)",
+   "\\(4.0\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "used energy ∝ extension² and ignored the different stiffnesses",
+   null,
+   "took springs with the same force to store the same energy",
+   "compared the springs at the same extension; joined end to end they have the same force"
+  ],
+  "solution": "Joined end to end, both springs have the same force \\(F\\). Energy \\(= \\frac12F\\Delta L\\), and at the same force P stretches a quarter as far as Q, so the ratio is \\(0.25\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Bulk properties of solids"
+ },
+ {
+  "id": "P34-1015",
+  "spec": [
+   "3.4.2.2"
+  ],
+  "q": "Wires P and Q are made of the same metal. P is 8 times as long as Q. The graph shows how the tension in each wire varies with its extension.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"tension / N against extension / mm\"><desc>Graph of tension / N (y) against extension / mm (x), straight lines joining: (0, 0) → (2, 60); (0, 0) → (2, 30). Labels: 'P' at (1.5, 51), 'Q' at (1.6, 17)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"118.4\" y1=\"190\" x2=\"118.4\" y2=\"194\" class=\"ax\"/><text x=\"118.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.5</text><line x1=\"118.4\" y1=\"14\" x2=\"118.4\" y2=\"190\" class=\"gr\"/><line x1=\"184.7\" y1=\"190\" x2=\"184.7\" y2=\"194\" class=\"ax\"/><text x=\"184.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"184.7\" y1=\"14\" x2=\"184.7\" y2=\"190\" class=\"gr\"/><line x1=\"251.1\" y1=\"190\" x2=\"251.1\" y2=\"194\" class=\"ax\"/><text x=\"251.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1.5</text><line x1=\"251.1\" y1=\"14\" x2=\"251.1\" y2=\"190\" class=\"gr\"/><line x1=\"317.5\" y1=\"190\" x2=\"317.5\" y2=\"194\" class=\"ax\"/><text x=\"317.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"317.5\" y1=\"14\" x2=\"317.5\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">20</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">30</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">40</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">50</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">60</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">70</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 317.5,39.1\" class=\"ln\"/><polyline points=\"52.0,190.0 317.5,114.6\" class=\"ln\"/><text x=\"251.1\" y=\"61.8\" class=\"lb\" text-anchor=\"middle\">P</text><text x=\"264.4\" y=\"147.3\" class=\"lb\" text-anchor=\"middle\">Q</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">extension / mm</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">tension / N</text></svg><br>What is \\(\\dfrac{\\text{diameter of P}}{\\text{diameter of Q}}\\)?",
+  "options": [
+   "\\(0.50\\)",
+   "\\(1.4\\)",
+   "\\(4.0\\)",
+   "\\(16\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "divided by the length ratio instead of multiplying",
+   "ignored the difference in length",
+   null,
+   "found the ratio of the cross-sectional areas"
+  ],
+  "solution": "\\(\\dfrac{F}{\\Delta L} = \\dfrac{EA}{L}\\), so \\(A \\propto \\text{gradient} \\times L\\). P has twice the gradient and 8 times the length, so its area is 16 times that of Q and its diameter is \\(\\sqrt{16} = 4\\) times that of Q.",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "The Young modulus"
+ },
+ {
+  "id": "P35-117",
+  "spec": [
+   "3.5.1.1"
+  ],
+  "q": "Components X and Y are connected in series, and the current in them is \\(0.25\\text{ A}\\). The graph shows how the energy transferred by each component varies with the charge that has passed through it.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"energy transferred / J against charge / C\"><desc>Graph of energy transferred / J (y) against charge / C (x), straight lines joining: (0, 0) → (3, 18); (0, 0) → (3, 6). Labels: 'X' at (2.3, 15.5), 'Y' at (2.3, 5.8)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"97.6\" y1=\"190\" x2=\"97.6\" y2=\"194\" class=\"ax\"/><text x=\"97.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.5</text><line x1=\"97.6\" y1=\"14\" x2=\"97.6\" y2=\"190\" class=\"gr\"/><line x1=\"143.2\" y1=\"190\" x2=\"143.2\" y2=\"194\" class=\"ax\"/><text x=\"143.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"143.2\" y1=\"14\" x2=\"143.2\" y2=\"190\" class=\"gr\"/><line x1=\"188.9\" y1=\"190\" x2=\"188.9\" y2=\"194\" class=\"ax\"/><text x=\"188.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1.5</text><line x1=\"188.9\" y1=\"14\" x2=\"188.9\" y2=\"190\" class=\"gr\"/><line x1=\"234.5\" y1=\"190\" x2=\"234.5\" y2=\"194\" class=\"ax\"/><text x=\"234.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"234.5\" y1=\"14\" x2=\"234.5\" y2=\"190\" class=\"gr\"/><line x1=\"280.1\" y1=\"190\" x2=\"280.1\" y2=\"194\" class=\"ax\"/><text x=\"280.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2.5</text><line x1=\"280.1\" y1=\"14\" x2=\"280.1\" y2=\"190\" class=\"gr\"/><line x1=\"325.8\" y1=\"190\" x2=\"325.8\" y2=\"194\" class=\"ax\"/><text x=\"325.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"325.8\" y1=\"14\" x2=\"325.8\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">9</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">15</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">18</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">21</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 325.8,39.1\" class=\"ln\"/><polyline points=\"52.0,190.0 325.8,139.7\" class=\"ln\"/><text x=\"261.9\" y=\"60.1\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"261.9\" y=\"141.4\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">charge / C</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">energy transferred / J</text></svg><br>What is the resistance of X?",
+  "options": [
+   "\\(1.5\\ \\Omega\\)",
+   "\\(8.0\\ \\Omega\\)",
+   "\\(24\\ \\Omega\\)",
+   "\\(72\\ \\Omega\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "multiplied the pd by the current instead of dividing",
+   "found the resistance of Y",
+   null,
+   "divided 18 J by 0.25 A; the pd is energy ÷ charge"
+  ],
+  "solution": "The gradient is energy per unit charge, the pd: \\(V = \\dfrac{18}{3.0} = 6.0\\text{ V}\\). \\(R = \\dfrac VI = \\dfrac{6.0}{0.25} = 24\\ \\Omega\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Basics of electricity"
+ },
+ {
+  "id": "P35-118",
+  "spec": [
+   "3.5.1.1"
+  ],
+  "q": "The pd across a component is reduced to 40% of its original value, and the current in it falls to 50% of its original value. By what factor does the resistance of the component change?",
+  "options": [
+   "\\(0.20\\)",
+   "\\(0.40\\)",
+   "\\(0.80\\)",
+   "\\(1.3\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "multiplied the two fractions, which gives the change in power",
+   "took the resistance to be proportional to the pd",
+   null,
+   "divided the current ratio by the pd ratio"
+  ],
+  "solution": "\\(R = \\dfrac VI\\), so the resistance changes by a factor of \\(\\dfrac{0.40}{0.50} = 0.80\\).",
+  "kind": "calc",
+  "diff": 1,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Basics of electricity"
+ },
+ {
+  "id": "P35-119",
+  "spec": [
+   "3.5.1.1"
+  ],
+  "q": "The pd across a component is kept at \\(12\\text{ V}\\). The graph shows how the current in the component varies with time.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"current / A against time / s\"><desc>Graph of current / A (y) against time / s (x), straight lines joining: (0, 0.6) → (40, 0.2)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">30</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"146.0\" x2=\"52\" y2=\"146.0\" class=\"ax\"/><text x=\"45\" y=\"150.0\" class=\"tk\" text-anchor=\"end\">0.2</text><line x1=\"52\" y1=\"146.0\" x2=\"344\" y2=\"146.0\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">0.4</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"58.0\" x2=\"52\" y2=\"58.0\" class=\"ax\"/><text x=\"45\" y=\"62.0\" class=\"tk\" text-anchor=\"end\">0.6</text><line x1=\"52\" y1=\"58.0\" x2=\"344\" y2=\"58.0\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">0.8</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,58.0 330.1,146.0\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">time / s</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">current / A</text></svg><br>How much energy is transferred by the component in \\(40\\text{ s}\\)?",
+  "options": [
+   "\\(16.0\\text{ J}\\)",
+   "\\(96.0\\text{ J}\\)",
+   "\\(192\\text{ J}\\)",
+   "\\(288\\text{ J}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "found the charge, not the energy",
+   "used the final current for the whole time",
+   null,
+   "used the initial current for the whole time"
+  ],
+  "solution": "The charge is the area under the graph: \\(\\frac12(0.60 + 0.20) \\times 40 = 16\\text{ C}\\). Energy \\(= VQ = 12 \\times 16 = 192\\text{ J}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Basics of electricity"
+ },
+ {
+  "id": "P35-120",
+  "spec": [
+   "3.5.1.1"
+  ],
+  "q": "Two electron guns, X and Y, produce beams of equal power. The pd in gun X is 4 times the pd in gun Y. What is \\(\\dfrac{\\text{number of electrons leaving X per second}}{\\text{number of electrons leaving Y per second}}\\)?",
+  "options": [
+   "\\(\\dfrac14\\)",
+   "\\(\\dfrac12\\)",
+   "\\(1\\)",
+   "\\(4\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "took the number per second to be inversely proportional to the speed of the electrons, which is twice as great in X",
+   "equal power doesn't mean equal current, because each electron from X has more energy",
+   "more energy per electron means fewer electrons for the same power"
+  ],
+  "solution": "\\(P = IV\\), so with equal powers the current from X is \\(\\frac14\\) of that from Y. Current is charge per second, so X also emits \\(\\frac14\\) as many electrons per second.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Basics of electricity"
+ },
+ {
+  "id": "P35-417",
+  "spec": [
+   "3.5.1.4"
+  ],
+  "q": "The graph shows how the resistance of a uniform wire varies with its length.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"resistance / Ω against length / m\"><desc>Graph of resistance / Ω (y) against length / m (x), straight lines joining: (0, 0) → (1.2, 6)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"119.4\" y1=\"190\" x2=\"119.4\" y2=\"194\" class=\"ax\"/><text x=\"119.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.3</text><line x1=\"119.4\" y1=\"14\" x2=\"119.4\" y2=\"190\" class=\"gr\"/><line x1=\"186.8\" y1=\"190\" x2=\"186.8\" y2=\"194\" class=\"ax\"/><text x=\"186.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"186.8\" y1=\"14\" x2=\"186.8\" y2=\"190\" class=\"gr\"/><line x1=\"254.2\" y1=\"190\" x2=\"254.2\" y2=\"194\" class=\"ax\"/><text x=\"254.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.9</text><line x1=\"254.2\" y1=\"14\" x2=\"254.2\" y2=\"190\" class=\"gr\"/><line x1=\"321.5\" y1=\"190\" x2=\"321.5\" y2=\"194\" class=\"ax\"/><text x=\"321.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1.2</text><line x1=\"321.5\" y1=\"14\" x2=\"321.5\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"152.3\" x2=\"52\" y2=\"152.3\" class=\"ax\"/><text x=\"45\" y=\"156.3\" class=\"tk\" text-anchor=\"end\">1.5</text><line x1=\"52\" y1=\"152.3\" x2=\"344\" y2=\"152.3\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"76.9\" x2=\"52\" y2=\"76.9\" class=\"ax\"/><text x=\"45\" y=\"80.9\" class=\"tk\" text-anchor=\"end\">4.5</text><line x1=\"52\" y1=\"76.9\" x2=\"344\" y2=\"76.9\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><polyline points=\"52.0,190.0 321.5,39.1\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">length / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">resistance / Ω</text></svg><br>A \\(1.2\\text{ m}\\) length of this wire is cut into two pieces, \\(0.30\\text{ m}\\) and \\(0.90\\text{ m}\\) long. The pieces are connected in parallel. What is the resistance of the combination?",
+  "options": [
+   "\\(0.89\\ \\Omega\\)",
+   "\\(1.1\\ \\Omega\\)",
+   "\\(3.0\\ \\Omega\\)",
+   "\\(6.0\\ \\Omega\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "found 1/1.5 + 1/4.5 but didn't take the reciprocal",
+   null,
+   "took the mean of the two resistances",
+   "added the resistances, as for pieces in series"
+  ],
+  "solution": "The graph gives \\(1.5\\ \\Omega\\) for \\(0.30\\text{ m}\\) and \\(4.5\\ \\Omega\\) for \\(0.90\\text{ m}\\). In parallel: \\(\\dfrac{1.5 \\times 4.5}{1.5 + 4.5} = 1.1\\ \\Omega\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Circuits"
+ },
+ {
+  "id": "P35-518",
+  "spec": [
+   "3.5.1.5"
+  ],
+  "q": "An LDR and a fixed \\(4.0\\text{ k}\\Omega\\) resistor are connected in series across a \\(12\\text{ V}\\) supply of negligible internal resistance. The graph shows how the resistance of the LDR varies with light intensity.<br><svg class=\"fig\" viewBox=\"0 0 360 280\" style=\"max-width:360px\" role=\"img\" aria-label=\"resistance / kΩ against light intensity / lux\"><desc>Graph of resistance / kΩ (y) against light intensity / lux (x), straight lines joining: (50, 12) → (60, 10) → (70, 8.571) → (80, 7.5) → (90, 6.667) → (100, 6) → (110, 5.455) → (120, 5) → (130, 4.615) → (140, 4.286) → (150, 4) → (160, 3.75) → (170, 3.529) → (180, 3.333) → (190, 3.158) → (200, 3) → (210, 2.857) → (220, 2.727) → (230, 2.609) → (240, 2.5) → (250, 2.4) → (260, 2.308) → (270, 2.222) → (280, 2.143) → (290, 2.069) → (300, 2) → (310, 1.935) → (320, 1.875) → (330, 1.818) → (340, 1.765) → (350, 1.714) → (360, 1.667) → (370, 1.622) → (380, 1.579) → (390, 1.538) → (400, 1.5) → (410, 1.463) → (420, 1.429) → (430, 1.395) → (440, 1.364) → (450, 1.333) → (460, 1.304) → (470, 1.277) → (480, 1.25) → (490, 1.224) → (500, 1.2) → (510, 1.176) → (520, 1.154) → (530, 1.132) → (540, 1.111) → (550, 1.091) → (560, 1.071) → (570, 1.053) → (580, 1.034) → (590, 1.017) → (600, 1)</desc><line x1=\"52\" y1=\"240.0\" x2=\"344\" y2=\"240.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"240\" class=\"ax\"/><line x1=\"52.0\" y1=\"240\" x2=\"52.0\" y2=\"244\" class=\"ax\"/><text x=\"52.0\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"240\" class=\"gr\"/><line x1=\"99.1\" y1=\"240\" x2=\"99.1\" y2=\"244\" class=\"ax\"/><text x=\"99.1\" y=\"256\" class=\"tk\" text-anchor=\"middle\">100</text><line x1=\"99.1\" y1=\"14\" x2=\"99.1\" y2=\"240\" class=\"gr\"/><line x1=\"146.2\" y1=\"240\" x2=\"146.2\" y2=\"244\" class=\"ax\"/><text x=\"146.2\" y=\"256\" class=\"tk\" text-anchor=\"middle\">200</text><line x1=\"146.2\" y1=\"14\" x2=\"146.2\" y2=\"240\" class=\"gr\"/><line x1=\"193.3\" y1=\"240\" x2=\"193.3\" y2=\"244\" class=\"ax\"/><text x=\"193.3\" y=\"256\" class=\"tk\" text-anchor=\"middle\">300</text><line x1=\"193.3\" y1=\"14\" x2=\"193.3\" y2=\"240\" class=\"gr\"/><line x1=\"240.4\" y1=\"240\" x2=\"240.4\" y2=\"244\" class=\"ax\"/><text x=\"240.4\" y=\"256\" class=\"tk\" text-anchor=\"middle\">400</text><line x1=\"240.4\" y1=\"14\" x2=\"240.4\" y2=\"240\" class=\"gr\"/><line x1=\"287.5\" y1=\"240\" x2=\"287.5\" y2=\"244\" class=\"ax\"/><text x=\"287.5\" y=\"256\" class=\"tk\" text-anchor=\"middle\">500</text><line x1=\"287.5\" y1=\"14\" x2=\"287.5\" y2=\"240\" class=\"gr\"/><line x1=\"334.6\" y1=\"240\" x2=\"334.6\" y2=\"244\" class=\"ax\"/><text x=\"334.6\" y=\"256\" class=\"tk\" text-anchor=\"middle\">600</text><line x1=\"334.6\" y1=\"14\" x2=\"334.6\" y2=\"240\" class=\"gr\"/><line x1=\"48\" y1=\"240.0\" x2=\"52\" y2=\"240.0\" class=\"ax\"/><text x=\"45\" y=\"244.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"240.0\" x2=\"344\" y2=\"240.0\" class=\"gr\"/><line x1=\"48\" y1=\"221.9\" x2=\"52\" y2=\"221.9\" class=\"ax\"/><text x=\"45\" y=\"225.9\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"221.9\" x2=\"344\" y2=\"221.9\" class=\"gr\"/><line x1=\"48\" y1=\"203.8\" x2=\"52\" y2=\"203.8\" class=\"ax\"/><text x=\"45\" y=\"207.8\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"203.8\" x2=\"344\" y2=\"203.8\" class=\"gr\"/><line x1=\"48\" y1=\"185.8\" x2=\"52\" y2=\"185.8\" class=\"ax\"/><text x=\"45\" y=\"189.8\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"185.8\" x2=\"344\" y2=\"185.8\" class=\"gr\"/><line x1=\"48\" y1=\"167.7\" x2=\"52\" y2=\"167.7\" class=\"ax\"/><text x=\"45\" y=\"171.7\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"167.7\" x2=\"344\" y2=\"167.7\" class=\"gr\"/><line x1=\"48\" y1=\"149.6\" x2=\"52\" y2=\"149.6\" class=\"ax\"/><text x=\"45\" y=\"153.6\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"149.6\" x2=\"344\" y2=\"149.6\" class=\"gr\"/><line x1=\"48\" y1=\"131.5\" x2=\"52\" y2=\"131.5\" class=\"ax\"/><text x=\"45\" y=\"135.5\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"131.5\" x2=\"344\" y2=\"131.5\" class=\"gr\"/><line x1=\"48\" y1=\"113.4\" x2=\"52\" y2=\"113.4\" class=\"ax\"/><text x=\"45\" y=\"117.4\" class=\"tk\" text-anchor=\"end\">7</text><line x1=\"52\" y1=\"113.4\" x2=\"344\" y2=\"113.4\" class=\"gr\"/><line x1=\"48\" y1=\"95.4\" x2=\"52\" y2=\"95.4\" class=\"ax\"/><text x=\"45\" y=\"99.4\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"95.4\" x2=\"344\" y2=\"95.4\" class=\"gr\"/><line x1=\"48\" y1=\"77.3\" x2=\"52\" y2=\"77.3\" class=\"ax\"/><text x=\"45\" y=\"81.3\" class=\"tk\" text-anchor=\"end\">9</text><line x1=\"52\" y1=\"77.3\" x2=\"344\" y2=\"77.3\" class=\"gr\"/><line x1=\"48\" y1=\"59.2\" x2=\"52\" y2=\"59.2\" class=\"ax\"/><text x=\"45\" y=\"63.2\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"59.2\" x2=\"344\" y2=\"59.2\" class=\"gr\"/><line x1=\"48\" y1=\"41.1\" x2=\"52\" y2=\"41.1\" class=\"ax\"/><text x=\"45\" y=\"45.1\" class=\"tk\" text-anchor=\"end\">11</text><line x1=\"52\" y1=\"41.1\" x2=\"344\" y2=\"41.1\" class=\"gr\"/><line x1=\"48\" y1=\"23.0\" x2=\"52\" y2=\"23.0\" class=\"ax\"/><text x=\"45\" y=\"27.0\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"23.0\" x2=\"344\" y2=\"23.0\" class=\"gr\"/><polyline points=\"75.5,23.0 80.3,59.2 85.0,85.0 89.7,104.4 94.4,119.5 99.1,131.5 103.8,141.4 108.5,149.6 113.2,156.6 117.9,162.5 122.6,167.7 127.4,172.2 132.1,176.2 136.8,179.7 141.5,182.9 146.2,185.8 150.9,188.3 155.6,190.7 160.3,192.8 165.0,194.8 169.7,196.6 174.5,198.3 179.2,199.8 183.9,201.3 188.6,202.6 193.3,203.8 198.0,205.0 202.7,206.1 207.4,207.1 212.1,208.1 216.8,209.0 221.5,209.9 226.3,210.7 231.0,211.5 235.7,212.2 240.4,212.9 245.1,213.5 249.8,214.2 254.5,214.8 259.2,215.3 263.9,215.9 268.6,216.4 273.4,216.9 278.1,217.4 282.8,217.9 287.5,218.3 292.2,218.7 296.9,219.1 301.6,219.5 306.3,219.9 311.0,220.3 315.7,220.6 320.5,221.0 325.2,221.3 329.9,221.6 334.6,221.9\" class=\"ln\"/><text x=\"198.0\" y=\"276\" class=\"lb\" text-anchor=\"middle\">light intensity / lux</text><text x=\"12\" y=\"127.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 127.0)\">resistance / kΩ</text></svg><br>At what light intensity is the pd across the fixed resistor \\(8.0\\text{ V}\\)?",
+  "options": [
+   "\\(75\\text{ lux}\\)",
+   "\\(150\\text{ lux}\\)",
+   "\\(300\\text{ lux}\\)",
+   "\\(450\\text{ lux}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "took 8.0 V to be the pd across the LDR",
+   "took the resistances to be equal",
+   null,
+   "multiplied 4.0 kΩ by 4.0/12 instead of 4.0/8.0"
+  ],
+  "solution": "The current is \\(\\dfrac{8.0}{4.0 \\times 10^3} = 2.0\\text{ mA}\\). The pd across the LDR is \\(4.0\\text{ V}\\), so its resistance is \\(\\dfrac{4.0}{2.0 \\times 10^{-3}} = 2.0\\text{ k}\\Omega\\). The graph gives \\(300\\text{ lux}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Potential divider"
+ },
+ {
+  "id": "P35-617",
+  "spec": [
+   "3.5.1.6"
+  ],
+  "q": "The graph shows how the terminal pd of a cell varies with the current in it.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"terminal pd / V against current / A\"><desc>Graph of terminal pd / V (y) against current / A (x), straight lines joining: (0, 1.6) → (4, 0.8)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">0.4</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">0.8</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">1.2</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">1.6</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,49.2 330.1,119.6\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">current / A</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">terminal pd / V</text></svg><br>Two of these cells are connected in series, both the same way round, with a \\(1.2\\ \\Omega\\) resistor. What is the current?",
+  "options": [
+   "\\(1.14\\text{ A}\\)",
+   "\\(2.00\\text{ A}\\)",
+   "\\(2.29\\text{ A}\\)",
+   "\\(2.67\\text{ A}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "used only one of the cells",
+   null,
+   "included the internal resistance of only one cell",
+   "ignored the internal resistances"
+  ],
+  "solution": "The intercept gives an emf of \\(1.6\\text{ V}\\) and the gradient gives \\(r = \\dfrac{1.6 - 0.8}{4} = 0.20\\ \\Omega\\). With two cells, \\(I = \\dfrac{2 \\times 1.6}{1.2 + 2 \\times 0.20} = 2.0\\text{ A}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Electromotive force and internal resistance"
+ },
+ {
+  "id": "P35-618",
+  "spec": [
+   "3.5.1.6"
+  ],
+  "q": "A battery of internal resistance \\(r\\) is connected to a resistor of resistance \\(4r\\). The resistor is replaced by one of resistance \\(r\\). What is \\(\\dfrac{\\text{terminal pd with resistance } r}{\\text{terminal pd with resistance } 4r}\\)?",
+  "options": [
+   "\\(0.250\\)",
+   "\\(0.400\\)",
+   "\\(0.625\\)",
+   "\\(1.60\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "took the terminal pd to be proportional to the resistance",
+   "found the ratio of the currents, the other way up",
+   null,
+   "found the ratio the other way up"
+  ],
+  "solution": "With \\(4r\\) the terminal pd is \\(\\dfrac{4r}{5r}\\varepsilon = 0.80\\varepsilon\\). With \\(r\\) it is \\(\\dfrac{r}{2r}\\varepsilon = 0.50\\varepsilon\\). The ratio is \\(\\dfrac{0.50}{0.80} = 0.625\\).",
+  "kind": "calc",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Electromotive force and internal resistance"
+ },
+ {
+  "id": "P36-116",
+  "spec": [
+   "3.6.1.1"
+  ],
+  "q": "The graph shows how the centripetal acceleration of points on a rotating disc varies with their distance from its axis.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"acceleration / m s⁻² against distance from axis / m\"><desc>Graph of acceleration / m s⁻² (y) against distance from axis / m (x), straight lines joining: (0, 0) → (0.2, 5)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.04</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.08</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.12</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.16</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"160.7\" x2=\"52\" y2=\"160.7\" class=\"ax\"/><text x=\"45\" y=\"164.7\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"160.7\" x2=\"344\" y2=\"160.7\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"43.3\" x2=\"52\" y2=\"43.3\" class=\"ax\"/><text x=\"45\" y=\"47.3\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"43.3\" x2=\"344\" y2=\"43.3\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,43.3\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">distance from axis / m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">acceleration / m s⁻²</text></svg><br>What is the period of rotation of the disc?",
+  "options": [
+   "\\(0.25\\text{ s}\\)",
+   "\\(0.63\\text{ s}\\)",
+   "\\(0.80\\text{ s}\\)",
+   "\\(1.3\\text{ s}\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "used the gradient as ω; it is ω²",
+   "used half of a circle, π, instead of 2π",
+   "found the frequency, ω/2π",
+   null
+  ],
+  "solution": "\\(a = \\omega^2r\\), so the gradient is \\(\\omega^2 = \\dfrac{5.0}{0.20} = 25\\text{ s}^{-2}\\) and \\(\\omega = 5.0\\text{ rad s}^{-1}\\). \\(T = \\dfrac{2\\pi}{\\omega} = 1.3\\text{ s}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Circular motion"
+ },
+ {
+  "id": "P36-214",
+  "spec": [
+   "3.6.1.2"
+  ],
+  "q": "An object moves with simple harmonic motion. The graph shows how the square of its speed \\(v\\) varies with the square of its displacement \\(x\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"v² / m² s⁻² against x² / m²\"><desc>Graph of v² / m² s⁻² (y) against x² / m² (x), straight lines joining: (0, 0.36) → (0.04, 0)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.01</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.02</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.03</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.04</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">0.09</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">0.18</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">0.27</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">0.36</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">0.45</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,49.2 330.1,190.0\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">x² / m²</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">v² / m² s⁻²</text></svg><br>What is the period of the motion?",
+  "options": [
+   "\\(0.70\\text{ s}\\)",
+   "\\(1.0\\text{ s}\\)",
+   "\\(2.1\\text{ s}\\)",
+   "\\(19\\text{ s}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "used the gradient as ω; its magnitude is ω²",
+   "used π instead of 2π",
+   null,
+   "took ω as displacement ÷ speed"
+  ],
+  "solution": "\\(v^2 = \\omega^2(A^2 - x^2)\\), so the gradient is \\(-\\omega^2\\). \\(\\omega^2 = \\dfrac{0.36}{0.04} = 9.0\\text{ s}^{-2}\\), so \\(\\omega = 3.0\\text{ rad s}^{-1}\\) and \\(T = \\dfrac{2\\pi}{3.0} = 2.1\\text{ s}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Simple harmonic motion"
+ },
+ {
+  "id": "P36-317",
+  "spec": [
+   "3.6.1.3"
+  ],
+  "q": "An object of mass \\(0.25\\text{ kg}\\) moves with simple harmonic motion. The graph shows how its kinetic energy varies with its displacement.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"kinetic energy / J against displacement / cm\"><desc>Graph of kinetic energy / J (y) against displacement / cm (x), straight lines joining: (-8, 0) → (-7.6, 0.01755) → (-7.2, 0.0342) → (-6.8, 0.04995) → (-6.4, 0.0648) → (-6, 0.07875) → (-5.6, 0.0918) → (-5.2, 0.1039) → (-4.8, 0.1152) → (-4.4, 0.1255) → (-4, 0.135) → (-3.6, 0.1436) → (-3.2, 0.1512) → (-2.8, 0.158) → (-2.4, 0.1638) → (-2, 0.1687) → (-1.6, 0.1728) → (-1.2, 0.1759) → (-0.8, 0.1782) → (-0.4, 0.1795) → (0, 0.18) → (0.4, 0.1795) → (0.8, 0.1782) → (1.2, 0.1759) → (1.6, 0.1728) → (2, 0.1687) → (2.4, 0.1638) → (2.8, 0.1579) → (3.2, 0.1512) → (3.6, 0.1436) → (4, 0.135) → (4.4, 0.1255) → (4.8, 0.1152) → (5.2, 0.104) → (5.6, 0.0918) → (6, 0.07875) → (6.4, 0.0648) → (6.8, 0.04995) → (7.2, 0.0342) → (7.6, 0.01755) → (8, 0)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"68.2\" y1=\"190\" x2=\"68.2\" y2=\"194\" class=\"ax\"/><text x=\"68.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">-8</text><line x1=\"68.2\" y1=\"14\" x2=\"68.2\" y2=\"190\" class=\"gr\"/><line x1=\"133.1\" y1=\"190\" x2=\"133.1\" y2=\"194\" class=\"ax\"/><text x=\"133.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">-4</text><line x1=\"133.1\" y1=\"14\" x2=\"133.1\" y2=\"190\" class=\"gr\"/><line x1=\"198.0\" y1=\"190\" x2=\"198.0\" y2=\"194\" class=\"ax\"/><text x=\"198.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"198.0\" y1=\"14\" x2=\"198.0\" y2=\"190\" class=\"gr\"/><line x1=\"262.9\" y1=\"190\" x2=\"262.9\" y2=\"194\" class=\"ax\"/><text x=\"262.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"262.9\" y1=\"14\" x2=\"262.9\" y2=\"190\" class=\"gr\"/><line x1=\"327.8\" y1=\"190\" x2=\"327.8\" y2=\"194\" class=\"ax\"/><text x=\"327.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">8</text><line x1=\"327.8\" y1=\"14\" x2=\"327.8\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">0.03</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">0.06</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">0.09</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">0.12</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">0.15</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">0.18</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">0.21</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"68.2,190.0 74.7,175.3 81.2,161.3 87.7,148.1 94.2,135.7 100.7,124.0 107.2,113.1 113.6,102.9 120.1,93.5 126.6,84.8 133.1,76.9 139.6,69.6 146.1,63.3 152.6,57.6 159.1,52.7 165.6,48.6 172.0,45.2 178.5,42.6 185.0,40.7 191.5,39.6 198.0,39.1 204.5,39.6 211.0,40.7 217.5,42.6 224.0,45.2 230.4,48.6 236.9,52.7 243.4,57.7 249.9,63.3 256.4,69.6 262.9,76.9 269.4,84.8 275.9,93.5 282.4,102.8 288.8,113.1 295.3,124.0 301.8,135.7 308.3,148.1 314.8,161.3 321.3,175.3 327.8,190.0\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">displacement / cm</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">kinetic energy / J</text></svg><br>What is the frequency of the motion?",
+  "options": [
+   "\\(1.2\\text{ Hz}\\)",
+   "\\(1.7\\text{ Hz}\\)",
+   "\\(2.4\\text{ Hz}\\)",
+   "\\(15\\text{ Hz}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "used 16 cm as the amplitude",
+   "left out the ½ in the kinetic energy",
+   null,
+   "gave the angular speed ω in rad s⁻¹"
+  ],
+  "solution": "The amplitude is \\(0.080\\text{ m}\\). The greatest kinetic energy is \\(\\frac12m\\omega^2A^2 = 0.18\\text{ J}\\), so \\(\\omega^2 = \\dfrac{2 \\times 0.18}{0.25 \\times 0.080^2} = 225\\) and \\(\\omega = 15\\text{ rad s}^{-1}\\). \\(f = \\dfrac{\\omega}{2\\pi} = 2.4\\text{ Hz}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Simple harmonic systems"
+ },
+ {
+  "id": "P36-514",
+  "spec": [
+   "3.6.2.1"
+  ],
+  "q": "Two liquids, X and Y, are heated by identical heaters with no energy losses. The mass of Y is twice the mass of X. The graph shows how their temperatures vary with time.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"temperature / °C against time / s\"><desc>Graph of temperature / °C (y) against time / s (x), straight lines joining: (0, 20) → (100, 60); (0, 20) → (100, 30). Labels: 'X' at (80, 57), 'Y' at (80, 32)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">80</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">100</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">20</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">30</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">40</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">50</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">60</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">70</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,139.7 330.1,39.1\" class=\"ln\"/><polyline points=\"52.0,139.7 330.1,114.6\" class=\"ln\"/><text x=\"274.5\" y=\"46.7\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"274.5\" y=\"109.5\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">time / s</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">temperature / °C</text></svg><br>What is \\(\\dfrac{\\text{specific heat capacity of Y}}{\\text{specific heat capacity of X}}\\)?",
+  "options": [
+   "\\(\\dfrac12\\)",
+   "2",
+   "4",
+   "8"
+  ],
+  "answer": 1,
+  "why": [
+   "found X ÷ Y",
+   null,
+   "ignored the difference in mass",
+   "multiplied by the mass ratio instead of dividing"
+  ],
+  "solution": "Both receive the same energy in \\(100\\text{ s}\\), so \\(c = \\dfrac{Q}{m\\Delta\\theta}\\). The temperature of X rises by \\(40\\text{ K}\\) and that of Y by \\(10\\text{ K}\\). Ratio \\(= \\dfrac{40}{10} \\times \\dfrac12 = 2\\).",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Thermal energy transfer"
+ },
+ {
+  "id": "P36-617",
+  "spec": [
+   "3.6.2.2"
+  ],
+  "q": "A fixed mass of gas is taken round the cycle W → X → Y → Z → W shown in the graph.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"pressure / 10⁵ Pa against volume / 10⁻³ m³\"><desc>Graph of pressure / 10⁵ Pa (y) against volume / 10⁻³ m³ (x), straight lines joining: (2, 1) → (2, 3) → (6, 3) → (6, 1) → (2, 1). Labels: 'W' at (1.6, 0.75), 'X' at (1.6, 3.15), 'Y' at (6.2, 3.15), 'Z' at (6.2, 0.75)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"93.7\" y1=\"190\" x2=\"93.7\" y2=\"194\" class=\"ax\"/><text x=\"93.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"93.7\" y1=\"14\" x2=\"93.7\" y2=\"190\" class=\"gr\"/><line x1=\"135.4\" y1=\"190\" x2=\"135.4\" y2=\"194\" class=\"ax\"/><text x=\"135.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"135.4\" y1=\"14\" x2=\"135.4\" y2=\"190\" class=\"gr\"/><line x1=\"177.1\" y1=\"190\" x2=\"177.1\" y2=\"194\" class=\"ax\"/><text x=\"177.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"177.1\" y1=\"14\" x2=\"177.1\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">5</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"302.3\" y1=\"190\" x2=\"302.3\" y2=\"194\" class=\"ax\"/><text x=\"302.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"302.3\" y1=\"14\" x2=\"302.3\" y2=\"190\" class=\"gr\"/><line x1=\"344.0\" y1=\"190\" x2=\"344.0\" y2=\"194\" class=\"ax\"/><text x=\"344.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">7</text><line x1=\"344.0\" y1=\"14\" x2=\"344.0\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"146.0\" x2=\"52\" y2=\"146.0\" class=\"ax\"/><text x=\"45\" y=\"150.0\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"146.0\" x2=\"344\" y2=\"146.0\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"58.0\" x2=\"52\" y2=\"58.0\" class=\"ax\"/><text x=\"45\" y=\"62.0\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"58.0\" x2=\"344\" y2=\"58.0\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"135.4,146.0 135.4,58.0 302.3,58.0 302.3,146.0 135.4,146.0\" class=\"ln\"/><text x=\"118.7\" y=\"157.0\" class=\"lb\" text-anchor=\"middle\">W</text><text x=\"118.7\" y=\"51.4\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"310.6\" y=\"51.4\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"310.6\" y=\"157.0\" class=\"lb\" text-anchor=\"middle\">Z</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">volume / 10⁻³ m³</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">pressure / 10⁵ Pa</text></svg><br>What is the net work done by the gas in one cycle?",
+  "options": [
+   "\\(400\\text{ J}\\)",
+   "\\(800\\text{ J}\\)",
+   "\\(1200\\text{ J}\\)",
+   "\\(1600\\text{ J}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "found only the work done on the gas from Z to W",
+   null,
+   "found only the work done by the gas from X to Y",
+   "added the work done by the gas and the work done on the gas"
+  ],
+  "solution": "No work is done at constant volume. From X to Y the gas does \\(p\\Delta V = 3 \\times 10^5 \\times 4 \\times 10^{-3} = 1200\\text{ J}\\). From Z to W, \\(1 \\times 10^5 \\times 4 \\times 10^{-3} = 400\\text{ J}\\) is done on the gas. Net work by the gas \\(= 800\\text{ J}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Ideal gases"
+ },
+ {
+  "id": "P36-618",
+  "spec": [
+   "3.6.2.2"
+  ],
+  "q": "The graph shows how \\(pV\\) varies with kelvin temperature for samples of two ideal gases, X and Y. A molecule of Y has 4 times the mass of a molecule of X.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"pV / 10³ J against temperature / K\"><desc>Graph of pV / 10³ J (y) against temperature / K (x), straight lines joining: (0, 0) → (400, 4); (0, 0) → (400, 2). Labels: 'X' at (310, 3.6), 'Y' at (310, 1.15)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">100</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">200</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">300</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">400</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,49.2\" class=\"ln\"/><polyline points=\"52.0,190.0 330.1,119.6\" class=\"ln\"/><text x=\"267.5\" y=\"63.3\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"267.5\" y=\"149.5\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">temperature / K</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">pV / 10³ J</text></svg><br>What is \\(\\dfrac{\\text{mass of gas X}}{\\text{mass of gas Y}}\\)?",
+  "options": [
+   "\\(\\dfrac18\\)",
+   "\\(\\dfrac12\\)",
+   "\\(2\\)",
+   "\\(8\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "divided by the ratio of the gradients instead of multiplying",
+   null,
+   "found the ratio of the numbers of molecules",
+   "multiplied by the ratio of the molecular masses instead of dividing"
+  ],
+  "solution": "\\(pV = NkT\\), so the gradient is \\(Nk\\) and X has twice as many molecules as Y. The mass ratio is \\(2 \\times \\dfrac14 = \\dfrac12\\).",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Ideal gases"
+ },
+ {
+  "id": "P36-717",
+  "spec": [
+   "3.6.2.3"
+  ],
+  "q": "The graph shows how the mean square speed of the molecules of an ideal gas varies with temperature.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"mean square speed / 10⁵ m² s⁻² against temperature / K\"><desc>Graph of mean square speed / 10⁵ m² s⁻² (y) against temperature / K (x), straight lines joining: (0, 0) → (400, 5)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">100</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">200</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">300</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">400</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"160.7\" x2=\"52\" y2=\"160.7\" class=\"ax\"/><text x=\"45\" y=\"164.7\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"160.7\" x2=\"344\" y2=\"160.7\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"43.3\" x2=\"52\" y2=\"43.3\" class=\"ax\"/><text x=\"45\" y=\"47.3\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"43.3\" x2=\"344\" y2=\"43.3\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,43.3\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">temperature / K</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">mean square speed / 10⁵ m² s⁻²</text></svg><br>At what temperature is the root mean square speed of the molecules \\(1000\\text{ m}\\text{ s}^{-1}\\)?",
+  "options": [
+   "\\(293\\text{ °C}\\)",
+   "\\(527\\text{ °C}\\)",
+   "\\(800\\text{ °C}\\)",
+   "\\(1070\\text{ °C}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "took the rms speed, not the mean square speed, to be proportional to the temperature",
+   null,
+   "gave the temperature in kelvin",
+   "added 273 instead of subtracting it"
+  ],
+  "solution": "The mean square speed must be \\((1000)^2 = 1.0 \\times 10^6\\text{ m}^2\\text{ s}^{-2}\\), twice its value at \\(400\\text{ K}\\). Mean square speed is proportional to kelvin temperature, so \\(T = 800\\text{ K} = 527\\text{ °C}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Molecular kinetic theory model"
+ },
+ {
+  "id": "P37-312",
+  "spec": [
+   "3.7.2.2"
+  ],
+  "q": "The graph shows how the gravitational field strength \\(g\\) outside two planets, X and Y, varies with \\(\\dfrac{1}{r^2}\\), where \\(r\\) is the distance from the centre of the planet. Each line ends at the surface of the planet.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"g / N kg⁻¹ against (1/r²) / 10⁻¹⁴ m⁻²\"><desc>Graph of g / N kg⁻¹ (y) against (1/r²) / 10⁻¹⁴ m⁻² (x), straight lines joining: (0, 0) → (4, 12); (0, 0) → (1, 6). Labels: 'X' at (3.7, 12.2), 'Y' at (0.75, 6). Marked points: (4, 12), (1, 6)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"119.9\" y1=\"190\" x2=\"119.9\" y2=\"194\" class=\"ax\"/><text x=\"119.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"119.9\" y1=\"14\" x2=\"119.9\" y2=\"190\" class=\"gr\"/><line x1=\"187.8\" y1=\"190\" x2=\"187.8\" y2=\"194\" class=\"ax\"/><text x=\"187.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"187.8\" y1=\"14\" x2=\"187.8\" y2=\"190\" class=\"gr\"/><line x1=\"255.7\" y1=\"190\" x2=\"255.7\" y2=\"194\" class=\"ax\"/><text x=\"255.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"255.7\" y1=\"14\" x2=\"255.7\" y2=\"190\" class=\"gr\"/><line x1=\"323.6\" y1=\"190\" x2=\"323.6\" y2=\"194\" class=\"ax\"/><text x=\"323.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"323.6\" y1=\"14\" x2=\"323.6\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">14</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 323.6,39.1\" class=\"ln\"/><polyline points=\"52.0,190.0 119.9,114.6\" class=\"ln\"/><text x=\"303.3\" y=\"36.6\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"102.9\" y=\"114.6\" class=\"lb\" text-anchor=\"middle\">Y</text><path d=\"M319.6,35.1 L327.6,43.1 M319.6,43.1 L327.6,35.1\" class=\"pt\"/><path d=\"M115.9,110.6 L123.9,118.6 M115.9,118.6 L123.9,110.6\" class=\"pt\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">(1/r²) / 10⁻¹⁴ m⁻²</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">g / N kg⁻¹</text></svg><br>What is \\(\\dfrac{\\text{mean density of Y}}{\\text{mean density of X}}\\)?",
+  "options": [
+   "\\(\\dfrac{1}{32}\\)",
+   "\\(\\dfrac14\\)",
+   "\\(\\dfrac12\\)",
+   "\\(2\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "took the ratio of 1/r² as the ratio of the radii; the radius of Y is only twice that of X",
+   null,
+   "divided the mass ratio by the square of the radius ratio, not the cube",
+   "found the ratio of the masses"
+  ],
+  "solution": "The gradient is \\(GM\\): 3 units for X and 6 for Y, so Y has twice the mass. At the surfaces \\(\\dfrac{1}{r^2}\\) is 4 units for X and 1 for Y, so Y has twice the radius and 8 times the volume. Density ratio \\(= \\dfrac28 = \\dfrac14\\).",
+  "kind": "graph",
+  "diff": 3,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Gravitational field strength"
+ },
+ {
+  "id": "P37-414",
+  "spec": [
+   "3.7.2.3"
+  ],
+  "q": "The graph shows how the gravitational potential \\(V\\) varies with distance \\(r\\) from the centre of a planet.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"V / MJ kg⁻¹ against r / 10⁶ m\"><desc>Graph of V / MJ kg⁻¹ (y) against r / 10⁶ m (x), straight lines joining: (8, -50) → (8.25, -48.48) → (8.5, -47.06) → (8.75, -45.71) → (9, -44.44) → (9.25, -43.24) → (9.5, -42.11) → (9.75, -41.03) → (10, -40) → (10.25, -39.02) → (10.5, -38.1) → (10.75, -37.21) → (11, -36.36) → (11.25, -35.56) → (11.5, -34.78) → (11.75, -34.04) → (12, -33.33) → (12.25, -32.65) → (12.5, -32) → (12.75, -31.37) → (13, -30.77) → (13.25, -30.19) → (13.5, -29.63) → (13.75, -29.09) → (14, -28.57) → (14.25, -28.07) → (14.5, -27.59) → (14.75, -27.12) → (15, -26.67) → (15.25, -26.23) → (15.5, -25.81) → (15.75, -25.4) → (16, -25) → (16.25, -24.62) → (16.5, -24.24) → (16.75, -23.88) → (17, -23.53) → (17.25, -23.19) → (17.5, -22.86) → (17.75, -22.54) → (18, -22.22) → (18.25, -21.92) → (18.5, -21.62) → (18.75, -21.33) → (19, -21.05) → (19.25, -20.78) → (19.5, -20.51) → (19.75, -20.25) → (20, -20) → (20.25, -19.75) → (20.5, -19.51) → (20.75, -19.28) → (21, -19.05) → (21.25, -18.82) → (21.5, -18.6) → (21.75, -18.39) → (22, -18.18)</desc><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"105.1\" y1=\"190\" x2=\"105.1\" y2=\"194\" class=\"ax\"/><text x=\"105.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"105.1\" y1=\"14\" x2=\"105.1\" y2=\"190\" class=\"gr\"/><line x1=\"158.2\" y1=\"190\" x2=\"158.2\" y2=\"194\" class=\"ax\"/><text x=\"158.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">8</text><line x1=\"158.2\" y1=\"14\" x2=\"158.2\" y2=\"190\" class=\"gr\"/><line x1=\"211.3\" y1=\"190\" x2=\"211.3\" y2=\"194\" class=\"ax\"/><text x=\"211.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">12</text><line x1=\"211.3\" y1=\"14\" x2=\"211.3\" y2=\"190\" class=\"gr\"/><line x1=\"264.4\" y1=\"190\" x2=\"264.4\" y2=\"194\" class=\"ax\"/><text x=\"264.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">16</text><line x1=\"264.4\" y1=\"14\" x2=\"264.4\" y2=\"190\" class=\"gr\"/><line x1=\"317.5\" y1=\"190\" x2=\"317.5\" y2=\"194\" class=\"ax\"/><text x=\"317.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"317.5\" y1=\"14\" x2=\"317.5\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">-60</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"160.7\" x2=\"52\" y2=\"160.7\" class=\"ax\"/><text x=\"45\" y=\"164.7\" class=\"tk\" text-anchor=\"end\">-50</text><line x1=\"52\" y1=\"160.7\" x2=\"344\" y2=\"160.7\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">-40</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">-30</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">-20</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"43.3\" x2=\"52\" y2=\"43.3\" class=\"ax\"/><text x=\"45\" y=\"47.3\" class=\"tk\" text-anchor=\"end\">-10</text><line x1=\"52\" y1=\"43.3\" x2=\"344\" y2=\"43.3\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"158.2,160.7 161.5,156.2 164.8,152.0 168.1,148.1 171.5,144.4 174.8,140.8 178.1,137.5 181.4,134.4 184.7,131.3 188.0,128.5 191.4,125.8 194.7,123.1 198.0,120.7 201.3,118.3 204.6,116.0 208.0,113.9 211.3,111.8 214.6,109.8 217.9,107.9 221.2,106.0 224.5,104.3 227.9,102.6 231.2,100.9 234.5,99.3 237.8,97.8 241.1,96.3 244.5,94.9 247.8,93.6 251.1,92.2 254.4,90.9 257.7,89.7 261.0,88.5 264.4,87.3 267.7,86.2 271.0,85.1 274.3,84.0 277.6,83.0 281.0,82.0 284.3,81.1 287.6,80.1 290.9,79.2 294.2,78.3 297.5,77.4 300.9,76.6 304.2,75.7 307.5,75.0 310.8,74.2 314.1,73.4 317.5,72.7 320.8,71.9 324.1,71.2 327.4,70.6 330.7,69.9 334.0,69.2 337.4,68.6 340.7,67.9 344.0,67.3\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">r / 10⁶ m</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">V / MJ kg⁻¹</text></svg><br>How much work must be done to move a \\(200\\text{ kg}\\) probe from rest at \\(r = 8.0 \\times 10^6\\text{ m}\\) to rest at \\(r = 20 \\times 10^6\\text{ m}\\)?",
+  "options": [
+   "\\(4.0 \\times 10^{9}\\text{ J}\\)",
+   "\\(6.0 \\times 10^{9}\\text{ J}\\)",
+   "\\(1.0 \\times 10^{10}\\text{ J}\\)",
+   "\\(1.4 \\times 10^{10}\\text{ J}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "used only the potential at the final position",
+   null,
+   "used only the potential at the starting position",
+   "added the two potentials instead of subtracting them"
+  ],
+  "solution": "The potential changes from \\(-50\\text{ MJ}\\text{ kg}^{-1}\\) to \\(-20\\text{ MJ}\\text{ kg}^{-1}\\), a rise of \\(30\\text{ MJ}\\text{ kg}^{-1}\\). Work \\(= m\\Delta V = 200 \\times 30 \\times 10^6 = 6.0 \\times 10^9\\text{ J}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Gravitational potential"
+ },
+ {
+  "id": "P37-514",
+  "spec": [
+   "3.7.2.4"
+  ],
+  "q": "The graph shows how \\(T^2\\) varies with \\(r^3\\) for the moons of two planets, X and Y. \\(T\\) is the orbital period of a moon and \\(r\\) is the radius of its orbit.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"T² / 10¹⁰ s² against r³ / 10²⁶ m³\"><desc>Graph of T² / 10¹⁰ s² (y) against r³ / 10²⁶ m³ (x), straight lines joining: (0, 0) → (8, 2); (0, 0) → (8, 8). Labels: 'X' at (6.6, 2.2), 'Y' at (6.2, 7.1)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"120.7\" y1=\"190\" x2=\"120.7\" y2=\"194\" class=\"ax\"/><text x=\"120.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"120.7\" y1=\"14\" x2=\"120.7\" y2=\"190\" class=\"gr\"/><line x1=\"189.4\" y1=\"190\" x2=\"189.4\" y2=\"194\" class=\"ax\"/><text x=\"189.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"189.4\" y1=\"14\" x2=\"189.4\" y2=\"190\" class=\"gr\"/><line x1=\"258.1\" y1=\"190\" x2=\"258.1\" y2=\"194\" class=\"ax\"/><text x=\"258.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">6</text><line x1=\"258.1\" y1=\"14\" x2=\"258.1\" y2=\"190\" class=\"gr\"/><line x1=\"326.8\" y1=\"190\" x2=\"326.8\" y2=\"194\" class=\"ax\"/><text x=\"326.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">8</text><line x1=\"326.8\" y1=\"14\" x2=\"326.8\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"150.9\" x2=\"52\" y2=\"150.9\" class=\"ax\"/><text x=\"45\" y=\"154.9\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"150.9\" x2=\"344\" y2=\"150.9\" class=\"gr\"/><line x1=\"48\" y1=\"111.8\" x2=\"52\" y2=\"111.8\" class=\"ax\"/><text x=\"45\" y=\"115.8\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"111.8\" x2=\"344\" y2=\"111.8\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"33.6\" x2=\"52\" y2=\"33.6\" class=\"ax\"/><text x=\"45\" y=\"37.6\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"33.6\" x2=\"344\" y2=\"33.6\" class=\"gr\"/><polyline points=\"52.0,190.0 326.8,150.9\" class=\"ln\"/><polyline points=\"52.0,190.0 326.8,33.6\" class=\"ln\"/><text x=\"278.7\" y=\"147.0\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"265.0\" y=\"51.2\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">r³ / 10²⁶ m³</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">T² / 10¹⁰ s²</text></svg><br>A moon of X and a moon of Y have orbits of the same radius. What is \\(\\dfrac{\\text{speed of X's moon}}{\\text{speed of Y's moon}}\\)?",
+  "options": [
+   "\\(\\dfrac14\\)",
+   "\\(\\dfrac12\\)",
+   "\\(2\\)",
+   "\\(4\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "found the ratio of the gradients",
+   "found the ratio of the periods; the speed is inversely proportional to the period",
+   null,
+   "found the ratio of the masses of the planets; the speed depends on its square root"
+  ],
+  "solution": "At the same \\(r^3\\), \\(T^2\\) for X is a quarter of that for Y, so the period is half as long. The orbits have the same circumference, so X's moon moves twice as fast.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Orbits of planets and satellites"
+ },
+ {
+  "id": "P37-714",
+  "spec": [
+   "3.7.3.2"
+  ],
+  "q": "Two parallel plates are connected to a constant pd. The graph shows how the electric field strength \\(E\\) between them varies with \\(\\dfrac1d\\), where \\(d\\) is the separation of the plates.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"E / kV m⁻¹ against (1/d) / m⁻¹\"><desc>Graph of E / kV m⁻¹ (y) against (1/d) / m⁻¹ (x), straight lines joining: (0, 0) → (50, 30)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.1\" y1=\"190\" x2=\"107.1\" y2=\"194\" class=\"ax\"/><text x=\"107.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"107.1\" y1=\"14\" x2=\"107.1\" y2=\"190\" class=\"gr\"/><line x1=\"162.2\" y1=\"190\" x2=\"162.2\" y2=\"194\" class=\"ax\"/><text x=\"162.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"162.2\" y1=\"14\" x2=\"162.2\" y2=\"190\" class=\"gr\"/><line x1=\"217.3\" y1=\"190\" x2=\"217.3\" y2=\"194\" class=\"ax\"/><text x=\"217.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">30</text><line x1=\"217.3\" y1=\"14\" x2=\"217.3\" y2=\"190\" class=\"gr\"/><line x1=\"272.4\" y1=\"190\" x2=\"272.4\" y2=\"194\" class=\"ax\"/><text x=\"272.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"272.4\" y1=\"14\" x2=\"272.4\" y2=\"190\" class=\"gr\"/><line x1=\"327.5\" y1=\"190\" x2=\"327.5\" y2=\"194\" class=\"ax\"/><text x=\"327.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">50</text><line x1=\"327.5\" y1=\"14\" x2=\"327.5\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">15</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">20</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">25</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">30</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">35</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 327.5,39.1\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">(1/d) / m⁻¹</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">E / kV m⁻¹</text></svg><br>An electron is released from rest at the negative plate. What is its kinetic energy when it reaches the positive plate?",
+  "options": [
+   "\\(4.8 \\times 10^{-17}\\text{ J}\\)",
+   "\\(9.6 \\times 10^{-17}\\text{ J}\\)",
+   "\\(4.8 \\times 10^{-15}\\text{ J}\\)",
+   "\\(2.4 \\times 10^{-13}\\text{ J}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "multiplied by ½, as for the energy stored by a capacitor",
+   null,
+   "multiplied the field strength by e, which gives a force",
+   "multiplied E by 1/d instead of dividing"
+  ],
+  "solution": "\\(E = \\dfrac Vd\\), so the gradient is the pd: \\(V = \\dfrac{30 \\times 10^3}{50} = 600\\text{ V}\\). Kinetic energy \\(= eV = 1.60 \\times 10^{-19} \\times 600 = 9.6 \\times 10^{-17}\\text{ J}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Electric field strength"
+ },
+ {
+  "id": "P37-813",
+  "spec": [
+   "3.7.3.3"
+  ],
+  "q": "The graph shows how the electric potential \\(V\\) near a point charge varies with \\(\\dfrac1r\\), where \\(r\\) is the distance from the charge.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"V / V against (1/r) / m⁻¹\"><desc>Graph of V / V (y) against (1/r) / m⁻¹ (x), straight lines joining: (0, 0) → (10, 1800)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2.5</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">5</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">7.5</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">300</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">600</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">900</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">1200</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">1500</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">1800</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,39.1\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">(1/r) / m⁻¹</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">V / V</text></svg><br>What is the electric field strength \\(0.20\\text{ m}\\) from the charge?",
+  "options": [
+   "\\(1.8 \\times 10^{2}\\text{ V}\\text{ m}^{-1}\\)",
+   "\\(9.0 \\times 10^{2}\\text{ V}\\text{ m}^{-1}\\)",
+   "\\(4.5 \\times 10^{3}\\text{ V}\\text{ m}^{-1}\\)",
+   "\\(2.3 \\times 10^{4}\\text{ V}\\text{ m}^{-1}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "multiplied the potential by r instead of dividing",
+   "gave the potential, not the field strength",
+   null,
+   "divided the potential by r²"
+  ],
+  "solution": "At \\(r = 0.20\\text{ m}\\), \\(\\dfrac1r = 5.0\\text{ m}^{-1}\\) and \\(V = 900\\text{ V}\\). For a point charge \\(V = \\dfrac{Q}{4\\pi\\varepsilon_0r}\\) and \\(E = \\dfrac{Q}{4\\pi\\varepsilon_0r^2} = \\dfrac Vr = \\dfrac{900}{0.20} = 4500\\text{ V m}^{-1}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Electric potential"
+ },
+ {
+  "id": "P37-912",
+  "spec": [
+   "3.7.4.1"
+  ],
+  "q": "The graph shows how the current varies with time as an uncharged capacitor is charged. At \\(50\\text{ s}\\) the pd across the capacitor is \\(8.0\\text{ V}\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"current / μA against time / s\"><desc>Graph of current / μA (y) against time / s (x), straight lines joining: (0, 40) → (30, 40) → (50, 0)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.1\" y1=\"190\" x2=\"107.1\" y2=\"194\" class=\"ax\"/><text x=\"107.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"107.1\" y1=\"14\" x2=\"107.1\" y2=\"190\" class=\"gr\"/><line x1=\"162.2\" y1=\"190\" x2=\"162.2\" y2=\"194\" class=\"ax\"/><text x=\"162.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"162.2\" y1=\"14\" x2=\"162.2\" y2=\"190\" class=\"gr\"/><line x1=\"217.3\" y1=\"190\" x2=\"217.3\" y2=\"194\" class=\"ax\"/><text x=\"217.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">30</text><line x1=\"217.3\" y1=\"14\" x2=\"217.3\" y2=\"190\" class=\"gr\"/><line x1=\"272.4\" y1=\"190\" x2=\"272.4\" y2=\"194\" class=\"ax\"/><text x=\"272.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"272.4\" y1=\"14\" x2=\"272.4\" y2=\"190\" class=\"gr\"/><line x1=\"327.5\" y1=\"190\" x2=\"327.5\" y2=\"194\" class=\"ax\"/><text x=\"327.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">50</text><line x1=\"327.5\" y1=\"14\" x2=\"327.5\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">20</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">30</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">40</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">50</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,49.2 217.3,49.2 327.5,190.0\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">time / s</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">current / μA</text></svg><br>What is its capacitance?",
+  "options": [
+   "\\(125\\ \\mu\\text{F}\\)",
+   "\\(150\\ \\mu\\text{F}\\)",
+   "\\(200\\ \\mu\\text{F}\\)",
+   "\\(250\\ \\mu\\text{F}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "used half of the greatest current for the whole 50 s",
+   "left out the charge that flows after 30 s",
+   null,
+   "used 40 μA for the whole 50 s"
+  ],
+  "solution": "The charge is the area under the graph: \\(40 \\times 30 + \\frac12 \\times 40 \\times 20 = 1600\\ \\mu\\text{C}\\). \\(C = \\dfrac QV = \\dfrac{1600}{8.0} = 200\\ \\mu\\text{F}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Capacitance"
+ },
+ {
+  "id": "P37-1012",
+  "spec": [
+   "3.7.4.2"
+  ],
+  "q": "Capacitor X has air between its plates. Capacitor Y has plates of half the area, with a dielectric that fills the space between them. The graph shows how the capacitance \\(C\\) of each capacitor varies with \\(\\dfrac1d\\), where \\(d\\) is the separation of its plates.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"C / pF against (1/d) / m⁻¹\"><desc>Graph of C / pF (y) against (1/d) / m⁻¹ (x), straight lines joining: (0, 0) → (1000, 100); (0, 0) → (1000, 300). Labels: 'X' at (800, 45), 'Y' at (760, 262)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">200</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">400</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">600</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">800</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1000</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"164.9\" x2=\"52\" y2=\"164.9\" class=\"ax\"/><text x=\"45\" y=\"168.9\" class=\"tk\" text-anchor=\"end\">50</text><line x1=\"52\" y1=\"164.9\" x2=\"344\" y2=\"164.9\" class=\"gr\"/><line x1=\"48\" y1=\"139.7\" x2=\"52\" y2=\"139.7\" class=\"ax\"/><text x=\"45\" y=\"143.7\" class=\"tk\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"139.7\" x2=\"344\" y2=\"139.7\" class=\"gr\"/><line x1=\"48\" y1=\"114.6\" x2=\"52\" y2=\"114.6\" class=\"ax\"/><text x=\"45\" y=\"118.6\" class=\"tk\" text-anchor=\"end\">150</text><line x1=\"52\" y1=\"114.6\" x2=\"344\" y2=\"114.6\" class=\"gr\"/><line x1=\"48\" y1=\"89.4\" x2=\"52\" y2=\"89.4\" class=\"ax\"/><text x=\"45\" y=\"93.4\" class=\"tk\" text-anchor=\"end\">200</text><line x1=\"52\" y1=\"89.4\" x2=\"344\" y2=\"89.4\" class=\"gr\"/><line x1=\"48\" y1=\"64.3\" x2=\"52\" y2=\"64.3\" class=\"ax\"/><text x=\"45\" y=\"68.3\" class=\"tk\" text-anchor=\"end\">250</text><line x1=\"52\" y1=\"64.3\" x2=\"344\" y2=\"64.3\" class=\"gr\"/><line x1=\"48\" y1=\"39.1\" x2=\"52\" y2=\"39.1\" class=\"ax\"/><text x=\"45\" y=\"43.1\" class=\"tk\" text-anchor=\"end\">300</text><line x1=\"52\" y1=\"39.1\" x2=\"344\" y2=\"39.1\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">350</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,139.7\" class=\"ln\"/><polyline points=\"52.0,190.0 330.1,39.1\" class=\"ln\"/><text x=\"274.5\" y=\"167.4\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"263.4\" y=\"58.3\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">(1/d) / m⁻¹</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">C / pF</text></svg><br>What is the relative permittivity of the dielectric?",
+  "options": [
+   "\\(1.5\\)",
+   "\\(3.0\\)",
+   "\\(6.0\\)",
+   "\\(12\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "multiplied by the area ratio instead of dividing",
+   "ignored the difference in area",
+   null,
+   "took Y's plates to have a quarter of the area"
+  ],
+  "solution": "\\(C = \\dfrac{A\\varepsilon_0\\varepsilon_r}{d}\\), so the gradient is \\(A\\varepsilon_0\\varepsilon_r\\). Y's gradient is 3 times X's with half the area, so \\(\\varepsilon_r = \\dfrac{3}{0.5} = 6.0\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Parallel plate capacitor"
+ },
+ {
+  "id": "P37-1112",
+  "spec": [
+   "3.7.4.3"
+  ],
+  "q": "The graph shows how the energy stored by a capacitor varies with the square of the pd \\(V\\) across it.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"energy stored / mJ against (pd)² / V²\"><desc>Graph of energy stored / mJ (y) against (pd)² / V² (x), straight lines joining: (0, 0) → (100, 2.5)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">80</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">100</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"160.7\" x2=\"52\" y2=\"160.7\" class=\"ax\"/><text x=\"45\" y=\"164.7\" class=\"tk\" text-anchor=\"end\">0.5</text><line x1=\"52\" y1=\"160.7\" x2=\"344\" y2=\"160.7\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">1.5</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"43.3\" x2=\"52\" y2=\"43.3\" class=\"ax\"/><text x=\"45\" y=\"47.3\" class=\"tk\" text-anchor=\"end\">2.5</text><line x1=\"52\" y1=\"43.3\" x2=\"344\" y2=\"43.3\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,43.3\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">(pd)² / V²</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">energy stored / mJ</text></svg><br>What charge does the capacitor store when the pd is \\(8.0\\text{ V}\\)?",
+  "options": [
+   "\\(2.0 \\times 10^{-4}\\text{ C}\\)",
+   "\\(4.0 \\times 10^{-4}\\text{ C}\\)",
+   "\\(1.6 \\times 10^{-3}\\text{ C}\\)",
+   "\\(3.2 \\times 10^{-3}\\text{ C}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "used the gradient as the capacitance; it is ½C",
+   null,
+   "found the energy stored at 8.0 V and gave it as the charge",
+   "multiplied the capacitance by V² instead of V"
+  ],
+  "solution": "\\(E = \\frac12CV^2\\), so the gradient is \\(\\frac12C = \\dfrac{2.5 \\times 10^{-3}}{100} = 2.5 \\times 10^{-5}\\) and \\(C = 5.0 \\times 10^{-5}\\text{ F}\\). \\(Q = CV = 5.0 \\times 10^{-5} \\times 8.0 = 4.0 \\times 10^{-4}\\text{ C}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Energy stored by a capacitor"
+ },
+ {
+  "id": "P37-1215",
+  "spec": [
+   "3.7.4.4"
+  ],
+  "q": "Capacitors X and Y are given equal charges and then discharged through separate resistors. The graph shows how the charge on each capacitor varies with time. The capacitance of X is twice that of Y.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"charge / μC against time / s\"><desc>Graph of charge / μC (y) against time / s (x), straight lines joining: (0, 80) → (2, 74.64) → (4, 69.64) → (6, 64.98) → (8, 60.63) → (10, 56.57) → (12, 52.78) → (14, 49.25) → (16, 45.95) → (18, 42.87) → (20, 40) → (22, 37.32) → (24, 34.82) → (26, 32.49) → (28, 30.31) → (30, 28.28) → (32, 26.39) → (34, 24.62) → (36, 22.97) → (38, 21.44) → (40, 20) → (42, 18.66) → (44, 17.41) → (46, 16.25) → (48, 15.16) → (50, 14.14) → (52, 13.2) → (54, 12.31) → (56, 11.49) → (58, 10.72) → (60, 10) → (62, 9.33) → (64, 8.706) → (66, 8.123) → (68, 7.579) → (70, 7.071) → (72, 6.598) → (74, 6.156) → (76, 5.743) → (78, 5.359) → (80, 5); (0, 80) → (2, 77.27) → (4, 74.64) → (6, 72.1) → (8, 69.64) → (10, 67.27) → (12, 64.98) → (14, 62.77) → (16, 60.63) → (18, 58.56) → (20, 56.57) → (22, 54.64) → (24, 52.78) → (26, 50.98) → (28, 49.25) → (30, 47.57) → (32, 45.95) → (34, 44.38) → (36, 42.87) → (38, 41.41) → (40, 40) → (42, 38.64) → (44, 37.32) → (46, 36.05) → (48, 34.82) → (50, 33.64) → (52, 32.49) → (54, 31.38) → (56, 30.31) → (58, 29.28) → (60, 28.28) → (62, 27.32) → (64, 26.39) → (66, 25.49) → (68, 24.62) → (70, 23.78) → (72, 22.97) → (74, 22.19) → (76, 21.44) → (78, 20.71) → (80, 20). Labels: 'X' at (16, 34), 'Y' at (54, 36)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">80</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"170.4\" x2=\"52\" y2=\"170.4\" class=\"ax\"/><text x=\"45\" y=\"174.4\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"170.4\" x2=\"344\" y2=\"170.4\" class=\"gr\"/><line x1=\"48\" y1=\"150.9\" x2=\"52\" y2=\"150.9\" class=\"ax\"/><text x=\"45\" y=\"154.9\" class=\"tk\" text-anchor=\"end\">20</text><line x1=\"52\" y1=\"150.9\" x2=\"344\" y2=\"150.9\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">30</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"111.8\" x2=\"52\" y2=\"111.8\" class=\"ax\"/><text x=\"45\" y=\"115.8\" class=\"tk\" text-anchor=\"end\">40</text><line x1=\"52\" y1=\"111.8\" x2=\"344\" y2=\"111.8\" class=\"gr\"/><line x1=\"48\" y1=\"92.2\" x2=\"52\" y2=\"92.2\" class=\"ax\"/><text x=\"45\" y=\"96.2\" class=\"tk\" text-anchor=\"end\">50</text><line x1=\"52\" y1=\"92.2\" x2=\"344\" y2=\"92.2\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">60</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"53.1\" x2=\"52\" y2=\"53.1\" class=\"ax\"/><text x=\"45\" y=\"57.1\" class=\"tk\" text-anchor=\"end\">70</text><line x1=\"52\" y1=\"53.1\" x2=\"344\" y2=\"53.1\" class=\"gr\"/><line x1=\"48\" y1=\"33.6\" x2=\"52\" y2=\"33.6\" class=\"ax\"/><text x=\"45\" y=\"37.6\" class=\"tk\" text-anchor=\"end\">80</text><line x1=\"52\" y1=\"33.6\" x2=\"344\" y2=\"33.6\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">90</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,33.6 59.0,44.0 65.9,53.8 72.9,62.9 79.8,71.4 86.8,79.4 93.7,86.8 100.7,93.7 107.6,100.1 114.6,106.2 121.5,111.8 128.5,117.0 135.4,121.9 142.4,126.5 149.3,130.7 156.3,134.7 163.2,138.4 170.2,141.9 177.1,145.1 184.1,148.1 191.0,150.9 198.0,153.5 205.0,156.0 211.9,158.2 218.9,160.4 225.8,162.3 232.8,164.2 239.7,165.9 246.7,167.5 253.6,169.0 260.6,170.4 267.5,171.8 274.5,173.0 281.4,174.1 288.4,175.2 295.3,176.2 302.3,177.1 309.2,178.0 316.2,178.8 323.1,179.5 330.1,180.2\" class=\"ln\"/><polyline points=\"52.0,33.6 59.0,38.9 65.9,44.0 72.9,49.0 79.8,53.8 86.8,58.4 93.7,62.9 100.7,67.2 107.6,71.4 114.6,75.5 121.5,79.4 128.5,83.1 135.4,86.8 142.4,90.3 149.3,93.7 156.3,97.0 163.2,100.1 170.2,103.2 177.1,106.2 184.1,109.0 191.0,111.8 198.0,114.4 205.0,117.0 211.9,119.5 218.9,121.9 225.8,124.2 232.8,126.5 239.7,128.6 246.7,130.7 253.6,132.7 260.6,134.7 267.5,136.6 274.5,138.4 281.4,140.2 288.4,141.9 295.3,143.5 302.3,145.1 309.2,146.6 316.2,148.1 323.1,149.5 330.1,150.9\" class=\"ln\"/><text x=\"107.6\" y=\"123.5\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"239.7\" y=\"119.6\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">time / s</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">charge / μC</text></svg><br>What is \\(\\dfrac{\\text{resistance connected to X}}{\\text{resistance connected to Y}}\\)?",
+  "options": [
+   "\\(\\dfrac14\\)",
+   "\\(\\dfrac12\\)",
+   "\\(1\\)",
+   "\\(4\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "found the ratio of the time constants and ignored the capacitances",
+   "multiplied the ratio of the time constants by the ratio of the capacitances instead of dividing",
+   "found the ratio the other way up"
+  ],
+  "solution": "The charge halves in \\(20\\text{ s}\\) for X and \\(40\\text{ s}\\) for Y, so \\(\\dfrac{R_XC_X}{R_YC_Y} = \\dfrac12\\). \\(\\dfrac{C_X}{C_Y} = 2\\), so \\(\\dfrac{R_X}{R_Y} = \\dfrac14\\).",
+  "kind": "graph",
+  "diff": 3,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Capacitor charge and discharge"
+ },
+ {
+  "id": "P37-1414",
+  "spec": [
+   "3.7.5.2"
+  ],
+  "q": "Ions X and Y move at right angles to the same uniform magnetic field. The graph shows how the radius of the path varies with speed for each type of ion. X has a charge of \\(+2e\\) and Y has a charge of \\(+e\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"radius / mm against speed / 10⁵ m s⁻¹\"><desc>Graph of radius / mm (y) against speed / 10⁵ m s⁻¹ (x), straight lines joining: (0, 0) → (4, 20); (0, 0) → (4, 10). Labels: 'X' at (3.2, 17.7), 'Y' at (3.2, 5.6)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"119.9\" y1=\"190\" x2=\"119.9\" y2=\"194\" class=\"ax\"/><text x=\"119.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"119.9\" y1=\"14\" x2=\"119.9\" y2=\"190\" class=\"gr\"/><line x1=\"187.8\" y1=\"190\" x2=\"187.8\" y2=\"194\" class=\"ax\"/><text x=\"187.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"187.8\" y1=\"14\" x2=\"187.8\" y2=\"190\" class=\"gr\"/><line x1=\"255.7\" y1=\"190\" x2=\"255.7\" y2=\"194\" class=\"ax\"/><text x=\"255.7\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"255.7\" y1=\"14\" x2=\"255.7\" y2=\"190\" class=\"gr\"/><line x1=\"323.6\" y1=\"190\" x2=\"323.6\" y2=\"194\" class=\"ax\"/><text x=\"323.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"323.6\" y1=\"14\" x2=\"323.6\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">15</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">20</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">25</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 323.6,49.2\" class=\"ln\"/><polyline points=\"52.0,190.0 323.6,119.6\" class=\"ln\"/><text x=\"269.3\" y=\"65.4\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"269.3\" y=\"150.6\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">speed / 10⁵ m s⁻¹</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">radius / mm</text></svg><br>What is \\(\\dfrac{\\text{mass of X}}{\\text{mass of Y}}\\)?",
+  "options": [
+   "\\(\\dfrac12\\)",
+   "\\(1\\)",
+   "\\(2\\)",
+   "\\(4\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "used only the ratio of the charges, the wrong way up",
+   "divided by the charge ratio instead of multiplying",
+   "ignored the difference in charge",
+   null
+  ],
+  "solution": "\\(r = \\dfrac{mv}{BQ}\\), so the gradient is \\(\\dfrac{m}{BQ}\\) and \\(m \\propto \\text{gradient} \\times Q\\). The ratio is \\(2 \\times 2 = 4\\).",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Moving charges in a magnetic field"
+ },
+ {
+  "id": "P37-1614",
+  "spec": [
+   "3.7.5.4"
+  ],
+  "q": "The graph shows how the magnetic flux Φ through a coil varies with time t.<br><svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of Φ (vertical) against t (horizontal), origin on the left; lines: (0, 0) → (0.6, 0.8) → (0.8, 0.8) → (0.95, 0)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">Φ</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 136.4,30.0 173.2,30.0 200.8,110.0\" class=\"ln\" fill=\"none\"/></svg><br>Which graph shows how the magnitude of the emf ε induced in the coil varies with time?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of ε (vertical) against t (horizontal), origin on the left; lines: (0, 0) → (0.6, 0.8) → (0.8, 0.8) → (0.95, 0)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">ε</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 136.4,30.0 173.2,30.0 200.8,110.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of ε (vertical) against t (horizontal), origin on the left; lines: (0, 0.8) → (0.6, 0.8) → (0.6, 0) → (0.8, 0) → (0.8, 0.2) → (0.95, 0.2)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">ε</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,30.0 136.4,30.0 136.4,110.0 173.2,110.0 173.2,90.0 200.8,90.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of ε (vertical) against t (horizontal), origin on the left; lines: (0, 0) → (0.6, 0) → (0.6, 0.8) → (0.8, 0.8) → (0.8, 0) → (0.95, 0)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">ε</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 136.4,110.0 136.4,30.0 173.2,30.0 173.2,110.0 200.8,110.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of ε (vertical) against t (horizontal), origin on the left; lines: (0, 0.2) → (0.6, 0.2) → (0.6, 0) → (0.8, 0) → (0.8, 0.8) → (0.95, 0.8)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">ε</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,90.0 136.4,90.0 136.4,110.0 173.2,110.0 173.2,30.0 200.8,30.0\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 3,
+  "why": [
+   "the emf depends on how fast the flux changes, not on the flux itself",
+   "the flux changes faster at the end, so the emf is greatest then",
+   "the emf is zero while the flux is constant, even though the flux is greatest then",
+   null
+  ],
+  "solution": "The size of the emf is the rate of change of flux linkage, the steepness of the graph. It is small and constant while the flux rises slowly, zero while the flux is constant, and large and constant while the flux falls quickly.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Electromagnetic induction"
+ },
+ {
+  "id": "P37-1712",
+  "spec": [
+   "3.7.5.5"
+  ],
+  "q": "A resistor is connected to a sinusoidal alternating supply. The graph shows how the power transferred in the resistor varies with time.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"power / W against time / ms\"><desc>Graph of power / W (y) against time / ms (x), straight lines joining: (0, 0) → (0.25, 0.2955) → (0.5, 1.175) → (0.75, 2.616) → (1, 4.584) → (1.25, 7.029) → (1.5, 9.893) → (1.75, 13.1) → (2, 16.58) → (2.25, 20.25) → (2.5, 24) → (2.75, 27.75) → (3, 31.42) → (3.25, 34.9) → (3.5, 38.11) → (3.75, 40.97) → (4, 43.42) → (4.25, 45.38) → (4.5, 46.83) → (4.75, 47.7) → (5, 48) → (5.25, 47.7) → (5.5, 46.83) → (5.75, 45.38) → (6, 43.42) → (6.25, 40.97) → (6.5, 38.11) → (6.75, 34.9) → (7, 31.42) → (7.25, 27.75) → (7.5, 24) → (7.75, 20.25) → (8, 16.58) → (8.25, 13.1) → (8.5, 9.893) → (8.75, 7.029) → (9, 4.584) → (9.25, 2.616) → (9.5, 1.175) → (9.75, 0.2955) → (10, 7.199e-31) → (10.25, 0.2955) → (10.5, 1.175) → (10.75, 2.616) → (11, 4.584) → (11.25, 7.029) → (11.5, 9.893) → (11.75, 13.1) → (12, 16.58) → (12.25, 20.25) → (12.5, 24) → (12.75, 27.75) → (13, 31.42) → (13.25, 34.9) → (13.5, 38.11) → (13.75, 40.97) → (14, 43.42) → (14.25, 45.38) → (14.5, 46.83) → (14.75, 47.7) → (15, 48) → (15.25, 47.7) → (15.5, 46.83) → (15.75, 45.38) → (16, 43.42) → (16.25, 40.97) → (16.5, 38.11) → (16.75, 34.9) → (17, 31.42) → (17.25, 27.75) → (17.5, 24) → (17.75, 20.25) → (18, 16.58) → (18.25, 13.1) → (18.5, 9.893) → (18.75, 7.029) → (19, 4.584) → (19.25, 2.616) → (19.5, 1.175) → (19.75, 0.2955) → (20, 2.88e-30)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">5</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">15</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">12</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">24</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">36</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">48</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">60</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 55.5,189.1 59.0,186.6 62.4,182.3 65.9,176.6 69.4,169.4 72.9,161.0 76.3,151.6 79.8,141.4 83.3,130.6 86.8,119.6 90.2,108.6 93.7,97.8 97.2,87.6 100.7,78.2 104.1,69.8 107.6,62.6 111.1,56.9 114.6,52.6 118.0,50.1 121.5,49.2 125.0,50.1 128.5,52.6 132.0,56.9 135.4,62.6 138.9,69.8 142.4,78.2 145.9,87.6 149.3,97.8 152.8,108.6 156.3,119.6 159.8,130.6 163.2,141.4 166.7,151.6 170.2,161.0 173.7,169.4 177.1,176.6 180.6,182.3 184.1,186.6 187.6,189.1 191.0,190.0 194.5,189.1 198.0,186.6 201.5,182.3 205.0,176.6 208.4,169.4 211.9,161.0 215.4,151.6 218.9,141.4 222.3,130.6 225.8,119.6 229.3,108.6 232.8,97.8 236.2,87.6 239.7,78.2 243.2,69.8 246.7,62.6 250.1,56.9 253.6,52.6 257.1,50.1 260.6,49.2 264.0,50.1 267.5,52.6 271.0,56.9 274.5,62.6 278.0,69.8 281.4,78.2 284.9,87.6 288.4,97.8 291.9,108.6 295.3,119.6 298.8,130.6 302.3,141.4 305.8,151.6 309.2,161.0 312.7,169.4 316.2,176.6 319.7,182.3 323.1,186.6 326.6,189.1 330.1,190.0\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">time / ms</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">power / W</text></svg><br>Which row gives the mean power and the frequency of the supply?",
+  "options": [
+   "24 W; 50 Hz",
+   "24 W; 100 Hz",
+   "34 W; 50 Hz",
+   "34 W; 100 Hz"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "the power peaks twice in each cycle, once for each direction of the current",
+   "divided the peak power by √2; that applies to current and pd, not power",
+   "the mean power is half the peak power, and the power peaks twice in each cycle"
+  ],
+  "solution": "Mean power \\(= I_{rms}^2R = \\frac12I_0^2R\\), half of the peak power: \\(24\\text{ W}\\). The power has two peaks in each cycle of the supply, so one cycle lasts \\(20\\text{ ms}\\) and the frequency is \\(\\dfrac{1}{0.020} = 50\\text{ Hz}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Alternating currents"
+ },
+ {
+  "id": "P37-1813",
+  "spec": [
+   "3.7.5.6"
+  ],
+  "q": "The graph shows how the power wasted in a transmission cable varies with the square of the current \\(I\\) in it.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"power wasted / kW against I² / 10⁴ A²\"><desc>Graph of power wasted / kW (y) against I² / 10⁴ A² (x), straight lines joining: (0, 0) → (4, 200)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"121.5\" y1=\"190\" x2=\"121.5\" y2=\"194\" class=\"ax\"/><text x=\"121.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"190\" class=\"gr\"/><line x1=\"191.0\" y1=\"190\" x2=\"191.0\" y2=\"194\" class=\"ax\"/><text x=\"191.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"190\" class=\"gr\"/><line x1=\"260.6\" y1=\"190\" x2=\"260.6\" y2=\"194\" class=\"ax\"/><text x=\"260.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">50</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">150</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">200</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">250</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,49.2\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">I² / 10⁴ A²</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">power wasted / kW</text></svg><br>A power of \\(10\\text{ MW}\\) is supplied to this cable at \\(100\\text{ kV}\\). How much power is wasted in the cable?",
+  "options": [
+   "\\(0.50\\text{ kW}\\)",
+   "\\(50\\text{ kW}\\)",
+   "\\(100\\text{ kW}\\)",
+   "\\(200\\text{ kW}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "multiplied the resistance by the current, not the current squared",
+   null,
+   "took the wasted power to be proportional to the current: half of 200 A gives half of 200 kW",
+   "read off the greatest power shown without finding the current"
+  ],
+  "solution": "\\(I = \\dfrac PV = \\dfrac{10 \\times 10^6}{100 \\times 10^3} = 100\\text{ A}\\), so \\(I^2 = 1 \\times 10^4\\text{ A}^2\\). The graph gives \\(50\\text{ kW}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "The operation of a transformer"
+ },
+ {
+  "id": "P38-214",
+  "spec": [
+   "3.8.1.2"
+  ],
+  "q": "A detector is placed at several distances \\(d\\) from a small gamma source. The graph shows how the count rate, corrected for background, varies with \\(\\dfrac{1}{d^2}\\). The background count rate is \\(30\\text{ min}^{-1}\\).<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"corrected count rate / min⁻¹ against (1/d²) / m⁻²\"><desc>Graph of corrected count rate / min⁻¹ (y) against (1/d²) / m⁻² (x), straight lines joining: (0, 0) → (100, 500)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">80</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">100</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"160.7\" x2=\"52\" y2=\"160.7\" class=\"ax\"/><text x=\"45\" y=\"164.7\" class=\"tk\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"160.7\" x2=\"344\" y2=\"160.7\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">200</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">300</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">400</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"43.3\" x2=\"52\" y2=\"43.3\" class=\"ax\"/><text x=\"45\" y=\"47.3\" class=\"tk\" text-anchor=\"end\">500</text><line x1=\"52\" y1=\"43.3\" x2=\"344\" y2=\"43.3\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">600</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,43.3\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">(1/d²) / m⁻²</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">corrected count rate / min⁻¹</text></svg><br>What count rate does the detector record when it is \\(0.25\\text{ m}\\) from the source?",
+  "options": [
+   "\\(50\\text{ min}^{-1}\\)",
+   "\\(80\\text{ min}^{-1}\\)",
+   "\\(110\\text{ min}^{-1}\\)",
+   "\\(230\\text{ min}^{-1}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "subtracted the background; the recorded count rate includes it",
+   "gave the corrected count rate, without adding the background",
+   null,
+   "took the count rate to be proportional to 1/d"
+  ],
+  "solution": "\\(\\dfrac{1}{0.25^2} = 16\\text{ m}^{-2}\\). The gradient is \\(\\dfrac{500}{100} = 5.0\\), so the corrected count rate is \\(5.0 \\times 16 = 80\\text{ min}^{-1}\\). The detector also records the background: \\(80 + 30 = 110\\text{ min}^{-1}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "α, β and γ radiation"
+ },
+ {
+  "id": "P38-315",
+  "spec": [
+   "3.8.1.3"
+  ],
+  "q": "The graph shows how the activities of two radioactive samples, X and Y, vary with time.<br><svg class=\"fig\" viewBox=\"0 0 360 260\" style=\"max-width:360px\" role=\"img\" aria-label=\"activity / Bq against time / h\"><desc>Graph of activity / Bq (y) against time / h (x), straight lines joining: (0, 800) → (0.125, 766.1) → (0.25, 733.6) → (0.375, 702.5) → (0.5, 672.7) → (0.625, 644.2) → (0.75, 616.9) → (0.875, 590.7) → (1, 565.7) → (1.125, 541.7) → (1.25, 518.7) → (1.375, 496.7) → (1.5, 475.7) → (1.625, 455.5) → (1.75, 436.2) → (1.875, 417.7) → (2, 400) → (2.125, 383) → (2.25, 366.8) → (2.375, 351.3) → (2.5, 336.4) → (2.625, 322.1) → (2.75, 308.4) → (2.875, 295.4) → (3, 282.8) → (3.125, 270.9) → (3.25, 259.4) → (3.375, 248.4) → (3.5, 237.8) → (3.625, 227.8) → (3.75, 218.1) → (3.875, 208.9) → (4, 200); (0, 200) → (0.125, 195.7) → (0.25, 191.5) → (0.375, 187.4) → (0.5, 183.4) → (0.625, 179.5) → (0.75, 175.6) → (0.875, 171.9) → (1, 168.2) → (1.125, 164.6) → (1.25, 161) → (1.375, 157.6) → (1.5, 154.2) → (1.625, 150.9) → (1.75, 147.7) → (1.875, 144.5) → (2, 141.4) → (2.125, 138.4) → (2.25, 135.4) → (2.375, 132.5) → (2.5, 129.7) → (2.625, 126.9) → (2.75, 124.2) → (2.875, 121.5) → (3, 118.9) → (3.125, 116.4) → (3.25, 113.9) → (3.375, 111.4) → (3.5, 109.1) → (3.625, 106.7) → (3.75, 104.4) → (3.875, 102.2) → (4, 100). Labels: 'X' at (1.3, 580), 'Y' at (1.3, 225)</desc><line x1=\"52\" y1=\"220.0\" x2=\"344\" y2=\"220.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"220\" class=\"ax\"/><line x1=\"52.0\" y1=\"220\" x2=\"52.0\" y2=\"224\" class=\"ax\"/><text x=\"52.0\" y=\"236\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"220\" class=\"gr\"/><line x1=\"121.5\" y1=\"220\" x2=\"121.5\" y2=\"224\" class=\"ax\"/><text x=\"121.5\" y=\"236\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"121.5\" y1=\"14\" x2=\"121.5\" y2=\"220\" class=\"gr\"/><line x1=\"191.0\" y1=\"220\" x2=\"191.0\" y2=\"224\" class=\"ax\"/><text x=\"191.0\" y=\"236\" class=\"tk\" text-anchor=\"middle\">2</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"220\" class=\"gr\"/><line x1=\"260.6\" y1=\"220\" x2=\"260.6\" y2=\"224\" class=\"ax\"/><text x=\"260.6\" y=\"236\" class=\"tk\" text-anchor=\"middle\">3</text><line x1=\"260.6\" y1=\"14\" x2=\"260.6\" y2=\"220\" class=\"gr\"/><line x1=\"330.1\" y1=\"220\" x2=\"330.1\" y2=\"224\" class=\"ax\"/><text x=\"330.1\" y=\"236\" class=\"tk\" text-anchor=\"middle\">4</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"220\" class=\"gr\"/><line x1=\"48\" y1=\"220.0\" x2=\"52\" y2=\"220.0\" class=\"ax\"/><text x=\"45\" y=\"224.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"220.0\" x2=\"344\" y2=\"220.0\" class=\"gr\"/><line x1=\"48\" y1=\"197.1\" x2=\"52\" y2=\"197.1\" class=\"ax\"/><text x=\"45\" y=\"201.1\" class=\"tk\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"197.1\" x2=\"344\" y2=\"197.1\" class=\"gr\"/><line x1=\"48\" y1=\"174.2\" x2=\"52\" y2=\"174.2\" class=\"ax\"/><text x=\"45\" y=\"178.2\" class=\"tk\" text-anchor=\"end\">200</text><line x1=\"52\" y1=\"174.2\" x2=\"344\" y2=\"174.2\" class=\"gr\"/><line x1=\"48\" y1=\"151.3\" x2=\"52\" y2=\"151.3\" class=\"ax\"/><text x=\"45\" y=\"155.3\" class=\"tk\" text-anchor=\"end\">300</text><line x1=\"52\" y1=\"151.3\" x2=\"344\" y2=\"151.3\" class=\"gr\"/><line x1=\"48\" y1=\"128.4\" x2=\"52\" y2=\"128.4\" class=\"ax\"/><text x=\"45\" y=\"132.4\" class=\"tk\" text-anchor=\"end\">400</text><line x1=\"52\" y1=\"128.4\" x2=\"344\" y2=\"128.4\" class=\"gr\"/><line x1=\"48\" y1=\"105.6\" x2=\"52\" y2=\"105.6\" class=\"ax\"/><text x=\"45\" y=\"109.6\" class=\"tk\" text-anchor=\"end\">500</text><line x1=\"52\" y1=\"105.6\" x2=\"344\" y2=\"105.6\" class=\"gr\"/><line x1=\"48\" y1=\"82.7\" x2=\"52\" y2=\"82.7\" class=\"ax\"/><text x=\"45\" y=\"86.7\" class=\"tk\" text-anchor=\"end\">600</text><line x1=\"52\" y1=\"82.7\" x2=\"344\" y2=\"82.7\" class=\"gr\"/><line x1=\"48\" y1=\"59.8\" x2=\"52\" y2=\"59.8\" class=\"ax\"/><text x=\"45\" y=\"63.8\" class=\"tk\" text-anchor=\"end\">700</text><line x1=\"52\" y1=\"59.8\" x2=\"344\" y2=\"59.8\" class=\"gr\"/><line x1=\"48\" y1=\"36.9\" x2=\"52\" y2=\"36.9\" class=\"ax\"/><text x=\"45\" y=\"40.9\" class=\"tk\" text-anchor=\"end\">800</text><line x1=\"52\" y1=\"36.9\" x2=\"344\" y2=\"36.9\" class=\"gr\"/><polyline points=\"52.0,36.9 60.7,44.6 69.4,52.1 78.1,59.2 86.8,66.0 95.5,72.5 104.1,78.8 112.8,84.8 121.5,90.5 130.2,96.0 138.9,101.3 147.6,106.3 156.3,111.1 165.0,115.7 173.7,120.2 182.4,124.4 191.0,128.4 199.7,132.3 208.4,136.0 217.1,139.6 225.8,143.0 234.5,146.3 243.2,149.4 251.9,152.4 260.6,155.3 269.3,158.0 278.0,160.6 286.6,163.1 295.3,165.6 304.0,167.9 312.7,170.1 321.4,172.2 330.1,174.2\" class=\"ln\"/><polyline points=\"52.0,174.2 60.7,175.2 69.4,176.2 78.1,177.1 86.8,178.0 95.5,178.9 104.1,179.8 112.8,180.7 121.5,181.5 130.2,182.3 138.9,183.1 147.6,183.9 156.3,184.7 165.0,185.5 173.7,186.2 182.4,186.9 191.0,187.6 199.7,188.3 208.4,189.0 217.1,189.7 225.8,190.3 234.5,191.0 243.2,191.6 251.9,192.2 260.6,192.8 269.3,193.4 278.0,193.9 286.6,194.5 295.3,195.0 304.0,195.6 312.7,196.1 321.4,196.6 330.1,197.1\" class=\"ln\"/><text x=\"142.4\" y=\"87.2\" class=\"lb\" text-anchor=\"middle\">X</text><text x=\"142.4\" y=\"168.5\" class=\"lb\" text-anchor=\"middle\">Y</text><text x=\"198.0\" y=\"256\" class=\"lb\" text-anchor=\"middle\">time / h</text><text x=\"12\" y=\"117.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 117.0)\">activity / Bq</text></svg><br>How long after the start will the activities of the two samples be equal?",
+  "options": [
+   "\\(4.0\\text{ h}\\)",
+   "\\(6.0\\text{ h}\\)",
+   "\\(8.0\\text{ h}\\)",
+   "\\(12\\text{ h}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "this is when X's activity equals Y's initial activity",
+   "used only the time for X to fall to 100 Bq, Y's activity at 4 h",
+   null,
+   "added the two half-lives and doubled the result"
+  ],
+  "solution": "The half-life of X is \\(2\\text{ h}\\) and that of Y is \\(4\\text{ h}\\). After \\(8\\text{ h}\\), X has gone through 4 half-lives: \\(\\dfrac{800}{16} = 50\\text{ Bq}\\). Y has gone through 2: \\(\\dfrac{200}{4} = 50\\text{ Bq}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Radioactive decay"
+ },
+ {
+  "id": "P38-614",
+  "spec": [
+   "3.8.1.6"
+  ],
+  "q": "The graph shows how the average binding energy per nucleon varies with nucleon number. Nucleus P, with 240 nucleons, splits into nucleus Q, with 140 nucleons, and nucleus R, with 100 nucleons.<br><svg class=\"fig\" viewBox=\"0 0 420 290\" style=\"max-width:420px\" role=\"img\" aria-label=\"average binding energy per nucleon / MeV against nucleon number\"><desc>Graph of average binding energy per nucleon / MeV (y) against nucleon number (x), straight lines joining: (20, 8) → (20.833, 8.0189) → (21.667, 8.0432) → (22.5, 8.072) → (23.333, 8.1044) → (24.167, 8.1395) → (25, 8.1763) → (25.833, 8.2138) → (26.667, 8.2511) → (27.5, 8.2873) → (28.333, 8.3215) → (29.167, 8.3527) → (30, 8.38) → (30.833, 8.404) → (31.667, 8.4263) → (32.5, 8.447) → (33.333, 8.4663) → (34.167, 8.4845) → (35, 8.5019) → (35.833, 8.5186) → (36.667, 8.5348) → (37.5, 8.5509) → (38.333, 8.5669) → (39.167, 8.5832) → (40, 8.6) → (41.333, 8.6176) → (42.667, 8.6361) → (44, 8.655) → (45.333, 8.6741) → (46.667, 8.6929) → (48, 8.7112) → (49.333, 8.7287) → (50.667, 8.7448) → (52, 8.7594) → (53.333, 8.772) → (54.667, 8.7823) → (56, 8.79) → (57.583, 8.7951) → (59.167, 8.7979) → (60.75, 8.7987) → (62.333, 8.7978) → (63.917, 8.7952) → (65.5, 8.7912) → (67.083, 8.7861) → (68.667, 8.78) → (70.25, 8.7731) → (71.833, 8.7657) → (73.417, 8.7579) → (75, 8.75) → (77.083, 8.7415) → (79.167, 8.7319) → (81.25, 8.7214) → (83.333, 8.71) → (85.417, 8.6978) → (87.5, 8.685) → (89.583, 8.6716) → (91.667, 8.6578) → (93.75, 8.6436) → (95.833, 8.6292) → (97.917, 8.6146) → (100, 8.6) → (103.333, 8.5849) → (106.667, 8.5687) → (110, 8.5519) → (113.333, 8.5344) → (116.667, 8.5167) → (120, 8.4987) → (123.333, 8.4809) → (126.667, 8.4633) → (130, 8.4462) → (133.333, 8.4299) → (136.667, 8.4144) → (140, 8.4) → (141.667, 8.3868) → (143.333, 8.3745) → (145, 8.363) → (146.667, 8.3522) → (148.333, 8.3419) → (150, 8.3319) → (151.667, 8.322) → (153.333, 8.3122) → (155, 8.3023) → (156.667, 8.292) → (158.333, 8.2813) → (160, 8.27) → (161.667, 8.2582) → (163.333, 8.2463) → (165, 8.2341) → (166.667, 8.2219) → (168.333, 8.2094) → (170, 8.1969) → (171.667, 8.1842) → (173.333, 8.1715) → (175, 8.1587) → (176.667, 8.1458) → (178.333, 8.1329) → (180, 8.12) → (181.667, 8.1071) → (183.333, 8.0941) → (185, 8.0811) → (186.667, 8.068) → (188.333, 8.0548) → (190, 8.0416) → (191.667, 8.0282) → (193.333, 8.0148) → (195, 8.0013) → (196.667, 7.9877) → (198.333, 7.9739) → (200, 7.96) → (201.667, 7.946) → (203.333, 7.9318) → (205, 7.9175) → (206.667, 7.9031) → (208.333, 7.8887) → (210, 7.8741) → (211.667, 7.8594) → (213.333, 7.8446) → (215, 7.8298) → (216.667, 7.8149) → (218.333, 7.8) → (220, 7.785) → (221.667, 7.77) → (223.333, 7.7549) → (225, 7.7398) → (226.667, 7.7246) → (228.333, 7.7094) → (230, 7.6941) → (231.667, 7.6787) → (233.333, 7.6631) → (235, 7.6475) → (236.667, 7.6318) → (238.333, 7.616) → (240, 7.6). Labels: 'R' at (108, 8.68), 'Q' at (149, 8.48), 'P' at (231, 7.5). Marked points: (100, 8.6), (140, 8.4), (240, 7.6)</desc><line x1=\"52\" y1=\"250.0\" x2=\"404\" y2=\"250.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"250\" class=\"ax\"/><line x1=\"52.0\" y1=\"250\" x2=\"52.0\" y2=\"254\" class=\"ax\"/><text x=\"52.0\" y=\"266\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"250\" class=\"gr\"/><line x1=\"82.6\" y1=\"250\" x2=\"82.6\" y2=\"254\" class=\"ax\"/><text x=\"82.6\" y=\"266\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"82.6\" y1=\"14\" x2=\"82.6\" y2=\"250\" class=\"gr\"/><line x1=\"113.2\" y1=\"250\" x2=\"113.2\" y2=\"254\" class=\"ax\"/><text x=\"113.2\" y=\"266\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"113.2\" y1=\"14\" x2=\"113.2\" y2=\"250\" class=\"gr\"/><line x1=\"143.8\" y1=\"250\" x2=\"143.8\" y2=\"254\" class=\"ax\"/><text x=\"143.8\" y=\"266\" class=\"tk\" text-anchor=\"middle\">80</text><line x1=\"143.8\" y1=\"14\" x2=\"143.8\" y2=\"250\" class=\"gr\"/><line x1=\"174.4\" y1=\"250\" x2=\"174.4\" y2=\"254\" class=\"ax\"/><text x=\"174.4\" y=\"266\" class=\"tk\" text-anchor=\"middle\">100</text><line x1=\"174.4\" y1=\"14\" x2=\"174.4\" y2=\"250\" class=\"gr\"/><line x1=\"205.0\" y1=\"250\" x2=\"205.0\" y2=\"254\" class=\"ax\"/><text x=\"205.0\" y=\"266\" class=\"tk\" text-anchor=\"middle\">120</text><line x1=\"205.0\" y1=\"14\" x2=\"205.0\" y2=\"250\" class=\"gr\"/><line x1=\"235.7\" y1=\"250\" x2=\"235.7\" y2=\"254\" class=\"ax\"/><text x=\"235.7\" y=\"266\" class=\"tk\" text-anchor=\"middle\">140</text><line x1=\"235.7\" y1=\"14\" x2=\"235.7\" y2=\"250\" class=\"gr\"/><line x1=\"266.3\" y1=\"250\" x2=\"266.3\" y2=\"254\" class=\"ax\"/><text x=\"266.3\" y=\"266\" class=\"tk\" text-anchor=\"middle\">160</text><line x1=\"266.3\" y1=\"14\" x2=\"266.3\" y2=\"250\" class=\"gr\"/><line x1=\"296.9\" y1=\"250\" x2=\"296.9\" y2=\"254\" class=\"ax\"/><text x=\"296.9\" y=\"266\" class=\"tk\" text-anchor=\"middle\">180</text><line x1=\"296.9\" y1=\"14\" x2=\"296.9\" y2=\"250\" class=\"gr\"/><line x1=\"327.5\" y1=\"250\" x2=\"327.5\" y2=\"254\" class=\"ax\"/><text x=\"327.5\" y=\"266\" class=\"tk\" text-anchor=\"middle\">200</text><line x1=\"327.5\" y1=\"14\" x2=\"327.5\" y2=\"250\" class=\"gr\"/><line x1=\"358.1\" y1=\"250\" x2=\"358.1\" y2=\"254\" class=\"ax\"/><text x=\"358.1\" y=\"266\" class=\"tk\" text-anchor=\"middle\">220</text><line x1=\"358.1\" y1=\"14\" x2=\"358.1\" y2=\"250\" class=\"gr\"/><line x1=\"388.7\" y1=\"250\" x2=\"388.7\" y2=\"254\" class=\"ax\"/><text x=\"388.7\" y=\"266\" class=\"tk\" text-anchor=\"middle\">240</text><line x1=\"388.7\" y1=\"14\" x2=\"388.7\" y2=\"250\" class=\"gr\"/><line x1=\"48\" y1=\"250.0\" x2=\"52\" y2=\"250.0\" class=\"ax\"/><text x=\"45\" y=\"254.0\" class=\"tk\" text-anchor=\"end\">7</text><line x1=\"52\" y1=\"250.0\" x2=\"404\" y2=\"250.0\" class=\"gr\"/><line x1=\"48\" y1=\"226.4\" x2=\"52\" y2=\"226.4\" class=\"ax\"/><text x=\"45\" y=\"230.4\" class=\"tk\" text-anchor=\"end\">7.2</text><line x1=\"52\" y1=\"226.4\" x2=\"404\" y2=\"226.4\" class=\"gr\"/><line x1=\"48\" y1=\"202.8\" x2=\"52\" y2=\"202.8\" class=\"ax\"/><text x=\"45\" y=\"206.8\" class=\"tk\" text-anchor=\"end\">7.4</text><line x1=\"52\" y1=\"202.8\" x2=\"404\" y2=\"202.8\" class=\"gr\"/><line x1=\"48\" y1=\"179.2\" x2=\"52\" y2=\"179.2\" class=\"ax\"/><text x=\"45\" y=\"183.2\" class=\"tk\" text-anchor=\"end\">7.6</text><line x1=\"52\" y1=\"179.2\" x2=\"404\" y2=\"179.2\" class=\"gr\"/><line x1=\"48\" y1=\"155.6\" x2=\"52\" y2=\"155.6\" class=\"ax\"/><text x=\"45\" y=\"159.6\" class=\"tk\" text-anchor=\"end\">7.8</text><line x1=\"52\" y1=\"155.6\" x2=\"404\" y2=\"155.6\" class=\"gr\"/><line x1=\"48\" y1=\"132.0\" x2=\"52\" y2=\"132.0\" class=\"ax\"/><text x=\"45\" y=\"136.0\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"132.0\" x2=\"404\" y2=\"132.0\" class=\"gr\"/><line x1=\"48\" y1=\"108.4\" x2=\"52\" y2=\"108.4\" class=\"ax\"/><text x=\"45\" y=\"112.4\" class=\"tk\" text-anchor=\"end\">8.2</text><line x1=\"52\" y1=\"108.4\" x2=\"404\" y2=\"108.4\" class=\"gr\"/><line x1=\"48\" y1=\"84.8\" x2=\"52\" y2=\"84.8\" class=\"ax\"/><text x=\"45\" y=\"88.8\" class=\"tk\" text-anchor=\"end\">8.4</text><line x1=\"52\" y1=\"84.8\" x2=\"404\" y2=\"84.8\" class=\"gr\"/><line x1=\"48\" y1=\"61.2\" x2=\"52\" y2=\"61.2\" class=\"ax\"/><text x=\"45\" y=\"65.2\" class=\"tk\" text-anchor=\"end\">8.6</text><line x1=\"52\" y1=\"61.2\" x2=\"404\" y2=\"61.2\" class=\"gr\"/><line x1=\"48\" y1=\"37.6\" x2=\"52\" y2=\"37.6\" class=\"ax\"/><text x=\"45\" y=\"41.6\" class=\"tk\" text-anchor=\"end\">8.8</text><line x1=\"52\" y1=\"37.6\" x2=\"404\" y2=\"37.6\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">9</text><line x1=\"52\" y1=\"14.0\" x2=\"404\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,132.0 53.3,129.8 54.6,126.9 55.8,123.5 57.1,119.7 58.4,115.5 59.7,111.2 60.9,106.8 62.2,102.4 63.5,98.1 64.8,94.1 66.0,90.4 67.3,87.2 68.6,84.3 69.9,81.7 71.1,79.3 72.4,77.0 73.7,74.8 75.0,72.8 76.2,70.8 77.5,68.9 78.8,67.0 80.1,65.1 81.3,63.2 82.6,61.2 84.6,59.1 86.7,56.9 88.7,54.7 90.8,52.5 92.8,50.2 94.9,48.1 96.9,46.0 98.9,44.1 101.0,42.4 103.0,40.9 105.1,39.7 107.1,38.8 109.5,38.2 111.9,37.8 114.4,37.8 116.8,37.9 119.2,38.2 121.6,38.6 124.1,39.2 126.5,40.0 128.9,40.8 131.3,41.6 133.8,42.6 136.2,43.5 139.4,44.5 142.6,45.6 145.7,46.9 148.9,48.2 152.1,49.7 155.3,51.2 158.5,52.8 161.7,54.4 164.9,56.1 168.1,57.8 171.2,59.5 174.4,61.2 179.5,63.0 184.6,64.9 189.7,66.9 194.8,68.9 199.9,71.0 205.0,73.2 210.1,75.3 215.2,77.3 220.3,79.3 225.4,81.3 230.6,83.1 235.7,84.8 238.2,86.4 240.8,87.8 243.3,89.2 245.9,90.4 248.4,91.7 251.0,92.8 253.5,94.0 256.1,95.2 258.6,96.3 261.2,97.5 263.7,98.8 266.3,100.1 268.8,101.5 271.4,102.9 273.9,104.4 276.5,105.8 279.0,107.3 281.6,108.8 284.1,110.3 286.7,111.8 289.2,113.3 291.8,114.8 294.3,116.3 296.9,117.8 299.4,119.4 302.0,120.9 304.5,122.4 307.1,124.0 309.6,125.5 312.2,127.1 314.7,128.7 317.3,130.3 319.8,131.8 322.4,133.5 324.9,135.1 327.5,136.7 330.0,138.4 332.6,140.0 335.1,141.7 337.7,143.4 340.2,145.1 342.8,146.9 345.3,148.6 347.9,150.3 350.4,152.1 353.0,153.8 355.5,155.6 358.1,157.4 360.6,159.1 363.2,160.9 365.7,162.7 368.3,164.5 370.8,166.3 373.4,168.1 375.9,169.9 378.5,171.8 381.0,173.6 383.6,175.4 386.1,177.3 388.7,179.2\" class=\"ln\"/><text x=\"186.7\" y=\"51.8\" class=\"lb\" text-anchor=\"middle\">R</text><text x=\"249.4\" y=\"75.4\" class=\"lb\" text-anchor=\"middle\">Q</text><text x=\"374.9\" y=\"191.0\" class=\"lb\" text-anchor=\"middle\">P</text><path d=\"M170.4,57.2 L178.4,65.2 M170.4,65.2 L178.4,57.2\" class=\"pt\"/><path d=\"M231.7,80.8 L239.7,88.8 M231.7,88.8 L239.7,80.8\" class=\"pt\"/><path d=\"M384.7,175.2 L392.7,183.2 M384.7,183.2 L392.7,175.2\" class=\"pt\"/><text x=\"228.0\" y=\"286\" class=\"lb\" text-anchor=\"middle\">nucleon number</text><text x=\"12\" y=\"132.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 132.0)\">average binding energy per nucleon / MeV</text></svg><br>How much energy is released?",
+  "options": [
+   "\\(1.8\\text{ MeV}\\)",
+   "\\(9.4\\text{ MeV}\\)",
+   "\\(210\\text{ MeV}\\)",
+   "\\(2000\\text{ MeV}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "added the two changes in binding energy per nucleon, without the numbers of nucleons",
+   "added and subtracted the values per nucleon, without the numbers of nucleons",
+   null,
+   "found the total binding energy of Q and R, without subtracting that of P"
+  ],
+  "solution": "Total binding energy of Q and R: \\(140 \\times 8.4 + 100 \\times 8.6 = 2036\\text{ MeV}\\). Binding energy of P: \\(240 \\times 7.6 = 1824\\text{ MeV}\\). Energy released \\(= 2036 - 1824 = 212\\text{ MeV}\\), about \\(210\\text{ MeV}\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Mass and energy"
+ },
+ {
+  "id": "P38-715",
+  "spec": [
+   "3.8.1.7"
+  ],
+  "q": "The graph shows how the power output of a nuclear reactor varies with time. The power is steady in stage 1, falls in stage 2, and is steady in stage 3.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"power against time\"><desc>Graph of power (y) against time (x), straight lines joining: (0, 0.8) → (0.1, 0.8) → (0.2, 0.8) → (0.3, 0.8) → (0.4, 0.8) → (0.5, 0.8) → (0.6, 0.8) → (0.7, 0.8) → (0.8, 0.8) → (0.9, 0.8) → (1, 0.8) → (1.1, 0.8) → (1.2, 0.8) → (1.3, 0.8) → (1.4, 0.8) → (1.5, 0.8) → (1.6, 0.8) → (1.7, 0.8) → (1.8, 0.8) → (1.9, 0.8) → (2, 0.8) → (2.1, 0.8) → (2.2, 0.8) → (2.3, 0.8) → (2.4, 0.8) → (2.5, 0.8) → (2.6, 0.8) → (2.7, 0.8) → (2.8, 0.8) → (2.9, 0.8) → (3, 0.8) → (3.1, 0.7987) → (3.2, 0.7949) → (3.3, 0.7888) → (3.4, 0.7806) → (3.5, 0.7704) → (3.6, 0.7584) → (3.7, 0.7448) → (3.8, 0.7298) → (3.9, 0.7136) → (4, 0.6963) → (4.1, 0.6781) → (4.2, 0.6592) → (4.3, 0.6398) → (4.4, 0.62) → (4.5, 0.6) → (4.6, 0.58) → (4.7, 0.5602) → (4.8, 0.5408) → (4.9, 0.5219) → (5, 0.5037) → (5.1, 0.4864) → (5.2, 0.4702) → (5.3, 0.4552) → (5.4, 0.4416) → (5.5, 0.4296) → (5.6, 0.4194) → (5.7, 0.4112) → (5.8, 0.4051) → (5.9, 0.4013) → (6, 0.4) → (6.1, 0.4) → (6.2, 0.4) → (6.3, 0.4) → (6.4, 0.4) → (6.5, 0.4) → (6.6, 0.4) → (6.7, 0.4) → (6.8, 0.4) → (6.9, 0.4) → (7, 0.4) → (7.1, 0.4) → (7.2, 0.4) → (7.3, 0.4) → (7.4, 0.4) → (7.5, 0.4) → (7.6, 0.4) → (7.7, 0.4) → (7.8, 0.4) → (7.9, 0.4) → (8, 0.4) → (8.1, 0.4) → (8.2, 0.4) → (8.3, 0.4) → (8.4, 0.4) → (8.5, 0.4) → (8.6, 0.4) → (8.7, 0.4) → (8.8, 0.4) → (8.9, 0.4) → (9, 0.4); (3, 0) → (3, 1); (6, 0) → (6, 1). Labels: 'stage 1' at (1.5, 1), 'stage 2' at (4.5, 1), 'stage 3' at (7.5, 1). Dashed vertical lines separate the three stages</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><polyline points=\"52.0,67.6 55.2,67.6 58.3,67.6 61.5,67.6 64.7,67.6 67.9,67.6 71.0,67.6 74.2,67.6 77.4,67.6 80.6,67.6 83.7,67.6 86.9,67.6 90.1,67.6 93.3,67.6 96.4,67.6 99.6,67.6 102.8,67.6 106.0,67.6 109.1,67.6 112.3,67.6 115.5,67.6 118.7,67.6 121.8,67.6 125.0,67.6 128.2,67.6 131.3,67.6 134.5,67.6 137.7,67.6 140.9,67.6 144.0,67.6 147.2,67.6 150.4,67.8 153.6,68.3 156.7,69.3 159.9,70.5 163.1,72.1 166.3,73.9 169.4,76.0 172.6,78.3 175.8,80.8 179.0,83.4 182.1,86.2 185.3,89.1 188.5,92.1 191.7,95.1 194.8,98.2 198.0,101.2 201.2,104.3 204.3,107.2 207.5,110.1 210.7,112.9 213.9,115.6 217.0,118.0 220.2,120.3 223.4,122.4 226.6,124.3 229.7,125.8 232.9,127.1 236.1,128.0 239.3,128.6 242.4,128.8 245.6,128.8 248.8,128.8 252.0,128.8 255.1,128.8 258.3,128.8 261.5,128.8 264.7,128.8 267.8,128.8 271.0,128.8 274.2,128.8 277.3,128.8 280.5,128.8 283.7,128.8 286.9,128.8 290.0,128.8 293.2,128.8 296.4,128.8 299.6,128.8 302.7,128.8 305.9,128.8 309.1,128.8 312.3,128.8 315.4,128.8 318.6,128.8 321.8,128.8 325.0,128.8 328.1,128.8 331.3,128.8 334.5,128.8 337.7,128.8\" class=\"ln\"/><polyline points=\"147.2,190.0 147.2,37.0\" class=\"ln dash\"/><polyline points=\"242.4,190.0 242.4,37.0\" class=\"ln dash\"/><text x=\"99.6\" y=\"37.0\" class=\"lb\" text-anchor=\"middle\">stage 1</text><text x=\"194.8\" y=\"37.0\" class=\"lb\" text-anchor=\"middle\">stage 2</text><text x=\"290.0\" y=\"37.0\" class=\"lb\" text-anchor=\"middle\">stage 3</text><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">time</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">power</text></svg><br>On average, how many neutrons from each fission go on to cause another fission in stages 1, 2 and 3?",
+  "options": [
+   "stage 1: 1; stage 2: less than 1; stage 3: less than 1",
+   "stage 1: more than 1; stage 2: 1; stage 3: less than 1",
+   "stage 1: 1; stage 2: less than 1; stage 3: 1",
+   "stage 1: more than 1; stage 2: less than 1; stage 3: 1"
+  ],
+  "answer": 2,
+  "why": [
+   "the power is steady in stage 3, so each fission must lead to one more; it's just that fewer happen each second",
+   "with more than 1 the power would rise in stage 1, and with exactly 1 it would be steady in stage 2",
+   null,
+   "with more than 1 the power would rise in stage 1"
+  ],
+  "solution": "Whenever the power is steady, on average exactly one neutron from each fission causes another fission, whatever the power. In stage 2 the number of fissions per second is falling, so the average is less than 1.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Induced fission"
+ },
+ {
+  "id": "P38-813",
+  "spec": [
+   "3.8.1.8"
+  ],
+  "q": "Used reactor fuel contains equal numbers of nuclei of two nuclides, X and Y. X has a half-life of \\(30\\text{ years}\\) and Y has a half-life of \\(24000\\text{ years}\\). Which row compares their activities?",
+  "options": [
+   "at first: X is about 800 times more active; after 1000 years: X is more active",
+   "at first: X is about 800 times more active; after 1000 years: Y is more active",
+   "at first: Y is about 800 times more active; after 1000 years: X is more active",
+   "at first: Y is about 800 times more active; after 1000 years: Y is more active"
+  ],
+  "answer": 1,
+  "why": [
+   "after 1000 years X has gone through about 33 half-lives, so almost none is left",
+   null,
+   "activity is λN, and a short half-life means a large decay constant",
+   "activity is λN, and X has the larger decay constant"
+  ],
+  "solution": "\\(A = \\lambda N = \\dfrac{N\\ln2}{T_{1/2}}\\), so with equal \\(N\\) the activity of X is \\(\\dfrac{24\\,000}{30} = 800\\) times greater. After 1000 years X has gone through about 33 half-lives and its activity has almost gone, while Y's has hardly changed.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Safety aspects"
+ },
+ {
+  "id": "P38-814",
+  "spec": [
+   "3.8.1.8"
+  ],
+  "q": "A sample of radioactive waste contains two nuclides. One has a very long half-life, and its activity stays at \\(1.0 \\times 10^{14}\\text{ Bq}\\). The graph shows how the total activity of the sample varies with time.<br><svg class=\"fig\" viewBox=\"0 0 360 270\" style=\"max-width:360px\" role=\"img\" aria-label=\"activity / 10¹² Bq against time / years\"><desc>Graph of activity / 10¹² Bq (y) against time / years (x), straight lines joining: (0, 900) → (1, 846.4) → (2, 796.4) → (3, 749.8) → (4, 706.3) → (5, 665.7) → (6, 627.8) → (7, 592.5) → (8, 559.5) → (9, 528.7) → (10, 500) → (11, 473.2) → (12, 448.2) → (13, 424.9) → (14, 403.1) → (15, 382.8) → (16, 363.9) → (17, 346.2) → (18, 329.7) → (19, 314.4) → (20, 300) → (21, 286.6) → (22, 274.1) → (23, 262.5) → (24, 251.6) → (25, 241.4) → (26, 232) → (27, 223.1) → (28, 214.9) → (29, 207.2) → (30, 200) → (31, 193.3) → (32, 187.1) → (33, 181.2) → (34, 175.8) → (35, 170.7) → (36, 166) → (37, 161.6) → (38, 157.4) → (39, 153.6) → (40, 150) → (41, 146.7) → (42, 143.5) → (43, 140.6) → (44, 137.9) → (45, 135.4) → (46, 133) → (47, 130.8) → (48, 128.7) → (49, 126.8) → (50, 125) → (51, 123.3) → (52, 121.8) → (53, 120.3) → (54, 118.9) → (55, 117.7) → (56, 116.5) → (57, 115.4) → (58, 114.4) → (59, 113.4) → (60, 112.5)</desc><line x1=\"52\" y1=\"230.0\" x2=\"344\" y2=\"230.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"230\" class=\"ax\"/><line x1=\"52.0\" y1=\"230\" x2=\"52.0\" y2=\"234\" class=\"ax\"/><text x=\"52.0\" y=\"246\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"230\" class=\"gr\"/><line x1=\"98.3\" y1=\"230\" x2=\"98.3\" y2=\"234\" class=\"ax\"/><text x=\"98.3\" y=\"246\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"98.3\" y1=\"14\" x2=\"98.3\" y2=\"230\" class=\"gr\"/><line x1=\"144.7\" y1=\"230\" x2=\"144.7\" y2=\"234\" class=\"ax\"/><text x=\"144.7\" y=\"246\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"144.7\" y1=\"14\" x2=\"144.7\" y2=\"230\" class=\"gr\"/><line x1=\"191.0\" y1=\"230\" x2=\"191.0\" y2=\"234\" class=\"ax\"/><text x=\"191.0\" y=\"246\" class=\"tk\" text-anchor=\"middle\">30</text><line x1=\"191.0\" y1=\"14\" x2=\"191.0\" y2=\"230\" class=\"gr\"/><line x1=\"237.4\" y1=\"230\" x2=\"237.4\" y2=\"234\" class=\"ax\"/><text x=\"237.4\" y=\"246\" class=\"tk\" text-anchor=\"middle\">40</text><line x1=\"237.4\" y1=\"14\" x2=\"237.4\" y2=\"230\" class=\"gr\"/><line x1=\"283.7\" y1=\"230\" x2=\"283.7\" y2=\"234\" class=\"ax\"/><text x=\"283.7\" y=\"246\" class=\"tk\" text-anchor=\"middle\">50</text><line x1=\"283.7\" y1=\"14\" x2=\"283.7\" y2=\"230\" class=\"gr\"/><line x1=\"330.1\" y1=\"230\" x2=\"330.1\" y2=\"234\" class=\"ax\"/><text x=\"330.1\" y=\"246\" class=\"tk\" text-anchor=\"middle\">60</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"230\" class=\"gr\"/><line x1=\"48\" y1=\"230.0\" x2=\"52\" y2=\"230.0\" class=\"ax\"/><text x=\"45\" y=\"234.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"230.0\" x2=\"344\" y2=\"230.0\" class=\"gr\"/><line x1=\"48\" y1=\"208.4\" x2=\"52\" y2=\"208.4\" class=\"ax\"/><text x=\"45\" y=\"212.4\" class=\"tk\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"208.4\" x2=\"344\" y2=\"208.4\" class=\"gr\"/><line x1=\"48\" y1=\"186.8\" x2=\"52\" y2=\"186.8\" class=\"ax\"/><text x=\"45\" y=\"190.8\" class=\"tk\" text-anchor=\"end\">200</text><line x1=\"52\" y1=\"186.8\" x2=\"344\" y2=\"186.8\" class=\"gr\"/><line x1=\"48\" y1=\"165.2\" x2=\"52\" y2=\"165.2\" class=\"ax\"/><text x=\"45\" y=\"169.2\" class=\"tk\" text-anchor=\"end\">300</text><line x1=\"52\" y1=\"165.2\" x2=\"344\" y2=\"165.2\" class=\"gr\"/><line x1=\"48\" y1=\"143.6\" x2=\"52\" y2=\"143.6\" class=\"ax\"/><text x=\"45\" y=\"147.6\" class=\"tk\" text-anchor=\"end\">400</text><line x1=\"52\" y1=\"143.6\" x2=\"344\" y2=\"143.6\" class=\"gr\"/><line x1=\"48\" y1=\"122.0\" x2=\"52\" y2=\"122.0\" class=\"ax\"/><text x=\"45\" y=\"126.0\" class=\"tk\" text-anchor=\"end\">500</text><line x1=\"52\" y1=\"122.0\" x2=\"344\" y2=\"122.0\" class=\"gr\"/><line x1=\"48\" y1=\"100.4\" x2=\"52\" y2=\"100.4\" class=\"ax\"/><text x=\"45\" y=\"104.4\" class=\"tk\" text-anchor=\"end\">600</text><line x1=\"52\" y1=\"100.4\" x2=\"344\" y2=\"100.4\" class=\"gr\"/><line x1=\"48\" y1=\"78.8\" x2=\"52\" y2=\"78.8\" class=\"ax\"/><text x=\"45\" y=\"82.8\" class=\"tk\" text-anchor=\"end\">700</text><line x1=\"52\" y1=\"78.8\" x2=\"344\" y2=\"78.8\" class=\"gr\"/><line x1=\"48\" y1=\"57.2\" x2=\"52\" y2=\"57.2\" class=\"ax\"/><text x=\"45\" y=\"61.2\" class=\"tk\" text-anchor=\"end\">800</text><line x1=\"52\" y1=\"57.2\" x2=\"344\" y2=\"57.2\" class=\"gr\"/><line x1=\"48\" y1=\"35.6\" x2=\"52\" y2=\"35.6\" class=\"ax\"/><text x=\"45\" y=\"39.6\" class=\"tk\" text-anchor=\"end\">900</text><line x1=\"52\" y1=\"35.6\" x2=\"344\" y2=\"35.6\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">1000</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,35.6 56.6,47.2 61.3,58.0 65.9,68.0 70.5,77.4 75.2,86.2 79.8,94.4 84.4,102.0 89.1,109.1 93.7,115.8 98.3,122.0 103.0,127.8 107.6,133.2 112.3,138.2 116.9,142.9 121.5,147.3 126.2,151.4 130.8,155.2 135.4,158.8 140.1,162.1 144.7,165.2 149.3,168.1 154.0,170.8 158.6,173.3 163.2,175.7 167.9,177.9 172.5,179.9 177.1,181.8 181.8,183.6 186.4,185.2 191.0,186.8 195.7,188.2 200.3,189.6 205.0,190.9 209.6,192.0 214.2,193.1 218.9,194.1 223.5,195.1 228.1,196.0 232.8,196.8 237.4,197.6 242.0,198.3 246.7,199.0 251.3,199.6 255.9,200.2 260.6,200.8 265.2,201.3 269.8,201.7 274.5,202.2 279.1,202.6 283.7,203.0 288.4,203.4 293.0,203.7 297.7,204.0 302.3,204.3 306.9,204.6 311.6,204.8 316.2,205.1 320.8,205.3 325.5,205.5 330.1,205.7\" class=\"ln\"/><text x=\"198.0\" y=\"266\" class=\"lb\" text-anchor=\"middle\">time / years</text><text x=\"12\" y=\"122.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 122.0)\">activity / 10¹² Bq</text></svg><br>What is the half-life of the other nuclide?",
+  "options": [
+   "\\(10\\text{ years}\\)",
+   "\\(12\\text{ years}\\)",
+   "\\(18\\text{ years}\\)",
+   "\\(20\\text{ years}\\)"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "found the time for the total activity to halve, without subtracting the long-lived nuclide",
+   "found the time for the total activity to fall to 1/e of its initial value",
+   "used the time for two half-lives, 800 to 200, as one"
+  ],
+  "solution": "Subtract the constant \\(100\\) units. The activity of the other nuclide is \\(800\\) units at the start. It is \\(400\\) when the total is \\(500\\), which is at \\(10\\text{ years}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Safety aspects"
+ },
+ {
+  "id": "P312-212",
+  "spec": [
+   "3.12.1.2"
+  ],
+  "q": "Electrons of mass \\(m\\) and charge \\(e\\) are accelerated from rest in an electron gun. The graph shows how the square of their final speed \\(v\\) varies with the accelerating pd.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"v² / 10¹⁴ m² s⁻² against accelerating pd / V\"><desc>Graph of v² / 10¹⁴ m² s⁻² (y) against accelerating pd / V (x), straight lines joining: (0, 0) → (500, 1.76)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.6\" y1=\"190\" x2=\"107.6\" y2=\"194\" class=\"ax\"/><text x=\"107.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">100</text><line x1=\"107.6\" y1=\"14\" x2=\"107.6\" y2=\"190\" class=\"gr\"/><line x1=\"163.2\" y1=\"190\" x2=\"163.2\" y2=\"194\" class=\"ax\"/><text x=\"163.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">200</text><line x1=\"163.2\" y1=\"14\" x2=\"163.2\" y2=\"190\" class=\"gr\"/><line x1=\"218.9\" y1=\"190\" x2=\"218.9\" y2=\"194\" class=\"ax\"/><text x=\"218.9\" y=\"206\" class=\"tk\" text-anchor=\"middle\">300</text><line x1=\"218.9\" y1=\"14\" x2=\"218.9\" y2=\"190\" class=\"gr\"/><line x1=\"274.5\" y1=\"190\" x2=\"274.5\" y2=\"194\" class=\"ax\"/><text x=\"274.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">400</text><line x1=\"274.5\" y1=\"14\" x2=\"274.5\" y2=\"190\" class=\"gr\"/><line x1=\"330.1\" y1=\"190\" x2=\"330.1\" y2=\"194\" class=\"ax\"/><text x=\"330.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">500</text><line x1=\"330.1\" y1=\"14\" x2=\"330.1\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"154.8\" x2=\"52\" y2=\"154.8\" class=\"ax\"/><text x=\"45\" y=\"158.8\" class=\"tk\" text-anchor=\"end\">0.4</text><line x1=\"52\" y1=\"154.8\" x2=\"344\" y2=\"154.8\" class=\"gr\"/><line x1=\"48\" y1=\"119.6\" x2=\"52\" y2=\"119.6\" class=\"ax\"/><text x=\"45\" y=\"123.6\" class=\"tk\" text-anchor=\"end\">0.8</text><line x1=\"52\" y1=\"119.6\" x2=\"344\" y2=\"119.6\" class=\"gr\"/><line x1=\"48\" y1=\"84.4\" x2=\"52\" y2=\"84.4\" class=\"ax\"/><text x=\"45\" y=\"88.4\" class=\"tk\" text-anchor=\"end\">1.2</text><line x1=\"52\" y1=\"84.4\" x2=\"344\" y2=\"84.4\" class=\"gr\"/><line x1=\"48\" y1=\"49.2\" x2=\"52\" y2=\"49.2\" class=\"ax\"/><text x=\"45\" y=\"53.2\" class=\"tk\" text-anchor=\"end\">1.6</text><line x1=\"52\" y1=\"49.2\" x2=\"344\" y2=\"49.2\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 330.1,35.1\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">accelerating pd / V</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">v² / 10¹⁴ m² s⁻²</text></svg><br>What is the gradient of the graph equal to?",
+  "options": [
+   "\\(\\dfrac{e}{2m}\\)",
+   "\\(\\dfrac{e}{m}\\)",
+   "\\(\\dfrac{2e}{m}\\)",
+   "\\(\\dfrac{2m}{e}\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "divided by 2 instead of multiplying when rearranging ½mv² = eV",
+   "left out the ½ in the kinetic energy",
+   null,
+   "turned the fraction upside down"
+  ],
+  "solution": "\\(\\frac12mv^2 = eV\\), so \\(v^2 = \\dfrac{2e}{m}V\\). The gradient is \\(\\dfrac{2e}{m}\\), about \\(3.5 \\times 10^{11}\\text{ C kg}^{-1}\\).",
+  "kind": "graph",
+  "diff": 1,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Thermionic emission of electrons"
+ },
+ {
+  "id": "P312-311",
+  "spec": [
+   "3.12.1.3"
+  ],
+  "q": "In a fine-beam tube, electrons are accelerated from rest through a constant pd and then move in a circle in a uniform magnetic field. The graph shows how the flux density \\(B\\) needed varies with \\(\\dfrac1r\\), where \\(r\\) is the radius of the circle.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"B / mT against (1/r) / m⁻¹\"><desc>Graph of B / mT (y) against (1/r) / m⁻¹ (x), straight lines joining: (0, 0) → (25, 1.5)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"107.1\" y1=\"190\" x2=\"107.1\" y2=\"194\" class=\"ax\"/><text x=\"107.1\" y=\"206\" class=\"tk\" text-anchor=\"middle\">5</text><line x1=\"107.1\" y1=\"14\" x2=\"107.1\" y2=\"190\" class=\"gr\"/><line x1=\"162.2\" y1=\"190\" x2=\"162.2\" y2=\"194\" class=\"ax\"/><text x=\"162.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">10</text><line x1=\"162.2\" y1=\"14\" x2=\"162.2\" y2=\"190\" class=\"gr\"/><line x1=\"217.3\" y1=\"190\" x2=\"217.3\" y2=\"194\" class=\"ax\"/><text x=\"217.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">15</text><line x1=\"217.3\" y1=\"14\" x2=\"217.3\" y2=\"190\" class=\"gr\"/><line x1=\"272.4\" y1=\"190\" x2=\"272.4\" y2=\"194\" class=\"ax\"/><text x=\"272.4\" y=\"206\" class=\"tk\" text-anchor=\"middle\">20</text><line x1=\"272.4\" y1=\"14\" x2=\"272.4\" y2=\"190\" class=\"gr\"/><line x1=\"327.5\" y1=\"190\" x2=\"327.5\" y2=\"194\" class=\"ax\"/><text x=\"327.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">25</text><line x1=\"327.5\" y1=\"14\" x2=\"327.5\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"160.7\" x2=\"52\" y2=\"160.7\" class=\"ax\"/><text x=\"45\" y=\"164.7\" class=\"tk\" text-anchor=\"end\">0.3</text><line x1=\"52\" y1=\"160.7\" x2=\"344\" y2=\"160.7\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">0.6</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"102.0\" x2=\"52\" y2=\"102.0\" class=\"ax\"/><text x=\"45\" y=\"106.0\" class=\"tk\" text-anchor=\"end\">0.9</text><line x1=\"52\" y1=\"102.0\" x2=\"344\" y2=\"102.0\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">1.2</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"43.3\" x2=\"52\" y2=\"43.3\" class=\"ax\"/><text x=\"45\" y=\"47.3\" class=\"tk\" text-anchor=\"end\">1.5</text><line x1=\"52\" y1=\"43.3\" x2=\"344\" y2=\"43.3\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">1.8</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,190.0 327.5,43.3\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">(1/r) / m⁻¹</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">B / mT</text></svg><br>What is the accelerating pd?",
+  "options": [
+   "\\(160\\text{ V}\\)",
+   "\\(320\\text{ V}\\)",
+   "\\(630\\text{ V}\\)",
+   "\\(1300\\text{ V}\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "squared the ½ as well as the speed in the kinetic energy",
+   null,
+   "left out the ½ in the kinetic energy",
+   "moved the ½ to the wrong side when rearranging"
+  ],
+  "solution": "\\(\\dfrac{mv^2}{r} = Bev\\) and \\(\\frac12mv^2 = eV\\) give \\(V = \\dfrac{(Br)^2}{2} \\times \\dfrac em\\). The gradient is \\(Br = \\dfrac{1.5 \\times 10^{-3}}{25} = 6.0 \\times 10^{-5}\\text{ T m}\\). \\(V = \\dfrac{(6.0 \\times 10^{-5})^2 \\times 1.76 \\times 10^{11}}{2} = 320\\text{ V}\\).",
+  "kind": "graph",
+  "diff": 3,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Specific charge of the electron"
+ },
+ {
+  "id": "P312-614",
+  "spec": [
+   "3.12.2.2"
+  ],
+  "q": "In a double-slit experiment with coherent light, each slit on its own gives an intensity \\(I\\) at the centre of the screen. Intensity is proportional to the square of the amplitude. Suppose that corpuscles from both slits could reach the centre. Which row gives the intensity there with both slits open, according to each theory?",
+  "options": [
+   "wave theory: \\(2I\\); corpuscular theory: \\(2I\\)",
+   "wave theory: \\(4I\\); corpuscular theory: \\(2I\\)",
+   "wave theory: \\(2I\\); corpuscular theory: \\(4I\\)",
+   "wave theory: \\(4I\\); corpuscular theory: \\(4I\\)"
+  ],
+  "answer": 1,
+  "why": [
+   "waves in phase add their amplitudes, and doubling the amplitude makes the intensity 4 times greater",
+   null,
+   "this is the wrong way round: numbers of corpuscles simply add",
+   "twice as many corpuscles arrive, which doubles the intensity"
+  ],
+  "solution": "The waves arrive in phase at the centre, so the amplitude doubles and the intensity becomes \\(2^2 = 4\\) times greater. In the corpuscular theory twice as many corpuscles arrive, so the intensity only doubles.",
+  "kind": "concept",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Significance of Young's double slits experiment"
+ },
+ {
+  "id": "P312-1013",
+  "spec": [
+   "3.12.2.6"
+  ],
+  "q": "The graph shows how the current in a scanning tunnelling microscope varies with the gap between the tip and the surface.<br><svg class=\"fig\" viewBox=\"0 0 360 230\" style=\"max-width:360px\" role=\"img\" aria-label=\"tunnelling current / nA against gap between tip and surface / nm\"><desc>Graph of tunnelling current / nA (y) against gap between tip and surface / nm (x), straight lines joining: (0.5, 8) → (0.505, 7.464) → (0.51, 6.964) → (0.515, 6.498) → (0.52, 6.063) → (0.525, 5.657) → (0.53, 5.278) → (0.535, 4.925) → (0.54, 4.595) → (0.545, 4.287) → (0.55, 4) → (0.555, 3.732) → (0.56, 3.482) → (0.565, 3.249) → (0.57, 3.031) → (0.575, 2.828) → (0.58, 2.639) → (0.585, 2.462) → (0.59, 2.297) → (0.595, 2.144) → (0.6, 2) → (0.605, 1.866) → (0.61, 1.741) → (0.615, 1.625) → (0.62, 1.516) → (0.625, 1.414) → (0.63, 1.32) → (0.635, 1.231) → (0.64, 1.149) → (0.645, 1.072) → (0.65, 1) → (0.655, 0.933) → (0.66, 0.8706) → (0.665, 0.8123) → (0.67, 0.7579) → (0.675, 0.7071) → (0.68, 0.6598) → (0.685, 0.6156) → (0.69, 0.5743) → (0.695, 0.5359) → (0.7, 0.5) → (0.705, 0.4665) → (0.71, 0.4353) → (0.715, 0.4061) → (0.72, 0.3789) → (0.725, 0.3536) → (0.73, 0.3299) → (0.735, 0.3078) → (0.74, 0.2872) → (0.745, 0.2679) → (0.75, 0.25)</desc><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"190\" class=\"ax\"/><line x1=\"52.0\" y1=\"190\" x2=\"52.0\" y2=\"194\" class=\"ax\"/><text x=\"52.0\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.5</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"190\" class=\"gr\"/><line x1=\"108.2\" y1=\"190\" x2=\"108.2\" y2=\"194\" class=\"ax\"/><text x=\"108.2\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.55</text><line x1=\"108.2\" y1=\"14\" x2=\"108.2\" y2=\"190\" class=\"gr\"/><line x1=\"164.3\" y1=\"190\" x2=\"164.3\" y2=\"194\" class=\"ax\"/><text x=\"164.3\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"164.3\" y1=\"14\" x2=\"164.3\" y2=\"190\" class=\"gr\"/><line x1=\"220.5\" y1=\"190\" x2=\"220.5\" y2=\"194\" class=\"ax\"/><text x=\"220.5\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.65</text><line x1=\"220.5\" y1=\"14\" x2=\"220.5\" y2=\"190\" class=\"gr\"/><line x1=\"276.6\" y1=\"190\" x2=\"276.6\" y2=\"194\" class=\"ax\"/><text x=\"276.6\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.7</text><line x1=\"276.6\" y1=\"14\" x2=\"276.6\" y2=\"190\" class=\"gr\"/><line x1=\"332.8\" y1=\"190\" x2=\"332.8\" y2=\"194\" class=\"ax\"/><text x=\"332.8\" y=\"206\" class=\"tk\" text-anchor=\"middle\">0.75</text><line x1=\"332.8\" y1=\"14\" x2=\"332.8\" y2=\"190\" class=\"gr\"/><line x1=\"48\" y1=\"190.0\" x2=\"52\" y2=\"190.0\" class=\"ax\"/><text x=\"45\" y=\"194.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"190.0\" x2=\"344\" y2=\"190.0\" class=\"gr\"/><line x1=\"48\" y1=\"170.4\" x2=\"52\" y2=\"170.4\" class=\"ax\"/><text x=\"45\" y=\"174.4\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"170.4\" x2=\"344\" y2=\"170.4\" class=\"gr\"/><line x1=\"48\" y1=\"150.9\" x2=\"52\" y2=\"150.9\" class=\"ax\"/><text x=\"45\" y=\"154.9\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"150.9\" x2=\"344\" y2=\"150.9\" class=\"gr\"/><line x1=\"48\" y1=\"131.3\" x2=\"52\" y2=\"131.3\" class=\"ax\"/><text x=\"45\" y=\"135.3\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"131.3\" x2=\"344\" y2=\"131.3\" class=\"gr\"/><line x1=\"48\" y1=\"111.8\" x2=\"52\" y2=\"111.8\" class=\"ax\"/><text x=\"45\" y=\"115.8\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"111.8\" x2=\"344\" y2=\"111.8\" class=\"gr\"/><line x1=\"48\" y1=\"92.2\" x2=\"52\" y2=\"92.2\" class=\"ax\"/><text x=\"45\" y=\"96.2\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"92.2\" x2=\"344\" y2=\"92.2\" class=\"gr\"/><line x1=\"48\" y1=\"72.7\" x2=\"52\" y2=\"72.7\" class=\"ax\"/><text x=\"45\" y=\"76.7\" class=\"tk\" text-anchor=\"end\">6</text><line x1=\"52\" y1=\"72.7\" x2=\"344\" y2=\"72.7\" class=\"gr\"/><line x1=\"48\" y1=\"53.1\" x2=\"52\" y2=\"53.1\" class=\"ax\"/><text x=\"45\" y=\"57.1\" class=\"tk\" text-anchor=\"end\">7</text><line x1=\"52\" y1=\"53.1\" x2=\"344\" y2=\"53.1\" class=\"gr\"/><line x1=\"48\" y1=\"33.6\" x2=\"52\" y2=\"33.6\" class=\"ax\"/><text x=\"45\" y=\"37.6\" class=\"tk\" text-anchor=\"end\">8</text><line x1=\"52\" y1=\"33.6\" x2=\"344\" y2=\"33.6\" class=\"gr\"/><line x1=\"48\" y1=\"14.0\" x2=\"52\" y2=\"14.0\" class=\"ax\"/><text x=\"45\" y=\"18.0\" class=\"tk\" text-anchor=\"end\">9</text><line x1=\"52\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" class=\"gr\"/><polyline points=\"52.0,33.6 57.6,44.0 63.2,53.8 68.8,62.9 74.5,71.4 80.1,79.4 85.7,86.8 91.3,93.7 96.9,100.1 102.5,106.2 108.2,111.8 113.8,117.0 119.4,121.9 125.0,126.5 130.6,130.7 136.2,134.7 141.8,138.4 147.5,141.9 153.1,145.1 158.7,148.1 164.3,150.9 169.9,153.5 175.5,156.0 181.2,158.2 186.8,160.4 192.4,162.3 198.0,164.2 203.6,165.9 209.2,167.5 214.8,169.0 220.5,170.4 226.1,171.8 231.7,173.0 237.3,174.1 242.9,175.2 248.5,176.2 254.2,177.1 259.8,178.0 265.4,178.8 271.0,179.5 276.6,180.2 282.2,180.9 287.8,181.5 293.5,182.1 299.1,182.6 304.7,183.1 310.3,183.5 315.9,184.0 321.5,184.4 327.2,184.8 332.8,185.1\" class=\"ln\"/><text x=\"198.0\" y=\"226\" class=\"lb\" text-anchor=\"middle\">gap between tip and surface / nm</text><text x=\"12\" y=\"102.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 102.0)\">tunnelling current / nA</text></svg><br>The tip moves across the surface at a constant height, and the current rises from \\(2\\text{ nA}\\) to \\(8\\text{ nA}\\). What has the tip passed over?",
+  "options": [
+   "a bump \\(0.10\\text{ nm}\\) high",
+   "a bump \\(0.05\\text{ nm}\\) high",
+   "a dip \\(0.05\\text{ nm}\\) deep",
+   "a dip \\(0.10\\text{ nm}\\) deep"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "the current doubles for each 0.05 nm; here it becomes 4 times greater",
+   "a dip would make the gap wider and the current smaller; the current has also doubled twice",
+   "a dip would make the gap wider and the current smaller"
+  ],
+  "solution": "The gap is \\(0.60\\text{ nm}\\) when the current is \\(2\\text{ nA}\\) and \\(0.50\\text{ nm}\\) when it is \\(8\\text{ nA}\\). The gap has become \\(0.10\\text{ nm}\\) smaller, so the surface is \\(0.10\\text{ nm}\\) higher.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Electron microscopes"
+ },
+ {
+  "id": "P312-1311",
+  "spec": [
+   "3.12.3.3"
+  ],
+  "q": "The graph shows how the ratio \\(\\dfrac{t}{t_0}\\) of dilated time to proper time varies with speed.<br><svg class=\"fig\" viewBox=\"0 0 360 260\" style=\"max-width:360px\" role=\"img\" aria-label=\"t / t₀ against speed as a fraction of c\"><desc>Graph of t / t₀ (y) against speed as a fraction of c (x), straight lines joining: (0, 1) → (0.01, 1) → (0.02, 1) → (0.03, 1) → (0.04, 1.001) → (0.05, 1.001) → (0.06, 1.002) → (0.07, 1.002) → (0.08, 1.003) → (0.09, 1.004) → (0.1, 1.005) → (0.11, 1.006) → (0.12, 1.007) → (0.13, 1.009) → (0.14, 1.01) → (0.15, 1.011) → (0.16, 1.013) → (0.17, 1.015) → (0.18, 1.017) → (0.19, 1.019) → (0.2, 1.021) → (0.21, 1.023) → (0.22, 1.025) → (0.23, 1.028) → (0.24, 1.03) → (0.25, 1.033) → (0.26, 1.036) → (0.27, 1.039) → (0.28, 1.042) → (0.29, 1.045) → (0.3, 1.048) → (0.31, 1.052) → (0.32, 1.056) → (0.33, 1.059) → (0.34, 1.063) → (0.35, 1.068) → (0.36, 1.072) → (0.37, 1.076) → (0.38, 1.081) → (0.39, 1.086) → (0.4, 1.091) → (0.41, 1.096) → (0.42, 1.102) → (0.43, 1.108) → (0.44, 1.114) → (0.45, 1.12) → (0.46, 1.126) → (0.47, 1.133) → (0.48, 1.14) → (0.49, 1.147) → (0.5, 1.155) → (0.51, 1.163) → (0.52, 1.171) → (0.53, 1.179) → (0.54, 1.188) → (0.55, 1.197) → (0.56, 1.207) → (0.57, 1.217) → (0.58, 1.228) → (0.59, 1.239) → (0.6, 1.25) → (0.61, 1.262) → (0.62, 1.275) → (0.63, 1.288) → (0.64, 1.301) → (0.65, 1.316) → (0.66, 1.331) → (0.67, 1.347) → (0.68, 1.364) → (0.69, 1.382) → (0.7, 1.4) → (0.71, 1.42) → (0.72, 1.441) → (0.73, 1.463) → (0.74, 1.487) → (0.75, 1.512) → (0.76, 1.539) → (0.77, 1.567) → (0.78, 1.598) → (0.79, 1.631) → (0.8, 1.667) → (0.81, 1.705) → (0.82, 1.747) → (0.83, 1.793) → (0.84, 1.843) → (0.85, 1.898) → (0.86, 1.96) → (0.87, 2.028) → (0.88, 2.105) → (0.89, 2.193) → (0.9, 2.294) → (0.91, 2.412) → (0.92, 2.552) → (0.93, 2.721) → (0.94, 2.931) → (0.95, 3.203) → (0.96, 3.571) → (0.97, 4.113) → (0.98, 5.025). Labels: 'P' at (0.79, 2.15). Marked points: (0.866025, 2)</desc><line x1=\"52\" y1=\"220.0\" x2=\"344\" y2=\"220.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"220\" class=\"ax\"/><line x1=\"52.0\" y1=\"220\" x2=\"52.0\" y2=\"224\" class=\"ax\"/><text x=\"52.0\" y=\"236\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"220\" class=\"gr\"/><line x1=\"110.4\" y1=\"220\" x2=\"110.4\" y2=\"224\" class=\"ax\"/><text x=\"110.4\" y=\"236\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"110.4\" y1=\"14\" x2=\"110.4\" y2=\"220\" class=\"gr\"/><line x1=\"168.8\" y1=\"220\" x2=\"168.8\" y2=\"224\" class=\"ax\"/><text x=\"168.8\" y=\"236\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"168.8\" y1=\"14\" x2=\"168.8\" y2=\"220\" class=\"gr\"/><line x1=\"227.2\" y1=\"220\" x2=\"227.2\" y2=\"224\" class=\"ax\"/><text x=\"227.2\" y=\"236\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"227.2\" y1=\"14\" x2=\"227.2\" y2=\"220\" class=\"gr\"/><line x1=\"285.6\" y1=\"220\" x2=\"285.6\" y2=\"224\" class=\"ax\"/><text x=\"285.6\" y=\"236\" class=\"tk\" text-anchor=\"middle\">0.8</text><line x1=\"285.6\" y1=\"14\" x2=\"285.6\" y2=\"220\" class=\"gr\"/><line x1=\"344.0\" y1=\"220\" x2=\"344.0\" y2=\"224\" class=\"ax\"/><text x=\"344.0\" y=\"236\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"344.0\" y1=\"14\" x2=\"344.0\" y2=\"220\" class=\"gr\"/><line x1=\"48\" y1=\"220.0\" x2=\"52\" y2=\"220.0\" class=\"ax\"/><text x=\"45\" y=\"224.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"220.0\" x2=\"344\" y2=\"220.0\" class=\"gr\"/><line x1=\"48\" y1=\"180.4\" x2=\"52\" y2=\"180.4\" class=\"ax\"/><text x=\"45\" y=\"184.4\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"180.4\" x2=\"344\" y2=\"180.4\" class=\"gr\"/><line x1=\"48\" y1=\"140.8\" x2=\"52\" y2=\"140.8\" class=\"ax\"/><text x=\"45\" y=\"144.8\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"140.8\" x2=\"344\" y2=\"140.8\" class=\"gr\"/><line x1=\"48\" y1=\"101.2\" x2=\"52\" y2=\"101.2\" class=\"ax\"/><text x=\"45\" y=\"105.2\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"101.2\" x2=\"344\" y2=\"101.2\" class=\"gr\"/><line x1=\"48\" y1=\"61.5\" x2=\"52\" y2=\"61.5\" class=\"ax\"/><text x=\"45\" y=\"65.5\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"61.5\" x2=\"344\" y2=\"61.5\" class=\"gr\"/><line x1=\"48\" y1=\"21.9\" x2=\"52\" y2=\"21.9\" class=\"ax\"/><text x=\"45\" y=\"25.9\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"21.9\" x2=\"344\" y2=\"21.9\" class=\"gr\"/><polyline points=\"52.0,180.4 54.9,180.4 57.8,180.4 60.8,180.4 63.7,180.3 66.6,180.3 69.5,180.3 72.4,180.3 75.4,180.3 78.3,180.2 81.2,180.2 84.1,180.1 87.0,180.1 90.0,180.0 92.9,180.0 95.8,179.9 98.7,179.9 101.6,179.8 104.6,179.7 107.5,179.6 110.4,179.6 113.3,179.5 116.2,179.4 119.2,179.3 122.1,179.2 125.0,179.1 127.9,179.0 130.8,178.8 133.8,178.7 136.7,178.6 139.6,178.5 142.5,178.3 145.4,178.2 148.4,178.0 151.3,177.9 154.2,177.7 157.1,177.5 160.0,177.4 163.0,177.2 165.9,177.0 168.8,176.8 171.7,176.6 174.6,176.3 177.6,176.1 180.5,175.9 183.4,175.6 186.3,175.4 189.2,175.1 192.2,174.8 195.1,174.6 198.0,174.2 200.9,173.9 203.8,173.6 206.8,173.3 209.7,172.9 212.6,172.6 215.5,172.2 218.4,171.8 221.4,171.4 224.3,170.9 227.2,170.5 230.1,170.0 233.0,169.5 236.0,169.0 238.9,168.5 241.8,167.9 244.7,167.3 247.6,166.6 250.6,166.0 253.5,165.3 256.4,164.5 259.3,163.7 262.2,162.9 265.2,162.0 268.1,161.1 271.0,160.1 273.9,159.0 276.8,157.9 279.8,156.7 282.7,155.4 285.6,154.0 288.5,152.5 291.4,150.8 294.4,149.0 297.3,147.0 300.2,144.8 303.1,142.4 306.0,139.7 309.0,136.6 311.9,133.1 314.8,129.1 317.7,124.4 320.6,118.9 323.6,112.2 326.5,103.9 329.4,93.1 332.3,78.5 335.2,57.1 338.2,20.9\" class=\"ln\"/><text x=\"282.7\" y=\"134.8\" class=\"lb\" text-anchor=\"middle\">P</text><path d=\"M300.9,136.8 L308.9,144.8 M300.9,144.8 L308.9,136.8\" class=\"pt\"/><text x=\"198.0\" y=\"256\" class=\"lb\" text-anchor=\"middle\">speed as a fraction of c</text><text x=\"12\" y=\"117.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 117.0)\">t / t₀</text></svg><br>A beam of unstable particles moves at the speed marked P. The half-life of the particles at rest is \\(1.5\\ \\mu\\text{s}\\). What fraction of the particles is left after \\(6.0\\ \\mu\\text{s}\\) in the laboratory?",
+  "options": [
+   "\\(\\dfrac{1}{256}\\)",
+   "\\(\\dfrac{1}{16}\\)",
+   "\\(\\dfrac14\\)",
+   "\\(\\dfrac12\\)"
+  ],
+  "answer": 2,
+  "why": [
+   "halved the half-life; moving particles last longer in the laboratory",
+   "ignored time dilation",
+   null,
+   "found the number of half-lives, 2, and took the fraction as 1/2 instead of 1/2²"
+  ],
+  "solution": "At P, \\(\\dfrac{t}{t_0} = 2\\), so the half-life in the laboratory is \\(3.0\\ \\mu\\text{s}\\). In \\(6.0\\ \\mu\\text{s}\\) there are 2 half-lives, and \\(\\left(\\frac12\\right)^2 = \\frac14\\) of the particles are left.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Time dilation"
+ },
+ {
+  "id": "P312-1514",
+  "spec": [
+   "3.12.3.5"
+  ],
+  "q": "The graph shows how the ratio of the mass \\(m\\) of a particle to its rest mass \\(m_0\\) varies with its speed.<br><svg class=\"fig\" viewBox=\"0 0 420 280\" style=\"max-width:420px\" role=\"img\" aria-label=\"m / m₀ against speed as a fraction of c\"><desc>Graph of m / m₀ (y) against speed as a fraction of c (x), straight lines joining: (0, 1) → (0.01, 1) → (0.02, 1) → (0.03, 1) → (0.04, 1.001) → (0.05, 1.001) → (0.06, 1.002) → (0.07, 1.002) → (0.08, 1.003) → (0.09, 1.004) → (0.1, 1.005) → (0.11, 1.006) → (0.12, 1.007) → (0.13, 1.009) → (0.14, 1.01) → (0.15, 1.011) → (0.16, 1.013) → (0.17, 1.015) → (0.18, 1.017) → (0.19, 1.019) → (0.2, 1.021) → (0.21, 1.023) → (0.22, 1.025) → (0.23, 1.028) → (0.24, 1.03) → (0.25, 1.033) → (0.26, 1.036) → (0.27, 1.039) → (0.28, 1.042) → (0.29, 1.045) → (0.3, 1.048) → (0.31, 1.052) → (0.32, 1.056) → (0.33, 1.059) → (0.34, 1.063) → (0.35, 1.068) → (0.36, 1.072) → (0.37, 1.076) → (0.38, 1.081) → (0.39, 1.086) → (0.4, 1.091) → (0.41, 1.096) → (0.42, 1.102) → (0.43, 1.108) → (0.44, 1.114) → (0.45, 1.12) → (0.46, 1.126) → (0.47, 1.133) → (0.48, 1.14) → (0.49, 1.147) → (0.5, 1.155) → (0.51, 1.163) → (0.52, 1.171) → (0.53, 1.179) → (0.54, 1.188) → (0.55, 1.197) → (0.56, 1.207) → (0.57, 1.217) → (0.58, 1.228) → (0.59, 1.239) → (0.6, 1.25) → (0.61, 1.262) → (0.62, 1.275) → (0.63, 1.288) → (0.64, 1.301) → (0.65, 1.316) → (0.66, 1.331) → (0.67, 1.347) → (0.68, 1.364) → (0.69, 1.382) → (0.7, 1.4) → (0.71, 1.42) → (0.72, 1.441) → (0.73, 1.463) → (0.74, 1.487) → (0.75, 1.512) → (0.76, 1.539) → (0.77, 1.567) → (0.78, 1.598) → (0.79, 1.631) → (0.8, 1.667) → (0.81, 1.705) → (0.82, 1.747) → (0.83, 1.793) → (0.84, 1.843) → (0.85, 1.898) → (0.86, 1.96) → (0.87, 2.028) → (0.88, 2.105) → (0.89, 2.193) → (0.9, 2.294) → (0.91, 2.412) → (0.92, 2.552) → (0.93, 2.721) → (0.94, 2.931) → (0.95, 3.203) → (0.96, 3.571) → (0.97, 4.113) → (0.98, 5.025)</desc><line x1=\"52\" y1=\"240.0\" x2=\"404\" y2=\"240.0\" class=\"ax\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"240\" class=\"ax\"/><line x1=\"52.0\" y1=\"240\" x2=\"52.0\" y2=\"244\" class=\"ax\"/><text x=\"52.0\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"240\" class=\"gr\"/><line x1=\"87.2\" y1=\"240\" x2=\"87.2\" y2=\"244\" class=\"ax\"/><text x=\"87.2\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0.1</text><line x1=\"87.2\" y1=\"14\" x2=\"87.2\" y2=\"240\" class=\"gr\"/><line x1=\"122.4\" y1=\"240\" x2=\"122.4\" y2=\"244\" class=\"ax\"/><text x=\"122.4\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0.2</text><line x1=\"122.4\" y1=\"14\" x2=\"122.4\" y2=\"240\" class=\"gr\"/><line x1=\"157.6\" y1=\"240\" x2=\"157.6\" y2=\"244\" class=\"ax\"/><text x=\"157.6\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0.3</text><line x1=\"157.6\" y1=\"14\" x2=\"157.6\" y2=\"240\" class=\"gr\"/><line x1=\"192.8\" y1=\"240\" x2=\"192.8\" y2=\"244\" class=\"ax\"/><text x=\"192.8\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0.4</text><line x1=\"192.8\" y1=\"14\" x2=\"192.8\" y2=\"240\" class=\"gr\"/><line x1=\"228.0\" y1=\"240\" x2=\"228.0\" y2=\"244\" class=\"ax\"/><text x=\"228.0\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0.5</text><line x1=\"228.0\" y1=\"14\" x2=\"228.0\" y2=\"240\" class=\"gr\"/><line x1=\"263.2\" y1=\"240\" x2=\"263.2\" y2=\"244\" class=\"ax\"/><text x=\"263.2\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0.6</text><line x1=\"263.2\" y1=\"14\" x2=\"263.2\" y2=\"240\" class=\"gr\"/><line x1=\"298.4\" y1=\"240\" x2=\"298.4\" y2=\"244\" class=\"ax\"/><text x=\"298.4\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0.7</text><line x1=\"298.4\" y1=\"14\" x2=\"298.4\" y2=\"240\" class=\"gr\"/><line x1=\"333.6\" y1=\"240\" x2=\"333.6\" y2=\"244\" class=\"ax\"/><text x=\"333.6\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0.8</text><line x1=\"333.6\" y1=\"14\" x2=\"333.6\" y2=\"240\" class=\"gr\"/><line x1=\"368.8\" y1=\"240\" x2=\"368.8\" y2=\"244\" class=\"ax\"/><text x=\"368.8\" y=\"256\" class=\"tk\" text-anchor=\"middle\">0.9</text><line x1=\"368.8\" y1=\"14\" x2=\"368.8\" y2=\"240\" class=\"gr\"/><line x1=\"404.0\" y1=\"240\" x2=\"404.0\" y2=\"244\" class=\"ax\"/><text x=\"404.0\" y=\"256\" class=\"tk\" text-anchor=\"middle\">1</text><line x1=\"404.0\" y1=\"14\" x2=\"404.0\" y2=\"240\" class=\"gr\"/><line x1=\"48\" y1=\"240.0\" x2=\"52\" y2=\"240.0\" class=\"ax\"/><text x=\"45\" y=\"244.0\" class=\"tk\" text-anchor=\"end\">0</text><line x1=\"52\" y1=\"240.0\" x2=\"404\" y2=\"240.0\" class=\"gr\"/><line x1=\"48\" y1=\"196.5\" x2=\"52\" y2=\"196.5\" class=\"ax\"/><text x=\"45\" y=\"200.5\" class=\"tk\" text-anchor=\"end\">1</text><line x1=\"52\" y1=\"196.5\" x2=\"404\" y2=\"196.5\" class=\"gr\"/><line x1=\"48\" y1=\"153.1\" x2=\"52\" y2=\"153.1\" class=\"ax\"/><text x=\"45\" y=\"157.1\" class=\"tk\" text-anchor=\"end\">2</text><line x1=\"52\" y1=\"153.1\" x2=\"404\" y2=\"153.1\" class=\"gr\"/><line x1=\"48\" y1=\"109.6\" x2=\"52\" y2=\"109.6\" class=\"ax\"/><text x=\"45\" y=\"113.6\" class=\"tk\" text-anchor=\"end\">3</text><line x1=\"52\" y1=\"109.6\" x2=\"404\" y2=\"109.6\" class=\"gr\"/><line x1=\"48\" y1=\"66.2\" x2=\"52\" y2=\"66.2\" class=\"ax\"/><text x=\"45\" y=\"70.2\" class=\"tk\" text-anchor=\"end\">4</text><line x1=\"52\" y1=\"66.2\" x2=\"404\" y2=\"66.2\" class=\"gr\"/><line x1=\"48\" y1=\"22.7\" x2=\"52\" y2=\"22.7\" class=\"ax\"/><text x=\"45\" y=\"26.7\" class=\"tk\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"22.7\" x2=\"404\" y2=\"22.7\" class=\"gr\"/><polyline points=\"52.0,196.5 55.5,196.5 59.0,196.5 62.6,196.5 66.1,196.5 69.6,196.5 73.1,196.5 76.6,196.5 80.2,196.4 83.7,196.4 87.2,196.3 90.7,196.3 94.2,196.2 97.8,196.1 101.3,196.1 104.8,196.1 108.3,196.0 111.8,195.9 115.4,195.8 118.9,195.7 122.4,195.6 125.9,195.5 129.4,195.5 133.0,195.3 136.5,195.2 140.0,195.1 143.5,195.0 147.0,194.8 150.6,194.7 154.1,194.6 157.6,194.5 161.1,194.3 164.6,194.1 168.2,194.0 171.7,193.8 175.2,193.6 178.7,193.4 182.2,193.2 185.8,193.0 189.3,192.8 192.8,192.6 196.3,192.4 199.8,192.1 203.4,191.8 206.9,191.6 210.4,191.3 213.9,191.1 217.4,190.8 221.0,190.5 224.5,190.1 228.0,189.8 231.5,189.5 235.0,189.1 238.6,188.8 242.1,188.4 245.6,188.0 249.1,187.5 252.6,187.1 256.2,186.6 259.7,186.2 263.2,185.7 266.7,185.2 270.2,184.6 273.8,184.0 277.3,183.5 280.8,182.8 284.3,182.2 287.8,181.5 291.4,180.7 294.9,179.9 298.4,179.2 301.9,178.3 305.4,177.4 309.0,176.4 312.5,175.4 316.0,174.3 319.5,173.1 323.0,171.9 326.6,170.5 330.1,169.1 333.6,167.5 337.1,165.9 340.6,164.1 344.2,162.1 347.7,159.9 351.2,157.5 354.7,154.8 358.2,151.9 361.8,148.5 365.3,144.7 368.8,140.3 372.3,135.2 375.8,129.1 379.4,121.7 382.9,112.6 386.4,100.8 389.9,84.8 393.4,61.2 397.0,21.6\" class=\"ln\"/><text x=\"228.0\" y=\"276\" class=\"lb\" text-anchor=\"middle\">speed as a fraction of c</text><text x=\"12\" y=\"127.0\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(-90 12 127.0)\">m / m₀</text></svg><br>At what speed is the kinetic energy of the particle 1.5 times its rest energy?",
+  "options": [
+   "\\(0.60c\\)",
+   "\\(0.75c\\)",
+   "\\(0.84c\\)",
+   "\\(0.92c\\)"
+  ],
+  "answer": 3,
+  "why": [
+   "used 1 − v/c = 1/2.5 instead of 1 − v²/c² = 1/2.5²",
+   "took the ratio as 1.5, leaving out the rest energy",
+   "left out the final square root",
+   null
+  ],
+  "solution": "Total energy \\(= mc^2 = E_k + m_0c^2 = 2.5m_0c^2\\), so \\(\\dfrac{m}{m_0} = 2.5\\). The graph gives a speed of about \\(0.92c\\).",
+  "kind": "graph",
+  "diff": 2,
+  "numeric": true,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Mass and energy"
+ },
+ {
+  "id": "P32-820",
+  "spec": [
+   "3.2.2.1"
+  ],
+  "q": "Light of different wavelengths λ falls in turn on a metal surface. The longest wavelengths used release no electrons. Which graph shows how the maximum kinetic energy E of the photoelectrons varies with wavelength?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of E (vertical) against λ (horizontal), origin on the left. a straight line that falls and meets the λ axis</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">E</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">λ</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"72.0,22.0 173.2,110.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of E (vertical) against λ (horizontal), origin on the left. a straight line that rises from a point on the λ axis</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">E</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">λ</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"81.2,110.0 191.6,22.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of E (vertical) against λ (horizontal), origin on the left. a curve that falls less and less steeply and never meets the λ axis</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">E</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">λ</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"72.0,22.0 74.2,25.9 76.3,29.5 78.4,32.8 80.6,35.8 82.7,38.6 84.9,41.2 87.0,43.7 89.2,45.9 91.3,48.0 93.5,50.0 95.6,51.9 97.8,53.6 99.9,55.2 102.0,56.8 104.2,58.2 106.4,59.6 108.5,60.9 110.6,62.2 112.8,63.4 114.9,64.5 117.1,65.6 119.2,66.6 121.4,67.6 123.5,68.5 125.7,69.4 127.8,70.2 130.0,71.1 132.1,71.8 134.2,72.6 136.4,73.3 138.6,74.0 140.7,74.7 142.8,75.3 145.0,76.0 147.1,76.6 149.3,77.2 151.4,77.7 153.6,78.3 155.7,78.8 157.9,79.3 160.0,79.8 162.2,80.3 164.3,80.7 166.4,81.2 168.6,81.6 170.8,82.0 172.9,82.4 175.0,82.8 177.2,83.2 179.3,83.6 181.5,84.0 183.6,84.3 185.8,84.7 187.9,85.0 190.1,85.3 192.2,85.7 194.4,86.0 196.5,86.3 198.6,86.5 200.8,86.8\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of E (vertical) against λ (horizontal), origin on the left. a curve that falls less and less steeply and meets the λ axis</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">E</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">λ</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"72.0,22.0 73.7,26.5 75.4,30.8 77.1,34.7 78.8,38.4 80.4,41.8 82.1,45.1 83.8,48.1 85.5,51.0 87.2,53.8 88.9,56.3 90.5,58.8 92.2,61.1 93.9,63.3 95.6,65.4 97.3,67.4 99.0,69.3 100.7,71.2 102.4,72.9 104.1,74.6 105.7,76.2 107.4,77.7 109.1,79.2 110.8,80.6 112.5,81.9 114.2,83.2 115.8,84.5 117.5,85.7 119.2,86.8 120.9,88.0 122.6,89.0 124.3,90.1 126.0,91.1 127.7,92.1 129.4,93.0 131.0,93.9 132.7,94.8 134.4,95.7 136.1,96.5 137.8,97.3 139.5,98.1 141.1,98.9 142.8,99.6 144.5,100.3 146.2,101.0 147.9,101.7 149.6,102.4 151.3,103.0 153.0,103.6 154.7,104.2 156.3,104.8 158.0,105.4 159.7,106.0 161.4,106.5 163.1,107.0 164.8,107.6 166.4,108.1 168.1,108.6 169.8,109.1 171.5,109.5 173.2,110.0\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 3,
+  "why": [
+   "E falls in a straight line with decreasing frequency, but frequency is inversely proportional to wavelength",
+   "this is the shape for E against frequency",
+   "this is the photon energy; the work function must be subtracted, so there is a longest wavelength that releases electrons",
+   null
+  ],
+  "solution": "\\(E = \\dfrac{hc}{\\lambda} - \\phi\\). As \\(\\lambda\\) increases \\(E\\) falls along a curve, and it reaches zero at the threshold wavelength.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "The photoelectric effect"
+ },
+ {
+  "id": "P33-118",
+  "spec": [
+   "3.3.1.1"
+  ],
+  "q": "A wave travels to the right along a string. The graph shows the displacement y of the string against distance x at time t = 0. P is a point on the string.<br><svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of y (vertical) against x (horizontal), origin on the left, zero half-way up; lines: (0, 0) → (0.19, 0.7) → (0.38, 0.11) → (0.57, -0.68) → (0.76, -0.22) → (0.95, 0.65). P is the point on the string where the curve first crosses the x axis after the start, going downwards</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">y</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">x</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,60.0 28.0,57.1 29.9,54.2 31.8,51.4 33.8,48.6 35.7,45.9 37.6,43.3 39.6,40.8 41.5,38.5 43.5,36.2 45.4,34.2 47.4,32.3 49.3,30.6 51.2,29.2 53.2,27.9 55.1,26.9 57.1,26.0 59.0,25.5 61.0,25.1 62.9,25.0 64.8,25.1 66.8,25.5 68.7,26.1 70.7,27.0 72.6,28.0 74.6,29.3 76.5,30.8 78.4,32.5 80.4,34.4 82.3,36.5 84.3,38.7 86.2,41.1 88.2,43.6 90.1,46.2 92.0,48.9 94.0,51.7 95.9,54.5 97.9,57.4 99.8,60.3 101.8,63.2 103.7,66.1 105.6,68.9 107.6,71.7 109.5,74.4 111.4,77.0 113.4,79.4 115.4,81.8 117.3,84.0 119.2,86.0 121.2,87.9 123.1,89.5 125.0,91.0 127.0,92.2 128.9,93.2 130.9,94.0 132.8,94.6 134.8,94.9 136.7,95.0 138.6,94.8 140.6,94.4 142.5,93.8 144.5,92.9 146.4,91.8 148.4,90.5 150.3,89.0 152.2,87.3 154.2,85.4 156.1,83.3 158.1,81.1 160.0,78.7 162.0,76.2 163.9,73.5 165.8,70.8 167.8,68.0 169.7,65.2 171.7,62.3 173.6,59.4 175.6,56.5 177.5,53.6 179.4,50.8 181.4,48.0 183.3,45.3 185.3,42.8 187.2,40.3 189.2,38.0 191.1,35.8 193.0,33.8 195.0,32.0 196.9,30.3 198.8,28.9 200.8,27.7\" class=\"ln\" fill=\"none\"/><circle cx=\"99.6\" cy=\"60\" r=\"3\" class=\"ln\" style=\"fill:currentColor\"/><text x=\"104\" y=\"54\" class=\"tk\">P</text></svg><br>Which graph shows how the displacement of P varies with time t?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of y (vertical) against t (horizontal), origin on the left, zero half-way up. starts at zero and first goes down</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">y</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,60.0 28.0,62.9 29.9,65.8 31.8,68.6 33.8,71.4 35.7,74.1 37.6,76.7 39.6,79.2 41.5,81.5 43.5,83.8 45.4,85.8 47.4,87.7 49.3,89.4 51.2,90.8 53.2,92.1 55.1,93.1 57.1,94.0 59.0,94.5 61.0,94.9 62.9,95.0 64.8,94.9 66.8,94.5 68.7,93.9 70.7,93.0 72.6,92.0 74.6,90.7 76.5,89.2 78.4,87.5 80.4,85.6 82.3,83.5 84.3,81.3 86.2,78.9 88.2,76.4 90.1,73.8 92.0,71.1 94.0,68.3 95.9,65.5 97.9,62.6 99.8,59.7 101.8,56.8 103.7,53.9 105.6,51.1 107.6,48.3 109.5,45.6 111.4,43.0 113.4,40.6 115.4,38.2 117.3,36.0 119.2,34.0 121.2,32.1 123.1,30.5 125.0,29.0 127.0,27.8 128.9,26.8 130.9,26.0 132.8,25.4 134.8,25.1 136.7,25.0 138.6,25.2 140.6,25.6 142.5,26.2 144.5,27.1 146.4,28.1 148.4,29.5 150.3,31.0 152.2,32.7 154.2,34.6 156.1,36.7 158.1,38.9 160.0,41.3 162.0,43.8 163.9,46.5 165.8,49.2 167.8,52.0 169.7,54.8 171.7,57.7 173.6,60.6 175.6,63.5 177.5,66.4 179.4,69.2 181.4,72.0 183.3,74.7 185.3,77.2 187.2,79.7 189.2,82.0 191.1,84.2 193.0,86.2 195.0,88.0 196.9,89.7 198.8,91.1 200.8,92.3\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of y (vertical) against t (horizontal), origin on the left, zero half-way up. starts at its greatest positive value</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">y</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,25.0 28.0,25.1 29.9,25.5 31.8,26.1 33.8,26.9 35.7,28.0 37.6,29.2 39.6,30.7 41.5,32.4 43.5,34.3 45.4,36.4 47.4,38.6 49.3,40.9 51.2,43.4 53.2,46.0 55.1,48.8 57.1,51.5 59.0,54.4 61.0,57.3 62.9,60.2 64.8,63.0 66.8,65.9 68.7,68.8 70.7,71.5 72.6,74.2 74.6,76.8 76.5,79.3 78.4,81.7 80.4,83.9 82.3,85.9 84.3,87.8 86.2,89.4 88.2,90.9 90.1,92.2 92.0,93.2 94.0,94.0 95.9,94.6 97.9,94.9 99.8,95.0 101.8,94.9 103.7,94.5 105.6,93.8 107.6,93.0 109.5,91.9 111.4,90.6 113.4,89.1 115.4,87.4 117.3,85.5 119.2,83.4 121.2,81.2 123.1,78.8 125.0,76.3 127.0,73.7 128.9,71.0 130.9,68.2 132.8,65.3 134.8,62.4 136.7,59.5 138.6,56.6 140.6,53.8 142.5,50.9 144.5,48.2 146.4,45.5 148.4,42.9 150.3,40.4 152.2,38.1 154.2,35.9 156.1,33.9 158.1,32.0 160.0,30.4 162.0,29.0 163.9,27.7 165.8,26.7 167.8,25.9 169.7,25.4 171.7,25.1 173.6,25.0 175.6,25.2 177.5,25.6 179.4,26.2 181.4,27.1 183.3,28.2 185.3,29.5 187.2,31.1 189.2,32.8 191.1,34.7 193.0,36.8 195.0,39.1 196.9,41.5 198.8,44.0 200.8,46.6\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of y (vertical) against t (horizontal), origin on the left, zero half-way up. starts at zero and first goes up</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">y</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,60.0 28.0,57.1 29.9,54.2 31.8,51.4 33.8,48.6 35.7,45.9 37.6,43.3 39.6,40.8 41.5,38.5 43.5,36.2 45.4,34.2 47.4,32.3 49.3,30.6 51.2,29.2 53.2,27.9 55.1,26.9 57.1,26.0 59.0,25.5 61.0,25.1 62.9,25.0 64.8,25.1 66.8,25.5 68.7,26.1 70.7,27.0 72.6,28.0 74.6,29.3 76.5,30.8 78.4,32.5 80.4,34.4 82.3,36.5 84.3,38.7 86.2,41.1 88.2,43.6 90.1,46.2 92.0,48.9 94.0,51.7 95.9,54.5 97.9,57.4 99.8,60.3 101.8,63.2 103.7,66.1 105.6,68.9 107.6,71.7 109.5,74.4 111.4,77.0 113.4,79.4 115.4,81.8 117.3,84.0 119.2,86.0 121.2,87.9 123.1,89.5 125.0,91.0 127.0,92.2 128.9,93.2 130.9,94.0 132.8,94.6 134.8,94.9 136.7,95.0 138.6,94.8 140.6,94.4 142.5,93.8 144.5,92.9 146.4,91.8 148.4,90.5 150.3,89.0 152.2,87.3 154.2,85.4 156.1,83.3 158.1,81.1 160.0,78.7 162.0,76.2 163.9,73.5 165.8,70.8 167.8,68.0 169.7,65.2 171.7,62.3 173.6,59.4 175.6,56.5 177.5,53.6 179.4,50.8 181.4,48.0 183.3,45.3 185.3,42.8 187.2,40.3 189.2,38.0 191.1,35.8 193.0,33.8 195.0,32.0 196.9,30.3 198.8,28.9 200.8,27.7\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of y (vertical) against t (horizontal), origin on the left, zero half-way up. starts at its greatest negative value</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">y</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,95.0 28.0,94.9 29.9,94.5 31.8,93.9 33.8,93.1 35.7,92.0 37.6,90.8 39.6,89.3 41.5,87.6 43.5,85.7 45.4,83.6 47.4,81.4 49.3,79.1 51.2,76.6 53.2,74.0 55.1,71.2 57.1,68.5 59.0,65.6 61.0,62.7 62.9,59.8 64.8,57.0 66.8,54.1 68.7,51.2 70.7,48.5 72.6,45.8 74.6,43.2 76.5,40.7 78.4,38.3 80.4,36.1 82.3,34.1 84.3,32.2 86.2,30.6 88.2,29.1 90.1,27.8 92.0,26.8 94.0,26.0 95.9,25.4 97.9,25.1 99.8,25.0 101.8,25.1 103.7,25.5 105.6,26.2 107.6,27.0 109.5,28.1 111.4,29.4 113.4,30.9 115.4,32.6 117.3,34.5 119.2,36.6 121.2,38.8 123.1,41.2 125.0,43.7 127.0,46.3 128.9,49.0 130.9,51.8 132.8,54.7 134.8,57.6 136.7,60.5 138.6,63.4 140.6,66.2 142.5,69.1 144.5,71.8 146.4,74.5 148.4,77.1 150.3,79.6 152.2,81.9 154.2,84.1 156.1,86.1 158.1,88.0 160.0,89.6 162.0,91.0 163.9,92.3 165.8,93.3 167.8,94.1 169.7,94.6 171.7,94.9 173.6,95.0 175.6,94.8 177.5,94.4 179.4,93.8 181.4,92.9 183.3,91.8 185.3,90.5 187.2,88.9 189.2,87.2 191.1,85.3 193.0,83.2 195.0,80.9 196.9,78.5 198.8,76.0 200.8,73.4\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 2,
+  "why": [
+   "the string to the left of P arrives at P next, and it has a positive displacement; this is right for a wave moving to the left",
+   "the displacement of P is zero at t = 0",
+   null,
+   "the displacement of P is zero at t = 0"
+  ],
+  "solution": "At t = 0 the displacement of P is zero. The wave moves to the right, so the crest just to the left of P reaches it next. P first moves up.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Progressive waves"
+ },
+ {
+  "id": "P34-317",
+  "spec": [
+   "3.4.1.3"
+  ],
+  "q": "The graph shows how the velocity v of an object varies with time t.<br><svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of v (vertical) against t (horizontal), origin on the left, zero half-way up; lines: (0, 0.5) → (0.35, 0.5) → (0.95, -0.5)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">v</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,35.0 90.4,35.0 200.8,85.0\" class=\"ln\" fill=\"none\"/></svg><br>The displacement s is zero at t = 0. Which graph shows how s varies with time?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of s (vertical) against t (horizontal), origin on the left, zero half-way up. a straight line rising from the origin, then a curve that levels off and stays level</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">s</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,60.0 28.9,59.0 31.8,57.9 34.7,56.9 37.6,55.9 40.6,54.9 43.5,53.8 46.4,52.8 49.3,51.8 52.2,50.7 55.1,49.7 58.1,48.7 61.0,47.6 63.9,46.6 66.8,45.6 69.7,44.6 72.6,43.5 75.5,42.5 78.4,41.5 81.3,40.4 84.3,39.4 87.2,38.4 90.1,37.4 93.0,36.4 95.9,35.4 98.8,34.5 101.8,33.7 104.7,32.9 107.6,32.1 110.5,31.4 113.4,30.8 116.3,30.2 119.2,29.7 122.1,29.3 125.0,28.9 128.0,28.5 130.9,28.2 133.8,27.9 136.7,27.8 139.6,27.6 142.5,27.5 145.5,27.5 148.4,27.5 151.3,27.5 154.2,27.5 157.1,27.5 160.0,27.5 162.9,27.5 165.8,27.5 168.7,27.5 171.7,27.5 174.6,27.5 177.5,27.5 180.4,27.5 183.3,27.5 186.2,27.5 189.2,27.5 192.1,27.5 195.0,27.5 197.9,27.5 200.8,27.5\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of s (vertical) against t (horizontal), origin on the left, zero half-way up. straight sections: rising, rising less steeply, then falling</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">s</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,60.0 90.4,37.2 145.6,27.5 200.8,37.2\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of s (vertical) against t (horizontal), origin on the left, zero half-way up. a straight line rising from the origin, then a curve that rises to a maximum and falls</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">s</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,60.0 28.9,59.0 31.8,57.9 34.7,56.9 37.6,55.9 40.6,54.9 43.5,53.8 46.4,52.8 49.3,51.8 52.2,50.7 55.1,49.7 58.1,48.7 61.0,47.6 63.9,46.6 66.8,45.6 69.7,44.6 72.6,43.5 75.5,42.5 78.4,41.5 81.3,40.4 84.3,39.4 87.2,38.4 90.1,37.4 93.0,36.4 95.9,35.4 98.8,34.5 101.8,33.7 104.7,32.9 107.6,32.1 110.5,31.4 113.4,30.8 116.3,30.2 119.2,29.7 122.1,29.3 125.0,28.9 128.0,28.5 130.9,28.2 133.8,27.9 136.7,27.8 139.6,27.6 142.5,27.5 145.5,27.5 148.4,27.5 151.3,27.6 154.2,27.7 157.1,27.9 160.0,28.2 162.9,28.5 165.8,28.8 168.7,29.2 171.7,29.7 174.6,30.2 177.5,30.8 180.4,31.4 183.3,32.1 186.2,32.8 189.2,33.6 192.1,34.4 195.0,35.3 197.9,36.2 200.8,37.2\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of s (vertical) against t (horizontal), origin on the left, zero half-way up. level, then a straight line falling through zero</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">s</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,27.5 90.4,27.5 200.8,92.5\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 2,
+  "why": [
+   "the velocity becomes negative, so the object moves back towards its starting point",
+   "the velocity changes steadily after the first stage, so the displacement graph is a curve there",
+   null,
+   "this has the shape of the velocity graph; the displacement is the area under it"
+  ],
+  "solution": "While v is constant, s rises in a straight line. As v falls, the graph gets less steep. It is level when v is zero, and s then falls as v becomes negative.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Motion along a straight line"
+ },
+ {
+  "id": "P34-416",
+  "spec": [
+   "3.4.1.4"
+  ],
+  "q": "A light ball is thrown vertically upwards. Air resistance is not negligible. Which graph shows how the velocity v of the ball varies with time t until just before it lands? Upwards is positive.",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of v (vertical) against t (horizontal), origin on the left, zero half-way up. a straight line from positive to negative</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">v</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,22.5 200.8,97.5\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of v (vertical) against t (horizontal), origin on the left, zero half-way up. starts positive and falls steeply, then falls less and less steeply through zero and levels off at a negative value</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">v</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,15.8 28.9,19.6 31.8,23.0 34.7,26.0 37.6,28.7 40.6,31.2 43.5,33.4 46.4,35.4 49.3,37.3 52.2,39.1 55.1,40.7 58.1,42.2 61.0,43.7 63.9,45.1 66.8,46.4 69.7,47.7 72.6,48.9 75.5,50.1 78.4,51.2 81.3,52.3 84.3,53.4 87.2,54.4 90.1,55.5 93.0,56.5 95.9,57.5 98.8,58.5 101.8,59.5 104.7,60.5 107.6,61.5 110.5,62.5 113.4,63.5 116.3,64.4 119.2,65.4 122.1,66.3 125.0,67.3 128.0,68.2 130.9,69.0 133.8,69.9 136.7,70.7 139.6,71.5 142.5,72.3 145.5,73.0 148.4,73.7 151.3,74.4 154.2,75.1 157.1,75.7 160.0,76.3 162.9,76.8 165.8,77.4 168.7,77.9 171.7,78.3 174.6,78.8 177.5,79.2 180.4,79.6 183.3,80.0 186.2,80.3 189.2,80.7 192.1,81.0 195.0,81.2 197.9,81.5 200.8,81.8\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of v (vertical) against t (horizontal), origin on the left, zero half-way up. starts positive and falls slowly at first, then more and more steeply through zero to a negative value</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">v</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,25.0 28.9,25.0 31.8,25.0 34.7,25.1 37.6,25.2 40.6,25.3 43.5,25.5 46.4,25.6 49.3,25.9 52.2,26.1 55.1,26.4 58.1,26.7 61.0,27.1 63.9,27.5 66.8,28.0 69.7,28.4 72.6,29.0 75.5,29.5 78.4,30.1 81.3,30.8 84.3,31.5 87.2,32.2 90.1,33.0 93.0,33.8 95.9,34.7 98.8,35.6 101.8,36.5 104.7,37.5 107.6,38.6 110.5,39.6 113.4,40.8 116.3,42.0 119.2,43.2 122.1,44.5 125.0,45.8 128.0,47.1 130.9,48.6 133.8,50.0 136.7,51.5 139.6,53.1 142.5,54.7 145.5,56.4 148.4,58.1 151.3,59.8 154.2,61.6 157.1,63.5 160.0,65.4 162.9,67.4 165.8,69.4 168.7,71.4 171.7,73.5 174.6,75.7 177.5,77.9 180.4,80.2 183.3,82.5 186.2,84.9 189.2,87.3 192.1,89.8 195.0,92.3 197.9,94.9 200.8,97.5\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of v (vertical) against t (horizontal), origin on the left, zero half-way up. starts positive and falls steeply to zero, then rises and levels off at a positive value</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">v</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,15.8 28.9,19.6 31.8,23.0 34.7,26.0 37.6,28.7 40.6,31.2 43.5,33.4 46.4,35.4 49.3,37.3 52.2,39.1 55.1,40.7 58.1,42.2 61.0,43.7 63.9,45.1 66.8,46.4 69.7,47.7 72.6,48.9 75.5,50.1 78.4,51.2 81.3,52.3 84.3,53.4 87.2,54.4 90.1,55.5 93.0,56.5 95.9,57.5 98.8,58.5 101.8,59.5 104.7,59.5 107.6,58.5 110.5,57.5 113.4,56.5 116.3,55.6 119.2,54.6 122.1,53.7 125.0,52.7 128.0,51.8 130.9,51.0 133.8,50.1 136.7,49.3 139.6,48.5 142.5,47.7 145.5,47.0 148.4,46.3 151.3,45.6 154.2,44.9 157.1,44.3 160.0,43.7 162.9,43.2 165.8,42.6 168.7,42.1 171.7,41.7 174.6,41.2 177.5,40.8 180.4,40.4 183.3,40.0 186.2,39.7 189.2,39.4 192.1,39.0 195.0,38.8 197.9,38.5 200.8,38.2\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 1,
+  "why": [
+   "this is the graph without air resistance, when the acceleration is constant",
+   null,
+   "on the way up drag acts downwards with the weight, so the acceleration is greatest at the start",
+   "this shows the speed; the velocity is negative on the way down"
+  ],
+  "solution": "On the way up, weight and drag both act downwards, so the velocity changes most quickly at the start. The drag gets smaller as the ball slows. On the way down drag opposes the weight, so the acceleration falls and the velocity levels off towards a terminal value.",
+  "kind": "graph",
+  "diff": 3,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Projectile motion"
+ },
+ {
+  "id": "P35-218",
+  "spec": [
+   "3.5.1.2"
+  ],
+  "q": "A silicon diode, connected in forward bias, is in series with a fixed resistor and a variable supply. Which graph shows how the current I in the circuit varies with the pd V of the supply?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of I (vertical) against V (horizontal), origin on the left. zero at first, then a straight line that rises steadily</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">I</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 81.2,110.0 81.2,110.0 83.2,109.9 85.2,109.6 87.2,109.1 89.2,108.4 91.2,107.5 93.2,106.6 95.1,105.6 97.2,104.6 99.1,103.5 101.1,102.4 103.1,101.2 105.1,100.0 107.1,98.7 109.1,97.4 111.1,96.1 113.1,94.8 115.1,93.5 117.1,92.1 119.1,90.8 121.1,89.4 123.1,88.0 125.0,86.7 127.1,85.3 129.0,83.9 131.0,82.5 133.0,81.1 135.0,79.7 137.0,78.3 139.0,76.9 141.0,75.5 143.0,74.1 145.0,72.7 147.0,71.3 149.0,69.9 151.0,68.5 153.0,67.1 154.9,65.7 157.0,64.3 158.9,62.9 160.9,61.5 162.9,60.0 164.9,58.7 166.9,57.2 168.9,55.8 170.9,54.4 172.9,53.0 174.9,51.6 176.9,50.2 178.9,48.8 180.9,47.4 182.9,46.0 184.8,44.6 186.9,43.2 188.8,41.8 190.8,40.3 192.8,38.9 194.8,37.5 196.8,36.1 198.8,34.7 200.8,33.3\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of I (vertical) against V (horizontal), origin on the left. a straight line from the origin</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">I</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 200.8,30.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of I (vertical) against V (horizontal), origin on the left. zero at first, then a curve that rises steeply and levels off</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">I</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 81.2,110.0 81.2,110.0 83.2,103.1 85.2,96.8 87.2,91.0 89.2,85.8 91.2,80.9 93.2,76.5 95.1,72.5 97.2,68.8 99.1,65.5 101.1,62.4 103.1,59.6 105.1,57.1 107.1,54.7 109.1,52.6 111.1,50.6 113.1,48.9 115.1,47.2 117.1,45.8 119.1,44.4 121.1,43.2 123.1,42.0 125.0,41.0 127.1,40.0 129.0,39.2 131.0,38.4 133.0,37.6 135.0,37.0 137.0,36.4 139.0,35.8 141.0,35.3 143.0,34.9 145.0,34.5 147.0,34.1 149.0,33.7 151.0,33.4 153.0,33.1 154.9,32.8 157.0,32.6 158.9,32.4 160.9,32.2 162.9,32.0 164.9,31.8 166.9,31.7 168.9,31.5 170.9,31.4 172.9,31.3 174.9,31.2 176.9,31.0 178.9,31.0 180.9,30.9 182.9,30.8 184.8,30.7 186.9,30.7 188.8,30.6 190.8,30.6 192.8,30.5 194.8,30.5 196.8,30.4 198.8,30.4 200.8,30.4\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of I (vertical) against V (horizontal), origin on the left. a curve that rises from the origin and gets less steep</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">I</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 28.9,105.1 31.8,100.5 34.7,96.2 37.6,92.1 40.6,88.3 43.5,84.7 46.4,81.3 49.3,78.2 52.2,75.2 55.1,72.5 58.1,69.9 61.0,67.4 63.9,65.1 66.8,63.0 69.7,60.9 72.6,59.0 75.5,57.3 78.4,55.6 81.3,54.0 84.3,52.5 87.2,51.2 90.1,49.9 93.0,48.6 95.9,47.5 98.8,46.4 101.8,45.4 104.7,44.5 107.6,43.6 110.5,42.8 113.4,42.0 116.3,41.2 119.2,40.5 122.1,39.9 125.0,39.3 128.0,38.7 130.9,38.2 133.8,37.7 136.7,37.2 139.6,36.8 142.5,36.3 145.5,36.0 148.4,35.6 151.3,35.2 154.2,34.9 157.1,34.6 160.0,34.3 162.9,34.1 165.8,33.8 168.7,33.6 171.7,33.4 174.6,33.2 177.5,33.0 180.4,32.8 183.3,32.6 186.2,32.5 189.2,32.3 192.1,32.2 195.0,32.0 197.9,31.9 200.8,31.8\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "this ignores the diode, which hardly conducts until the pd across it is about 0.6 V",
+   "nothing limits the current to a fixed value; the resistor makes it rise in proportion to the extra pd",
+   "this is the shape for a filament lamp"
+  ],
+  "solution": "The diode hardly conducts until the pd across it is about 0.6 V. Above this, the pd across the diode stays almost constant, so the rest of the supply pd is across the resistor. The current then rises in a straight line, as Ohm's law gives for the resistor.",
+  "kind": "graph",
+  "diff": 3,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Current–voltage characteristics"
+ },
+ {
+  "id": "P35-519",
+  "spec": [
+   "3.5.1.5"
+  ],
+  "q": "A fixed resistor and a variable resistor are connected in series across a supply of constant pd and negligible internal resistance. Which graph shows how the pd V across the variable resistor varies with its resistance R, starting from R = 0?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of V (vertical) against R (horizontal), origin on the left. a straight line from the origin</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">R</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 200.8,30.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of V (vertical) against R (horizontal), origin on the left. a curve that falls from its greatest value and gets less steep</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">R</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,20.0 28.9,27.3 31.8,33.5 34.7,38.8 37.6,43.4 40.6,47.5 43.5,51.1 46.4,54.3 49.3,57.2 52.2,59.8 55.1,62.1 58.1,64.3 61.0,66.2 63.9,68.0 66.8,69.7 69.7,71.2 72.6,72.6 75.5,73.9 78.4,75.2 81.3,76.3 84.3,77.4 87.2,78.4 90.1,79.3 93.0,80.2 95.9,81.1 98.8,81.9 101.8,82.6 104.7,83.3 107.6,84.0 110.5,84.7 113.4,85.3 116.3,85.8 119.2,86.4 122.1,86.9 125.0,87.5 128.0,87.9 130.9,88.4 133.8,88.8 136.7,89.3 139.6,89.7 142.5,90.1 145.5,90.5 148.4,90.8 151.3,91.2 154.2,91.5 157.1,91.8 160.0,92.2 162.9,92.5 165.8,92.8 168.7,93.0 171.7,93.3 174.6,93.6 177.5,93.8 180.4,94.1 183.3,94.3 186.2,94.6 189.2,94.8 192.1,95.0 195.0,95.2 197.9,95.5 200.8,95.7\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of V (vertical) against R (horizontal), origin on the left. level</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">R</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,40.0 200.8,40.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of V (vertical) against R (horizontal), origin on the left. a curve that rises from the origin and gets less steep</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">R</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 28.9,102.7 31.8,96.5 34.7,91.2 37.6,86.6 40.6,82.5 43.5,78.9 46.4,75.7 49.3,72.8 52.2,70.2 55.1,67.9 58.1,65.7 61.0,63.8 63.9,62.0 66.8,60.3 69.7,58.8 72.6,57.4 75.5,56.1 78.4,54.8 81.3,53.7 84.3,52.6 87.2,51.6 90.1,50.7 93.0,49.8 95.9,48.9 98.8,48.1 101.8,47.4 104.7,46.7 107.6,46.0 110.5,45.4 113.4,44.7 116.3,44.2 119.2,43.6 122.1,43.1 125.0,42.5 128.0,42.1 130.9,41.6 133.8,41.2 136.7,40.7 139.6,40.3 142.5,39.9 145.5,39.5 148.4,39.2 151.3,38.8 154.2,38.5 157.1,38.1 160.0,37.8 162.9,37.5 165.8,37.2 168.7,37.0 171.7,36.7 174.6,36.4 177.5,36.1 180.4,35.9 183.3,35.6 186.2,35.4 189.2,35.2 192.1,35.0 195.0,34.8 197.9,34.5 200.8,34.3\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 3,
+  "why": [
+   "this would need a constant current, but the current falls as R increases",
+   "this is the shape for the pd across the fixed resistor",
+   "only the pd of the supply is constant; it is shared between the two resistors",
+   null
+  ],
+  "solution": "\\(V = \\dfrac{R}{R + R_{fixed}}V_{supply}\\). \\(V\\) is zero when \\(R\\) is zero and approaches the supply pd when \\(R\\) is much larger than the fixed resistance.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 12,
+  "fixed": true,
+  "topic": "Potential divider"
+ },
+ {
+  "id": "P36-318",
+  "spec": [
+   "3.6.1.3"
+  ],
+  "q": "The graph shows how the displacement x of an object moving with simple harmonic motion varies with time t over one period.<br><svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of x (vertical) against t (horizontal), origin on the left, zero half-way up; lines: (0, 0.75) → (0.19, 0.23) → (0.38, -0.61) → (0.57, -0.61) → (0.76, 0.23) → (0.95, 0.75)</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">x</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,22.5 28.0,22.6 29.9,22.9 31.8,23.3 33.8,24.0 35.7,24.8 37.6,25.7 39.6,26.9 41.5,28.2 43.5,29.7 45.4,31.3 47.4,33.0 49.3,34.9 51.2,36.9 53.2,39.0 55.1,41.2 57.1,43.6 59.0,46.0 61.0,48.4 62.9,50.9 64.8,53.5 66.8,56.1 68.7,58.7 70.7,61.3 72.6,63.9 74.6,66.5 76.5,69.1 78.4,71.6 80.4,74.0 82.3,76.4 84.3,78.8 86.2,81.0 88.2,83.1 90.1,85.1 92.0,87.0 94.0,88.7 95.9,90.3 97.9,91.8 99.8,93.1 101.8,94.3 103.7,95.2 105.6,96.0 107.6,96.7 109.5,97.1 111.4,97.4 113.4,97.5 115.4,97.4 117.3,97.1 119.2,96.7 121.2,96.0 123.1,95.2 125.0,94.3 127.0,93.1 128.9,91.8 130.9,90.3 132.8,88.7 134.8,87.0 136.7,85.1 138.6,83.1 140.6,81.0 142.5,78.8 144.5,76.4 146.4,74.0 148.4,71.6 150.3,69.1 152.2,66.5 154.2,63.9 156.1,61.3 158.1,58.7 160.0,56.1 162.0,53.5 163.9,50.9 165.8,48.4 167.8,46.0 169.7,43.6 171.7,41.2 173.6,39.0 175.6,36.9 177.5,34.9 179.4,33.0 181.4,31.3 183.3,29.7 185.3,28.2 187.2,26.9 189.2,25.7 191.1,24.8 193.0,24.0 195.0,23.3 196.9,22.9 198.8,22.6 200.8,22.5\" class=\"ln\" fill=\"none\"/></svg><br>Which graph shows how its kinetic energy E varies with time over the same period?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of E (vertical) against t (horizontal), origin on the left. starts at its greatest value, and is greatest at the start, middle and end, with two zeros between</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">E</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,30.0 28.0,30.4 29.9,31.5 31.8,33.5 33.8,36.1 35.7,39.4 37.6,43.2 39.6,47.6 41.5,52.5 43.5,57.6 45.4,63.1 47.4,68.6 49.3,74.2 51.2,79.7 53.2,85.0 55.1,90.0 57.1,94.6 59.0,98.8 61.0,102.4 62.9,105.3 64.8,107.6 66.8,109.1 68.7,109.9 70.7,109.9 72.6,109.1 74.6,107.6 76.5,105.3 78.4,102.4 80.4,98.8 82.3,94.6 84.3,90.0 86.2,85.0 88.2,79.7 90.1,74.2 92.0,68.6 94.0,63.1 95.9,57.6 97.9,52.5 99.8,47.6 101.8,43.2 103.7,39.4 105.6,36.1 107.6,33.5 109.5,31.5 111.4,30.4 113.4,30.0 115.4,30.4 117.3,31.5 119.2,33.5 121.2,36.1 123.1,39.4 125.0,43.2 127.0,47.6 128.9,52.5 130.9,57.6 132.8,63.1 134.8,68.6 136.7,74.2 138.6,79.7 140.6,85.0 142.5,90.0 144.5,94.6 146.4,98.8 148.4,102.4 150.3,105.3 152.2,107.6 154.2,109.1 156.1,109.9 158.1,109.9 160.0,109.1 162.0,107.6 163.9,105.3 165.8,102.4 167.8,98.8 169.7,94.6 171.7,90.0 173.6,85.0 175.6,79.7 177.5,74.2 179.4,68.6 181.4,63.1 183.3,57.6 185.3,52.5 187.2,47.6 189.2,43.2 191.1,39.4 193.0,36.1 195.0,33.5 196.9,31.5 198.8,30.4 200.8,30.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of E (vertical) against t (horizontal), origin on the left. starts at zero and has one peak, in the middle</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">E</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 28.0,109.9 29.9,109.6 31.8,109.1 33.8,108.5 35.7,107.6 37.6,106.5 39.6,105.3 41.5,103.9 43.5,102.4 45.4,100.6 47.4,98.8 49.3,96.8 51.2,94.6 53.2,92.4 55.1,90.0 57.1,87.5 59.0,85.0 61.0,82.4 62.9,79.7 64.8,76.9 66.8,74.2 68.7,71.4 70.7,68.6 72.6,65.8 74.6,63.1 76.5,60.3 78.4,57.6 80.4,55.0 82.3,52.5 84.3,50.0 86.2,47.6 88.2,45.4 90.1,43.2 92.0,41.2 94.0,39.4 95.9,37.6 97.9,36.1 99.8,34.7 101.8,33.5 103.7,32.4 105.6,31.5 107.6,30.9 109.5,30.4 111.4,30.1 113.4,30.0 115.4,30.1 117.3,30.4 119.2,30.9 121.2,31.5 123.1,32.4 125.0,33.5 127.0,34.7 128.9,36.1 130.9,37.6 132.8,39.4 134.8,41.2 136.7,43.2 138.6,45.4 140.6,47.6 142.5,50.0 144.5,52.5 146.4,55.0 148.4,57.6 150.3,60.3 152.2,63.1 154.2,65.8 156.1,68.6 158.1,71.4 160.0,74.2 162.0,76.9 163.9,79.7 165.8,82.4 167.8,85.0 169.7,87.5 171.7,90.0 173.6,92.4 175.6,94.6 177.5,96.8 179.4,98.8 181.4,100.6 183.3,102.4 185.3,103.9 187.2,105.3 189.2,106.5 191.1,107.6 193.0,108.5 195.0,109.1 196.9,109.6 198.8,109.9 200.8,110.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of E (vertical) against t (horizontal), origin on the left. starts at its greatest value, falls to zero in the middle and returns to its greatest value</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">E</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,30.0 28.0,30.1 29.9,30.4 31.8,30.9 33.8,31.5 35.7,32.4 37.6,33.5 39.6,34.7 41.5,36.1 43.5,37.6 45.4,39.4 47.4,41.2 49.3,43.2 51.2,45.4 53.2,47.6 55.1,50.0 57.1,52.5 59.0,55.0 61.0,57.6 62.9,60.3 64.8,63.1 66.8,65.8 68.7,68.6 70.7,71.4 72.6,74.2 74.6,76.9 76.5,79.7 78.4,82.4 80.4,85.0 82.3,87.5 84.3,90.0 86.2,92.4 88.2,94.6 90.1,96.8 92.0,98.8 94.0,100.6 95.9,102.4 97.9,103.9 99.8,105.3 101.8,106.5 103.7,107.6 105.6,108.5 107.6,109.1 109.5,109.6 111.4,109.9 113.4,110.0 115.4,109.9 117.3,109.6 119.2,109.1 121.2,108.5 123.1,107.6 125.0,106.5 127.0,105.3 128.9,103.9 130.9,102.4 132.8,100.6 134.8,98.8 136.7,96.8 138.6,94.6 140.6,92.4 142.5,90.0 144.5,87.5 146.4,85.0 148.4,82.4 150.3,79.7 152.2,76.9 154.2,74.2 156.1,71.4 158.1,68.6 160.0,65.8 162.0,63.1 163.9,60.3 165.8,57.6 167.8,55.0 169.7,52.5 171.7,50.0 173.6,47.6 175.6,45.4 177.5,43.2 179.4,41.2 181.4,39.4 183.3,37.6 185.3,36.1 187.2,34.7 189.2,33.5 191.1,32.4 193.0,31.5 195.0,30.9 196.9,30.4 198.8,30.1 200.8,30.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of E (vertical) against t (horizontal), origin on the left. starts at zero and has two peaks, with zeros at the start, middle and end</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">E</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 28.0,109.6 29.9,108.5 31.8,106.5 33.8,103.9 35.7,100.6 37.6,96.8 39.6,92.4 41.5,87.5 43.5,82.4 45.4,76.9 47.4,71.4 49.3,65.8 51.2,60.3 53.2,55.0 55.1,50.0 57.1,45.4 59.0,41.2 61.0,37.6 62.9,34.7 64.8,32.4 66.8,30.9 68.7,30.1 70.7,30.1 72.6,30.9 74.6,32.4 76.5,34.7 78.4,37.6 80.4,41.2 82.3,45.4 84.3,50.0 86.2,55.0 88.2,60.3 90.1,65.8 92.0,71.4 94.0,76.9 95.9,82.4 97.9,87.5 99.8,92.4 101.8,96.8 103.7,100.6 105.6,103.9 107.6,106.5 109.5,108.5 111.4,109.6 113.4,110.0 115.4,109.6 117.3,108.5 119.2,106.5 121.2,103.9 123.1,100.6 125.0,96.8 127.0,92.4 128.9,87.5 130.9,82.4 132.8,76.9 134.8,71.4 136.7,65.8 138.6,60.3 140.6,55.0 142.5,50.0 144.5,45.4 146.4,41.2 148.4,37.6 150.3,34.7 152.2,32.4 154.2,30.9 156.1,30.1 158.1,30.1 160.0,30.9 162.0,32.4 163.9,34.7 165.8,37.6 167.8,41.2 169.7,45.4 171.7,50.0 173.6,55.0 175.6,60.3 177.5,65.8 179.4,71.4 181.4,76.9 183.3,82.4 185.3,87.5 187.2,92.4 189.2,96.8 191.1,100.6 193.0,103.9 195.0,106.5 196.9,108.5 198.8,109.6 200.8,110.0\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 3,
+  "why": [
+   "this is the potential energy, which is greatest when the displacement is greatest",
+   "the object passes through the centre twice in each period, so the kinetic energy has two peaks",
+   "the object is at rest when its displacement is greatest, so its kinetic energy is zero at the start",
+   null
+  ],
+  "solution": "At the start the displacement is greatest, so the object is at rest and E is zero. It moves fastest each time it passes through zero displacement, which happens twice in each period.",
+  "kind": "graph",
+  "diff": 2,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Simple harmonic systems"
+ },
+ {
+  "id": "P36-619",
+  "spec": [
+   "3.6.2.2"
+  ],
+  "q": "A fixed mass of an ideal gas is compressed at constant temperature. Which graph shows how the product pV of its pressure p and volume V varies with p?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of pV (vertical) against p (horizontal), origin on the left. a straight line rising, in line with the origin</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">pV</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">p</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"53.6,97.0 200.8,28.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of pV (vertical) against p (horizontal), origin on the left. a curve that falls and gets less steep</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">pV</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">p</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"53.6,23.3 56.0,30.4 58.5,36.4 61.0,41.6 63.4,46.1 65.9,50.0 68.3,53.5 70.8,56.6 73.2,59.4 75.7,61.9 78.1,64.1 80.6,66.2 83.0,68.1 85.5,69.8 88.0,71.4 90.4,72.9 92.8,74.2 95.3,75.5 97.8,76.7 100.2,77.8 102.7,78.8 105.1,79.8 107.6,80.7 110.0,81.5 112.5,82.3 114.9,83.1 117.4,83.8 119.8,84.5 122.3,85.2 124.8,85.8 127.2,86.4 129.6,86.9 132.1,87.5 134.6,88.0 137.0,88.5 139.5,88.9 141.9,89.4 144.4,89.8 146.8,90.2 149.3,90.6 151.7,91.0 154.2,91.3 156.6,91.7 159.1,92.0 161.6,92.3 164.0,92.7 166.4,93.0 168.9,93.3 171.4,93.5 173.8,93.8 176.3,94.1 178.7,94.3 181.2,94.6 183.6,94.8 186.1,95.1 188.5,95.3 191.0,95.5 193.4,95.7 195.9,95.9 198.4,96.1 200.8,96.3\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of pV (vertical) against p (horizontal), origin on the left. a straight line falling</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">pV</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">p</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"53.6,28.0 200.8,97.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of pV (vertical) against p (horizontal), origin on the left. a horizontal line</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">pV</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">p</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"53.6,55.0 200.8,55.0\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 3,
+  "why": [
+   "this would need V to stay constant; V falls as p rises",
+   "this is the shape for V against p",
+   "V falls as p rises, but the product stays the same",
+   null
+  ],
+  "solution": "\\(pV = nRT\\). The amount of gas and the temperature are constant, so \\(pV\\) has the same value at every pressure.",
+  "kind": "graph",
+  "diff": 1,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Ideal gases"
+ },
+ {
+  "id": "P37-415",
+  "spec": [
+   "3.7.2.3"
+  ],
+  "q": "A moon has a much smaller mass than its planet. Which graph shows how the gravitational potential V varies along the straight line from the surface of the planet to the surface of the moon? Distance is measured from the centre of the planet.",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of V (vertical) against distance (horizontal), origin on the left, zero half-way up. always negative; rises to a maximum half-way, then falls by the same amount</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"210.0\" y=\"53.0\" class=\"tk\" text-anchor=\"end\">distance</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"40.7,100.8 41.7,98.4 42.7,96.3 43.7,94.5 44.7,92.8 45.7,91.3 46.7,90.0 47.7,88.8 48.7,87.7 49.7,86.7 50.7,85.8 51.7,84.9 52.7,84.2 53.7,83.4 54.7,82.8 55.7,82.1 56.7,81.6 57.7,81.0 58.7,80.5 59.7,80.0 60.7,79.6 61.7,79.2 62.7,78.8 63.7,78.4 64.7,78.0 65.7,77.7 66.7,77.4 67.7,77.1 68.7,76.8 69.7,76.6 70.7,76.3 71.7,76.1 72.7,75.8 73.7,75.6 74.7,75.4 75.7,75.2 76.7,75.0 77.7,74.8 78.7,74.7 79.7,74.5 80.7,74.4 81.7,74.2 82.7,74.1 83.7,73.9 84.8,73.8 85.7,73.7 86.7,73.6 87.8,73.5 88.7,73.3 89.7,73.2 90.7,73.2 91.7,73.1 92.8,73.0 93.7,72.9 94.7,72.8 95.8,72.7 96.7,72.7 97.7,72.6 98.8,72.5 99.7,72.5 100.8,72.4 101.8,72.4 102.7,72.3 103.8,72.3 104.8,72.3 105.7,72.2 106.8,72.2 107.8,72.2 108.7,72.1 109.8,72.1 110.8,72.1 111.8,72.1 112.8,72.0 113.7,72.0 114.8,72.0 115.8,72.0 116.8,72.0 117.8,72.0 118.8,72.0 119.8,72.0 120.8,72.0 121.8,72.0 122.8,72.0 123.8,72.0 124.8,72.1 125.8,72.1 126.8,72.1 127.8,72.1 128.8,72.2 129.8,72.2 130.8,72.2 131.8,72.3 132.8,72.3 133.8,72.4 134.8,72.4 135.8,72.5 136.8,72.5 137.8,72.6 138.8,72.6 139.8,72.7 140.8,72.8 141.8,72.9 142.8,72.9 143.8,73.0 144.8,73.1 145.8,73.2 146.8,73.3 147.8,73.4 148.8,73.5 149.8,73.6 150.8,73.7 151.8,73.9 152.8,74.0 153.8,74.1 154.8,74.3 155.8,74.4 156.8,74.6 157.8,74.8 158.8,74.9 159.8,75.1 160.8,75.3 161.8,75.5 162.8,75.7 163.8,76.0 164.8,76.2 165.8,76.4 166.8,76.7 167.8,77.0 168.8,77.3 169.8,77.6 170.8,77.9 171.8,78.2 172.8,78.6 173.8,79.0 174.8,79.4 175.8,79.8 176.8,80.3 177.8,80.8 178.8,81.3 179.8,81.9 180.8,82.5 181.8,83.1 182.8,83.8 183.8,84.6 184.8,85.4 185.8,86.3 186.8,87.2 187.8,88.3 188.8,89.4 189.8,90.7 190.8,92.1 191.8,93.7 192.8,95.4 193.8,97.4 194.8,99.6 195.8,102.1 196.8,105.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of V (vertical) against distance (horizontal), origin on the left, zero half-way up. always negative; rises from a large negative value to a maximum close to the moon, then falls a little</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"210.0\" y=\"53.0\" class=\"tk\" text-anchor=\"end\">distance</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"51.7,107.4 52.7,105.6 53.7,104.0 54.7,102.5 55.7,101.1 56.7,99.8 57.7,98.6 58.7,97.5 59.7,96.4 60.7,95.4 61.7,94.4 62.7,93.5 63.7,92.6 64.7,91.8 65.7,91.1 66.7,90.3 67.7,89.6 68.7,89.0 69.7,88.3 70.7,87.7 71.7,87.2 72.7,86.6 73.7,86.1 74.7,85.6 75.7,85.1 76.7,84.6 77.7,84.2 78.7,83.7 79.7,83.3 80.7,82.9 81.7,82.5 82.7,82.2 83.7,81.8 84.8,81.5 85.7,81.1 86.7,80.8 87.8,80.5 88.7,80.2 89.7,79.9 90.7,79.6 91.7,79.4 92.8,79.1 93.7,78.8 94.7,78.6 95.8,78.4 96.7,78.1 97.7,77.9 98.8,77.7 99.7,77.5 100.8,77.3 101.8,77.1 102.7,76.9 103.8,76.7 104.8,76.5 105.7,76.3 106.8,76.1 107.8,76.0 108.7,75.8 109.8,75.7 110.8,75.5 111.8,75.3 112.8,75.2 113.7,75.1 114.8,74.9 115.8,74.8 116.8,74.7 117.8,74.5 118.8,74.4 119.8,74.3 120.8,74.2 121.8,74.1 122.8,73.9 123.8,73.8 124.8,73.7 125.8,73.6 126.8,73.5 127.8,73.4 128.8,73.3 129.8,73.2 130.8,73.2 131.8,73.1 132.8,73.0 133.8,72.9 134.8,72.8 135.8,72.8 136.8,72.7 137.8,72.6 138.8,72.5 139.8,72.5 140.8,72.4 141.8,72.4 142.8,72.3 143.8,72.2 144.8,72.2 145.8,72.1 146.8,72.1 147.8,72.0 148.8,72.0 149.8,72.0 150.8,71.9 151.8,71.9 152.8,71.8 153.8,71.8 154.8,71.8 155.8,71.8 156.8,71.7 157.8,71.7 158.8,71.7 159.8,71.7 160.8,71.7 161.8,71.7 162.8,71.7 163.8,71.7 164.8,71.7 165.8,71.7 166.8,71.7 167.8,71.7 168.8,71.7 169.8,71.8 170.8,71.8 171.8,71.8 172.8,71.9 173.8,71.9 174.8,72.0 175.8,72.0 176.8,72.1 177.8,72.2 178.8,72.2 179.8,72.3 180.8,72.5 181.8,72.6 182.8,72.7 183.8,72.8 184.8,73.0 185.8,73.2 186.8,73.4 187.8,73.6 188.8,73.9 189.8,74.1 190.8,74.4 191.8,74.8 192.8,75.2 193.8,75.6 194.8,76.2 195.8,76.8 196.8,77.5 197.8,78.3 198.8,79.2 199.8,80.4 200.8,81.8\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of V (vertical) against distance (horizontal), origin on the left, zero half-way up. starts negative, rises through zero to a positive maximum close to the moon, then falls</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">distance</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"51.7,82.4 52.7,80.6 53.7,79.0 54.7,77.5 55.7,76.1 56.7,74.8 57.7,73.6 58.7,72.5 59.7,71.4 60.7,70.4 61.7,69.4 62.7,68.5 63.7,67.6 64.7,66.8 65.7,66.1 66.7,65.3 67.7,64.6 68.7,64.0 69.7,63.3 70.7,62.7 71.7,62.1 72.7,61.6 73.7,61.1 74.7,60.6 75.7,60.1 76.7,59.6 77.7,59.2 78.7,58.7 79.7,58.3 80.7,57.9 81.7,57.5 82.7,57.2 83.7,56.8 84.8,56.5 85.7,56.1 86.7,55.8 87.8,55.5 88.7,55.2 89.7,54.9 90.7,54.6 91.7,54.4 92.8,54.1 93.7,53.8 94.7,53.6 95.8,53.4 96.7,53.1 97.7,52.9 98.8,52.7 99.7,52.5 100.8,52.3 101.8,52.1 102.7,51.9 103.8,51.7 104.8,51.5 105.7,51.3 106.8,51.1 107.8,51.0 108.7,50.8 109.8,50.7 110.8,50.5 111.8,50.4 112.8,50.2 113.7,50.1 114.8,49.9 115.8,49.8 116.8,49.7 117.8,49.5 118.8,49.4 119.8,49.3 120.8,49.2 121.8,49.1 122.8,48.9 123.8,48.8 124.8,48.7 125.8,48.6 126.8,48.5 127.8,48.4 128.8,48.3 129.8,48.2 130.8,48.2 131.8,48.1 132.8,48.0 133.8,47.9 134.8,47.8 135.8,47.8 136.8,47.7 137.8,47.6 138.8,47.5 139.8,47.5 140.8,47.4 141.8,47.4 142.8,47.3 143.8,47.2 144.8,47.2 145.8,47.1 146.8,47.1 147.8,47.0 148.8,47.0 149.8,47.0 150.8,46.9 151.8,46.9 152.8,46.8 153.8,46.8 154.8,46.8 155.8,46.8 156.8,46.7 157.8,46.7 158.8,46.7 159.8,46.7 160.8,46.7 161.8,46.7 162.8,46.7 163.8,46.7 164.8,46.7 165.8,46.7 166.8,46.7 167.8,46.7 168.8,46.7 169.8,46.8 170.8,46.8 171.8,46.8 172.8,46.9 173.8,46.9 174.8,47.0 175.8,47.0 176.8,47.1 177.8,47.2 178.8,47.2 179.8,47.3 180.8,47.5 181.8,47.6 182.8,47.7 183.8,47.8 184.8,48.0 185.8,48.2 186.8,48.4 187.8,48.6 188.8,48.9 189.8,49.1 190.8,49.4 191.8,49.8 192.8,50.2 193.8,50.6 194.8,51.2 195.8,51.8 196.8,52.5 197.8,53.3 198.8,54.2 199.8,55.4 200.8,56.8\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of V (vertical) against distance (horizontal), origin on the left, zero half-way up. always positive; falls from a large value to a minimum close to the moon, then rises a little</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">V</text><text x=\"210.0\" y=\"74.0\" class=\"tk\" text-anchor=\"end\">distance</text><text x=\"20.0\" y=\"64.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"51.7,12.6 52.7,14.4 53.7,16.0 54.7,17.5 55.7,18.9 56.7,20.2 57.7,21.4 58.7,22.5 59.7,23.6 60.7,24.6 61.7,25.6 62.7,26.5 63.7,27.4 64.7,28.2 65.7,28.9 66.7,29.7 67.7,30.4 68.7,31.0 69.7,31.7 70.7,32.3 71.7,32.8 72.7,33.4 73.7,33.9 74.7,34.4 75.7,34.9 76.7,35.4 77.7,35.8 78.7,36.3 79.7,36.7 80.7,37.1 81.7,37.5 82.7,37.8 83.7,38.2 84.8,38.5 85.7,38.9 86.7,39.2 87.8,39.5 88.7,39.8 89.7,40.1 90.7,40.4 91.7,40.6 92.8,40.9 93.7,41.2 94.7,41.4 95.8,41.6 96.7,41.9 97.7,42.1 98.8,42.3 99.7,42.5 100.8,42.7 101.8,42.9 102.7,43.1 103.8,43.3 104.8,43.5 105.7,43.7 106.8,43.9 107.8,44.0 108.7,44.2 109.8,44.3 110.8,44.5 111.8,44.6 112.8,44.8 113.7,44.9 114.8,45.1 115.8,45.2 116.8,45.3 117.8,45.5 118.8,45.6 119.8,45.7 120.8,45.8 121.8,45.9 122.8,46.1 123.8,46.2 124.8,46.3 125.8,46.4 126.8,46.5 127.8,46.6 128.8,46.7 129.8,46.8 130.8,46.8 131.8,46.9 132.8,47.0 133.8,47.1 134.8,47.2 135.8,47.2 136.8,47.3 137.8,47.4 138.8,47.5 139.8,47.5 140.8,47.6 141.8,47.6 142.8,47.7 143.8,47.8 144.8,47.8 145.8,47.9 146.8,47.9 147.8,48.0 148.8,48.0 149.8,48.0 150.8,48.1 151.8,48.1 152.8,48.2 153.8,48.2 154.8,48.2 155.8,48.2 156.8,48.3 157.8,48.3 158.8,48.3 159.8,48.3 160.8,48.3 161.8,48.3 162.8,48.3 163.8,48.3 164.8,48.3 165.8,48.3 166.8,48.3 167.8,48.3 168.8,48.3 169.8,48.2 170.8,48.2 171.8,48.2 172.8,48.1 173.8,48.1 174.8,48.0 175.8,48.0 176.8,47.9 177.8,47.8 178.8,47.8 179.8,47.7 180.8,47.5 181.8,47.4 182.8,47.3 183.8,47.2 184.8,47.0 185.8,46.8 186.8,46.6 187.8,46.4 188.8,46.1 189.8,45.9 190.8,45.6 191.8,45.2 192.8,44.8 193.8,44.4 194.8,43.8 195.8,43.2 196.8,42.5 197.8,41.7 198.8,40.8 199.8,39.6 200.8,38.2\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 1,
+  "why": [
+   "this is right for two objects of equal mass",
+   null,
+   "both objects attract, so the potential is negative everywhere between them",
+   "gravitational potential is negative: work must be done to move a mass to infinity, where the potential is zero"
+  ],
+  "solution": "The potential is the sum of two negative terms, so it is negative everywhere. It is greatest (least negative) where the resultant field strength is zero, which is closer to the moon because its mass is smaller. It is most negative at the surface of the planet.",
+  "kind": "graph",
+  "diff": 3,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Gravitational potential"
+ },
+ {
+  "id": "P37-1216",
+  "spec": [
+   "3.7.4.4"
+  ],
+  "q": "An uncharged capacitor is charged through a fixed resistor by a battery of constant emf and negligible internal resistance. Which graph shows how the current I in the resistor varies with the charge Q on the capacitor?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of I (vertical) against Q (horizontal), origin on the left. a straight line that falls from its greatest value to zero</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">I</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">Q</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,30.0 191.6,110.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of I (vertical) against Q (horizontal), origin on the left. a curve that falls from its greatest value and gets less steep</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">I</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">Q</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,30.0 28.9,34.9 31.8,39.5 34.7,43.8 37.6,47.9 40.6,51.7 43.5,55.3 46.4,58.7 49.3,61.8 52.2,64.8 55.1,67.5 58.1,70.1 61.0,72.6 63.9,74.9 66.8,77.0 69.7,79.1 72.6,81.0 75.5,82.7 78.4,84.4 81.3,86.0 84.3,87.5 87.2,88.8 90.1,90.1 93.0,91.4 95.9,92.5 98.8,93.6 101.8,94.6 104.7,95.5 107.6,96.4 110.5,97.2 113.4,98.0 116.3,98.8 119.2,99.5 122.1,100.1 125.0,100.7 128.0,101.3 130.9,101.8 133.8,102.3 136.7,102.8 139.6,103.2 142.5,103.7 145.5,104.0 148.4,104.4 151.3,104.8 154.2,105.1 157.1,105.4 160.0,105.7 162.9,105.9 165.8,106.2 168.7,106.4 171.7,106.6 174.6,106.8 177.5,107.0 180.4,107.2 183.3,107.4 186.2,107.5 189.2,107.7 192.1,107.8 195.0,108.0 197.9,108.1 200.8,108.2\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of I (vertical) against Q (horizontal), origin on the left. a straight line rising from the origin</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">I</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">Q</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 191.6,30.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of I (vertical) against Q (horizontal), origin on the left. level</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">I</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">Q</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,50.0 191.6,50.0\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "this is the shape for current against time, not against charge",
+   "this is right while a capacitor discharges; during charging the current is greatest when Q is zero",
+   "the pd across the resistor falls as the capacitor charges, so the current isn't constant"
+  ],
+  "solution": "The pd across the resistor is \\(\\varepsilon - \\dfrac QC\\), so \\(I = \\dfrac{\\varepsilon}{R} - \\dfrac{Q}{RC}\\). This is a straight line with a negative gradient. The current is an exponential function of time, but not of charge.",
+  "kind": "graph",
+  "diff": 3,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Capacitor charge and discharge"
+ },
+ {
+  "id": "P38-316",
+  "spec": [
+   "3.8.1.3"
+  ],
+  "q": "A rock contained only radioactive nuclei X when it formed. X decays to a stable nuclide Y, and all the nuclei stay in the rock. Which graph shows how the ratio r of the number of Y nuclei to the number of X nuclei varies with time t?",
+  "options": [
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of r (vertical) against t (horizontal), origin on the left. a curve that starts at zero and rises more and more steeply</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">r</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 28.9,109.7 31.8,109.5 34.7,109.2 37.6,108.8 40.6,108.5 43.5,108.2 46.4,107.8 49.3,107.4 52.2,107.0 55.1,106.6 58.1,106.2 61.0,105.8 63.9,105.3 66.8,104.8 69.7,104.2 72.6,103.7 75.5,103.1 78.4,102.5 81.3,101.9 84.3,101.2 87.2,100.5 90.1,99.8 93.0,99.0 95.9,98.2 98.8,97.4 101.8,96.5 104.7,95.5 107.6,94.6 110.5,93.6 113.4,92.5 116.3,91.4 119.2,90.2 122.1,88.9 125.0,87.6 128.0,86.3 130.9,84.8 133.8,83.3 136.7,81.8 139.6,80.1 142.5,78.4 145.5,76.6 148.4,74.7 151.3,72.7 154.2,70.6 157.1,68.4 160.0,66.1 162.9,63.7 165.8,61.2 168.7,58.5 171.7,55.7 174.6,52.8 177.5,49.7 180.4,46.5 183.3,43.2 186.2,39.6 189.2,35.9 192.1,32.0 195.0,27.9 197.9,23.7 200.8,19.2\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of r (vertical) against t (horizontal), origin on the left. a curve that starts at zero, rises less and less steeply and levels off</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">r</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 28.9,106.3 31.8,102.7 34.7,99.3 37.6,96.1 40.6,93.0 43.5,90.1 46.4,87.3 49.3,84.6 52.2,82.1 55.1,79.6 58.1,77.3 61.0,75.1 63.9,73.0 66.8,71.0 69.7,69.1 72.6,67.3 75.5,65.5 78.4,63.9 81.3,62.3 84.3,60.8 87.2,59.4 90.1,58.0 93.0,56.7 95.9,55.5 98.8,54.3 101.8,53.1 104.7,52.1 107.6,51.0 110.5,50.0 113.4,49.1 116.3,48.2 119.2,47.4 122.1,46.6 125.0,45.8 128.0,45.1 130.9,44.4 133.8,43.7 136.7,43.0 139.6,42.4 142.5,41.9 145.5,41.3 148.4,40.8 151.3,40.3 154.2,39.8 157.1,39.3 160.0,38.9 162.9,38.5 165.8,38.1 168.7,37.7 171.7,37.4 174.6,37.0 177.5,36.7 180.4,36.4 183.3,36.1 186.2,35.8 189.2,35.5 192.1,35.3 195.0,35.0 197.9,34.8 200.8,34.6\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of r (vertical) against t (horizontal), origin on the left. a straight line rising from the origin</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">r</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,110.0 200.8,25.0\" class=\"ln\" fill=\"none\"/></svg>",
+   "<svg class=\"fig mini\" viewBox=\"0 0 220 130\" role=\"img\"><desc>Small sketch graph of r (vertical) against t (horizontal), origin on the left. a curve that starts at its greatest value and falls less and less steeply</desc><line x1=\"26.0\" y1=\"10.0\" x2=\"26.0\" y2=\"110.0\" class=\"ax\"/><line x1=\"26.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" class=\"ax\"/><text x=\"18.0\" y=\"20.0\" class=\"tk\" text-anchor=\"end\">r</text><text x=\"210.0\" y=\"124.0\" class=\"tk\" text-anchor=\"end\">t</text><text x=\"20.0\" y=\"114.0\" class=\"tk\" text-anchor=\"end\">0</text><polyline points=\"26.0,30.0 28.9,33.7 31.8,37.3 34.7,40.7 37.6,43.9 40.6,47.0 43.5,49.9 46.4,52.7 49.3,55.4 52.2,57.9 55.1,60.4 58.1,62.7 61.0,64.9 63.9,67.0 66.8,69.0 69.7,70.9 72.6,72.7 75.5,74.5 78.4,76.1 81.3,77.7 84.3,79.2 87.2,80.6 90.1,82.0 93.0,83.3 95.9,84.5 98.8,85.7 101.8,86.9 104.7,87.9 107.6,89.0 110.5,90.0 113.4,90.9 116.3,91.8 119.2,92.6 122.1,93.4 125.0,94.2 128.0,94.9 130.9,95.6 133.8,96.3 136.7,97.0 139.6,97.6 142.5,98.1 145.5,98.7 148.4,99.2 151.3,99.7 154.2,100.2 157.1,100.7 160.0,101.1 162.9,101.5 165.8,101.9 168.7,102.3 171.7,102.6 174.6,103.0 177.5,103.3 180.4,103.6 183.3,103.9 186.2,104.2 189.2,104.5 192.1,104.7 195.0,105.0 197.9,105.2 200.8,105.4\" class=\"ln\" fill=\"none\"/></svg>"
+  ],
+  "answer": 0,
+  "why": [
+   null,
+   "this is the shape for the number of Y nuclei; the number of X nuclei is also falling, towards zero",
+   "after 1, 2 and 3 half-lives the ratio is 1, 3 and 7, which isn't a straight line",
+   "this is the shape for the number of X nuclei; at first there are no Y nuclei, so the ratio starts at zero"
+  ],
+  "solution": "At \\(t = 0\\) there is no Y, so the ratio is 0. After 1, 2 and 3 half-lives the fractions of X left are \\(\\frac12\\), \\(\\frac14\\) and \\(\\frac18\\), and the ratios are 1, 3 and 7. The ratio rises more and more steeply.",
+  "kind": "graph",
+  "diff": 3,
+  "ordered": false,
+  "module": "aphys",
+  "level": "alevel",
+  "year": 13,
+  "fixed": true,
+  "topic": "Radioactive decay"
+ },
+ {
   "id": "P31-113",
   "spec": [
    "3.1.1"
   ],
   "q": "Which expression has the units of power? (F is a force, v a velocity, m a mass, a an acceleration and t a time.)",
   "options": [
-   "\\(Fv\\)",
-   "\\(ma/t\\)",
    "\\(Ft\\)",
-   "\\(mv^2t\\)"
+   "\\(ma/t\\)",
+   "\\(mv^2t\\)",
+   "\\(Fv\\)"
   ],
-  "answer": 0,
+  "answer": 3,
   "why": [
-   null,
-   "N s⁻¹, the rate of change of force",
    "N s, the unit of momentum or impulse",
-   "J s, energy multiplied by time"
+   "N s⁻¹, the rate of change of force",
+   "J s, energy multiplied by time",
+   null
   ],
   "solution": "\\(Fv\\): \\(\\text{N} \\times \\text{m s}^{-1} = \\text{J s}^{-1} = \\text{W}\\). Power is the rate of doing work, \\(P = Fv\\).",
   "kind": "concept",
@@ -31823,7 +34404,7 @@ window.PHYS_QUESTIONS = [
   "spec": [
    "3.5.1.4"
   ],
-  "q": "The voltmeter reads zero.<br><svg class=\"fig dg\" viewBox=\"0 0 330 230\" style=\"max-width:330px\" role=\"img\" aria-label=\"Battery across two parallel branches: left branch 120 Ω (top) and 80 Ω (bottom); right branch 300 Ω (top) and resistor X (bottom); a voltmeter connects the midpoint of the left branch to the midpoint of the right branch\"><desc>Battery across two parallel branches: left branch 120 Ω (top) and 80 Ω (bottom); right branch 300 Ω (top) and resistor X (bottom); a voltmeter connects the midpoint of the left branch to the midpoint of the right branch</desc><defs><marker id=\"ah51\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"40.0\" y1=\"40.0\" x2=\"40.0\" y2=\"108.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"132.0\" x2=\"40.0\" y2=\"200.0\" class=\"sd\"/><g transform=\"translate(40.0,120.0) rotate(90)\"><line x1=\"-12\" y1=\"-14\" x2=\"-12\" y2=\"14\" class=\"sd\"/><line x1=\"-4\" y1=\"-7\" x2=\"-4\" y2=\"7\" class=\"thick\"/><line x1=\"4\" y1=\"-14\" x2=\"4\" y2=\"14\" class=\"sd\"/><line x1=\"12\" y1=\"-7\" x2=\"12\" y2=\"7\" class=\"thick\"/><line x1=\"-4\" y1=\"0\" x2=\"4\" y2=\"0\" class=\"dm dash\"/></g><line x1=\"40.0\" y1=\"40.0\" x2=\"260.0\" y2=\"40.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"260.0\" y2=\"200.0\" class=\"sd\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"120.0\" y2=\"60.0\" class=\"sd\"/><line x1=\"120.0\" y1=\"100.0\" x2=\"120.0\" y2=\"120.0\" class=\"sd\"/><g transform=\"translate(120.0,80.0) rotate(90)\"><rect x=\"-20\" y=\"-7\" width=\"40\" height=\"14\" class=\"bx\"/></g><text x=\"154.0\" y=\"84.0\" class=\"lb\" text-anchor=\"middle\">120 Ω</text><line x1=\"120.0\" y1=\"120.0\" x2=\"120.0\" y2=\"140.0\" class=\"sd\"/><line x1=\"120.0\" y1=\"180.0\" x2=\"120.0\" y2=\"200.0\" class=\"sd\"/><g transform=\"translate(120.0,160.0) rotate(90)\"><rect x=\"-20\" y=\"-7\" width=\"40\" height=\"14\" class=\"bx\"/></g><text x=\"150.0\" y=\"164.0\" class=\"lb\" text-anchor=\"middle\">80 Ω</text><line x1=\"260.0\" y1=\"40.0\" x2=\"260.0\" y2=\"60.0\" class=\"sd\"/><line x1=\"260.0\" y1=\"100.0\" x2=\"260.0\" y2=\"120.0\" class=\"sd\"/><g transform=\"translate(260.0,80.0) rotate(90)\"><rect x=\"-20\" y=\"-7\" width=\"40\" height=\"14\" class=\"bx\"/></g><text x=\"294.0\" y=\"84.0\" class=\"lb\" text-anchor=\"middle\">300 Ω</text><line x1=\"260.0\" y1=\"120.0\" x2=\"260.0\" y2=\"140.0\" class=\"sd\"/><line x1=\"260.0\" y1=\"180.0\" x2=\"260.0\" y2=\"200.0\" class=\"sd\"/><g transform=\"translate(260.0,160.0) rotate(90)\"><rect x=\"-20\" y=\"-7\" width=\"40\" height=\"14\" class=\"bx\"/></g><text x=\"282.0\" y=\"164.0\" class=\"lb\" text-anchor=\"middle\">X</text><line x1=\"120.0\" y1=\"120.0\" x2=\"179.0\" y2=\"120.0\" class=\"sd\"/><line x1=\"201.0\" y1=\"120.0\" x2=\"260.0\" y2=\"120.0\" class=\"sd\"/><g transform=\"translate(190.0,120.0) rotate(0)\"><circle r=\"11\" class=\"bx\"/><text x=\"0\" y=\"4.5\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(0)\">V</text></g><circle cx=\"120\" cy=\"120\" r=\"3.2\" class=\"pvd\"/><circle cx=\"260\" cy=\"120\" r=\"3.2\" class=\"pvd\"/><circle cx=\"120\" cy=\"40\" r=\"3.2\" class=\"pvd\"/><circle cx=\"120\" cy=\"200\" r=\"3.2\" class=\"pvd\"/></svg><br>What is the resistance of X?",
+  "q": "The voltmeter reads zero.<br><svg class=\"fig dg\" viewBox=\"0 0 330 230\" style=\"max-width:330px\" role=\"img\" aria-label=\"Battery across two parallel branches: left branch 120 Ω (top) and 80 Ω (bottom); right branch 300 Ω (top) and resistor X (bottom); a voltmeter connects the midpoint of the left branch to the midpoint of the right branch\"><desc>Battery across two parallel branches: left branch 120 Ω (top) and 80 Ω (bottom); right branch 300 Ω (top) and resistor X (bottom); a voltmeter connects the midpoint of the left branch to the midpoint of the right branch</desc><defs><marker id=\"ah52\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/></marker></defs><line x1=\"40.0\" y1=\"40.0\" x2=\"40.0\" y2=\"108.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"132.0\" x2=\"40.0\" y2=\"200.0\" class=\"sd\"/><g transform=\"translate(40.0,120.0) rotate(90)\"><line x1=\"-12\" y1=\"-14\" x2=\"-12\" y2=\"14\" class=\"sd\"/><line x1=\"-4\" y1=\"-7\" x2=\"-4\" y2=\"7\" class=\"thick\"/><line x1=\"4\" y1=\"-14\" x2=\"4\" y2=\"14\" class=\"sd\"/><line x1=\"12\" y1=\"-7\" x2=\"12\" y2=\"7\" class=\"thick\"/><line x1=\"-4\" y1=\"0\" x2=\"4\" y2=\"0\" class=\"dm dash\"/></g><line x1=\"40.0\" y1=\"40.0\" x2=\"260.0\" y2=\"40.0\" class=\"sd\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"260.0\" y2=\"200.0\" class=\"sd\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"120.0\" y2=\"60.0\" class=\"sd\"/><line x1=\"120.0\" y1=\"100.0\" x2=\"120.0\" y2=\"120.0\" class=\"sd\"/><g transform=\"translate(120.0,80.0) rotate(90)\"><rect x=\"-20\" y=\"-7\" width=\"40\" height=\"14\" class=\"bx\"/></g><text x=\"154.0\" y=\"84.0\" class=\"lb\" text-anchor=\"middle\">120 Ω</text><line x1=\"120.0\" y1=\"120.0\" x2=\"120.0\" y2=\"140.0\" class=\"sd\"/><line x1=\"120.0\" y1=\"180.0\" x2=\"120.0\" y2=\"200.0\" class=\"sd\"/><g transform=\"translate(120.0,160.0) rotate(90)\"><rect x=\"-20\" y=\"-7\" width=\"40\" height=\"14\" class=\"bx\"/></g><text x=\"150.0\" y=\"164.0\" class=\"lb\" text-anchor=\"middle\">80 Ω</text><line x1=\"260.0\" y1=\"40.0\" x2=\"260.0\" y2=\"60.0\" class=\"sd\"/><line x1=\"260.0\" y1=\"100.0\" x2=\"260.0\" y2=\"120.0\" class=\"sd\"/><g transform=\"translate(260.0,80.0) rotate(90)\"><rect x=\"-20\" y=\"-7\" width=\"40\" height=\"14\" class=\"bx\"/></g><text x=\"294.0\" y=\"84.0\" class=\"lb\" text-anchor=\"middle\">300 Ω</text><line x1=\"260.0\" y1=\"120.0\" x2=\"260.0\" y2=\"140.0\" class=\"sd\"/><line x1=\"260.0\" y1=\"180.0\" x2=\"260.0\" y2=\"200.0\" class=\"sd\"/><g transform=\"translate(260.0,160.0) rotate(90)\"><rect x=\"-20\" y=\"-7\" width=\"40\" height=\"14\" class=\"bx\"/></g><text x=\"282.0\" y=\"164.0\" class=\"lb\" text-anchor=\"middle\">X</text><line x1=\"120.0\" y1=\"120.0\" x2=\"179.0\" y2=\"120.0\" class=\"sd\"/><line x1=\"201.0\" y1=\"120.0\" x2=\"260.0\" y2=\"120.0\" class=\"sd\"/><g transform=\"translate(190.0,120.0) rotate(0)\"><circle r=\"11\" class=\"bx\"/><text x=\"0\" y=\"4.5\" class=\"lb\" text-anchor=\"middle\" transform=\"rotate(0)\">V</text></g><circle cx=\"120\" cy=\"120\" r=\"3.2\" class=\"pvd\"/><circle cx=\"260\" cy=\"120\" r=\"3.2\" class=\"pvd\"/><circle cx=\"120\" cy=\"40\" r=\"3.2\" class=\"pvd\"/><circle cx=\"120\" cy=\"200\" r=\"3.2\" class=\"pvd\"/></svg><br>What is the resistance of X?",
   "options": [
    "\\(200\\ \\Omega\\)",
    "\\(300\\ \\Omega\\)",

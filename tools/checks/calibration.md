@@ -70,6 +70,14 @@
   12 of them in 3.5, and in none of the 27 comparable real ones.
 - Real MCQs carry 50 of the 250 marks at A-level; the rest is written work, which this bank doesn't practise.
 
+## Round 6: graph and ratio questions (`tools/pq_graphs.py`), Dec 2026
+- 89 questions added to close the gap found in Round 5. Three review rounds; the blind solvers matched the key on every question.
+- Reviewers rate 61 as typical AQA and 24 as the harder end. The first round was mostly "read the graph, then calculate";
+  AQA's harder graph questions more often ask for a choice between graph shapes or link two graphs, so 11 of those were added.
+- Faults that recurred: repeats of an existing question with a graph added; a key equal to a ratio given in the stem; a
+  common mistake that gives a value too close to the key to tell apart on the graph; and an answer read straight off a labelled gridline.
+- In a figure's hidden text description, a few sample points can misstate a curve. Describe the shape in words (`_say`).
+
 ## Notes for future calibration
 - Calibrate checkers on real AQA questions with known keys before trusting them on a new topic: ask both blind solvers
   to answer 30–40 real questions on that topic and record their scores here. Keep the real questions out of the repo

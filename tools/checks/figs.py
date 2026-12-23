@@ -16,6 +16,7 @@ with serve() as site, sync_playwright() as p:
     b = launch(p)
     pg = b.new_page(viewport={"width": 640, "height": 900}); pg.route("**/*", route)
     pg.goto(site + "/index.html"); pg.wait_for_timeout(600)
+    pg.add_style_tag(content="header, .topbar, nav { display: none !important }")  # the sticky header would cover tall questions
     ids = a.ids.split(",") if a.ids else pg.evaluate("p => window.PHYS_QUESTIONS.filter(q => q.id.startsWith(p) && /<svg/.test(q.q + q.options.join(''))).map(q => q.id)", a.prefix)
     for i in ids:
         pg.evaluate("""id => { const q = window.PHYS_QUESTIONS.find(x => x.id === id);
