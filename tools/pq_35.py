@@ -84,12 +84,12 @@ num("P35-110", S, r"A \(9.0\text{ V}\) battery transfers \(540\text{ J}\) of ene
 PQ[-1]["why"][1] = "used e = 1.60 × 10⁻¹⁶ C"
 
 txt("P35-111", S, "Which statement about electric current in a metal wire is correct?",
-    ["Conventional current flows in the same direction as the electrons.", "Current is the rate of flow of charge, and conventional current flows from + to − outside the source.", "Current is used up as it passes through a component.", "Current is the energy transferred per unit charge."], "B",
+    ["Conventional current flows in the same direction as the electrons.", "Conventional current flows from + to − outside the source.", "Current is used up as it passes through a component.", "Current is the energy transferred per unit charge."], "B",
     ["electrons flow from − to +, opposite to conventional current", None, "charge is conserved; current is not used up", "that defines potential difference"],
     r"\(I = \Delta Q/\Delta t\). Conventional current is the direction positive charge would flow: from + to − around the external circuit, opposite to the electrons.", kind="recall", diff=1)
 
 txt("P35-112", S, "Which statement of Ohm's law is correct?",
-    ["The current through a conductor is always proportional to the potential difference across it.", "For a conductor kept under constant physical conditions, such as temperature, the current is proportional to the potential difference.", "The resistance of every conductor is constant.", "Resistance is proportional to current."], "B",
+    ["The current through a conductor is always proportional to the potential difference across it.", "The current through a conductor is proportional to the potential difference if its temperature is constant.", "The resistance of every conductor is constant.", "Resistance is proportional to current."], "B",
     ["not if the temperature changes, as in a filament lamp", None, "only ohmic conductors under constant conditions", "R = V/I; resistance isn't proportional to current"],
     "Ohm's law: I ∝ V for a conductor provided its physical conditions (such as temperature) stay constant.", kind="recall", diff=1)
 
@@ -106,7 +106,7 @@ txt("P35-201", S, "Which graph shows the current–voltage characteristic of a f
 PQ[-1]["graph_options"] = True
 
 txt("P35-202", S, "Which statement about a semiconductor diode is correct?",
-    ["It conducts equally well in both directions.", "In forward bias it conducts once the pd exceeds about 0.6 V; in reverse bias the current is negligible.", "Its resistance is constant.", "It conducts only in reverse bias."], "B",
+    ["It conducts equally well in both directions.", "It conducts well in forward bias once the pd is above about 0.6 V.", "Its resistance is constant once the pd is above about 0.6 V.", "It conducts well in reverse bias but hardly at all in forward bias."], "B",
     ["a diode lets current flow one way only", None, "its resistance falls sharply once it conducts", "the reverse current is negligible"],
     "A silicon diode has a very high resistance until the forward pd reaches about 0.6 V, then conducts readily. In reverse bias almost no current flows.", kind="recall", diff=1)
 
@@ -120,7 +120,7 @@ num("P35-203", S, "The graph shows the current–voltage characteristic of a fil
     wrongvals={0: 0.30 / 6.0, 1: 6.0 * 0.30, 3: _lb / _la * math.cosh(6.0 / _lb) ** 2})
 
 txt("P35-204", S, "Why does the resistance of a filament lamp increase as the current through it increases?",
-    ["The number of charge carriers decreases.", "The filament gets hotter, so its ions vibrate more and impede the electrons more.", "The filament gets longer.", "The potential difference decreases."], "B",
+    ["The number of free electrons falls, so there are fewer to carry charge.", "The ions vibrate more, so electrons collide with them more often.", "The filament expands, so electrons have further to travel.", "The potential difference decreases."], "B",
     ["the number of free electrons in a metal hardly changes", None, "the expansion is tiny and not the main cause", "the pd across it increases"],
     "More current heats the filament. The metal ions vibrate with greater amplitude, so electrons collide with them more often, raising the resistance.", diff=1)
 
@@ -138,7 +138,7 @@ num("P35-206", S, r"A diode and a \(100\ \Omega\) resistor are connected in seri
 dc = D.circuit(loop([("batt", "6.0 V")], [("lamp", "")], [("diode", "")], None) + [("text", 180, 196, "diode")], h=210,
                desc="6.0 V battery, lamp and a diode in series; the diode points against the conventional current from the battery (reverse biased)")
 txt("P35-207", S, "In the circuit, the diode is connected in reverse bias.<br>" + dc + "<br>Which statement is correct?",
-    ["The lamp lights normally.", "The lamp does not light, because the diode has a very high resistance in reverse bias.", "The lamp lights dimly, because the diode has a 0.7 V drop.", "The diode is damaged at once."], "B",
+    ["The lamp lights normally.", "The lamp does not light, because the diode hardly conducts.", "The lamp lights dimly, because the diode has a 0.7 V drop.", "The diode is damaged at once."], "B",
     ["no significant current flows in reverse bias", None, "the 0.7 V drop applies only in forward bias", "a 6.0 V supply is far too small to break down a diode"],
     "In reverse bias the diode's resistance is very high, so almost no current flows and the lamp stays off.", diff=2)
 # Battery + (long plate) is on the left, so conventional current runs anticlockwise: left along the top, down the left,
@@ -151,7 +151,7 @@ txt("P35-208", S, "The graph shows current against potential difference for two 
     r"With \(I\) on the vertical axis, gradient \(= 1/R\). X: \(R = 6/0.6 = 10\ \Omega\). Y: \(R = 6/0.2 = 30\ \Omega\), the larger.", kind="graph", diff=2)
 
 txt("P35-209", S, "A student wants to plot the current–voltage characteristic of a lamp for pds from 0 V up to the supply voltage. Which arrangement allows this?",
-    ["a variable resistor in series with the lamp", "the supply connected across a potentiometer (potential divider), with the lamp connected between the slider and one end", "a fixed resistor in parallel with the lamp", "a diode in series with the lamp"], "B",
+    ["a variable resistor connected in series with the lamp and the supply", "a potential divider with the lamp connected across its output", "a fixed resistor in parallel with the lamp", "a diode in series with the lamp"], "B",
     ["a series variable resistor can't bring the pd down to zero", None, "this gives no control of the pd", "this would block one direction and add a voltage drop"],
     "A potential divider (potentiometer) lets the pd across the lamp be varied continuously from zero to the full supply voltage.", diff=2)
 
@@ -217,12 +217,12 @@ txt("P35-306", S, "Which statement about a superconductor is correct?",
     "Below its critical temperature a superconductor has zero resistivity, so a current flows with no energy dissipated.", kind="recall", diff=1)
 
 txt("P35-307", S, "Which is a use of superconductors?",
-    ["making thermistors more sensitive", "producing very strong magnetic fields, for example in MRI scanners", "increasing the resistance of power cables", "making filament lamps brighter"], "B",
+    ["making thermistors more sensitive", "producing very strong magnetic fields", "increasing the resistance of power cables", "making filament lamps brighter"], "B",
     ["not a superconductor application", None, "superconductors would reduce losses, not increase resistance", "not an application"],
     "Superconducting coils carry large currents with no heating, giving strong magnetic fields (MRI, particle accelerators); they could also cut power-transmission losses.", kind="recall", diff=1)
 
 txt("P35-308", S, "Why does the resistance of a metal wire increase as its temperature rises?",
-    ["The number of free electrons falls.", "The metal ions vibrate more, so electrons collide with them more often.", "The wire contracts.", "Electrons are released from the ions."], "B",
+    ["The number of free electrons falls as ions capture them.", "The ions vibrate more and obstruct the electrons.", "The wire contracts.", "Electrons are released from the ions."], "B",
     ["the number of free electrons is essentially constant", None, "it expands slightly, which isn't the main effect", "that happens in a thermistor, lowering resistance"],
     "Greater lattice vibrations increase the rate of collisions between the conduction electrons and the ions.", diff=2)
 
@@ -233,7 +233,7 @@ num("P35-309", S, "A uniform wire is stretched so that its length doubles. Its v
     wrongvals={0: 0.5, 1: 2, 3: 8})
 
 txt("P35-310", S, "In the resistivity practical, why is the diameter of the wire measured at several points along it, and in different orientations?",
-    ["to find the length of the wire", "because the wire may not be perfectly uniform or circular, so averaging reduces the uncertainty", "to correct for the zero error of the micrometer", "because the diameter changes when current flows"], "B",
+    ["to find the length of the wire", "to allow for the wire not being perfectly uniform", "to correct for the zero error of the micrometer", "to allow for the diameter changing when there is a current"], "B",
     ["the length is measured with a rule", None, "a zero error is corrected by subtraction, not repeats", "this effect is negligible"],
     "The diameter is squared in the area, so its uncertainty matters a lot. Averaging readings at different places and orientations reduces random error from a non-uniform wire.", kind="practical", diff=2)
 
@@ -296,7 +296,7 @@ PQ[-1]["why"][2] = "ignored the reversed cell instead of subtracting it"
 
 R1_, R2_ = 12 ** 2 / 24, 12 ** 2 / 6
 txt("P35-406", S, r"A lamp rated \(12\text{ V}, 24\text{ W}\) and a lamp rated \(12\text{ V}, 6\text{ W}\) are connected in series across a \(12\text{ V}\) supply. Which statement is correct?",
-    ["The 24 W lamp is brighter, because it has the larger power rating.", "The 6 W lamp is brighter, because it has the larger resistance and the current is the same.", "Both lamps work at their rated power.", "Both lamps are equally bright, because the current is the same."], "B",
+    ["The 24 W lamp is brighter, because it has the larger power rating.", "The 6 W lamp is brighter, because it has the larger resistance.", "Both lamps work at their rated power.", "Both lamps are equally bright, because the current is the same."], "B",
     ["the rating applies only at 12 V across that lamp alone", None, "each has less than 12 V across it", "same current, but different resistances"],
     r"Resistances: \(R = V^2/P\): \(6\ \Omega\) and \(24\ \Omega\). In series the current is the same, so \(P = I^2R\) is larger for the \(24\ \Omega\) (6 W) lamp.", diff=3)
 assert R1_ == 6 and R2_ == 24
@@ -465,8 +465,8 @@ num("P35-606", S, r"Two identical cells, each of emf \(1.5\text{ V}\) and intern
     wrongvals={0: 1.5 / 3.5, 2: 1.5 / 2.5, 3: 3.0 / 4.5})
 
 txt("P35-607", S, "Why must a car battery have a very low internal resistance?",
-    ["so that it can be charged quickly", "so that it can supply the very large current needed by the starter motor without a large drop in terminal pd", "so that it is safe if short-circuited", "so that its emf is larger"], "B",
-    ["not the main reason", None, "a low internal resistance makes a short circuit more dangerous", "emf doesn't depend on internal resistance"],
+    ["so that it stores more charge when it is full", "so that its terminal pd stays high when it starts the engine", "so that the current is small if its terminals are short-circuited", "so that its emf is larger"], "B",
+    ["the charge a battery can store isn't set by its internal resistance", None, "a low internal resistance makes a short circuit more dangerous", "emf doesn't depend on internal resistance"],
     "The starter motor needs a current of around 100 A. A large internal resistance would waste most of the emf as lost volts.", diff=2)
 
 txt("P35-608", S, "A battery with internal resistance is connected to a variable external resistor. As the external resistance is increased, what happens to the terminal pd?",
@@ -475,7 +475,7 @@ txt("P35-608", S, "A battery with internal resistance is connected to a variable
     r"\(V = \varepsilon - Ir\). A larger external resistance means a smaller current and fewer lost volts, so \(V\) rises towards \(\varepsilon\).", diff=1)
 
 txt("P35-609", S, "In the practical to find the emf and internal resistance of a cell, why should the circuit be switched off between readings?",
-    ["to let the ammeter reset to zero", "to stop the cell and wires heating up, which would change the internal resistance", "to reduce the cell's emf", "to make the current larger"], "B",
+    ["to let the ammeter and voltmeter readings return to zero", "to stop the cell heating up and its resistance changing", "to reduce the cell's emf", "to make the current larger when it is switched on again"], "B",
     ["meters don't need resetting", None, "the aim is to keep conditions steady", "not the reason"],
     "Large currents heat the cell, changing its internal resistance and so the results; switching off keeps conditions constant.", kind="practical", diff=2)
 

@@ -67,7 +67,8 @@
   against 59); less ratio and symbolic work (11% against 19%); more pure recall (18% against 12%); shorter stems (median 26
   words against 36); 3.12 reads least like AQA (half of its questions rated less than a full match).
 - Giveaway to avoid: in worded questions the key is more than 1.3 times as long as any other option in 33 bank questions (9%),
-  12 of them in 3.5, and in none of the 27 comparable real ones.
+  12 of them in 3.5, and in none of the 27 comparable real ones. Fixed afterwards: 35 questions reworded, by shortening the
+  key or filling out the wrong options (two keep "virtual photon", AQA's term). Check this ratio in every new batch.
 - Real MCQs carry 50 of the 250 marks at A-level; the rest is written work, which this bank doesn't practise.
 
 ## Round 6: graph and ratio questions (`tools/pq_graphs.py`), Dec 2026

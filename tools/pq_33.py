@@ -188,7 +188,7 @@ txt("P33-305", S, "The diagram shows a stationary wave on a string. P and Q are 
     r"On a stationary wave, all points between two adjacent nodes oscillate in phase, and points in adjacent loops are in antiphase: \(\pi\text{ rad}\).", diff=2, ordered=True)
 
 txt("P33-306", S, "Which statement about a stationary wave is correct?",
-    ["All points have the same amplitude.", "Energy is transferred along the wave.", "The amplitude varies with position, from zero at the nodes to a maximum at the antinodes.", "Adjacent antinodes are one wavelength apart."], "C",
+    ["The amplitude is the same at every point.", "Energy is transferred along the wave.", "The amplitude is different at different points.", "Adjacent antinodes are one wavelength apart."], "C",
     ["that describes a progressive wave", "a stationary wave does not transfer energy", None, "they are half a wavelength apart"],
     "A stationary wave stores energy; its amplitude varies from zero at nodes to a maximum at antinodes, which are half a wavelength apart.", kind="recall", diff=1)
 
@@ -220,7 +220,7 @@ num("P33-310", S, r"Microwaves are reflected from a metal plate and form a stati
     wrongvals={0: c0 / 0.056, 2: c0 / 0.014, 3: c0 / 0.007})
 
 txt("P33-311", S, "A string vibrates in a stationary wave. At one instant the string is momentarily straight. Which statement is correct at that instant?",
-    ["Every point on the string is at rest.", "Every point except the nodes is moving at its maximum speed.", "The energy of the wave has been lost.", "Only the antinodes are moving."], "B",
+    ["Every point on the string is momentarily at rest.", "The antinodes are moving at their maximum speed.", "The energy of the wave has been lost.", "The antinodes are moving and all other points are at rest."], "B",
     ["the string is straight because the points are passing through equilibrium", None, "the energy is all kinetic at that instant", "all points except the nodes move, each with its own amplitude"],
     "When the string is straight, every point is passing through its equilibrium position, where its speed is greatest. The energy is momentarily all kinetic.", diff=3)
 
@@ -252,7 +252,7 @@ txt("P33-403", S, "Two coherent sources are in phase. What is the path differenc
     r"Dark fringes occur where the path difference is \((n + \tfrac12)\lambda\): \(\tfrac12\lambda, \tfrac32\lambda, \ldots\). The second is \(\tfrac32\lambda\).", diff=2, ordered=True)
 
 txt("P33-404", S, "What does it mean for two wave sources to be coherent?",
-    ["They have the same amplitude.", "They have the same frequency and a constant phase difference.", "They are in phase at all times.", "They emit light of the same colour."], "B",
+    ["They have the same amplitude.", "They have a constant phase difference.", "They are exactly in phase at all times.", "They emit light of the same colour."], "B",
     ["amplitude doesn't matter for coherence", None, "a constant phase difference is enough; it needn't be zero", "same frequency alone isn't enough; the phase difference must stay constant"],
     "Coherent sources have the same frequency (wavelength) and a constant phase difference.", kind="recall", diff=1)
 
@@ -346,7 +346,7 @@ txt("P33-507", S, "Which is a use of diffraction gratings?",
     "Gratings give sharp, widely spaced maxima, so they are used in spectroscopy to measure wavelengths and identify elements.", kind="recall", diff=1)
 
 txt("P33-508", S, "Monochromatic light passes through a single slit. Which describes the pattern on a screen?",
-    ["equally spaced fringes of equal width and brightness", "a central maximum twice as wide as the other maxima, which are much dimmer", "a dark central fringe with bright fringes either side", "a single bright spot the same width as the slit"], "B",
+    ["equally spaced fringes of equal width and brightness", "a bright central fringe twice as wide as the others", "a dark central fringe with bright fringes either side", "a single bright spot the same width as the slit"], "B",
     ["that describes a double-slit pattern", None, "the centre is the brightest point", "light spreads out by diffraction"],
     "A single slit gives a wide, bright central maximum (twice the width of the others) with much dimmer side maxima.", diff=2)
 
@@ -365,8 +365,8 @@ txt("P33-510", S, "Monochromatic light falls normally on a grating, and several 
     r"\(\sin\theta = n\lambda/d\): longer \(\lambda\) gives larger angles, and the highest order \(n < d/\lambda\) may fall.", diff=2)
 
 txt("P33-511", S, "Why can you hear someone talking around the edge of an open doorway when you can't see them?",
-    ["Sound travels faster than light.", "Sound wavelengths are similar to the width of the doorway, so sound diffracts a lot; light wavelengths are far smaller.", "Light cannot be diffracted.", "Sound is reflected by the walls but light is absorbed."], "B",
-    ["speed doesn't decide diffraction", None, "light does diffract, just very little here", "diffraction, not reflection, is the main effect"],
+    ["The speed of sound is much smaller than the speed of light.", "Sound has a wavelength closer to the width of the doorway than light has.", "Sound waves can be diffracted by the doorway but light waves can't.", "Sound is reflected by the walls but light is absorbed."], "B",
+    ["speed doesn't decide diffraction", None, "light does diffract, just very little here", "the walls reflect light too; the difference here is diffraction"],
     "Diffraction is significant when the gap is comparable to the wavelength. Sound wavelengths (around a metre) match a doorway; light's (about 500 nm) do not.", diff=1)
 
 txt("P33-512", S, "White light, with wavelengths from 400 nm to 700 nm, falls normally on a grating. Which statement is correct?",
@@ -438,7 +438,7 @@ num("P33-609", S, r"How long does light take to travel along \(2.0\text{ km}\) o
 PQ[-1]["why"][3] = "power-of-ten slip in the time (used km and ms wrongly)"
 
 txt("P33-610", S, "What is the main effect of absorption in an optical fibre?",
-    ["The pulses become broader.", "The amplitude of the signal decreases with distance.", "The signal's frequency falls.", "Rays leave through the cladding."], "B",
+    ["The pulses become broader.", "The amplitude of the signal falls.", "The frequency of the signal falls.", "Rays leave through the cladding."], "B",
     ["broadening is caused by dispersion", None, "frequency doesn't change", "that is loss from poor cladding, not absorption"],
     "Absorption transfers some of the signal's energy to the glass, so the amplitude falls along the fibre; repeaters or amplifiers are needed over long distances.", kind="recall", diff=1)
 
