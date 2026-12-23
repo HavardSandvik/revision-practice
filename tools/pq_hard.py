@@ -1,6 +1,10 @@
 # Harder questions for 3.1, 3.3 and 3.5, added after the examiner review found those banks easier than AQA papers.
 # Loaded by physics_questions.py after pq_31/pq_33/pq_35 (shares their namespace: num, txt, est, graph, D, sine, lampI, ...).
 
+# lamp and diode curves used here, the same as in pq_35.py
+_lb = 2.826788367772317; _la = 0.30872565409072383
+_n = 0.15 / math.log(10)
+
 # ================================================================== 3.1.1 Units
 S = "3.1.1"
 txt("P31-113", S, "Which expression has the units of power? (F is a force, v a velocity, m a mass, a an acceleration and t a time.)",
