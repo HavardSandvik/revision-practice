@@ -1952,7 +1952,7 @@ window.PHYS_QUESTIONS = [
   "options": [
    "the elastic strain energy stored when fully stretched",
    "the work done on the band during loading",
-   "the energy dissipated as internal energy (heat) in one loading–unloading cycle",
+   "the energy transferred to heating the band in one cycle",
    "the energy returned by the band when it is unloaded"
   ],
   "answer": 2,
@@ -2531,9 +2531,9 @@ window.PHYS_QUESTIONS = [
   "q": "Why is a bus loaded with heavy luggage low down, under the floor, less likely to topple on a slope than one with the luggage on the roof?",
   "options": [
    "Its centre of mass is lower, so its weight is smaller.",
-   "Its base area is larger.",
+   "Its base is effectively wider, so it can tilt further before it topples.",
    "Its centre of mass is lower, so friction from the road is greater.",
-   "Its centre of mass is lower, so it must tilt further before the vertical through the centre of mass passes outside the base between the wheels."
+   "Its centre of mass is lower, so it can tilt further before it topples."
   ],
   "answer": 3,
   "why": [
@@ -4126,8 +4126,8 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A graph of extension against load for a spring should pass through the origin, but the line of best fit has an intercept of +2 mm on the extension axis. What is the most likely explanation?",
   "options": [
-   "a random error in each extension reading",
-   "a systematic error, such as misreading the original length of the spring",
+   "a random error in each of the extension readings",
+   "a mistake in measuring the original length of the spring",
    "the spring has gone past its limit of proportionality",
    "each mass was 5% heavier than labelled"
   ],
@@ -5113,8 +5113,8 @@ window.PHYS_QUESTIONS = [
   "q": "Why was the existence of the neutrino first proposed?",
   "options": [
    "Charge would not be conserved in \\(\\beta\\) decay without a neutral particle.",
-   "\\(\\beta\\) particles from one type of nucleus all have the same kinetic energy, which is less than the energy released.",
-   "\\(\\beta\\) particles from one type of nucleus are emitted with a continuous range of kinetic energies, so another particle must carry away the rest of the energy.",
+   "\\(\\beta\\) particles from one type of nucleus all have the same kinetic energy, which is equal to the energy released.",
+   "\\(\\beta\\) particles from one type of nucleus are emitted with a range of kinetic energies, up to a maximum value.",
    "Baryon number would not be conserved in \\(\\beta\\) decay without another particle."
   ],
   "answer": 2,
@@ -6565,7 +6565,7 @@ window.PHYS_QUESTIONS = [
   "q": "The decay \\(\\mu^- \\rightarrow e^- + \\gamma\\) has never been observed. Which conservation laws would it break?",
   "options": [
    "charge and baryon number",
-   "muon lepton number and electron lepton number",
+   "muon and electron lepton numbers",
    "baryon number and strangeness",
    "charge and strangeness"
   ],
@@ -6652,7 +6652,7 @@ window.PHYS_QUESTIONS = [
   "q": "In the strong interaction \\(\\pi^- + p \\rightarrow K^0 + X\\), what is X?",
   "options": [
    "\\(n\\)",
-   "\\(\\Lambda^0\\) (quarks \\(uds\\))",
+   "\\(\\Lambda^0\\)",
    "\\(\\bar{K}^0\\)",
    "\\(\\pi^0\\)"
   ],
@@ -8363,9 +8363,9 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is meant by excitation of an atom?",
   "options": [
-   "An electron in the atom moves to a higher energy level.",
+   "An electron moves to a higher energy level.",
    "An electron is removed from the atom.",
-   "The atom emits a photon.",
+   "An electron moves to a lower energy level.",
    "The nucleus of the atom absorbs energy."
   ],
   "answer": 0,
@@ -8539,7 +8539,7 @@ window.PHYS_QUESTIONS = [
   "options": [
    "The atom is excited and the electron is captured.",
    "The atom absorbs 4.0 eV and is partly excited.",
-   "The collision is elastic; the electron keeps almost all its kinetic energy.",
+   "The electron keeps almost all its kinetic energy.",
    "The atom absorbs all 4.0 eV and is ionised."
   ],
   "answer": 2,
@@ -10306,9 +10306,9 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Which statement about a stationary wave is correct?",
   "options": [
-   "All points have the same amplitude.",
+   "The amplitude is the same at every point.",
    "Energy is transferred along the wave.",
-   "The amplitude varies with position, from zero at the nodes to a maximum at the antinodes.",
+   "The amplitude is different at different points.",
    "Adjacent antinodes are one wavelength apart."
   ],
   "answer": 2,
@@ -10451,10 +10451,10 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A string vibrates in a stationary wave. At one instant the string is momentarily straight. Which statement is correct at that instant?",
   "options": [
-   "Every point except the nodes is moving at its maximum speed.",
-   "Every point on the string is at rest.",
+   "The antinodes are moving at their maximum speed.",
+   "Every point on the string is momentarily at rest.",
    "The energy of the wave has been lost.",
-   "Only the antinodes are moving."
+   "The antinodes are moving and all other points are at rest."
   ],
   "answer": 0,
   "why": [
@@ -10598,8 +10598,8 @@ window.PHYS_QUESTIONS = [
   "options": [
    "They have the same amplitude.",
    "They emit light of the same colour.",
-   "They are in phase at all times.",
-   "They have the same frequency and a constant phase difference."
+   "They are exactly in phase at all times.",
+   "They have a constant phase difference."
   ],
   "answer": 3,
   "why": [
@@ -11060,7 +11060,7 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Monochromatic light passes through a single slit. Which describes the pattern on a screen?",
   "options": [
-   "a central maximum twice as wide as the other maxima, which are much dimmer",
+   "a bright central fringe twice as wide as the others",
    "equally spaced fringes of equal width and brightness",
    "a dark central fringe with bright fringes either side",
    "a single bright spot the same width as the slit"
@@ -11147,9 +11147,9 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why can you hear someone talking around the edge of an open doorway when you can't see them?",
   "options": [
-   "Sound wavelengths are similar to the width of the doorway, so sound diffracts a lot; light wavelengths are far smaller.",
-   "Sound travels faster than light.",
-   "Light cannot be diffracted.",
+   "Sound has a wavelength closer to the width of the doorway than light has.",
+   "The speed of sound is much smaller than the speed of light.",
+   "Sound waves can be diffracted by the doorway but light waves can't.",
    "Sound is reflected by the walls but light is absorbed."
   ],
   "answer": 0,
@@ -11157,7 +11157,7 @@ window.PHYS_QUESTIONS = [
    null,
    "speed doesn't decide diffraction",
    "light does diffract, just very little here",
-   "diffraction, not reflection, is the main effect"
+   "the walls reflect light too; the difference here is diffraction"
   ],
   "solution": "Diffraction is significant when the gap is comparable to the wavelength. Sound wavelengths (around a metre) match a doorway; light's (about 500 nm) do not.",
   "kind": "concept",
@@ -11466,9 +11466,9 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the main effect of absorption in an optical fibre?",
   "options": [
-   "The amplitude of the signal decreases with distance.",
+   "The amplitude of the signal falls.",
    "The pulses become broader.",
-   "The signal's frequency falls.",
+   "The frequency of the signal falls.",
    "Rays leave through the cladding."
   ],
   "answer": 0,
@@ -11846,7 +11846,7 @@ window.PHYS_QUESTIONS = [
    "Conventional current flows in the same direction as the electrons.",
    "Current is the energy transferred per unit charge.",
    "Current is used up as it passes through a component.",
-   "Current is the rate of flow of charge, and conventional current flows from + to − outside the source."
+   "Conventional current flows from + to − outside the source."
   ],
   "answer": 3,
   "why": [
@@ -11875,7 +11875,7 @@ window.PHYS_QUESTIONS = [
    "The current through a conductor is always proportional to the potential difference across it.",
    "Resistance is proportional to current.",
    "The resistance of every conductor is constant.",
-   "For a conductor kept under constant physical conditions, such as temperature, the current is proportional to the potential difference."
+   "The current through a conductor is proportional to the potential difference if its temperature is constant."
   ],
   "answer": 3,
   "why": [
@@ -11932,9 +11932,9 @@ window.PHYS_QUESTIONS = [
   "q": "Which statement about a semiconductor diode is correct?",
   "options": [
    "It conducts equally well in both directions.",
-   "It conducts only in reverse bias.",
-   "Its resistance is constant.",
-   "In forward bias it conducts once the pd exceeds about 0.6 V; in reverse bias the current is negligible."
+   "It conducts well in reverse bias but hardly at all in forward bias.",
+   "Its resistance is constant once the pd is above about 0.6 V.",
+   "It conducts well in forward bias once the pd is above about 0.6 V."
   ],
   "answer": 3,
   "why": [
@@ -11989,10 +11989,10 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why does the resistance of a filament lamp increase as the current through it increases?",
   "options": [
-   "The number of charge carriers decreases.",
+   "The number of free electrons falls, so there are fewer to carry charge.",
    "The potential difference decreases.",
-   "The filament gets longer.",
-   "The filament gets hotter, so its ions vibrate more and impede the electrons more."
+   "The filament expands, so electrons have further to travel.",
+   "The ions vibrate more, so electrons collide with them more often."
   ],
   "answer": 3,
   "why": [
@@ -12079,7 +12079,7 @@ window.PHYS_QUESTIONS = [
    "The lamp lights normally.",
    "The diode is damaged at once.",
    "The lamp lights dimly, because the diode has a 0.7 V drop.",
-   "The lamp does not light, because the diode has a very high resistance in reverse bias."
+   "The lamp does not light, because the diode hardly conducts."
   ],
   "answer": 3,
   "why": [
@@ -12134,10 +12134,10 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "A student wants to plot the current–voltage characteristic of a lamp for pds from 0 V up to the supply voltage. Which arrangement allows this?",
   "options": [
-   "a variable resistor in series with the lamp",
+   "a variable resistor connected in series with the lamp and the supply",
    "a diode in series with the lamp",
    "a fixed resistor in parallel with the lamp",
-   "the supply connected across a potentiometer (potential divider), with the lamp connected between the slider and one end"
+   "a potential divider with the lamp connected across its output"
   ],
   "answer": 3,
   "why": [
@@ -12427,7 +12427,7 @@ window.PHYS_QUESTIONS = [
    "making thermistors more sensitive",
    "making filament lamps brighter",
    "increasing the resistance of power cables",
-   "producing very strong magnetic fields, for example in MRI scanners"
+   "producing very strong magnetic fields"
   ],
   "answer": 3,
   "why": [
@@ -12453,10 +12453,10 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why does the resistance of a metal wire increase as its temperature rises?",
   "options": [
-   "The number of free electrons falls.",
+   "The number of free electrons falls as ions capture them.",
    "Electrons are released from the ions.",
    "The wire contracts.",
-   "The metal ions vibrate more, so electrons collide with them more often."
+   "The ions vibrate more and obstruct the electrons."
   ],
   "answer": 3,
   "why": [
@@ -12511,10 +12511,10 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "In the resistivity practical, why is the diameter of the wire measured at several points along it, and in different orientations?",
   "options": [
-   "because the wire may not be perfectly uniform or circular, so averaging reduces the uncertainty",
+   "to allow for the wire not being perfectly uniform",
    "to find the length of the wire",
    "to correct for the zero error of the micrometer",
-   "because the diameter changes when current flows"
+   "to allow for the diameter changing when there is a current"
   ],
   "answer": 0,
   "why": [
@@ -12746,7 +12746,7 @@ window.PHYS_QUESTIONS = [
    "The 24 W lamp is brighter, because it has the larger power rating.",
    "Both lamps are equally bright, because the current is the same.",
    "Both lamps work at their rated power.",
-   "The 6 W lamp is brighter, because it has the larger resistance and the current is the same."
+   "The 6 W lamp is brighter, because it has the larger resistance."
   ],
   "answer": 3,
   "why": [
@@ -13439,15 +13439,15 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "Why must a car battery have a very low internal resistance?",
   "options": [
-   "so that it can supply the very large current needed by the starter motor without a large drop in terminal pd",
-   "so that it can be charged quickly",
-   "so that it is safe if short-circuited",
+   "so that its terminal pd stays high when it starts the engine",
+   "so that it stores more charge when it is full",
+   "so that the current is small if its terminals are short-circuited",
    "so that its emf is larger"
   ],
   "answer": 0,
   "why": [
    null,
-   "not the main reason",
+   "the charge a battery can store isn't set by its internal resistance",
    "a low internal resistance makes a short circuit more dangerous",
    "emf doesn't depend on internal resistance"
   ],
@@ -13497,10 +13497,10 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "In the practical to find the emf and internal resistance of a cell, why should the circuit be switched off between readings?",
   "options": [
-   "to stop the cell and wires heating up, which would change the internal resistance",
-   "to let the ammeter reset to zero",
+   "to stop the cell heating up and its resistance changing",
+   "to let the ammeter and voltmeter readings return to zero",
    "to reduce the cell's emf",
-   "to make the current larger"
+   "to make the current larger when it is switched on again"
   ],
   "answer": 0,
   "why": [
@@ -16832,7 +16832,7 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "How are field lines and equipotential surfaces related in any gravitational or electric field?",
   "options": [
-   "They are parallel.",
+   "They are parallel everywhere.",
    "They never meet.",
    "They cross at 45°.",
    "They cross at right angles."
@@ -21733,9 +21733,9 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "What is the rms value of an alternating current?",
   "options": [
-   "the direct current that gives the same average power in the same resistor",
+   "the direct current that gives the same average power in a resistor",
    "half of the peak-to-peak current",
-   "the mean value of the current over one complete cycle",
+   "the mean value of the alternating current over one complete cycle",
    "the peak current divided by 2"
   ],
   "answer": 0,
@@ -23185,7 +23185,7 @@ window.PHYS_QUESTIONS = [
   "options": [
    "α, because it is completely stopped by the paper",
    "γ, because it passes through without being absorbed",
-   "β, because some is absorbed and the amount depends on the thickness",
+   "β, because it is partly absorbed by the paper",
    "α, because it is the most ionising"
   ],
   "answer": 2,
@@ -23213,7 +23213,7 @@ window.PHYS_QUESTIONS = [
   "q": "A source of alpha radiation is far more dangerous inside the body than outside it. Why?",
   "options": [
    "Alpha particles have a long range in tissue, so they reach every organ.",
-   "Alpha particles are strongly ionising, and living tissue inside the body absorbs all their energy.",
+   "Alpha particles give all their energy to living cells inside the body.",
    "Alpha particles change into gamma photons inside the body.",
    "Alpha sources have a longer half-life inside the body."
   ],
@@ -25823,7 +25823,7 @@ window.PHYS_QUESTIONS = [
   "q": "The pressure of the gas in a discharge tube is gradually reduced from atmospheric pressure. The high pd between the electrodes doesn't change. Why does the tube begin to conduct at low pressure?",
   "options": [
    "There are more atoms in the tube to be ionised.",
-   "Charged particles travel further between collisions, so they gain enough energy to ionise atoms.",
+   "Charged particles gain more energy between collisions.",
    "The electric field strength between the electrodes increases.",
    "The gas atoms become easier to ionise at low pressure."
   ],
@@ -26373,7 +26373,7 @@ window.PHYS_QUESTIONS = [
   ],
   "q": "An electron beam passes undeflected between two plates, with an electric field E and a magnetic field B at right angles. The magnetic field is then switched off. Which row describes the path between the plates, and what else must be measured to find e/m?",
   "options": [
-   "parabola; the deflection of the beam and the length of the plates",
+   "parabola; deflection and plate length",
    "circle; the radius of the circle",
    "parabola; the mass of the electron",
    "straight line; the angle of the beam"
@@ -26387,7 +26387,7 @@ window.PHYS_QUESTIONS = [
   ],
   "solution": "The crossed fields give the speed \\(v = E/B\\). With only \\(E\\), the acceleration \\(eE/m\\) is found from the deflection and the time \\(L/v\\).",
   "kind": "concept",
-  "diff": 3,
+  "diff": 2,
   "ordered": true,
   "module": "aphys",
   "level": "alevel",
@@ -27215,7 +27215,7 @@ window.PHYS_QUESTIONS = [
   "q": "Which part of Young's experiment shows that light is diffracted?",
   "options": [
    "The fringes are parallel to the slits.",
-   "Light from each slit spreads out and overlaps with light from the other.",
+   "The light from one slit overlaps light from the other.",
    "The fringes are evenly spaced.",
    "The central fringe is white when white light is used."
   ],
@@ -27228,7 +27228,7 @@ window.PHYS_QUESTIONS = [
   ],
   "solution": "Without diffraction at each slit, the two beams wouldn't overlap and there would be no interference.",
   "kind": "concept",
-  "diff": 1,
+  "diff": 2,
   "ordered": false,
   "module": "aphys",
   "level": "alevel",
@@ -28522,7 +28522,7 @@ window.PHYS_QUESTIONS = [
    "One beam is reflected by a mirror and the other isn't.",
    "One beam has a longer wavelength than the other.",
    "One beam travels in air and the other in a vacuum.",
-   "One beam travels along the direction of the Earth's motion and the other across it."
+   "One beam travels along the ether wind and the other across it."
   ],
   "answer": 3,
   "why": [
@@ -28899,7 +28899,7 @@ window.PHYS_QUESTIONS = [
    "the time measured by an observer who sees the clock moving",
    "the time measured by a clock on the Earth in every case",
    "the longest time that any observer can measure",
-   "the time measured by an observer for whom the events happen at the same place"
+   "the time measured by a clock present at both events"
   ],
   "answer": 3,
   "why": [

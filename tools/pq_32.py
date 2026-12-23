@@ -204,8 +204,8 @@ txt("P32-203", S, r"A nucleus of \(" + nuc(14, 6, "C") + r"\) decays by \(\beta^
     r"In \(\beta^-\) decay a neutron becomes a proton: \(Z\) rises by 1 and \(A\) is unchanged. \({}^{14}_{6}\text{C} \rightarrow {}^{14}_{7}\text{N} + {}^{\;\,0}_{-1}\beta + \bar{\nu}_e\).", kind="recall", diff=1)
 
 txt("P32-204", S, r"Why was the existence of the neutrino first proposed?",
-    [r"\(\beta\) particles from one type of nucleus are emitted with a continuous range of kinetic energies, so another particle must carry away the rest of the energy.",
-     r"\(\beta\) particles from one type of nucleus all have the same kinetic energy, which is less than the energy released.",
+    [r"\(\beta\) particles from one type of nucleus are emitted with a range of kinetic energies, up to a maximum value.",
+     r"\(\beta\) particles from one type of nucleus all have the same kinetic energy, which is equal to the energy released.",
      r"Charge would not be conserved in \(\beta\) decay without a neutral particle.",
      r"Baryon number would not be conserved in \(\beta\) decay without another particle."], "A",
     [None, "if they all had the same energy there would be no need for another particle to share it", "charge is already conserved by the nucleus and the β particle; the neutrino is neutral", "the neutrino is a lepton, so has baryon number 0"],
@@ -533,7 +533,7 @@ txt("P32-509", S, r"How many of these particles are hadrons?<br>\(p\quad n\quad 
     r"Hadrons feel the strong interaction: the baryons \(p, n\) and the mesons \(\pi^+, K^0\). The others are leptons.", diff=2, ordered=True)
 
 txt("P32-510", S, r"The decay \(" + rx(["mu-"], ["e-", "gamma"])[2:-2] + r"\) has never been observed. Which conservation laws would it break?",
-    ["muon lepton number and electron lepton number", "charge and baryon number", "baryon number and strangeness", "charge and strangeness"], "A",
+    ["muon and electron lepton numbers", "charge and baryon number", "baryon number and strangeness", "charge and strangeness"], "A",
     [None, "charge is −1 on both sides and baryon number 0 on both sides", "baryon number and strangeness are 0 on both sides", "charge is −1 on both sides and no strange particles are involved"],
     r"The total lepton number is 1 on both sides, but the two kinds are conserved separately: \(L_\mu\) goes from 1 to 0 and \(L_e\) from 0 to 1, so muon and electron lepton numbers are not conserved.", diff=2)
 _c = cons(["mu-"], ["e-", "gamma"]); assert _c["Q"] and _c["B"] and _c["S"] and not _c["Lm"]
@@ -553,7 +553,7 @@ txt("P32-512", S, r"What is the strangeness of a \(K^-\) meson?",
 _r513 = (["pi-", "p"], ["K0", "L0"])
 assert ok(*_r513, strong=True) and not ok(["pi-", "p"], ["K0", "n"], strong=True) and not ok(["pi-", "p"], ["K0", "K0bar"]) and not ok(["pi-", "p"], ["K0", "pi0"])
 txt("P32-513", S, r"In the strong interaction \(\pi^- + p \rightarrow K^0 + X\), what is X?",
-    [r"\(\Lambda^0\) (quarks \(uds\))", r"\(n\)", r"\(\bar{K}^0\)", r"\(\pi^0\)"], "A",
+    [r"\(\Lambda^0\)", r"\(n\)", r"\(\bar{K}^0\)", r"\(\pi^0\)"], "A",
     [None, "strangeness would go from 0 to +1, which the strong interaction does not allow", "baryon number would go from 1 to 0", "baryon number would go from 1 to 0"],
     r"Before: \(Q = 0\), \(B = 1\), \(S = 0\). \(K^0\) has \(Q = 0\), \(B = 0\), \(S = +1\). So X has \(Q = 0\), \(B = 1\), \(S = -1\): the \(\Lambda^0\).", diff=3)
 
@@ -970,7 +970,7 @@ num("P32-908", S, r"An electron moving at \(2.0 \times 10^{6}\text{ m s}^{-1}\) 
     wrongvals={1: (Eaf / me) ** 0.5, 3: (2 * (Ek908 - 3.40 * e_) / me) ** 0.5, 0: v908 * (1 - 10.2 * e_ / Ek908)})
 
 txt("P32-909", S, "What is meant by excitation of an atom?",
-    ["An electron in the atom moves to a higher energy level.", "An electron is removed from the atom.", "The atom emits a photon.", "The nucleus of the atom absorbs energy."], "A",
+    ["An electron moves to a higher energy level.", "An electron is removed from the atom.", "An electron moves to a lower energy level.", "The nucleus of the atom absorbs energy."], "A",
     [None, "this is ionisation", "this happens when an excited atom returns to a lower level", "excitation involves the electrons, not the nucleus"],
     "In excitation an electron absorbs exactly the energy difference between two levels and moves to the higher one. The atom stays neutral.", kind="recall", diff=1)
 
@@ -1006,7 +1006,7 @@ txt("P32-915", S, "The coating in a fluorescent tube absorbs ultraviolet photons
     r"A UV photon excites a coating atom by a large energy gap. The atom de-excites through intermediate levels, so each photon emitted carries only part of that energy: lower frequency, visible light.", diff=2)
 
 txt("P32-916", S, r"An electron with kinetic energy \(4.0\text{ eV}\) collides with a hydrogen atom in its ground state. The first excited level is \(10.2\text{ eV}\) above the ground state. What happens?",
-    ["The collision is elastic; the electron keeps almost all its kinetic energy.", "The atom absorbs 4.0 eV and is partly excited.", "The atom is excited and the electron is captured.", "The atom absorbs all 4.0 eV and is ionised."], "A",
+    ["The electron keeps almost all its kinetic energy.", "The atom absorbs 4.0 eV and is partly excited.", "The atom is excited and the electron is captured.", "The atom absorbs all 4.0 eV and is ionised."], "A",
     [None, "energy levels are discrete: the atom cannot absorb part of a transition energy", "4.0 eV is less than the 10.2 eV needed to excite the atom", "ionisation needs 13.6 eV"],
     r"The atom can absorb energy only in amounts that match a transition. The smallest is \(10.2\text{ eV}\), so the electron bounces off with its kinetic energy unchanged (apart from a tiny recoil).", diff=2)
 

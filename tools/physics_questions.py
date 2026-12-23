@@ -587,7 +587,7 @@ num("P34-903", S, r"A spring of stiffness \(200\text{ N m}^{-1}\) is stretched b
 loop = graph([[(x / 40, 6 * (x / 40) ** 0.6 + 2 * (x / 40) ** 3) for x in range(0, 41)], [(x / 40, 8 * (x / 40) ** 2.4) for x in range(40, -1, -1)]], "extension", "force", 1.15, 9, [], [],
              labels=[(0.36, 6.0, "loading ↗"), (0.86, 1.7, "↙ unloading")])
 txt("P34-904", S, "A rubber band is stretched and then gradually unloaded. The graph shows force against extension for loading and unloading.<br>" + loop + "<br>What does the area between the two curves represent?",
-    ["the elastic strain energy stored when fully stretched", "the work done on the band during loading", "the energy dissipated as internal energy (heat) in one loading–unloading cycle", "the energy returned by the band when it is unloaded"], "C",
+    ["the elastic strain energy stored when fully stretched", "the work done on the band during loading", "the energy transferred to heating the band in one cycle", "the energy returned by the band when it is unloaded"], "C",
     ["that's the area under the loading curve up to that point", "that's the whole area under the loading curve", None, "that's the area under the unloading curve"],
     r"Area under loading \(=\) work done on the band; area under unloading \(=\) work done by the band. The difference is the energy that heats the band (hysteresis).", kind="graph", diff=3)
 
@@ -710,7 +710,7 @@ num("P34-213", S, r"A uniform plank \(4.0\text{ m}\) long and of weight \(200\te
     r"At the point of tipping the other support carries no force, so take moments about the near support. The plank's weight acts \(1.0\text{ m}\) on the other side: \(500x = 200 \times 1.0\), so \(x = 0.40\text{ m}\).", diff=3)
 
 txt("P34-214", S, "Why is a bus loaded with heavy luggage low down, under the floor, less likely to topple on a slope than one with the luggage on the roof?",
-    ["Its centre of mass is lower, so its weight is smaller.", "Its centre of mass is lower, so it must tilt further before the vertical through the centre of mass passes outside the base between the wheels.", "Its centre of mass is lower, so friction from the road is greater.", "Its base area is larger."], "B",
+    ["Its centre of mass is lower, so its weight is smaller.", "Its centre of mass is lower, so it can tilt further before it topples.", "Its centre of mass is lower, so friction from the road is greater.", "Its base is effectively wider, so it can tilt further before it topples."], "B",
     ["moving the luggage does not change the weight", None, "friction affects sliding, not toppling", "the base does not change"],
     "Toppling starts when the line of action of the weight passes outside the base. A lower centre of mass means a larger tilt is needed before that happens.", kind="concept", diff=2)
 

@@ -129,7 +129,7 @@ num("P31-209", S, "The graph shows results with error bars, the line of best fit
     wrongvals={0: unc / 2, 2: (steep - shallow) / best * 100, 3: steep / best * 100})
 
 txt("P31-210", S, "A graph of extension against load for a spring should pass through the origin, but the line of best fit has an intercept of +2 mm on the extension axis. What is the most likely explanation?",
-    ["a random error in each extension reading", "a systematic error, such as misreading the original length of the spring", "the spring has gone past its limit of proportionality", "each mass was 5% heavier than labelled"], "B",
+    ["a random error in each of the extension readings", "a mistake in measuring the original length of the spring", "the spring has gone past its limit of proportionality", "each mass was 5% heavier than labelled"], "B",
     ["random errors scatter points about the line; they don't shift the whole line", None, "that would curve the graph, not shift it", "a proportional error in the load changes the gradient; it doesn't add a constant"],
     "A constant offset in every reading shifts the whole line, which is the signature of a systematic error such as a zero error in the starting length.", diff=2)
 
