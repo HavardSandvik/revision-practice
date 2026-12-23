@@ -311,3 +311,54 @@ table.dtab th, table.dtab td { border: 1px solid var(--line); padding: 4px 10px;
 table.dtab th { background: #f4f6f8; font-weight: 600; }
 .opt pre.rout { margin: 0; font-size: 12px; }
 @media (max-width: 560px) { .tabs .long { display: none; } pre.rout { font-size: 11.5px; } }
+/* Scratchpad: rough working for the current question */
+.pad { left: 12px; right: 12px; bottom: 12px; height: var(--pad-h); max-height: calc(100vh - var(--kb, 0px) - 16px); transform: translateY(calc(-1 * var(--kb, 0px))); border-radius: var(--radius); }
+body { --pad-h: clamp(250px, 42vh, 460px); }
+body.pad-tall { --pad-h: calc(100vh - 84px); }
+body.pad-open main { padding-bottom: calc(var(--pad-h) + 32px); }
+.pad .tp-head { gap: 6px; padding: 6px 8px 6px 14px; }
+.pad .tp-head b { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pad .tp-head .small { font-weight: 400; }
+.pad-tools { display: flex; gap: 6px; align-items: center; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+.pad-gap { flex: 1; }
+.pad-btn { border: 1px solid var(--line); background: var(--card); color: var(--navy); border-radius: 8px; padding: 0 10px; min-width: 40px; min-height: 36px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.pad-btn[aria-pressed="true"] { background: var(--navy-soft); border-color: var(--navy); }
+.pad-btn:disabled { opacity: .4; cursor: default; }
+.pad-seg { display: flex; }
+.pad-seg .pad-btn:first-child { border-radius: 8px 0 0 8px; }
+.pad-seg .pad-btn:last-child { border-radius: 0 8px 8px 0; margin-left: -1px; }
+.pad button { touch-action: manipulation; }
+.pad-area { position: relative; flex: 1; min-height: 0; }
+.pad canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.pad canvas.rub { cursor: cell; }
+.pad-hint { position: absolute; left: 14px; top: 10px; right: 14px; color: var(--muted); font-size: 14px; pointer-events: none; user-select: none; -webkit-user-select: none; }
+.pad-notes { flex: 1; min-height: 0; border: 0; outline: none; resize: none; padding: 12px 14px; font: 16px/1.5 inherit; font-family: inherit; color: var(--ink); background: transparent; border-radius: 0 0 var(--radius) var(--radius); }
+@media (min-width: 641px) {
+  body.calc-open .pad { right: 344px; }
+  body.book-open .pad { right: 484px; }
+  body.calc-open.book-open .pad { right: 816px; }
+}
+@media (max-width: 640px) {
+  .pad { left: 0; right: 0; bottom: 0; border-radius: 16px 16px 0 0; }
+  body.pad-tall { --pad-h: calc(100dvh - 76px); }
+  .pad-btn .long { display: none; }
+  .session-bar .ptools + .ptools { margin-left: -4px; }
+}
+@media (max-width: 430px) {
+  .brand:has(~ .session-bar:not([hidden])) .bname { display: none; }
+  .top:has(.session-bar:not([hidden])) { padding-left: 12px; padding-right: 12px; }
+}
+@media (max-width: 350px) {
+  .session-bar { gap: 6px; }
+  .session-bar .timer { font-size: 17px; min-width: 46px; }
+  .session-bar .ptools { gap: 4px; }
+}
+@media (max-width: 430px) {
+  .pad-tools { gap: 4px; padding: 6px 8px; flex-wrap: wrap; }
+  .pad-tools .pad-btn { padding: 0 6px; min-width: 34px; flex: none; }
+}
+@media (max-width: 350px) {
+  .pad .tp-head b { font-size: 14px; }
+  .pad .tp-head .small { display: none; }
+  .pad-seg .pad-btn { padding: 0 7px; }
+}
