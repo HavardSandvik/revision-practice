@@ -362,3 +362,24 @@ body.pad-open main { padding-bottom: calc(var(--pad-h) + 32px); }
   .pad .tp-head .small { display: none; }
   .pad-seg .pad-btn { padding: 0 7px; }
 }
+/* Session clock: a button that hides or shows the countdown */
+.clock { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--navy); }
+.clock:hover { background: var(--navy-soft); }
+.clock svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.clock .slash { display: none; }
+.clock.off { color: var(--muted); }
+.clock.off .slash { display: inline; }
+.clock .timer { min-width: 0; font-size: 18px; }
+@media (max-width: 430px) {
+  .clock { padding: 0 7px; }
+  .clock:not(.off) svg { display: none; }
+  .clock .timer { font-size: 16px; min-width: 0; }
+  .session-bar { gap: 7px; }
+}
+@media (max-width: 350px) {
+  .session-bar { gap: 5px; }
+  .session-bar .tool-btn { padding: 6px 6px; }
+  .clock { padding: 0 5px; }
+  .brand .mark { width: 26px; height: 26px; }
+  #qcount { font-size: 14px; }
+}
