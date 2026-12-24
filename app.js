@@ -576,12 +576,31 @@
     updateTimer();
   }
 
+  // Hide or show the clock during a session. Hidden means no time limit; shown again, the countdown carries on
+  // from the time that was left. The choice also becomes the setting for later sessions.
+  function toggleClock() {
+    const c = S.current; if (!c) return;
+    if (c.untimed) {
+      c.end = Date.now() + (c.left != null ? c.left : (c.secs || SESSION_SECONDS) * 1000);
+      c.untimed = false;
+    } else {
+      c.left = Math.max(1000, c.end - Date.now());
+      c.end = c.start + UNTIMED_SECONDS * 1000;
+      c.untimed = true;
+    }
+    c.eased = true; // part of this session had no limit, so the result is recorded as untimed
+    S.timer = c.untimed ? "hidden" : "countdown";
+    save(); updateTimer();
+  }
   function updateTimer() {
     const c = S.current; if (!c) return stopTimer();
     const left = Math.max(0, Math.ceil((c.end - Date.now()) / 1000));
     const el = document.getElementById("timer");
     el.hidden = !!c.untimed;
     el.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`;
+    const clock = document.getElementById("clock"), label = c.untimed ? "Show the clock" : "Hide the clock (no time limit)";
+    if (clock.title !== label) { clock.title = label; clock.classList.toggle("off", !!c.untimed); }
+    clock.setAttribute("aria-label", c.untimed ? label : `${el.textContent} left. ${label}`);
     el.classList.toggle("low", left <= 120);
     if (left <= 0) finish(true);
   }
@@ -596,8 +615,9 @@
     });
     const score = items.filter(i => i.correct).length;
     flushTime(c);
-    const used = Math.min(c.untimed ? UNTIMED_SECONDS : (c.secs || SESSION_SECONDS), Math.round((Date.now() - c.start) / 1000));
-    const attempt = { at: Date.now(), date: today(), kind: c.kind, setId: c.setId, items, score, used, timeUp: !!timeUp && !c.untimed, untimed: !!c.untimed, order: c.order };
+    const untimed = !!(c.untimed || c.eased);
+    const used = Math.min(untimed ? UNTIMED_SECONDS : (c.secs || SESSION_SECONDS), Math.round((Date.now() - c.start) / 1000));
+    const attempt = { at: Date.now(), date: today(), kind: c.kind, setId: c.setId, items, score, used, timeUp: !!timeUp && !c.untimed, untimed, order: c.order };
     if (c.blitz) attempt.blitz = true;
     if (c.course) attempt.course = c.course;
     S.attempts.push(attempt);
@@ -778,6 +798,7 @@
     r.readAsText(e.target.files[0]);
   });
 
+  document.getElementById("clock").addEventListener("click", toggleClock);
   document.getElementById("home-link").addEventListener("click", e => { e.preventDefault(); home(); });
   document.getElementById("tabs").addEventListener("click", e => {
     if (e.target.closest("#admin-tab")) return adminHome();
