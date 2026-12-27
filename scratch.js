@@ -64,6 +64,7 @@
     $('[data-pad="undo"]').disabled = !undo.length;
     $('[data-pad="clear"]').disabled = !page.strokes.length;
     $('[data-pad="up"]').disabled = view.y <= 0;
+    $('[data-pad="left"]').disabled = view.x <= 0;
     $('[data-pad="hint"]').hidden = !!page.strokes.length || !!(live && live.pts);
   }
   function change(strokes) {
@@ -72,11 +73,11 @@
     keep(); draw();
   }
   function scrollTo(x, y) {
-    // The page has no fixed end: it runs one screen past the lowest and furthest right mark.
+    // The page has no fixed end: there is always a blank screen below the lowest mark and to the right of the furthest one.
     let mx = 0, my = 0;
     page.strokes.forEach(s => { for (let i = 0; i < s.length; i += 2) { if (s[i] > mx) mx = s[i]; if (s[i + 1] > my) my = s[i + 1]; } });
-    view.x = Math.round(Math.max(0, Math.min(x, Math.max(0, mx + 40 - cv.clientWidth))));
-    view.y = Math.round(Math.max(0, Math.min(y, Math.max(my, 0) + cv.clientHeight)));
+    view.x = Math.round(Math.max(0, Math.min(x, mx + cv.clientWidth)));
+    view.y = Math.round(Math.max(0, Math.min(y, my + cv.clientHeight)));
     draw();
   }
   // Shortest distance from p to any part of a stroke.
@@ -106,7 +107,7 @@
     live = null; draw();
   }
   function startPan() {
-    const c = centre(); pan = { x: c[0], y: c[1], vx: view.x, vy: view.y, n: touches.size };
+    const c = centre(); pan = { x: c[0], y: c[1], vx: view.x, vy: view.y, n: touches.size, lock: null };
   }
   function centre() {
     let x = 0, y = 0; touches.forEach(t => { x += t[0]; y += t[1]; });
@@ -141,7 +142,14 @@
     if (touches.has(e.pointerId)) touches.set(e.pointerId, [e.clientX, e.clientY]);
     if (pan && touches.has(e.pointerId)) {
       if (pan.n !== touches.size) return startPan();
-      const c = centre(); return scrollTo(pan.vx - (c[0] - pan.x), pan.vy - (c[1] - pan.y));
+      const c = centre(); let dx = c[0] - pan.x, dy = c[1] - pan.y;
+      // A drag that starts mostly up, down or sideways stays on that line; a diagonal one moves freely.
+      if (!pan.lock) {
+        const ax = Math.abs(dx), ay = Math.abs(dy); if (Math.hypot(ax, ay) < 8) return;
+        pan.lock = ax > 1.7 * ay ? "x" : ay > 1.7 * ax ? "y" : "both";
+      }
+      if (pan.lock === "x") dy = 0; else if (pan.lock === "y") dx = 0;
+      return scrollTo(pan.vx - dx, pan.vy - dy);
     }
     if (!live || e.pointerId !== live.id) return;
     e.preventDefault();
@@ -184,6 +192,7 @@
     else if (name === "undo") { if (undo.length) { page.strokes = undo.pop(); keep(); draw(); } }
     else if (name === "clear") { if (page.strokes.length) { change([]); scrollTo(0, 0); } }
     else if (name === "up" || name === "down") scrollTo(view.x, view.y + (name === "up" ? -0.6 : 0.6) * cv.clientHeight);
+    else if (name === "left" || name === "right") scrollTo(view.x + (name === "left" ? -0.6 : 0.6) * cv.clientWidth, view.y);
     else if (name === "finger") { fingerDraws = !fingerDraws; finger(); }
     else if (name === "tall") {
       const tall = document.body.classList.toggle("pad-tall");
@@ -199,8 +208,8 @@
         <span class="pad-seg">${btn("draw", "Draw", 'aria-pressed="true"')}${btn("type", "Type", 'aria-pressed="false"')}</span>
         <button type="button" class="tp-x" data-pad="tall" aria-pressed="false" aria-label="Make the scratchpad taller">⤒</button><button type="button" class="tp-x" data-tool-close="pad" aria-label="Close scratchpad">✕</button></div>
       <div class="pad-tools">${btn("pen", "Pen", 'aria-pressed="true"')}${btn("rub", "Eraser", 'aria-pressed="false"')}${btn("undo", "Undo", "disabled")}${btn("clear", "Clear", "disabled")}
-        <span class="pad-gap"></span>${btn("finger", 'Finger<span class="long"> draws</span>', 'hidden aria-pressed="false"')}${btn("up", "↑", 'disabled aria-label="Scroll the page up"')}${btn("down", "↓", 'aria-label="Scroll down for more space"')}</div>
-      <div class="pad-area"><canvas role="img" aria-label="Drawing area for rough working. To type instead, choose Type."></canvas><span class="pad-hint" data-pad="hint">Rough working for this question. It isn't marked, and it goes when the session ends.</span></div>
+        <span class="pad-gap"></span>${btn("finger", 'Finger<span class="long"> draws</span>', 'hidden aria-pressed="false"')}${btn("left", "←", 'disabled aria-label="Scroll the page left"')}${btn("right", "→", 'aria-label="Scroll right for more space"')}${btn("up", "↑", 'disabled aria-label="Scroll the page up"')}${btn("down", "↓", 'aria-label="Scroll down for more space"')}</div>
+      <div class="pad-area"><canvas role="img" aria-label="Drawing area for rough working. To type instead, choose Type."></canvas><span class="pad-hint" data-pad="hint">Rough working for this question. It isn't marked, and it goes when the session ends.<span class="touch-tip"> Two fingers move the page down or sideways.</span></span></div>
       <textarea class="pad-notes" aria-label="Typed notes for this question" placeholder="Type rough working for this question" spellcheck="false" hidden></textarea>`;
     document.body.append(el);
     cv = $("canvas"); cx = cv.getContext("2d"); notes = $("textarea");
