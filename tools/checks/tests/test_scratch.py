@@ -71,6 +71,9 @@ with sync_playwright() as p:
         line(pg, 30, 40, 100, 40); assert strokes(pg) == 3
         pg.click('[data-pad="up"]'); pg.click('[data-pad="up"]'); assert pg.locator('[data-pad="up"]').is_disabled()
         pg.click('[data-pad="tall"]'); assert pg.locator("#pad").bounding_box()["height"] > vh * 0.7; pg.click('[data-pad="tall"]')
+        if vw > 430:
+            pg.click('[data-pad="right"]'); pg.click('[data-pad="right"]'); assert pg.evaluate(INK) == 0
+            pg.click('[data-pad="left"]'); pg.click('[data-pad="left"]'); assert pg.evaluate(INK) > 200 and pg.locator('[data-pad="left"]').is_disabled()
         # with the calculator: side by side if there is room, otherwise the newest wins; working is kept
         pg.click('[data-tool-open="calc"]')
         assert pg.locator("#calc").is_visible() and pg.locator("#pad").is_visible() == (vw > 640)
@@ -106,6 +109,19 @@ with sync_playwright() as p:
     [touch("touchMove", (0, 100, 150 - 10 * k), (1, 180, 150 - 10 * k)) for k in range(1, 11)]; touch("touchEnd"); pg.wait_for_timeout(100)
     assert strokes(pg) == 1 and pg.locator('[data-pad="up"]').is_enabled(), "two fingers scroll"
     pg.tap('[data-pad="up"]')
+    # and sideways, for blank space to the right of the writing; a slightly slanted drag stays straight
+    LAST = """() => { const p = Object.values(JSON.parse(sessionStorage.getItem('revision-scratch')).pages)[0].strokes.at(-1); return p.slice(0, 2); }"""
+    def two(dx, dy):
+        x, y = (300, 120) if dx < 0 else (60, 120)
+        touch("touchStart", (0, x, y)); touch("touchStart", (0, x, y), (1, x + 50, y + 30))
+        [touch("touchMove", (0, x + dx * k / 10, y + dy * k / 10), (1, x + 50 + dx * k / 10, y + 30 + dy * k / 10)) for k in range(1, 11)]; touch("touchEnd"); pg.wait_for_timeout(80)
+    def dash(): touch("touchStart", (0, 50, 60)); [touch("touchMove", (0, 50 + 6 * k, 60)) for k in range(1, 6)]; touch("touchEnd"); pg.wait_for_timeout(80); return pg.evaluate(LAST)
+    ox, oy = dash(); two(-240, 30); assert strokes(pg) == 2, "scrolling sideways leaves no mark"
+    x, y = dash(); assert 200 <= x - ox <= 245 and abs(y - oy) < 1, (ox, oy, x, y)
+    two(-240, 0); two(-240, 0); assert pg.evaluate(INK) == 0, "a blank screen to the right of the writing"
+    for k in range(4): two(240, 0)
+    x, y = dash(); assert abs(x - ox) < 1 and abs(y - oy) < 1, "back to the left edge"
+    [pg.tap('[data-pad="undo"]') for k in range(3)]; assert strokes(pg) == 1
     # stylus: a palm that lands first leaves nothing, and fingers then scroll instead of drawing
     P = lambda kind, *steps: pg.evaluate(POINTER, [list(steps), kind])
     P("touch", ["pointerdown", 50, 200, 200], ["pointermove", 50, 210, 205])
@@ -120,6 +136,9 @@ with sync_playwright() as p:
         pg.set_viewport_size({"width": w, "height": 844}); pg.wait_for_timeout(100)
         assert pg.evaluate(SPILL) == [], (w, pg.evaluate(SPILL))
         pg.screenshot(path=f"{OUT}/s-finger{w}.png")
+    pg.set_viewport_size({"width": 768, "height": 1024}); pg.tap('[data-tool-open="calc"]'); pg.wait_for_timeout(100)
+    assert pg.evaluate("() => { const p = document.getElementById('pad').getBoundingClientRect(); return [...document.querySelectorAll('#pad button')].every(b => b.getBoundingClientRect().right <= p.right); }"), "tablet with calculator and stylus"
+    pg.screenshot(path=f"{OUT}/s-tablet-stylus.png"); pg.tap('[data-tool-close="calc"]')
     pg.set_viewport_size({"width": 390, "height": 844}); pg.wait_for_timeout(100)
     pg.tap('[data-pad="finger"]')
     P("touch", ["pointerdown", 52, 60, 100], ["pointermove", 52, 90, 120], ["pointerup", 52, 90, 120]); assert strokes(pg) == 3
