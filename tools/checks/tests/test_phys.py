@@ -104,7 +104,11 @@ with sync_playwright() as p:
     pg.screenshot(path=f"{OUT}/p5-overview-mobile.png", full_page=True)
     pg.click('.tile[data-id="3.4.1.3"]'); pg.click('[data-act="pstart"]'); pg.wait_for_timeout(400)
     cur = pg.evaluate(f"JSON.parse(localStorage.getItem('{KEY}')).current")
-    gi = next(i for i, q in enumerate(cur["qs"]) if "<svg" in PQ[q]["q"])
+    gi = next((i for i, q in enumerate(cur["qs"]) if "<svg" in PQ[q]["q"]), None)
+    if gi is None:  # questions are drawn at random: put a graph question in if none came up
+        gi, gid = 1, next(q for q in PQ if "3.4.1.3" in PQ[q]["spec"] and "<svg" in PQ[q]["q"])
+        pg.evaluate("""([k, i, id]) => { const s = JSON.parse(localStorage.getItem(k)); s.current.qs[i] = id; s.current.order[id] = [0, 1, 2, 3]; localStorage.setItem(k, JSON.stringify(s)); }""", [KEY, gi, gid])
+        pg.reload(); pg.wait_for_timeout(400)
     pg.click(f'[data-act="go"][data-i="{gi}"]'); pg.wait_for_timeout(300)
     pg.screenshot(path=f"{OUT}/p6-graph-mobile.png", full_page=True)
 
