@@ -35,7 +35,7 @@ async function start() {
     if (!user) {
       $acct.innerHTML = `<button type="button" class="acct-btn" data-acct="in"><span class="long">Sign in with Google</span><span class="short">Sign in</span></button>` +
         (note ? `<span class="acct-note">${esc(note)}</span>` : "");
-      if ($foot) $foot.innerHTML = footSignedOut + " Sign in with Google to keep your progress in your account and use it on other devices. The person who runs this site can see signed-in users' progress.";
+      if ($foot) $foot.innerHTML = footSignedOut + " Sign in with Google to keep your progress in your account and use it on other devices. If you sign in, your data may be viewed by the site owner and used to improve the app.";
       return;
     }
     const state = failed ? "error" : pending || timer || !ready ? (navigator.onLine ? "busy" : "offline") : "ok";
@@ -44,7 +44,7 @@ async function start() {
     $acct.innerHTML = `<span class="acct-dot ${state}" title="${esc(label)}" role="img" aria-label="${esc(label)}"></span>` +
       `<span class="acct-name" title="${esc(user.email || "")}">${esc(name)}</span>` +
       `<button type="button" class="acct-btn quiet" data-acct="out">Sign out</button>`;
-    if ($foot) $foot.innerHTML = `Signed in as <b>${esc(user.email || name)}</b>. Progress is saved in this browser and synced to your account, so it follows you to other devices. The person who runs this site can see it. ${state === "ok" ? "" : esc(label) + "."}`;
+    if ($foot) $foot.innerHTML = `Signed in as <b>${esc(user.email || name)}</b>. Progress is saved in this browser and synced to your account, so it follows you to other devices. Your data may be viewed by the site owner and used to improve the app. ${state === "ok" ? "" : esc(label) + "."}`;
   }
 
   $acct.addEventListener("click", async e => {
