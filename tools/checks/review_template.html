@@ -59,6 +59,8 @@ svg.dg .lb{font-size:13px;fill:var(--ink)} svg.dg .lbs{font-size:11px;fill:var(-
 svg .dash{stroke-dasharray:5 4} svg.fig .pt{stroke:var(--ink);stroke-width:1.6}
 svg.mini{width:100%;max-width:240px;height:auto;display:block} svg.mini .ax{stroke:var(--mut)} svg.mini .ln{fill:none;stroke:var(--ink);stroke-width:2} svg.mini .tk{font-size:11px;fill:var(--mut)}
 
+table.dtab{width:auto;margin:10px 0} table.dtab td,table.dtab th{border:1px solid var(--line);padding:4px 10px;text-align:center}
+sub,sup{font-size:.72em;line-height:0}
 </style>
 <div class="bar" id="bar"></div>
 <div id="list"></div>
@@ -94,7 +96,7 @@ function card(q) {
   const flags = q.flags.map(f => `<div class="fl">${esc(f)}</div>`).join('');
   return `<div class="card"><div class="meta"><b>${q.id}</b><span class="pill">${LV[q.diff]}</span><span class="pill">${q.kind}</span>${q.code ? '<span class="pill">answer checked in code</span>' : ''}${changed(q) ? '<span class="pill chg">changed after review</span>' : ''}${q.fig ? '<span class="pill">diagram</span>' : ''}</div>
     <div class="qt">${q.q}</div>
-    ${q.options.map((o, i) => `<div class="op ${i === q.answer ? 'key' : ''}"><span class="L">${'ABCD'[i]}</span><span>${o}<span class="w">${i === q.answer ? 'Correct' : 'Mistake: ' + esc(q.why[i])}</span></span></div>`).join('')}
+    ${q.options.map((o, i) => `<div class="op ${i === q.answer ? 'key' : ''}"><span class="L">${'ABCD'[i]}</span><span>${o}<span class="w">${i === q.answer ? 'Correct' : 'Mistake: ' + (/^C\d/.test(q.id) ? q.why[i] : esc(q.why[i]))}</span></span></div>`).join('')}
     <div class="sol"><b>Solution.</b> ${q.solution}</div>${notes}${flags}</div>`;
 }
 function render() {
@@ -103,7 +105,7 @@ function render() {
   const groups = {};
   D.q.filter(f).forEach(q => (groups[q.spec[0]] = groups[q.spec[0]] || []).push(q));
   const el = document.getElementById('list');
-  el.innerHTML = Object.keys(groups).sort((a, b) => a.localeCompare(b, undefined, {numeric: true})).map(s => `<div class="sub">${s} ${esc(D.subs[s])}</div>` + groups[s].map(card).join('')).join('') || '<p class="empty">Nothing in this group.</p>';
+  el.innerHTML = Object.keys(groups).sort((a, b) => a.localeCompare(b, undefined, {numeric: true})).map(s => `<div class="sub">${s.replace(/^C/, '')} ${esc(D.subs[s])}</div>` + groups[s].map(card).join('')).join('') || '<p class="empty">Nothing in this group.</p>';
   math(el);
 }
 document.getElementById('bar').addEventListener('click', e => {

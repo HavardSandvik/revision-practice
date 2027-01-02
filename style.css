@@ -386,3 +386,13 @@ body.pad-open main { padding-bottom: calc(var(--pad-h) + 32px); }
 .touch-tip { display: none; }
 @media (pointer: coarse) { .touch-tip { display: inline; } }
 @media (max-width: 430px) { .pad-tools [data-pad="left"], .pad-tools [data-pad="right"] { display: none; } } /* no room: two fingers do this */
+
+/* Chemistry: formulae, and the periodic table in the data booklet */
+.chem { white-space: normal; }
+.qtext sub, .qtext sup, .opt sub, .opt sup, .sol sub, .sol sup, .why sub, .why sup, .book sub, .book sup { font-size: .72em; line-height: 0; }
+.ptwrap { overflow-x: auto; margin: 0 -16px; padding: 2px 16px 8px; }
+.ptable { display: grid; grid-template-columns: repeat(18, 42px); grid-template-rows: repeat(7, 48px) 10px repeat(2, 48px); gap: 2px; width: max-content; }
+.ptable .el { border: 1px solid var(--line); border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.15; }
+.ptable .el b { font-size: 15px; color: var(--ink); }
+.ptable .el i { font-style: normal; font-size: 10.5px; color: var(--ink); }
+table.bk th { text-align: left; font-size: 13px; padding: 4px 6px 4px 0; border-bottom: 1px solid var(--line); }

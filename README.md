@@ -1,6 +1,6 @@
 # Revision Practice
 
-Three tabs: **ESAT**, **A-level Physics (AQA 7408)** and **Statistics** (university statistics with R). Live at https://havardsandvik.github.io/revision-practice/.
+Four tabs: **ESAT**, **A-level Physics (AQA 7408)**, **A-level Chemistry (AQA 7405)** and **Statistics** (university statistics with R). Live at https://havardsandvik.github.io/revision-practice/.
 
 Progress is kept in the browser. Optionally, anyone can **sign in with Google** to keep their own progress in the cloud and use it on several devices (see *Sign-in and cloud sync*).
 
@@ -22,6 +22,12 @@ Progress is kept in the browser. Optionally, anyone can **sign in with Google** 
 pip install sympy networkx
 python3 tools/physics_questions.py
 ```
+
+## A-level Chemistry
+
+- Organised by the AQA specification, one tile per topic (3.1.1 to 3.3.16), with the same ratings, sessions, clock, calculator and scratchpad as Physics. Topics so far: 3.1.2 Amount of substance, as a pilot. The others are listed but have no questions yet.
+- **Data booklet** shows the periodic table and the infrared and NMR tables, as in the exam. AQA's chemistry booklet has no constants or equations, so questions state the gas constant or the Avogadro constant when needed.
+- Questions: `tools/cq_312.py` and so on (one file per topic). The build, `python3 tools/chem_questions.py`, checks that every equation balances, takes every relative mass from the booklet's values, computes every numeric option from its named mistake, and writes `chem-questions.js`, `chem-spec.js` and `chem-book.js`. How to write and check them: `tools/WRITING_CHEM_QUESTIONS.md`.
 
 ## Statistics
 

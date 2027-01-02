@@ -16,20 +16,22 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import REPO, OUT, load_questions
 
 ap = argparse.ArgumentParser()
-ap.add_argument("round"); ap.add_argument("--course", choices=["phys", "stats"], default="phys"); ap.add_argument("--ids"); ap.add_argument("--file"); ap.add_argument("--section"); ap.add_argument("--sub")
+ap.add_argument("round"); ap.add_argument("--course", choices=["phys", "stats", "chem"], default="phys"); ap.add_argument("--ids"); ap.add_argument("--file"); ap.add_argument("--section"); ap.add_argument("--sub")
 ap.add_argument("--reviews", nargs="*", default=[]); ap.add_argument("--solvers", nargs="*", default=[]); ap.add_argument("--figs")
 ap.add_argument("--title", default="Physics questions for review"); ap.add_argument("--summary")
 a = ap.parse_args()
 d = os.path.join(OUT, a.round)
 stats = a.course == "stats"
 sec = (lambda s: s.split(".")[0]) if stats else (lambda s: s.rsplit(".", 2)[0])
-Q = load_questions("stats-questions.js") if stats else [q for q in load_questions() if q["id"].startswith("P")]
+Q = load_questions(f"{a.course}-questions.js") if a.course != "phys" else [q for q in load_questions() if q["id"].startswith("P")]
 if a.ids: want = set(a.ids.split(","))
-elif a.file: want = set(re.findall(r'(?:num|txt|est|q|n|nv|choose)\(\s*"((?:P|ST)\d+-\d+)"', open(os.path.join(REPO, "tools", a.file)).read()))
-elif a.sub: want = {q["id"] for q in Q if a.sub in q["spec"]}
+elif a.file: want = set(re.findall(r'(?:num|txt|est|calc|word|q|n|nv|choose)\(\s*"((?:P|ST|C)\d+-\d+)"', open(os.path.join(REPO, "tools", a.file)).read()))
+elif a.sub:
+    a.sub = ("C" if a.course == "chem" and a.sub[0] != "C" else "") + a.sub
+    want = {q["id"] for q in Q if a.sub in q["spec"]}
 elif a.section: want = {q["id"] for q in Q if sec(q["spec"][0]) in a.section.split(",")}
 else: sys.exit("choose questions with --ids, --file or --section")
-spec = load_questions("stats-spec.js" if stats else "physics-spec.js")
+spec = load_questions({"stats": "stats-spec.js", "chem": "chem-spec.js"}.get(a.course, "physics-spec.js"))
 subs = {s["id"]: s["title"] for sec in spec for s in sec.get("subs", [])}
 secs = {sec(q["spec"][0]) for q in Q if q["id"] in want}
 srcs = "".join(open(os.path.join(REPO, "tools", f)).read() for f in os.listdir(os.path.join(REPO, "tools")) if f.endswith(".py"))

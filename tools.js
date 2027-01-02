@@ -341,7 +341,17 @@
     });
     draw();
   }
-  let rendered = false;
+  // The booklet panel shows the booklet of the current course: Physics by default, or Chemistry (window.CHEM_BOOK).
+  let rendered = false, bookOf = "phys";
+  function setBook(course) {
+    const id = course === "chem" && window.CHEM_BOOK ? "chem" : "phys";
+    if (id === bookOf) return;
+    bookOf = id; rendered = false;
+    const el = document.getElementById("book"); if (!el) return;
+    el.querySelector(".tp-head b").textContent = id === "chem" ? "Chemistry data booklet" : "Data and formulae";
+    const body = el.querySelector(".tp-body");
+    body.innerHTML = id === "chem" ? window.CHEM_BOOK : BOOK; body.scrollTop = 0;
+  }
   // The scratchpad sits beside the other panels only where the screen is wide enough; otherwise the newest one wins.
   function makeRoom(id) {
     const w = window.innerWidth, open = x => { const p = document.getElementById(x); return x === id || (p && !p.hidden); };
@@ -386,6 +396,7 @@
       const book = on && !(opts && opts.book === false);
       const bb = document.querySelector('[data-tool-open="book"]');
       if (bb) bb.hidden = !book;
+      if (book) setBook(opts && opts.course);
       if (!on) toggle("calc", false);
       if (!book) toggle("book", false);
     },

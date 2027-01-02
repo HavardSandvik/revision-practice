@@ -1,6 +1,7 @@
 """Export questions for checking.
 
   python3 tools/checks/export.py ROUND --ids P35-401,P35-402   (or --section 3.5, --sub 3.5.1.4, --file pq_new.py)
+  python3 tools/checks/export.py ROUND --course chem --sub 3.1.2             (chemistry questions)
   python3 tools/checks/export.py ROUND --course stats --section S2   (statistics questions; --sub S2.3 also works)
 
 Writes to tools/checks/out/ROUND/:
@@ -26,10 +27,20 @@ STATS_HEADER = ("# University statistics multiple-choice questions (first-year b
                 "exactly as R printed it. Maths is in LaTeX.\n")
 
 
+CHEM_HEADER = ("# A-level Chemistry multiple-choice questions (AQA 7405 style)\n"
+               "Students have a calculator and the AQA data booklet: a periodic table with relative atomic masses to 1 decimal place "
+               "(H 1.0, C 12.0, N 14.0, O 16.0, Na 23.0, Mg 24.3, P 31.0, Si 28.1, S 32.1, Cl 35.5, K 39.1, Ca 40.1, V 50.9, Fe 55.8, Cu 63.5, Sr 87.6, Ba 137.3) and infrared and NMR tables. "
+               "It has no constants or equations. ^ marks a superscript; maths is in LaTeX. Figures are given as text descriptions.\n")
+
+
 def clean(t):
     t = re.sub(r"<svg.*?<desc>(.*?)</desc>.*?</svg>", lambda m: "[Figure: " + html.unescape(m.group(1)) + "]", t, flags=re.S)
     t = re.sub(r"<svg.*?</svg>", "[Figure with no description: add a <desc> to it]", t, flags=re.S)
     t = t.replace("<br>", "\n").replace("<pre", "\n<pre").replace("</pre>", "</pre>\n")
+    # keep superscripts and subscripts readable: cm^3, 10^-3, Ba^2+, C_nH_2n (plain subscripts in formulae stay inline)
+    t = re.sub(r"<sup>(.*?)</sup>", r"^\1", t)
+    t = t.replace("</table>", "</table>\n")
+    t = re.sub(r"<tr>(.*?)</tr>", lambda m: "\n" + " | ".join(re.findall(r"<t[dh]>(.*?)</t[dh]>", m.group(1))), t)
     return html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
 
 
@@ -40,20 +51,22 @@ def body(q):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("round")
-    ap.add_argument("--course", choices=["phys", "stats"], default="phys")
+    ap.add_argument("--course", choices=["phys", "stats", "chem"], default="phys")
     ap.add_argument("--ids"); ap.add_argument("--section"); ap.add_argument("--sub"); ap.add_argument("--file")
     a = ap.parse_args()
     stats = a.course == "stats"
-    Q = load_questions("stats-questions.js") if stats else [q for q in load_questions() if q["id"].startswith("P")]
-    header = STATS_HEADER if stats else HEADER
+    Q = load_questions(f"{a.course}-questions.js") if a.course != "phys" else [q for q in load_questions() if q["id"].startswith("P")]
+    header = {"stats": STATS_HEADER, "chem": CHEM_HEADER}.get(a.course, HEADER)
     if a.ids:
         want = set(a.ids.split(","))
     elif a.file:
         src = open(os.path.join(REPO, "tools", a.file)).read()
-        want = set(re.findall(r'(?:num|txt|est|calc|word|q|n|nv|choose)\(\s*"((?:P|ST)\d+-\d+)"', src))
+        want = set(re.findall(r'(?:num|txt|est|calc|word|q|n|nv|choose)\(\s*"((?:P|ST|C)\d+-\d+)"', src))
     elif a.sub:
+        a.sub = ("C" if a.course == "chem" and a.sub[0] != "C" else "") + a.sub
         want = {q["id"] for q in Q if a.sub in q["spec"]}
     elif a.section:
+        a.section = ("C" if a.course == "chem" else "") + a.section
         want = {q["id"] for q in Q if q["spec"][0].startswith(a.section + ".")}
         if stats: want = {q["id"] for q in Q if q["spec"][0].split(".")[0] == a.section}
     else:
