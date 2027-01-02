@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>__TITLE__</title>
+<title>__TITLE__</title><meta name="claude:search" content="Review page for a batch of multiple-choice revision questions: each card shows the question, the answer, the mistake behind each wrong option, the worked solution and what the reviews changed. Filters by level and by what changed.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <style>
 /* VOICE: clinical QA memo. IDEA: an examiner's moderation file. PICTURE: the question cards themselves.
@@ -79,7 +79,7 @@ const secOf = s => /^S/.test(s) ? s.split('.')[0] : s.split('.').slice(0, 2).joi
 const secs = [...new Set(D.q.filter(q => q.batch).map(q => secOf(q.spec[0])))].sort();
 const filters = [
   ['batch', 'This batch', q => q.batch],
-  ...secs.map(x => ['s' + x.replace('.', ''), x, q => q.batch && secOf(q.spec[0]) === x]),
+  ...secs.map(x => ['s' + x.replace('.', ''), x.replace(/^C/, ''), q => q.batch && secOf(q.spec[0]) === x]),
   ['changed', 'Changed after review', q => q.batch && changed(q)],
   ['flags', 'Checker flags', q => q.batch && q.flags.length > 0],
   ['fig', 'With diagrams', q => q.batch && q.fig],
@@ -117,7 +117,7 @@ const B = D.q.filter(q => q.batch);
 const look = [
   ...B.filter(q => q.flags.length).map(q => `<li><b>${q.id}</b>: ${esc(q.flags.join('; '))}</li>`),
   `<li><b>${B.filter(changed).length} questions changed after review</b>: use "Changed after review" to see each issue and its fix.</li>`,
-  `<li><b>Diagrams</b> (${B.filter(q => q.fig).length}): check symbols, directions and graph readings.</li>`,
+  B.some(q => q.fig) ? `<li><b>Diagrams</b> (${B.filter(q => q.fig).length}): check symbols, directions and graph readings.</li>` : '',
   `<li><b>Challenging questions</b> (${B.filter(q => q.diff === 3).length}): the most involved working, so the most worth a second look.</li>`,
 ];
 document.getElementById('look').innerHTML = look.join('');
